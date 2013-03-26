@@ -1,171 +1,131 @@
-#format rst
 ## Please edit system and help pages ONLY in the master wiki!
 ## For more information, please see MoinMoin:MoinDev/Translation.
-## master-page:Unknown-Page
-## master-date:Unknown-Date
-#acl -All:write Default
+##master-page:Unknown-Page
+##master-date:Unknown-Date
+#format wiki
+#language en
 
-HelpForUsers_ > HelpOnEditing_ > HelpOnFormatting
+HelpForUsers > HelpOnEditing > HelpOnFormatting
 
-This page describes using the MoinMoin_ wiki syntax (which is the default syntax for a MoinMoin_ based wiki, but not the only one). For other parsers/syntaxes take a look at HelpOnParsers_.
+This page describes using the MoinMoin wiki syntax (which is the default syntax for a MoinMoin based wiki, but not the only one).
+For other parsers/syntaxes take a look at HelpOnParsers.
 
-General
--------
+== General ==
 
-* Use one or more blank lines to separate paragraphs.
+ * Use one or more blank lines to separate paragraphs.
+ * Use `<<BR>>` [[HelpOnMacros|macro]] to insert linebreaks into paragraphs.
 
-* Use ``<<BR>>`` macro_ to insert linebreaks into paragraphs.
+== Typeface ==
 
-Typeface
---------
+## Note that in some places we've used backticks here to "escape" the Wiki markup.
 
-.. Note that in some places we've used backticks here to "escape" the Wiki markup.
+||<rowbgcolor="#ffffcc">''' Name/Sample''' || ''' Markup '''   || ''' Notes '''          ||
+||  ''italic''     || `''italic''`       || Double single quotes.  ||
+||  '''bold'''     || `'''bold'''`       || Triple single quotes.  ||
+||  `monospace`    || {{{`monospace`}}}  || Single backticks.  Wiki markup is ignored.   ||
+||  {{{code}}}     || `{{{code}}}`       || [[#codeexample|Example.]]  Wiki markup is ignored. ||
+||  __underline__  || `__underline__`    ||                         ||
+||  ^super^script  || `^super^script`    ||                         ||
+||  ,,sub,,script  || `,,sub,,script`    ||                         ||
+||  ~-smaller-~    || `~-smaller-~`      ||                         ||
+||  ~+larger+~     || `~+larger+~`       ||                         ||
+|| --(stroke)--    || `--(stroke)--`     ||                         ||
 
-<strong class="highlight">.. raw:: html
+== Colorize text  ==
 
-</strong>[Table not converted]
+Colorizing is enabled in tables without additional macros (see HelpOnTables). 
 
-Colorize text
--------------
+##Or install the macro [[http://moinmo.in/MacroMarket/Color2|Color2]].
 
-Colorizing is enabled in tables without additional macros (see HelpOnTables_). 
-
-.. Or install the macro [[http://moinmo.in/MacroMarket/Color2|Color2]].
-
-Colorize code (Syntax Highlighting)
------------------------------------
+== Colorize code (Syntax Highlighting) ==
 
 There are several ways to highlight code:
+ 1. Start a special code block containing the parser's name: `{{{#!parsername`
+ 1. Embed a file attachment bearing a supported extension (such as `".py"`) with `{{attachment:test.py}}`
+ 1. Begin a page with the [[HelpOnProcessingInstructions|format processing instruction]]: `#format parsername`
 
-1. Start a special code block containing the parser's name: ``{{{#!parsername``
+[[#SyntaxHighlighting|Example.]]
 
-#. Embed a file attachment bearing a supported extension (such as ``".py"``) with ``{{attachment:test.py}}``
-
-#. Begin a page with the `format processing instruction`_: ``#format parsername``
-
-`Example. <HelpOnFormatting#SyntaxHighlighting>`__
-
-MoinMoin comes with a special parser called highlight_ that is based on Pygments_ internally.
+!MoinMoin comes with a special parser called [[HelpOnParsers#The_highlight_parser|highlight]] that is based on [[http://pygments.org/|Pygments]] internally.
 
 You can use it to highlight many sorts of programming source code, configuration files and other sorts of text files used on computers.
 
--------------------------
-
-
-
-Examples
-========
-
-Mixing ''italic'' and '''bold'''
---------------------------------
-
-.. _italic_bold_example:
-
-
-
-.. Note that in some places we've used backticks here to "escape" the Wiki markup.
-
-<strong class="highlight">.. raw:: html
-
-</strong>[Table not converted]
-
-Superscript & Subscript
------------------------
-
-::
-
-   You might recall ''a''^2^ `+` ''b''^2^ `=` ''c''^2^ from your math lessons, unless your head is filled with H,,2,,O.
-
-Result:
-
-You might recall *a*:superscript:`2` ``+`` *b*:superscript:`2` ``=`` *c*:superscript:`2` from your math lessons, unless your head is filled with H:subscript:`2`O.
-
-.. _codeexample:
-
-
-
-Code
 ----
 
-Markup:
+= Examples =
 
-::
+== Mixing ''italic'' and '''bold''' ==
+<<Anchor(italic_bold_example)>>
 
-   {{{
-   10 PRINT "Hello, world!"
-   20 GOTO 10
-   }}}
+## Note that in some places we've used backticks here to "escape" the Wiki markup.
 
-Result:
+||<rowbgcolor="#ffffcc"> '''Markup''' || '''Result'''                    ||
+|| `'''''Mix''' at the beginning''`   ||  '''''Mix''' at the beginning''  ||
+|| `'''''Mix'' at the beginning'''`   ||  '''''Mix'' at the beginning'''  ||
+|| `'''Mix at the ''end'''''`         ||  '''Mix at the ''end'''''        ||
+|| `''Mix at the '''end'''''`         ||  ''Mix at the '''end'''''        ||
 
-::
 
-   10 PRINT "Hello, world!"
-   20 GOTO 10
 
-Nesting curly braces
-~~~~~~~~~~~~~~~~~~~~
+== Superscript & Subscript ==
 
-As pointed out on HelpOnParsers_, you can nest multiple levels of curly braces:
-
-Markup:
-
-::
-
-   {{{{
-   This is a preformatted text block.
-   {{{ with curly braces inside }}}
-   }}}}
+{{{
+You might recall ''a''^2^ `+` ''b''^2^ `=` ''c''^2^ from your math lessons, unless your head is filled with H,,2,,O.
+}}}
 
 Result:
 
-::
-
-   This is a preformatted text block.
-   {{{ with curly braces inside }}}
-
-.. _SyntaxHighlighting:
+You might recall ''a''^2^ `+` ''b''^2^ `=` ''c''^2^ from your math lessons, unless your head is filled with H,,2,,O.
 
 
-
-Colorized Code
-~~~~~~~~~~~~~~
+<<Anchor(codeexample)>>
+== Code ==
 
 Markup:
-
-::
-
-   {{{#!highlight python
-   from colors import palette
-   palette.colorize('python')
-   }}}
+{{{{
+{{{
+10 PRINT "Hello, world!"
+20 GOTO 10
+}}}
+}}}}
 
 Result:
+{{{
+10 PRINT "Hello, world!"
+20 GOTO 10
+}}}
 
-::
+=== Nesting curly braces ===
 
-   from colors import palette
-   palette.colorize('python')
+As pointed out on HelpOnParsers, you can nest multiple levels of curly braces:
 
-.. ############################################################################
+Markup:
+{{{{{
+{{{{ 
+This is a preformatted text block.
+{{{ with curly braces inside }}}
+}}}}
+}}}}}
 
-.. _HelpForUsers: ../HelpForUsers
+Result:
+{{{{
+This is a preformatted text block.
+{{{ with curly braces inside }}}
+}}}}
 
-.. _HelpOnEditing: ../HelpOnEditing
+<<Anchor(SyntaxHighlighting)>>
+=== Colorized Code ===
 
-.. _MoinMoin: ../MoinMoin
+Markup:
+{{{{
+{{{#!highlight python
+from colors import palette
+palette.colorize('python')
+}}}
+}}}}
 
-.. _HelpOnParsers: ../HelpOnParsers
-
-.. _macro: ../HelpOnMacros
-
-.. _Example.: HelpOnFormatting#codeexample
-
-.. _HelpOnTables: ../HelpOnTables
-
-.. _format processing instruction: ../HelpOnProcessingInstructions
-
-.. _highlight: ../HelpOnParsers#The_highlight_parser
-
-.. _Pygments: http://pygments.org/
-
+Result:
+{{{#!highlight python
+from colors import palette
+palette.colorize('python')
+}}}
