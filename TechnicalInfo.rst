@@ -1,4 +1,4 @@
-= Technical info about the smodels server =
+= Technical info about the SModels server =
 
 == ssh access ==
  * http://www.debian.org/devel/passwordlessssh
