@@ -12,6 +12,7 @@
 
 == Page Editing ==
 
+
 Names of pages may either {{{LookLikeThis}}} (that is called a WikiName) or {{{[[Like this]]}}} (a so-called free link). If you write a word that LookLikeThis, it will be automatically turned into a link. More details about this you find on HelpForBeginners.
 
 The following pages describe the elements (wiki markup) you can use to get special formatting effects:
