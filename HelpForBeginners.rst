@@ -2,6 +2,7 @@
 ## For more information, please see MoinMoin:MoinDev/Translation.
 ##master-page:Unknown-Page
 ##master-date:Unknown-Date
+#acl -All:write Default
 #format wiki
 #language en
 
