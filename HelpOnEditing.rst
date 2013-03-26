@@ -2,7 +2,6 @@
 ## For more information, please see MoinMoin:MoinDev/Translation.
 ##master-page:Unknown-Page
 ##master-date:Unknown-Date
-#acl -All:write Default
 #format wiki
 #language en
 
@@ -11,7 +10,6 @@
 <<TableOfContents>>
 
 == Page Editing ==
-
 
 Names of pages may either {{{LookLikeThis}}} (that is called a WikiName) or {{{[[Like this]]}}} (a so-called free link). If you write a word that LookLikeThis, it will be automatically turned into a link. More details about this you find on HelpForBeginners.
 
