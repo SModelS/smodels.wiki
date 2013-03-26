@@ -6,4 +6,4 @@
 == svn repository ==
  * access the svn repository from outside: {{{svn co svn+ssh://models.hephy.at/home/svnuser/SMSDecomposition}}}
  * access the svn repository locally from the models server: {{{svn co file:///home/svnuser/SMSDecomposition}}}
- * http://models.hephy.at/websvn
+ * http://models.hephy.at/websvn (disabled for now, because we might not want to have this public)
