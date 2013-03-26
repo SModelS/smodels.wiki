@@ -4,6 +4,9 @@
 
  * blah
 
+== MoinMoin tools ==
+
  * SystemInfo
  * SystemAdmin
  * EventStats
+ * calendar
