@@ -2,8 +2,8 @@
 
 == TODO ==
 
-* blah
+ * blah
 
-* SystemInfo
-* SystemAdmin
-* EventStats
+ * SystemInfo
+ * SystemAdmin
+ * EventStats
