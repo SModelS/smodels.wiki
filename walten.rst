@@ -4,5 +4,6 @@
 
 * blah
 
-SystemInfo
-SystemAdmin
+* SystemInfo
+* SystemAdmin
+* EventStats
