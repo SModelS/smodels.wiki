@@ -1,0 +1,31 @@
+## Please edit system and help pages ONLY in the master wiki!
+## For more information, please see MoinMoin:MoinDev/Translation.
+##master-page:Unknown-Page
+##master-date:Unknown-Date
+#format wiki
+#language en
+The following pages contain information on various subtopics important to Moin``Moin admins. 
+
+== General ==
+ * HelpOnConfiguration - how to configure Moin``Moin.
+ * HelpOnAccessControlLists - how to manage access to pages with ACLs
+ * HelpOnAutoAdmin - when you want to give some users or user groups admin rights on some pages
+ * HelpOnPageDeletion - how to delete pages
+ * HelpOnSpam - what to do with spam
+ * HelpOnUserHandling - how to manage user accounts
+ * HelpOnSuperUser - users with special rights
+ * HelpOnAuthentication - how to configure alternate authentication options
+ * LanguageSetup - how Moin``Moin can be setup to support one or multiple languages
+
+== Installation ==
+please read InstallDocs
+
+== Updating ==
+
+ * HelpOnUpdating - how to update an existing MoinMoin installation
+ * HelpOnUpdatingPython - how to move to a more recent version of Python
+
+== Advanced Topics ==
+
+ * HelpOnSynchronisation
+ * HelpOnMoinCommand and HelpOnMoinCommand/ExportDump
