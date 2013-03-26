@@ -4,4 +4,4 @@
 
 * blah
 
-<< SystemInfo >>
+SystemInfo
