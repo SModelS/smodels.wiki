@@ -2,7 +2,6 @@
 ## For more information, please see MoinMoin:MoinDev/Translation.
 ##master-page:None
 ##master-date:None
-#acl -All:write Default
 #format wiki
 #language en
 This page should help you with configuring an already installed MoinMoin wiki.
