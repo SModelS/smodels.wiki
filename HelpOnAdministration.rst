@@ -2,6 +2,7 @@
 ## For more information, please see MoinMoin:MoinDev/Translation.
 ##master-page:Unknown-Page
 ##master-date:Unknown-Date
+#acl -All:write Default
 #format wiki
 #language en
 The following pages contain information on various subtopics important to Moin``Moin admins. 
