@@ -2,7 +2,7 @@
 
 == TODO ==
 
- *  JoAnne, pmssm: http://arxiv.org/pdf/1211.1981.pdf
+ *  Jo-Anne, pmssm: http://arxiv.org/pdf/1211.1981.pdf
 
 == MoinMoin tools ==
 
