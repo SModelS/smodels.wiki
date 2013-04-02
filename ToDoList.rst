@@ -18,7 +18,7 @@
  * We need code that helps us dealing with the combinatorics (AL)
 
 '''Essential results:'''
- * Identify the experimental results that are mission-critical; validate these results in our database 
+ * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?)
 
 '''Important code improvements:'''
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
