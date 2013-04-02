@@ -1,1 +1,1 @@
-red:: ||<style="color: #FF0000;">
+red::<style="color: #FF0000;">
