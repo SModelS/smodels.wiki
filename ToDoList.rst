@@ -17,6 +17,9 @@
  * Write the facilities needed to be able to describe the results in Grenoble language, in the SMS database (WW)
  * We need code that helps us dealing with the combinatorics (AL)
 
+'''Essential results:'''
+ * Identify the experimental results that are mission-critical; validate these results in our database 
+
 '''Important code improvements:'''
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Finish the cross section code (SuK)
