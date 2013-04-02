@@ -1,2 +1,2 @@
 red::<style="color: #FF0000;">
-VAR1:: test 
+ VAR1:: test 
