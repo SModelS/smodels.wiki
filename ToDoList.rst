@@ -3,8 +3,8 @@ People:
  * SuK - Suchita (theory)
  * AL - Andre (theory)
  * SK - Sabine (theory)
- * UND - Ursula und Doris (experiments)
- * WW - Wolfgang (experiments)
+ * UND - Ursula und Doris (experiment)
+ * WW - Wolfgang (experiment)
 
 
 What do we need for our random scan to work?
