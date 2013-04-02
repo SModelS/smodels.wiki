@@ -1,7 +1,7 @@
 = Wolfgang's page =
 
 ||<style="color: #FF0000;">I need to try this out.||
-||@red@what about this||
+||@red@ @VAR1@||
 
 == TODO ==
 
