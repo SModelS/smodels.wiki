@@ -4,6 +4,8 @@
 ||<style="color: #FF0000;">I need to try this out.||
 ||@red@ test ||
 
+<<Color2(red,blue,courier,red courier on blue)>>
+
 == TODO ==
 
  *  Jo-Anne, pmssm: http://arxiv.org/pdf/1211.1981.pdf
