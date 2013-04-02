@@ -7,24 +7,31 @@ People:
  * WW - Wolfgang (experiment)
 
 
-What do we need for our random scan to work?
+To do list:
 
- * Finish the cross section code (SuK)
- * Remove the pdg id queries from the topology matching code (UND) 
- * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
- * Implement the third generation results in SMSanalyses.py (SuK,UND)
+Fundamental code parts:
+ * Write function which goes to a specific plot and get the result for a specific mass array ((m1,m2,m3..),(mA,mB,mC,..)) (WW?)
+   (for all analyses so far the mass arrays of the two branches are equal and in the simplest case there are no intermediate masses, so ((m1,m2,m3..),(mA,mB,mC,..)) = ((mx,my), (mx,my)))
+   Right now there is a dummy function present in SMSmain.py, SMSmethods.GetPlotsLimit
+ * Function interpolation for experimental limits in case of intermediate mass scales (such as chargino->slepton->LSP)
  * Write the facilities needed to be able to describe the results in Grenoble language, in the SMS database (WW)
  * We need code that helps us dealing with the combinatorics (AL)
 
-Suggestions Andre skype meeting 2 Apr:
- * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first)
- * The current code misses a function which should go to the specific plot and get the result for a specific combination of mx, my; dummy function present in SMSmain.py, SMSmethods.GetPlotsLimit -- can Wolfgang do this? 
- * Class Eanalysis in SMSmethods.py (see newest svn) -- a new variable called masscompr - defined the mass compression level; this needs to be defined depending on the analysis. 
- * Set up a proposal for DESY talk 
-
-Analysis implementation issues: 
- * Interpolation in case of intermediate mass scales (such as chargino->slepton->LSP)
+Important code improvements:
+ * Implement the third generation results in SMSanalyses.py (SuK,UND)
+ * Finish the cross section code (SuK)
+ * Remove the pdg id queries from the topology matching code (UND) 
  * Equal mass not completely sorted - the original problem of combining masses still exists, but now at the analysis (right now the result is order dependent)
+ * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
+
+Other ToDos:
+ * Set up a proposal for DESY talk
+ * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first)
+
+
+Others/observations:
+ * Class Eanalysis in SMSmethods.py (see newest svn) now has a new variable called masscomp, which can be used to define "equal masses" in an analyses-dependent way. Right now there is a default value for all analyses (defined in the class declaration in SMSmethods.py), but eventually we will have to include this information for each independent analyses (or even for each result?)
+
 
 Done:
  * Make sure UND know how to access the results (WW,UND)
