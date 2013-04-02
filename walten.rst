@@ -1,7 +1,8 @@
 = Wolfgang's page =
+ VAR1: test stuff
 
 ||<style="color: #FF0000;">I need to try this out.||
-||@red@ @VAR1@||
+||@red@ test ||
 
 == TODO ==
 
