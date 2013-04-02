@@ -24,7 +24,7 @@ Suggestions Andre skype meeting 2 Apr:
 
 Analysis implementation issues: 
  * Interpolation in case of slepton intermediate case
-
+ * Equal mass not completely sorted - even at the analysis level the problem of combining masses persists; ordering of incoming particles matters
 
 Done:
  * Make sure UND know how to access the results (WW,UND)
