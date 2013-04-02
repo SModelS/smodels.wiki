@@ -1,4 +1,4 @@
-People:
+== People: ==
 
  * SuK - Suchita (theory)
  * AL - Andre (theory)
@@ -7,9 +7,9 @@ People:
  * WW - Wolfgang (experiment)
 
 
-To do list:
+== To do list: ==
 
-Fundamental code parts:
+'''Fundamental code parts:'''
  * Write function which goes to a specific plot and get the result for a specific mass array ((m1,m2,m3..),(mA,mB,mC,..)) (WW?)
    (for all analyses so far the mass arrays of the two branches are equal and in the simplest case there are no intermediate masses, so ((m1,m2,m3..),(mA,mB,mC,..)) = ((mx,my), (mx,my)))
    Right now there is a dummy function present in SMSmain.py, SMSmethods.GetPlotsLimit
@@ -17,22 +17,22 @@ Fundamental code parts:
  * Write the facilities needed to be able to describe the results in Grenoble language, in the SMS database (WW)
  * We need code that helps us dealing with the combinatorics (AL)
 
-Important code improvements:
+'''Important code improvements:'''
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Finish the cross section code (SuK)
  * Remove the pdg id queries from the topology matching code (UND) 
  * Equal mass not completely sorted - the original problem of combining masses still exists, but now at the analysis (right now the result is order dependent)
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
 
-Other ToDos:
- * Set up a proposal for DESY talk
+'''Other !ToDos:'''
+ * Set up a proposal for DESY talk (SuK? SK? WW? .. ?)
  * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first)
 
 
-Others/observations:
+'''Others/observations:'''
  * Class Eanalysis in SMSmethods.py (see newest svn) now has a new variable called masscomp, which can be used to define "equal masses" in an analyses-dependent way. Right now there is a default value for all analyses (defined in the class declaration in SMSmethods.py), but eventually we will have to include this information for each independent analyses (or even for each result?)
 
 
-Done:
+== Done: ==
  * Make sure UND know how to access the results (WW,UND)
  * Why does SMSanalyses talk about "analyses", not about "results"? (AL) -> By "analyses" I strictly mean a list of results (aka plots) with a common global topology. Each "result" in this list should have a one-to-one correspondence to a plot (see updated syntax in SMSanalyses.py)
