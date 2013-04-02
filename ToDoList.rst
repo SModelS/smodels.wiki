@@ -10,9 +10,9 @@
 == To do list: ==
 
 '''Fundamental code parts:'''
- * Write function which goes to a specific plot and get the result for a specific mass array ((m1,m2,m3..),(mA,mB,mC,..)) (WW?)
+ * Write function which goes to a specific plot and get the result for a specific mass array ((m1,m2,m3..),(mA,mB,mC,..)) (WW)
    (for all analyses so far the mass arrays of the two branches are equal and in the simplest case there are no intermediate masses, so ((m1,m2,m3..),(mA,mB,mC,..)) = ((mx,my), (mx,my)))
-   Right now there is a dummy function present in SMSmain.py, SMSmethods.GetPlotsLimit
+   Right now there is a dummy function present in SMSmain.py, SMSmethods.!GetPlotsLimit
  * Function interpolation for experimental limits in case of intermediate mass scales (such as chargino->slepton->LSP)
  * Write the facilities needed to be able to describe the results in Grenoble language, in the SMS database (WW)
  * We need code that helps us dealing with the combinatorics (AL)
