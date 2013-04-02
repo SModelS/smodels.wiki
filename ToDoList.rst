@@ -1,0 +1,13 @@
+What do we need for our random scan to work?
+
+People:
+ * SuK Suchita
+ * UND Ursula und Doris
+ * WW Wolfgang
+ * AL Andre
+ * SK Sabine
+
+
+
+ * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
+ * Finish the cross section code (SuK) 
