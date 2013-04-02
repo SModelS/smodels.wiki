@@ -1,10 +1,10 @@
 People:
 
- * SuK - Suchita 
- * AL - Andre
- * SK - Sabine
- * UND - Ursula und Doris
- * WW - Wolfgang
+ * SuK - Suchita (theory)
+ * AL - Andre (theory)
+ * SK - Sabine (theory)
+ * UND - Ursula und Doris (experiments)
+ * WW - Wolfgang (experiments)
 
 
 What do we need for our random scan to work?
