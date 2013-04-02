@@ -10,7 +10,6 @@ People:
 What do we need for our random scan to work?
 
  * Finish the cross section code (SuK)
- * Why does SMSanalyses talk about "analyses", not about "results"? (AL) 
  * Remove the pdg id queries from the topology matching code (UND) 
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
@@ -25,8 +24,9 @@ Suggestions Andre skype meeting 2 Apr:
  * Set up a proposal for DESY talk 
 
 Analysis implementation issues: 
- * Interpolation in case of slepton intermediate case
- * Equal mass not completely sorted - even at the analysis level the problem of combining masses persists; ordering of incoming particles matters
+ * Interpolation in case of intermediate mass scales (such as chargino->slepton->LSP)
+ * Equal mass not completely sorted - the original problem of combining masses still exists, but now at the analysis (right now the result is order dependent)
 
 Done:
  * Make sure UND know how to access the results (WW,UND)
+ * Why does SMSanalyses talk about "analyses", not about "results"? (AL) -> By "analyses" I strictly mean a list of results (aka plots) with a common global topology. Each "result" in this list should have a one-to-one correspondence to a plot (see updated syntax in SMSanalyses.py)
