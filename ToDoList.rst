@@ -22,6 +22,7 @@ Suggestions Andre skype meeting 2 Apr:
  * Put up the CMS topology column first
  * The current code misses a function which should go to the specific plot and get the result for a specific combination of mx, my; dummy function present in SMSmain.py, SMSmethods.GetPlotsLimit -- can Wolfgang do this? 
  * Class Eanalysis in SMSmethods.py (see newest svn) -- a new variable called masscompr - defined the mass compression level; this needs to be defined depending on the analysis. 
+ * Set up a proposal for DESY talk 
 
 Analysis implementation issues: 
  * Interpolation in case of slepton intermediate case
