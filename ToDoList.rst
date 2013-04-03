@@ -11,9 +11,10 @@
 
 '''Fundamental code parts:'''
  * Discuss new implementation of results in SMSanalyses.py:
+    0. What to do about charges of R-even particles not shown in graphs (look at individual analyses?)
     1. How to properly include conditions (which are the ''correct'' experimental assumptions)
     2. How to treat different results for the same element, but with different conditions
-    3. How to define the masscomp value
+    3. How to define the masscomp value (automatically get values from histogram bins during analyses initialization?)
     4. What else?
  * Function interpolation for experimental limits in case of intermediate mass scales (such as chargino->slepton->LSP)
  * Write the facilities needed to be able to describe the results in Grenoble language, in the SMS database (WW)
