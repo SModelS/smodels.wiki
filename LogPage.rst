@@ -31,7 +31,7 @@
 
 
 === 04-03-2013 ===
- * Included a new file (SMSgetlimit.py) with a function to get the experimental results from the histogram files. Right now it can only access the "2012" limits, but it can be easily generalized later. It does assume that all root files follow a '''SPECIFIC STRUCTURE''' (all are named sms.root and the histogram names are "limit_Txxx").
- * Included a new entry in SMSanalyses.py (T2-type) which has the histogram information in the format needed by the GetPlotLimit function
- * Slightly modified the SMSmain.py file, to call the new GetPlotLimit function
- * Tried to include a bit more of information in the SMSmain output and make it more human-readable
+ * Included a new file (SMSgetlimit.py) with a function to get the experimental results from the histogram files. Right now it can only access the "2012" limits, but it can be easily generalized later. It does assume that all root files follow a '''SPECIFIC STRUCTURE''' (all are named sms.root and the histogram names are "limit_Txxx") (AL)
+ * Included a new entry in SMSanalyses.py (T2-type) which has the histogram information in the format needed by the GetPlotLimit function (AL)
+ * Slightly modified the SMSmain.py file, to call the new GetPlotLimit function (AL)
+ * Tried to include a bit more of information in the SMSmain output and make it more human-readable (AL)
