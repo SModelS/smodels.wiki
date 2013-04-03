@@ -29,7 +29,7 @@
 
 '''Other !ToDos:'''
  * Set up a proposal for DESY talk (SuK? SK? WW? .. ?)
- * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first) [[attachment:SMStable.pdf]] <<EmbedObject(SMStable.pdf)>>
+ * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first) [[attachment:SMStable.pdf]]
 '''Others/observations:'''
  * Class Eanalysis in SMSmethods.py (see newest svn) now has a new variable called masscomp, which can be used to define "equal masses" in an analyses-dependent way. Right now there is a default value for all analyses (defined in the class declaration in SMSmethods.py), but eventually we will have to include this information for each independent analyses (or even for each result?)
 
