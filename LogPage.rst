@@ -27,3 +27,11 @@
   3. Using the dictionary, the mass entries in each element of the Analysis are combined if they belong to the same averaged mass group. As a result a common mass list (using the averaged masses) is generated for all elements.
 
  * Included Suchita's cross-section code at LO (added SMSxsec.py file) (AL)
+
+
+
+=== 04-03-2013 ===
+ * Included a new file (SMSgetlimit.py) with a function to get the experimental results from the histogram files. Right now it can only access the "2012" limits, but it can be easily generalized later. It does assume that all root files follow a '''SPECIFIC STRUCTURE''' (all are named sms.root and the histogram names are "limit_Txxx").
+ * Included a new entry in SMSanalyses.py (T2-type) which has the histogram information in the format needed by the GetPlotLimit function
+ * Slightly modified the SMSmain.py file, to call the new GetPlotLimit function
+ * Tried to include a bit more of information in the SMSmain output and make it more human-readable
