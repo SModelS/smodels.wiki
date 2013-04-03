@@ -2,8 +2,8 @@
 
 This page intends to collect information about how we map the Grenoble description of events onto the Tx nomenclature.
 
-|| Tx name ||  Global Topology                                                                        || Particle Insertions     || Results || graph ||
-|| T1      ||  Vertices: (2)(2) <<BR>>  Particle insertions: (2,0)(2,0)                ||    (q,q)(q,q)           ||         || {{attachment:T1_feyn.png||width=150}} ||
+|| Tx name ||  Global Topology                                                         || Particle Insertions   || graph                                 || Results ||
+|| T1      ||  Vertices: (2)(2) <<BR>>  Particle insertions: (2,0)(2,0)                ||    (q,q)(q,q)         || {{attachment:T1_feyn.png||width=150}} ||         ||
 
 
 
