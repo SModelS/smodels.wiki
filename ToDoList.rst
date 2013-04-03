@@ -28,7 +28,7 @@
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
 
 '''Other !ToDos:'''
- * Set up a proposal for DESY talk (SuK)
+ * Set up a proposal for DESY talk (SuK writes it, SK, AL, WW revise it)
  * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first) [[attachment:SMStable.pdf]]
 '''Others/observations:'''
  * Class Eanalysis in SMSmethods.py (see newest svn) now has a new variable called masscomp, which can be used to define "equal masses" in an analyses-dependent way. Right now there is a default value for all analyses (defined in the class declaration in SMSmethods.py), but eventually we will have to include this information for each independent analyses (or even for each result?)
