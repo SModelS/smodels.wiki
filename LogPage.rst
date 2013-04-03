@@ -1,2 +1,1 @@
-#format rst
-
+Log for main code modifications
