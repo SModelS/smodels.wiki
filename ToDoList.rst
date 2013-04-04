@@ -12,6 +12,7 @@
 == To do list: ==
 
 '''Fundamental code parts:'''
+ * Add SLHA files to DecompositionChecks (UND)
  * Check T2tt results in detail versus Walkding (AL, SuK) The results of the comparison are listed [[DecompositionChecks| here]]
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Function interpolation for experimental limits in case of intermediate mass scales (UND)
