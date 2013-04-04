@@ -1,4 +1,5 @@
 #acl +Known:read,write,revert -All:write,read Default 
+
 To compare the two codes, a SMS spectra resulting in one specific dominant topology was generated. Either 10K or 50K events were generated in order to estimate the accuracy of the two codes and the effect of statistics on the two. 
 
 ||Number of events ||Topology ||sqrt s <<BR>> (TeV)|| Walkding decomposition <<BR>> (fb) || SMSDecomposition <<BR>> (fb)||
