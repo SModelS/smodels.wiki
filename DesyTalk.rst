@@ -2,6 +2,6 @@
 
  * Talk abstract for DESY workshop on SMS dated 6 May -- 8 May 2013 
  * [[ https://indico.desy.de/conferenceDisplay.py?confId=7204 | link to the conference ]]
- * Presenter: Suchi 
+ * Speaker: Suchi 
  * Abstract: <<BR>>
     The search for Supersymmetry (SUSY) at LHC for the 7 and 8TeV runs have produced numerous results and some strong constraints on the mass scales for SUSY particles. One of the simplest ways to interpret the experimental results is via Simplifies Model Spectra (SMS). The SMS results constrain sigma X BR for a specific final state arising from a beyond the Standard Model (BSM) scenario and hence are independent of the production mechanisms. Thus, these SMS results can be use to constrain any BSM physics model. Here we present a generic method to decompose any given BSM model in different SMS topologies. We apply this method for pMSSM scenario and compare the theoretically predicted cross-sections with the experimental limits. 
