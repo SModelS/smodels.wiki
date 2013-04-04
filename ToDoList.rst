@@ -1,9 +1,9 @@
 == People: ==
 
  * SuK - [[SuchitaKulkarni|Suchita]] (theory)
- * AL - Andre (theory)
+ * AL - [[Andre Lessa|Andre]] (theory)
  * SK - Sabine (theory)
- * UND - Ursula und Doris (experiment)
+ * UND - [[UND|Ursula und Doris]] (experiment)
  * WW - [[walten|Wolfgang]] (experiment)
 
 
