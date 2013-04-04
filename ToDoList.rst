@@ -27,7 +27,7 @@
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
 
 '''Other !ToDos:'''
- * Set up a proposal for DESY talk (SuK writes it, SK, AL, WW revise it)
+ * Set up a proposal for DESY talk (SuK writes it, SK, AL, WW revise it) SuK the talk proposal is [[DesyTalk | here]]
  * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first) [[attachment:SMStable.pdf]]. I will start the effort here: SmsDictionary
 '''Others/observations:'''
 
