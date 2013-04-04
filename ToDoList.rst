@@ -4,7 +4,7 @@
  * AL - Andre (theory)
  * SK - Sabine (theory)
  * UND - Ursula und Doris (experiment)
- * WW - Wolfgang (experiment)
+ * WW - [[walten|Wolfgang]] (experiment)
 
 
 == To do list: ==
