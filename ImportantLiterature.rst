@@ -6,3 +6,4 @@
  * Wino mass splitting, second loop order: http://arxiv.org/abs/1212.5989,
  * Snow mass meeting: https://indico.bnl.gov/conferenceDisplay.py?confId=571
  * polarized tops/charginos in stop decays http://arxiv.org/abs/arXiv:1304.0491
+ * AMS, positron excess: http://physics.aps.org/articles/v6/40
