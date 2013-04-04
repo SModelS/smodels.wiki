@@ -22,7 +22,7 @@
 
 '''Important code improvements:'''
  * Theoretical histograms for mass combination (AL)
- * Correct output in GetPlotLimits for cases where limits do not apply
+ * Correct output in GetPlotLimits for cases where limits do not apply (AL)
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Finish the cross section code (SuK)
  * Remove the pdg id queries from the topology matching code (UND) 
