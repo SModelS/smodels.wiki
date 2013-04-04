@@ -14,7 +14,7 @@
 '''Fundamental code parts:'''
  * Check T2tt results in detail versus Walkding (AL, SuK) The results of the comparison are listed [[DecompositionChecks| here]]
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
- * Function interpolation for experimental limits in case of intermediate mass scales (WW)
+ * Function interpolation for experimental limits in case of intermediate mass scales (UND)
 
 '''Essential results:'''
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?)
