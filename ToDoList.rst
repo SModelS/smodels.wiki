@@ -13,6 +13,7 @@
 
 '''Fundamental code parts:'''
  * Check T2tt results in detail versus Walkding (AL, SuK)
+ * Add 50k events switch to Walkding (WW)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Implement regression tests (UND)
  * Function interpolation for experimental limits in case of intermediate mass scales (WW)
