@@ -13,7 +13,6 @@
 
 '''Fundamental code parts:'''
  * Check T2tt results in detail versus Walkding (AL, SuK) The results of the comparison are listed [[DecompositionChecks| here]]
- * Add 50k events switch to Walkding (WW)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Implement regression tests (UND)
  * Function interpolation for experimental limits in case of intermediate mass scales (WW)
@@ -46,3 +45,4 @@
      > Done case by case directly at the SMSanalyses file level for double checking (AL, SuK)
  * Discuss how to combine masses at the results level:
     > Generate theoretical histogram with binning identical to the plot histograms (AL)
+ * Add 50k events switch to Walkding (WW)
