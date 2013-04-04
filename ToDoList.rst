@@ -15,7 +15,7 @@
  * Check T2tt results in detail versus Walkding (AL, SuK)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Implement regression tests (UND)
- * Function interpolation for experimental limits in case of intermediate mass scales
+ * Function interpolation for experimental limits in case of intermediate mass scales (WW)
  * Write the facilities needed to be able to describe the results in Grenoble language, in the SMS database (WW)
  * We need code that helps us dealing with the combinatorics (AL)
 
