@@ -41,7 +41,7 @@
  * Why does SMSanalyses talk about "analyses", not about "results"? (AL) -> By "analyses" I strictly mean a list of results (aka plots) with a common global topology. Each "result" in this list should have a one-to-one correspondence to a plot (see updated syntax in SMSanalyses.py)
  * Write function which goes to a specific plot and get the result for a specific mass array ((m1,m2,m3..),(mA,mB,mC,..)) (AL)
  * Discuss how to treat conditions and constrained elements/results 
-     > Done case by case at the database level and then automatized to generate the SMSanalyses file (WW,UND)
+     > Done case by case at the database level and then automatize to generate the SMSanalyses file (WW,UND)
 
      > Done case by case directly at the SMSanalyses file level for double checking (AL, SuK)
  * Discuss how to combine masses at the results level:
