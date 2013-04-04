@@ -1,6 +1,6 @@
 == People: ==
 
- * SuK - Suchita (theory)
+ * SuK - [[SuchitaKulkarni|Suchita]] (theory)
  * AL - Andre (theory)
  * SK - Sabine (theory)
  * UND - Ursula und Doris (experiment)
