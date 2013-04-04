@@ -1,4 +1,4 @@
-#acl -All:write -All:read Default 
+#acl +Known:read,write,revert -All:write,read Default 
 
 = SMS dictionary =
 
