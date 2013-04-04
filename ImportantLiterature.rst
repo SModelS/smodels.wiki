@@ -1,3 +1,5 @@
+#acl -All:write -All:read Default 
+
 = List of papers that we should be aware of =
 
  * Jo-Anne on the pmssm: http://arxiv.org/pdf/1211.1981.pdf
