@@ -26,7 +26,6 @@
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Finish the cross section code (SuK)
  * Remove the pdg id queries from the topology matching code (UND) 
- * Equal mass not completely sorted - the original problem of combining masses still exists, but now at the analysis (right now the result is order dependent)
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
 
 '''Other !ToDos:'''
