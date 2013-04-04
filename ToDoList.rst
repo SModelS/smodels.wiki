@@ -1,3 +1,5 @@
+#acl -All:write -All:read Default 
+
 == People: ==
 
  * SuK - [[SuchitaKulkarni|Suchita]] (theory)
