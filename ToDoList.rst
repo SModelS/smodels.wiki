@@ -14,7 +14,6 @@
 '''Fundamental code parts:'''
  * Check T2tt results in detail versus Walkding (AL, SuK) The results of the comparison are listed [[DecompositionChecks| here]]
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
- * Implement regression tests (UND)
  * Function interpolation for experimental limits in case of intermediate mass scales (WW)
 
 '''Essential results:'''
@@ -25,7 +24,6 @@
  * Correct output in GetPlotLimits for cases where limits do not apply (AL)
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Finish the cross section code (SuK)
- * Remove the pdg id queries from the topology matching code (UND) 
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
 
 '''Other !ToDos:'''
@@ -46,3 +44,5 @@
  * Discuss how to combine masses at the results level:
     > Generate theoretical histogram with binning identical to the plot histograms (AL)
  * Add 50k events switch to Walkding (WW)
+ * Remove the pdg id queries from the topology matching code (UND) 
+ * Implement regression tests (UND) (testmySMS.py)
