@@ -43,6 +43,6 @@
  * Discuss how to treat conditions and constrained elements/results 
      > Done case by case at the database level and then automatized to generate the SMSanalyses file (WW,UND)
 
-     > Done case by case directly at the SMSanalyses file for double checking (AL, SuK)
+     > Done case by case directly at the SMSanalyses file level for double checking (AL, SuK)
  * Discuss how to combine masses at the results level:
     > Generate theoretical histogram with binning identical to the plot histograms (AL)
