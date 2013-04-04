@@ -1,3 +1,5 @@
+#acl -All:write -All:read Default 
+
 = Technical info about the SModels server =
 
 == ssh access ==
