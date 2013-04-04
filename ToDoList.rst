@@ -16,8 +16,6 @@
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Implement regression tests (UND)
  * Function interpolation for experimental limits in case of intermediate mass scales (WW)
- * Write the facilities needed to be able to describe the results in Grenoble language, in the SMS database (WW)
- * We need code that helps us dealing with the combinatorics (AL)
 
 '''Essential results:'''
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?)
