@@ -1,3 +1,5 @@
+#acl -All:write -A:read Default 
+
 = Wolfgang's page =
 
 ||<style="color: #FF0000;">I need to try this out.||
