@@ -35,7 +35,7 @@
  * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first) [[attachment:SMStable.pdf]]. I will start the effort here: SmsDictionary
 '''Others/observations:'''
  * Class Eanalysis in SMSmethods.py (see newest svn) now has a new variable called masscomp, which can be used to define "equal masses" in an analyses-dependent way. Right now there is a default value for all analyses (defined in the class declaration in SMSmethods.py), but eventually we will have to include this information for each independent analyses (or even for each result?)
-||<style="color: #FF0000;">Comment WW: equal masses is very situation-specific, so do we maybe want to not just a single delta_m parameter, but separate functions for the individual results? In order to have maximum flexibility? ||
+||<style="color: #00FF00;">Comment WW: equal masses is very situation-specific, so do we maybe want to not just a single delta_m parameter, but separate functions for the individual results? In order to have maximum flexibility? ||
 
 
 
