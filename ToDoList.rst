@@ -12,7 +12,7 @@
 == To do list: ==
 
 '''Fundamental code parts:'''
- * Check T2tt results in detail versus Walkding (AL, SuK) The results of the comparison are listed [[here|DecompositionChecks]]
+ * Check T2tt results in detail versus Walkding (AL, SuK) The results of the comparison are listed [[DecompositionChecks| here]]
  * Add 50k events switch to Walkding (WW)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Implement regression tests (UND)
