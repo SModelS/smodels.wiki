@@ -40,3 +40,4 @@
 
 === 04-05-2013 ===
  * Added a new function to SMSResults (getx('analysis')) which returns a dict {Tx: [x1, x2,...]} with all available x values for one intermediate sparticle. (UND)
+ * SMSResults: added methods: getJournal, getBibtex, getFigures, getSqrts, getConditions, getCheckedBy, getRequirement. (WW)
