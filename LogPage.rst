@@ -39,4 +39,4 @@
  * Tried to include a bit more of information in the SMSmain output and make it more human-readable (AL)
 
 === 04-05-2013 ===
- * Added a new function to SMSResults (getx('analysis')) which returns a dict {Tx: [x1, x2,...]} with all available x values for one intermediate sparticle.
+ * Added a new function to SMSResults (getx('analysis')) which returns a dict {Tx: [x1, x2,...]} with all available x values for one intermediate sparticle. (UND)
