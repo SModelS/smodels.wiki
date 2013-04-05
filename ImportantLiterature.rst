@@ -7,3 +7,10 @@
  * Snow mass meeting: https://indico.bnl.gov/conferenceDisplay.py?confId=571
  * polarized tops/charginos in stop decays http://arxiv.org/abs/arXiv:1304.0491
  * AMS, positron excess: http://physics.aps.org/articles/v6/40
+
+
+= High-energy msugra =
+
+ * http://arxiv.org/pdf/1112.3028.pdf
+ * https://indico.in2p3.fr/getFile.py/access?contribId=99&sessionId=6&resId=0&materialId=slides&confId=6001
+ * http://arxiv.org/abs/1202.4038
