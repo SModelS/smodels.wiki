@@ -21,7 +21,7 @@
 
 '''Important code improvements:'''
  * Theoretical histograms for mass combination (AL)
- * Correct output in GetPlotLimits for cases where limits do not apply (AL)
+ * Correct output in !GetPlotLimits for cases where limits do not apply (AL)
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Finish the cross section code (SuK)
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
