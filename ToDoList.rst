@@ -29,6 +29,7 @@
 '''Other !ToDos:'''
  * Set up a proposal for DESY talk (SuK writes it, SK, AL, WW revise it) SuK the talk proposal is [[DesyTalk | here]]
  * Have one account for all accesses, wiki, svn etc for all the users (WW)
+ * Increase the structure in the svn repository (WW?)
 '''Others/observations:'''
 
 == Long Term To do list: ==
