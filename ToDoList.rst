@@ -15,6 +15,7 @@
  * Add SLHA files to DecompositionChecks (UND)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Function interpolation for experimental limits in case of intermediate mass scales (UND)
+ * Implement the NLO cross-sections, current code is LO xsecs (Suchi)
 
 '''Essential results:'''
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?)
