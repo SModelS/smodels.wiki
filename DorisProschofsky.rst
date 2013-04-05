@@ -1,5 +1,5 @@
  * Name: Doris Proschofsky
  * Nickname: Doris
  * Status: Undergrad 
- * Institute: HEPHY ViennaLPSC, Grenoble
+ * Institute: HEPHY Vienna
  * SMS collaboration tasks: 
