@@ -16,7 +16,6 @@
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Function interpolation for experimental limits in case of intermediate mass scales (UND)
  * Implement the NLO cross-sections, current code is LO xsecs (SuK)
- * Have one account for all accesses, wiki, svn etc for all the users (WW)
 
 '''Essential results:'''
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?)
@@ -30,6 +29,7 @@
 
 '''Other !ToDos:'''
  * Set up a proposal for DESY talk (SuK writes it, SK, AL, WW revise it) SuK the talk proposal is [[DesyTalk | here]]
+ * Have one account for all accesses, wiki, svn etc for all the users (WW)
 '''Others/observations:'''
 
 
