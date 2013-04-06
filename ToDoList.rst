@@ -13,6 +13,8 @@
 
 '''Fundamental code parts:'''
  * Add SLHA files to DecompositionChecks (UND)
+ * Include function SMSResults.exists and "getBininfo" functions in SMSResults (WW)
+  (right now a fixed bin width = 20 GeV is assumed for all histograms for the binned mass combination)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Function interpolation for experimental limits in case of intermediate mass scales (UND)
  * Implement the NLO cross-sections, current code is LO xsecs (SuK)
