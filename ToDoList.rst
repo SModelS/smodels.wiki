@@ -23,7 +23,6 @@
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?)
 
 '''Important code improvements:'''
- * Theoretical histograms for mass combination (AL)
  * Correct output in !GetPlotLimits for cases where limits do not apply (AL)
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
@@ -56,3 +55,4 @@
  * Implement regression tests (UND) (testmySMS.py)
  * Check T2tt results in detail versus Walkding (AL, SuK) The results of the comparison are listed [[DecompositionChecks| here]]
  * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first) [[attachment:SMStable.pdf]]. I will start the effort here: SmsDictionary
+ * Theoretical histograms for mass combination (AL)
