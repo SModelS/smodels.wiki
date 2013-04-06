@@ -27,7 +27,7 @@
  * Correct output in !GetPlotLimits for cases where limits do not apply (AL)
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
- * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictonary accordingly as well. 
+ * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well. 
 
 '''Other !ToDos:'''
  * Set up a proposal for DESY talk (SuK writes it, SK, AL, WW revise it) SuK the talk proposal is [[DesyTalk | here]]
