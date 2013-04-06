@@ -7,3 +7,4 @@ To compare the two codes, a SMS spectra resulting in one specific dominant topol
 || 50K || T2tt || 7/8 ||  0.80/1.54 || 0.73/1.47 || [[attachment:T2.dat]] ||
 || 50K || T2bb || 7/8 ||  0/0.064 || 0.041/0.068 || [[attachment:test1.dat]] ||
 || 50K || T2tt || 7/8 || 0.76/1.47 || 0.73/1.472 || [[attachment:test1.dat]] ||
+|| 50K || T2bb || 7/8 || 0.24/0.46 || 0.23/0.45 || [[attachment:test2.dat]] ||
