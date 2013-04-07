@@ -1,3 +1,3 @@
 = SModelS =
 
-{{ http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg || width=100 }}
+{{ http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg || width=200 }}
