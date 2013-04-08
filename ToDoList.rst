@@ -34,6 +34,9 @@
  * Increase the structure in the svn repository (WW?)
  * In the svn repository: can we get rid of mySMSDecomposition.py, test*.py, or move them to e.g. "test"? (UND)
       (removed AndreLog) (AL)
+
+ * Update .tex file (AL)
+
 '''Others/observations:'''
 
 == Long Term To do list: ==
