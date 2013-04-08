@@ -33,8 +33,6 @@
  * Have one account for all accesses, wiki, svn etc for all the users (WW)
  * Increase the structure in the svn repository (WW?)
  * In the svn repository: can we get rid of !AndreLog, mySMSDecomposition.py, test*.py, or move them to e.g. "test"? (AL, UND)
-  * SuK suggests: The log file should remain at the root level however should be called just a log file not AndreLog. Everyone should list their contribution/technical changes in the code in the log file.
-  * WW replies: we have the svn log and the LogPage. I dont think we need a third logging facility. Agreed?
 '''Others/observations:'''
 
 == Long Term To do list: ==
@@ -57,3 +55,6 @@
  * Check T2tt results in detail versus Walkding (AL, SuK) The results of the comparison are listed [[DecompositionChecks| here]]
  * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first) [[attachment:SMStable.pdf]]. I will start the effort here: SmsDictionary
  * Theoretical histograms for mass combination (AL)
+  * SuK suggests: The log file should remain at the root level however should be called just a log file not AndreLog. Everyone should list their contribution/technical changes in the code in the log file.
+  * WW replies: we have the svn log and the LogPage. I dont think we need a third logging facility. Agreed? -> Remove AndreLog. From now on all changes should be listed in the Log page and/or svn log (AL)
+  
