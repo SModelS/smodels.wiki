@@ -57,5 +57,6 @@
  * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first) [[attachment:SMStable.pdf]]. I will start the effort here: SmsDictionary
  * Theoretical histograms for mass combination (AL)
  * SuK suggests: The log file should remain at the root level however should be called just a log file not AndreLog. Everyone should list their contribution/technical changes in the code in the log file.
-  * WW replies: we have the svn log and the LogPage. I dont think we need a third logging facility. Agreed? -> Remove AndreLog. From now on all changes should be listed in the Log page and/or svn log (AL)
+  * WW replies: we have the svn log and the LogPage. I dont think we need a third logging facility. Agreed? 
+    * Removed AndreLog. From now on all changes should be listed in the Log page and/or svn log (AL)
   
