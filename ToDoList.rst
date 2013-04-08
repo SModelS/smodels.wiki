@@ -33,7 +33,8 @@
  * Have one account for all accesses, wiki, svn etc for all the users (WW)
  * Increase the structure in the svn repository (WW?)
  * In the svn repository: can we get rid of !AndreLog, mySMSDecomposition.py, test*.py, or move them to e.g. "test"? (AL, UND)
-      > The log file should remain at the root level however should be called just a log file not AndreLog. Everyone should list their contribution/technical changes in the code in the log file. -- Suggestion by SuK
+  * SuK suggests: The log file should remain at the root level however should be called just a log file not AndreLog. Everyone should list their contribution/technical changes in the code in the log file.
+  * WW replies: we have the svn log and the LogPage. I dont think we need a third logging facility. Agreed?
 '''Others/observations:'''
 
 == Long Term To do list: ==
