@@ -2,7 +2,7 @@
 
 To list the analyses already "analyzed" and included and the ones to be included next
 
-|| Analysis  <<BR>>  (sqrtS,lum)    || Tx || Histogram available? <<BR>> (yes/no) || Read by || Date included in database <<BR>> (UND, WW) || Date included in code <<BR>> (SuK,AL) ||
+|| Analysis  <<BR>>  (&radic;s,lum)    || Tx || Histogram available? <<BR>> (yes/no) || Read by || Date included in database <<BR>> (UND, WW) || Date included in code <<BR>> (SuK,AL) ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]] <<BR>> (7 TeV, 4.98/fb) ||T1,T2,T2bb,<<BR>>T2tt,T1bbbb,T1tttt  || yes || || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] <<BR>> (8 TeV, 9.2/fb) || TChiSlepSnu, TChiWZ, TChiStauSnu || yes || || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|RA48TeV]] <<BR>> (8 TeV, 19.4/fb) || T1tttt|| yes || || || ||
