@@ -5,7 +5,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 || Analysis  <<BR>>  (&radic;s,lum)    || Tx || Histogram available? <<BR>> (yes/no) || Read by || Date included in database <<BR>> (UND, WW) || Date included in code <<BR>> (SuK,AL) ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]] <<BR>> (7 TeV, 4.98/fb) ||T1,T2,T2bb,<<BR>>T2tt,T1bbbb,T1tttt  || yes || SuK, WW, UND, AL || || 04-08-2013 ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] <<BR>> (8 TeV, 9.2/fb) || TChiSlepSnu, TChiWZ, TChiStauSnu || yes || AL || || ||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|RA48TeV]] <<BR>> (8 TeV, 19.4/fb) || T1tttt|| yes || || || ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|RA48TeV]] <<BR>> (8 TeV, 19.4/fb) || T1tttt|| yes || AL || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|RA2b8TeV]] <<BR>> (8 TeV, 19.4/fb) || T1bbbb,T1tttt|| yes || || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]] <<BR>> (8 TeV, 9.7/fb) ||T2tt,T6bbww || yes || || || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024|ATLAS-CONF-2013-024]]  <<BR>> (8 TeV, 20.5/fb) ||  || no || || || ||
