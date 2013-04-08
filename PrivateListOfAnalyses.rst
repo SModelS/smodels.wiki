@@ -2,7 +2,7 @@
 
 To list the analyses already "analyzed" and included and the ones to be included next
 
-|| Result || Histogram available? (yes/no) || Read by || Date included in database (UND, WW) || Date included in code (SuK,AL) ||
+|| Result || Histogram available? <<BR>> (yes/no) || Read by || Date included in database (UND, WW) || Date included in code (SuK,AL) ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]] || yes || || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|SUS-12-022]] || no || || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|SUS-13-007]] || no || || || ||
