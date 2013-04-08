@@ -32,7 +32,8 @@
  * Set up a proposal for DESY talk (SuK writes it, SK, AL, WW revise it) SuK the talk proposal is [[DesyTalk | here]]
  * Have one account for all accesses, wiki, svn etc for all the users (WW)
  * Increase the structure in the svn repository (WW?)
- * In the svn repository: can we get rid of !AndreLog, mySMSDecomposition.py, test*.py, or move them to e.g. "test"? (AL, UND)
+ * In the svn repository: can we get rid of mySMSDecomposition.py, test*.py, or move them to e.g. "test"? (UND)
+      (removed AndreLog) (AL)
 '''Others/observations:'''
 
 == Long Term To do list: ==
