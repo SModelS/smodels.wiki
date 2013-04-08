@@ -12,7 +12,6 @@
 == To do list: ==
 
 '''Fundamental code parts:'''
- * Add SLHA files to DecompositionChecks (UND)
  * Include function SMSResults.exists and "getBininfo" functions in SMSResults (WW)
   (right now a fixed bin width = 20 GeV is assumed for all histograms for the binned mass combination)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
@@ -62,4 +61,5 @@
  * SuK suggests: The log file should remain at the root level however should be called just a log file not AndreLog. Everyone should list their contribution/technical changes in the code in the log file.
   * WW replies: we have the svn log and the LogPage. I dont think we need a third logging facility. Agreed? 
     * Removed AndreLog. From now on all changes should be listed in the Log page and/or svn log (AL)
+ * Add SLHA files to DecompositionChecks (UND)
   
