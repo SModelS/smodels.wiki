@@ -15,3 +15,4 @@ To list the analyses already "analyzed" and included and the ones to be included
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036|ATLAS-CONF-2013-036]] || || no || || || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028|ATLAS-CONF-2013-028]] || || no || || || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] || || no || || || ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] || || yes || || || ||
