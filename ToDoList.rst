@@ -23,6 +23,7 @@
 
 '''Important code improvements:'''
  * Correct output in !GetPlotLimits for cases where limits do not apply (AL)
+ * Change element notation to extended bracket format (AL)
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well. 
