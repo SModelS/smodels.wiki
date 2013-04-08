@@ -8,11 +8,11 @@ To list the analyses already "analyzed" and included and the ones to be included
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|RA48TeV]] <<BR>> (8 TeV, 19.4/fb) || T1tttt|| yes || || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|RA2b8TeV]] <<BR>> (8 TeV, 19.4/fb) || T1bbbb,T1tttt|| yes || || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]] <<BR>> (8 TeV, 9.7/fb) ||T2tt,T6bbww || yes || || || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024|ATLAS-CONF-2013-024]] ||  || no || || || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037|ATLAS-CONF-2013-037]] || || no || || || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035|ATLAS-CONF-2013-035]] || || no || || || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025|ATLAS-CONF-2013-025]] || || no || || || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036|ATLAS-CONF-2013-036]] || || no || || || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028|ATLAS-CONF-2013-028]] || || no || || || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] || || no || || || ||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] || || yes || || || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024|ATLAS-CONF-2013-024]]  <<BR>> (8 TeV, 20.5/fb) ||  || no || || || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037|ATLAS-CONF-2013-037]] <<BR>> (8 TeV, 20.7/fb) || || no || || || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035|ATLAS-CONF-2013-035]] <<BR>> (8 TeV, 20.7/fb) || || no || || || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025|ATLAS-CONF-2013-025]] <<BR>> (8 TeV, 20.7/fb) || || no || || || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036|ATLAS-CONF-2013-036]] <<BR>> (8 TeV, 20.7/fb) || || no || || || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028|ATLAS-CONF-2013-028]] <<BR>> (8 TeV, 20.7/fb)  || || no || || || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] <<BR>> (8 TeV, 20.7/fb) || || no || || || ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] <<BR>> (8 TeV, 9.2/fb) || || yes || || || ||
