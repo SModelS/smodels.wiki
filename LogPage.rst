@@ -54,3 +54,7 @@
      3. The result and conditions are then evaluated for each mass array using the combined weights
      4. The output is now a list of dictionaries with entries 'mass', 'result' and 'conditions', containing the binned massarray and the theoretical values for the result and conditions
  * Removed function EqualMasses (for safety). It should no longer be used for comparing masses, since we are using the binned method now (AL)
+
+=== 04-09-2013 ===
+ * '''Renamed the function EqualParticles to SimParticles''' (AL)
+ * Updated SMSmethods.py, SMSanalyses.py and SMSgetlimit.py to comply with the "extended bracket" notation. From now on the old notation (flat list of particles) is obsolete. (AL)
