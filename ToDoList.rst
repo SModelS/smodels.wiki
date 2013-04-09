@@ -23,7 +23,6 @@
 
 '''Important code improvements:'''
  * Correct output in !GetPlotLimits for cases where limits do not apply (AL)
- * Change element notation to extended bracket format (AL)
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well. 
@@ -65,4 +64,5 @@
   * WW replies: we have the svn log and the LogPage. I dont think we need a third logging facility. Agreed? 
     * Removed AndreLog. From now on all changes should be listed in the Log page and/or svn log (AL)
  * Add SLHA files to DecompositionChecks (UND)
+ * Change element notation to extended bracket format (AL)
   
