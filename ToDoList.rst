@@ -23,7 +23,6 @@
  * Ask 12-022 if we understand them correctly with their factor of 2 in the ~lL case; does it mean they had simulated also the one-lepton cases and now they correct their A*epsilons for it? (WW)
 
 '''Important code improvements:'''
- * Correct output in !GetPlotLimits for cases where limits do not apply (AL)
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well. 
@@ -66,4 +65,4 @@
     * Removed AndreLog. From now on all changes should be listed in the Log page and/or svn log (AL)
  * Add SLHA files to DecompositionChecks (UND)
  * Change element notation to extended bracket format (AL)
-  
+ * Correct output in !GetPlotLimits for cases where limits do not apply > Updated SMSHelpers.getUpperLimitAtPoint (AL)  
