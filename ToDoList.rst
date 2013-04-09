@@ -20,6 +20,7 @@
 
 '''Essential results:'''
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?)
+ * Ask 12-022 if we understand them correctly with their factor of 2 in the ~lL case; does it mean they had simulated also the one-lepton cases and now they correct their A*epsilons for it? (WW)
 
 '''Important code improvements:'''
  * Correct output in !GetPlotLimits for cases where limits do not apply (AL)
