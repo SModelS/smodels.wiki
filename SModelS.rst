@@ -1,3 +1,5 @@
+#acl +Known:read,write,revert -All:write,read Default 
+
 = SModelS =
 
 We might want to turn this into the public front page?
