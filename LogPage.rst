@@ -10,6 +10,9 @@
 == Code Log: ==
 
 === 04-09-2013 ===
+ * Included interpolation in GetPlotLimit (UND,AL)
+
+=== 04-09-2013 ===
  * '''Renamed the function EqualParticles to SimParticles''' (AL)
  * Updated SMSmethods.py, SMSanalyses.py and SMSgetlimit.py to comply with the "extended bracket" notation. From now on the old notation (flat list of particles) is obsolete. (AL)
 
