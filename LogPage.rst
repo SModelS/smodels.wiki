@@ -9,6 +9,33 @@
 
 == Code Log: ==
 
+=== 04-09-2013 ===
+ * '''Renamed the function EqualParticles to SimParticles''' (AL)
+ * Updated SMSmethods.py, SMSanalyses.py and SMSgetlimit.py to comply with the "extended bracket" notation. From now on the old notation (flat list of particles) is obsolete. (AL)
+
+=== 04-06-2013 ===
+ * '''Renamed the variable Analysis.plotpath to Analysis.run'''. It should be set to the run type. If not defined, run will be set to "None" and the latest one will be used (affects SMSanalyses.py and SMSgetlimit.py) (AL)
+ * Updated output format in SMSmain.py to prettytable (AL)
+ * Added function BinMass(massarray,binpars), which replaces a massarray by its binned values, according to the bin parameters set in binpars (binpars = [binwidthX,binwidthY,xmin,ymin]) (AL)
+    (the binning of intermediate masses (not mother or LSP) are done using the bin parameters for X)
+ * Added GetPlots method for Class EAnalysis. It checks if the histograms defined in Analysis.plots exist and saves the bin parameters in Analysis.masscomp to be used when combining masses. If there are several analyses for one result entry, the minimum bin width (and xmin,ymin) are kept
+ * Implemented the "theory histogram" method for combining masses. It is implemented by the EvalRes function: (AL)
+     1. For a specific result (entry in Analysis.result), all the elements in Analysis have their masses replaced by binned masses according to the bin parameters stored in Analysis.masscomp[result]
+     2. The weight for all identical masses are then combined
+     3. The result and conditions are then evaluated for each mass array using the combined weights
+     4. The output is now a list of dictionaries with entries 'mass', 'result' and 'conditions', containing the binned massarray and the theoretical values for the result and conditions
+ * Removed function EqualMasses (for safety). It should no longer be used for comparing masses, since we are using the binned method now (AL)
+
+=== 04-05-2013 ===
+ * Added a new function to SMSResults (getx('analysis')) which returns a dict {Tx: [x1, x2,...]} with all available x values for one intermediate sparticle. (UND)
+ * SMSResults: added methods: getJournal, getBibtex, getFigures, getSqrts, getConditions, getCheckedBy, getRequirement. (WW)
+
+=== 04-03-2013 ===
+ * Included a new file (SMSgetlimit.py) with a function to get the experimental results from the histogram files. Right now it can only access the "2012" limits, but it can be easily generalized later. It does assume that all root files follow a '''SPECIFIC STRUCTURE''' (all are named sms.root and the histogram names are "limit_Txxx") (AL)
+ * Included a new entry in SMSanalyses.py (T2-type) which has the histogram information in the format needed by the GetPlotLimit function (AL)
+ * Slightly modified the SMSmain.py file, to call the new GetPlotLimit function (AL)
+ * Tried to include a bit more of information in the SMSmain output and make it more human-readable (AL)
+
 === 3-26-2013 ===
  * Renamed branch variable: vertins -> vertparts ("vertex particles") (AL)
 
@@ -29,32 +56,3 @@
   3. Using the dictionary, the mass entries in each element of the Analysis are combined if they belong to the same averaged mass group. As a result a common mass list (using the averaged masses) is generated for all elements.
 
  * Included Suchita's cross-section code at LO (added SMSxsec.py file) (AL)
-
-
-
-=== 04-03-2013 ===
- * Included a new file (SMSgetlimit.py) with a function to get the experimental results from the histogram files. Right now it can only access the "2012" limits, but it can be easily generalized later. It does assume that all root files follow a '''SPECIFIC STRUCTURE''' (all are named sms.root and the histogram names are "limit_Txxx") (AL)
- * Included a new entry in SMSanalyses.py (T2-type) which has the histogram information in the format needed by the GetPlotLimit function (AL)
- * Slightly modified the SMSmain.py file, to call the new GetPlotLimit function (AL)
- * Tried to include a bit more of information in the SMSmain output and make it more human-readable (AL)
-
-=== 04-05-2013 ===
- * Added a new function to SMSResults (getx('analysis')) which returns a dict {Tx: [x1, x2,...]} with all available x values for one intermediate sparticle. (UND)
- * SMSResults: added methods: getJournal, getBibtex, getFigures, getSqrts, getConditions, getCheckedBy, getRequirement. (WW)
-
-=== 04-06-2013 ===
- * '''Renamed the variable Analysis.plotpath to Analysis.run'''. It should be set to the run type. If not defined, run will be set to "None" and the latest one will be used (affects SMSanalyses.py and SMSgetlimit.py) (AL)
- * Updated output format in SMSmain.py to prettytable (AL)
- * Added function BinMass(massarray,binpars), which replaces a massarray by its binned values, according to the bin parameters set in binpars (binpars = [binwidthX,binwidthY,xmin,ymin]) (AL)
-    (the binning of intermediate masses (not mother or LSP) are done using the bin parameters for X)
- * Added GetPlots method for Class EAnalysis. It checks if the histograms defined in Analysis.plots exist and saves the bin parameters in Analysis.masscomp to be used when combining masses. If there are several analyses for one result entry, the minimum bin width (and xmin,ymin) are kept
- * Implemented the "theory histogram" method for combining masses. It is implemented by the EvalRes function: (AL)
-     1. For a specific result (entry in Analysis.result), all the elements in Analysis have their masses replaced by binned masses according to the bin parameters stored in Analysis.masscomp[result]
-     2. The weight for all identical masses are then combined
-     3. The result and conditions are then evaluated for each mass array using the combined weights
-     4. The output is now a list of dictionaries with entries 'mass', 'result' and 'conditions', containing the binned massarray and the theoretical values for the result and conditions
- * Removed function EqualMasses (for safety). It should no longer be used for comparing masses, since we are using the binned method now (AL)
-
-=== 04-09-2013 ===
- * '''Renamed the function EqualParticles to SimParticles''' (AL)
- * Updated SMSmethods.py, SMSanalyses.py and SMSgetlimit.py to comply with the "extended bracket" notation. From now on the old notation (flat list of particles) is obsolete. (AL)
