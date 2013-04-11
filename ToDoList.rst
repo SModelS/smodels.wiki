@@ -13,6 +13,7 @@
   . (right now a fixed bin width = 20 GeV is assumed for all histograms for the binned mass combination)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Implement the NLO cross-sections, current code is LO xsecs (SuK)
+ * Include mass-compressed topologies and invisible-compressed topologies (AL)
 
 '''Essential results:'''
 
@@ -43,7 +44,6 @@
 '''Others/observations:'''
 
 == Long Term To do list: ==
- * Include mass-compressed topologies and invisible-compressed topologies (AL)
  * Addition of nested branches structure
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
