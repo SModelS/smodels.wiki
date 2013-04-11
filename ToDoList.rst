@@ -20,6 +20,7 @@
 '''Essential results:'''
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?)
  * Ask 12-022 if we understand them correctly with their factor of 2 in the ~lL case; does it mean they had simulated also the one-lepton cases and now they correct their A*epsilons for it? (WW)
+ * For CMS-PAS-EXO-12-048 (Search for new physics in monojet events in pp collisions at sqrt(s)= 8 TeV), http://cds.cern.ch/record/1525585?ln=en, ask about stop reinterpretation (WW)
 
 '''Important code improvements:'''
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
