@@ -1,5 +1,7 @@
 #acl +Known:read,write,revert -All:write,read Default 
 
+{{ http://www.hephy.at/user/walten/smodels.png }}
+
 = SModelS =
 
 We might want to turn this into the public front page?
