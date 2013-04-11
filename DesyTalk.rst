@@ -4,7 +4,7 @@
  * [[ https://indico.desy.de/conferenceDisplay.py?confId=7204 | link to the conference ]]
  * Speaker: [[SuchitaKulkarni|Suchi]] 
  * Abstract: 
-<<BR>>
+
  We present a new tool, based on a generic method which we developed, to decompose any given SUSY spectrum into SMS topologies and test it against existing constraints published by the experimental collaborations. We demonstrate our method by applying it to a couple of concrete examples.
 
 <<BR>>
