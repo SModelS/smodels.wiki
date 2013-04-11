@@ -2,8 +2,6 @@
 
 = Wolfgang's page =
 
-$$ sqrt(x) $$
-
 ||<style="color: #FF0000;">I need to try this out.||
 
 == TODO ==
