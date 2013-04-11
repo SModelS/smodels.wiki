@@ -1,40 +1,40 @@
-#acl +Known:read,write,revert -All:write,read Default 
-
+#acl +Known:read,write,revert -All:write,read Default
 == People: ==
-
  * SuK - [[SuchitaKulkarni|Suchita]] (theory)
  * AL - [[Andre Lessa|Andre]] (theory)
- * SK - [[ SabineKraml | Sabine ]] (theory)
+ * SK - [[SabineKraml|Sabine]] (theory)
  * UND - [[UrsulaLaa|Ursula]] and [[DorisProschofsky|Doris]] (experiment)
  * WW - [[walten|Wolfgang]] (experiment)
 
-
 == To do list: ==
-
 '''Fundamental code parts:'''
+
  * Include function SMSResults.exists and "getBininfo" functions in SMSResults (WW)
-  (right now a fixed bin width = 20 GeV is assumed for all histograms for the binned mass combination)
+  . (right now a fixed bin width = 20 GeV is assumed for all histograms for the binned mass combination)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Implement the NLO cross-sections, current code is LO xsecs (SuK)
 
 '''Essential results:'''
+
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?)
  * Ask 12-022 if we understand them correctly with their factor of 2 in the ~lL case; does it mean they had simulated also the one-lepton cases and now they correct their A*epsilons for it? [Mail sent, now need to wait for answer] (WW)
  * Follow up on LeptonicStop8TeV, (SUS-12-023, SUS-13-011), they are going for more data, see database entry (UND,WW)
  * Follow up on Monojet8TeV, (EXO-12-048, SUS-13-009) they have shown a first stop reinterpretation, see database entry (UND,WW)
 
 '''Important code improvements:'''
+
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
  * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid)
 
 '''Other !ToDos:'''
- * Set up a proposal for DESY talk (SuK writes it, SK, AL, WW revise it) SuK the talk proposal is [[DesyTalk | here]]
+
+ * Set up a proposal for DESY talk (SuK writes it, SK, AL, WW revise it) SuK the talk proposal is [[DesyTalk|here]]
  * Have one account for all accesses, wiki, svn etc for all the users (WW)
  * Increase the structure in the svn repository (WW?)
  * In the svn repository: can we get rid of mySMSDecomposition.py, test*.py, or move them to e.g. "test"? (UND)
-      (removed AndreLog) (AL)
+  . (removed AndreLog) (AL)
  * Create automatic webpages describing the functions for the code (SuK) Use [[http://docutils.sourceforge.net/|Docutils]]
 
  * Update .tex file (AL)
@@ -50,22 +50,20 @@
  * Make sure UND know how to access the results (WW,UND)
  * Why does SMSanalyses talk about "analyses", not about "results"? (AL) -> By "analyses" I strictly mean a list of results (aka plots) with a common global topology. Each "result" in this list should have a one-to-one correspondence to a plot (see updated syntax in SMSanalyses.py)
  * Write function which goes to a specific plot and get the result for a specific mass array ((m1,m2,m3..),(mA,mB,mC,..)) (AL)
- * Discuss how to treat conditions and constrained elements/results 
-     > Done case by case at the database level and then automatize to generate the SMSanalyses file (WW,UND)
-
-     > Done case by case directly at the SMSanalyses file level for double checking (AL, SuK)
+ * Discuss how to treat conditions and constrained elements/results
+  . > Done case by case at the database level and then automatize to generate the SMSanalyses file (WW,UND) > Done case by case directly at the SMSanalyses file level for double checking (AL, SuK)
  * Discuss how to combine masses at the results level:
-    > Generate theoretical histogram with binning identical to the plot histograms (AL)
+  . > Generate theoretical histogram with binning identical to the plot histograms (AL)
  * Add 50k events switch to Walkding (WW)
- * Remove the pdg id queries from the topology matching code (UND) 
+ * Remove the pdg id queries from the topology matching code (UND)
  * Implement regression tests (UND) (testmySMS.py)
- * Check T2tt results in detail versus Walkding (AL, SuK) The results of the comparison are listed [[DecompositionChecks| here]]
+ * Check T2tt results in detail versus Walkding (AL, SuK) The results of the comparison are listed [[DecompositionChecks|here]]
  * Keep a dictionary for the translation like T1 = this Andre topology and this Andre element (do a wiki page?) look up the example sent by Andre (but put up the CMS label column first) [[attachment:SMStable.pdf]]. I will start the effort here: SmsDictionary
  * Theoretical histograms for mass combination (AL)
  * SuK suggests: The log file should remain at the root level however should be called just a log file not AndreLog. Everyone should list their contribution/technical changes in the code in the log file.
-  * WW replies: we have the svn log and the LogPage. I dont think we need a third logging facility. Agreed? 
-    * Removed AndreLog. From now on all changes should be listed in the Log page and/or svn log (AL)
+  * WW replies: we have the svn log and the LogPage. I dont think we need a third logging facility. Agreed?
+   * Removed AndreLog. From now on all changes should be listed in the Log page and/or svn log (AL)
  * Add SLHA files to DecompositionChecks (UND)
  * Change element notation to extended bracket format (AL)
- * Correct output in !GetPlotLimits for cases where limits do not apply > Updated SMSHelpers.getUpperLimitAtPoint (AL)  
+ * Correct output in !GetPlotLimits for cases where limits do not apply > Updated SMSHelpers.getUpperLimitAtPoint (AL)
  * Function interpolation for experimental limits in case of intermediate mass scales (UND)
