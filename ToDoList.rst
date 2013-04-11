@@ -40,6 +40,7 @@
  * Create automatic webpages describing the functions for the code (SuK) Use [[http://docutils.sourceforge.net/|Docutils]]
  * Update .tex file (AL)
  * Check the puppet master's backup: lxhephy:/.private/.snapshots/ (WW)
+ * For the LostOfAnalysis page, include the list of figures corresponding to each topology listed
 
 '''Food for thought'''
  * How do we treat the intermediate masses for mass combinations? At the moment the mother bins are used for intermediate masses as well. Any way to improve this? 
