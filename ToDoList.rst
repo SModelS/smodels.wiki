@@ -4,7 +4,7 @@
 
  * SuK - [[SuchitaKulkarni|Suchita]] (theory)
  * AL - [[Andre Lessa|Andre]] (theory)
- * SK - Sabine (theory)
+ * SK - [[ SabineKraml | Sabine ]] (theory)
  * UND - [[UND|Ursula und Doris]] (experiment)
  * WW - [[walten|Wolfgang]] (experiment)
 
