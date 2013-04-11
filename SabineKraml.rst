@@ -1,2 +1,2 @@
- * Name: Sabine Kraml
- * Position: Big boss
+Name: Sabine Kraml
+Position: Big boss
