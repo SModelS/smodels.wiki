@@ -41,6 +41,9 @@
  * Update .tex file (AL)
  * Check the puppet master's backup: lxhephy:/.private/.snapshots/ (WW)
 
+'''Food for thought'''
+ * How do we treat the intermediate masses for mass combinations? At the moment the mother bins are used for intermediate masses as well. Any way to improve this? 
+
 '''Others/observations:'''
 
 == Long Term To do list: ==
