@@ -4,7 +4,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 Go through the HEP data for ATLAS histograms, check if they are available
 ||Analysis  <<BR>>  (√s,lum) ||Tx ||Histogram available? <<BR>> (yes/no) ||Read by ||Date included in database <<BR>> (UND, WW) ||Date included in code <<BR>> (SuK,AL) ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]] <<BR>> (7 TeV, 4.98/fb) ||T1,T2,T2bb,<<BR>>T2tt,T1bbbb,T1tttt ||yes ||SuK, WW, UND, AL || ||04-08-2013 ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] <<BR>> (8 TeV, 9.2/fb) ||TChiChipmSlepL, TChiChipmSlepStau, TChiChipmStauStau, TChipChimSlepSnu, TChiwz, TSlepSlep ||'''no TSlepSlep and xl != 0.5''' <<BR>> (fix labels) ||AL || || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] <<BR>> (8 TeV, 9.2/fb) ||TChiChipmSlepL, TChiChipmSlepStau, TChiChipmStauStau, TChipChimSlepSnu, TChiwz, TSlepSlep ||yes||AL || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|RA48TeV]] <<BR>> (l+jets+b's, 8 TeV, 19.4/fb) ||T1tttt ||yes ||AL || ||04-08-2013 ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|RA2b8TeV]] <<BR>> (gluino-mediated stop/sbot, 8 TeV, 19.4/fb) ||T1bbbb,T1tttt ||yes ||AL || ||04-08-2013 ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||T2tt,T6bbww ||'''no T2tt and T6bbww''' ||AL || || ||
