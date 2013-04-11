@@ -9,9 +9,11 @@
 
 == Code Log: ==
 
+=== 04-11-2013 ===
+ * Added a simple SMSResults.getComment (WW)
+
 === 04-09-2013 ===
  * Included interpolation in !GetPlotLimit (UND,AL)
- * Added a simple SMSResults.getComment (WW)
 
 === 04-09-2013 ===
  * '''Renamed the function !EqualParticles to !SimParticles''' (AL)
