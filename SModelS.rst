@@ -4,4 +4,4 @@
 
 We might want to turn this into the public front page?
 
-||<style="border:none;"> {{ http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg || width=200pt }} ||<style="border:none;"> {{ http://www5.usp.br/wp-content/themes/usp2011/images/header1logo.gif }} || <BR><style="border:none;"> {{ http://www.hephy.at/fileadmin/img/logo_hephy.png || height=80 }} ||
+||<style="border:none;"> {{ http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg || width=200pt }} ||<style="border:none;"> {{ http://www5.usp.br/wp-content/themes/usp2011/images/header1logo.gif }} || <style="border:none;"> {{ http://www.hephy.at/fileadmin/img/logo_hephy.png || height=80 }} ||
