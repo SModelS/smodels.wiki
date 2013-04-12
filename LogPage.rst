@@ -11,6 +11,7 @@
 
 === 04-12-2013 ===
  * SMSResults: getLowX,getLowY,getBinWidthX,getBinwidthY,exists added (WW)
+ * added units in SMSResults. Can be turned on via SMSResults.useUnits(). Needs Unum, see svn. (WW)
 
 === 04-11-2013 ===
  * Added a simple SMSResults.getComment (WW)
