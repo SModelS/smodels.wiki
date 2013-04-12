@@ -28,10 +28,10 @@
  * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid)
  * Include units for masses and cross-sections in output (all). WW: here's what I propose we use (I installed everything on the smodels machine, but see also http://home.scarlet.be/be052320/Unum.html):
 {{{#!highlight python
-  from unum import Unum
-  fb=Unum.unit('fb') 
-  pb=Unum.unit('pb', 1000 * fb)
-  print 5.3*pb
+  from SMSUnits import *
+  Lumi=4.98 / fb
+  xsec = 20 * pb
+  print Lumi,xsec,Lumi*xsec
 }}}
 
 '''Other !ToDos:'''
