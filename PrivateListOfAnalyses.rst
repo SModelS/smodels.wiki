@@ -11,6 +11,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||T2tt,T6bbww ||'''no T2tt and T6bbww''' ||AL || || || SUS-12-023 is out, <<BR>> follow-up with more data (SUS-13-011)<<BR>>about to be pre-approved ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]] <<BR>> (jets+MET, 8 TeV, 11.7/fb) ||T1, T2, T2bb, T2tt, <<BR>> T1tttt, T1bbbb   || yes || || || || ||
 || MonoJets8TeV || T2tt || no || || || || SUS-13-009 ||
+|| RA28TeV || T1,T2,T1tttt || no || || || || SUS-13-012, going for preapproval ||
 
 == ATLAS ==
 
