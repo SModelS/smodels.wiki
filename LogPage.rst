@@ -9,6 +9,9 @@
 
 == Code Log: ==
 
+=== 04-12-2013 ===
+ * SMSResults: getLowX,getLowY,getBinWidthX,getBinwidthY,exists added (WW)
+
 === 04-11-2013 ===
  * Added a simple SMSResults.getComment (WW)
 
