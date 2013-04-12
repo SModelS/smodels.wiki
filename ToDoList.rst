@@ -26,11 +26,12 @@
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
  * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid)
- * Include units for masses and cross-sections in output (all). WW: here's what I propose we use (I installed everything on the machine, but see https://pypi.python.org/pypi/units/):
+ * Include units for masses and cross-sections in output (all). WW: here's what I propose we use (I installed everything on the smodels machine, but see also http://home.scarlet.be/be052320/Unum.html):
 {{{#!highlight python
-  from units import unit
-  fb = unit('fb')
-  print(fb(7) + fb(11))
+  from unum import Unum
+  fb=Unum.unit('fb') 
+  pb=Unum.unit('pb', 1000 * fb)
+  print 5.3*pb
 }}}
 
 '''Other !ToDos:'''
