@@ -9,8 +9,6 @@
 == To do list: ==
 '''Fundamental code parts:'''
 
- * Include function SMSResults.exists and "getBininfo" functions in SMSResults (WW)
-  . (right now a fixed bin width = 20 GeV is assumed for all histograms for the binned mass combination)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Implement the NLO cross-sections, current code is LO xsecs (SuK)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
@@ -57,6 +55,8 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Include function SMSResults.exists and "getBininfo" functions in SMSResults (WW)
+  . (right now a fixed bin width = 20 GeV is assumed for all histograms for the binned mass combination)
  * Make sure UND know how to access the results (WW,UND)
  * Why does SMSanalyses talk about "analyses", not about "results"? (AL) -> By "analyses" I strictly mean a list of results (aka plots) with a common global topology. Each "result" in this list should have a one-to-one correspondence to a plot (see updated syntax in SMSanalyses.py)
  * Write function which goes to a specific plot and get the result for a specific mass array ((m1,m2,m3..),(mA,mB,mC,..)) (AL)
