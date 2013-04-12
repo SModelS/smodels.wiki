@@ -1,7 +1,8 @@
 = List of Analyses =
-To list the analyses already "analyzed" and included and the ones to be included next
+To list the analyses already "analyzed" and included and the ones to be included next.
 
-Go through the HEP data for ATLAS histograms, check if they are available
+== CMS ==
+
 ||Analysis  <<BR>>  (√s,lum) ||Tx ||Histogram available? <<BR>> (yes/no) ||Read by ||Date included in database <<BR>> (UND, WW) ||Date included in code <<BR>> (SuK,AL) || comment ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]] <<BR>> (7 TeV, 4.98/fb) ||T1,T2,T2bb,<<BR>>T2tt,T1bbbb,T1tttt ||yes ||SuK, WW, UND, AL ||04-12-2013 ||04-08-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] <<BR>> (8 TeV, 9.2/fb) ||TChiChipmSlepL, TChiChipmSlepStau, TChiChipmStauStau, TChipChimSlepSnu, TChiwz, <<BR>> TSlepSlep ||yes||AL, SuK, WW, UND || || || ||
@@ -9,6 +10,11 @@ Go through the HEP data for ATLAS histograms, check if they are available
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|RA2b8TeV]] <<BR>> (gluino-mediated stop/sbot, 8 TeV, 19.4/fb) ||T1bbbb,T1tttt ||yes ||AL || ||04-08-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||T2tt,T6bbww ||'''no T2tt and T6bbww''' ||AL || || || SUS-12-023 is out, <<BR>> follow-up with more data (SUS-13-011)<<BR>>about to be pre-approved ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]] <<BR>> (jets+MET, 8 TeV, 11.7/fb) ||T1, T2, T2bb, T2tt, <<BR>> T1tttt, T1bbbb   || yes || || || || ||
+|| MonoJets8TeV || T2tt || no || || || || SUS-13-009 ||
+
+== ATLAS ==
+
+||Analysis  <<BR>>  (√s,lum) ||Tx ||Histogram available? <<BR>> (yes/no) ||Read by ||Date included in database <<BR>> (UND, WW) ||Date included in code <<BR>> (SuK,AL) || comment ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024|ATLAS-CONF-2013-024]]  <<BR>> (direct stop: ttbar+MET, 8 TeV, 20.5/fb) ||T2tt ||no ||AL || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037|ATLAS-CONF-2013-037]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 20.7/fb) || ||no || || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] <<BR>> (SS leptons+jets, 8 TeV, 20.7/fb) || ||yes || || || || ||
@@ -17,4 +23,5 @@ Go through the HEP data for ATLAS histograms, check if they are available
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036|ATLAS-CONF-2013-036]] <<BR>> (>=4 leptons, 8 TeV, 20.7/fb) || ||no || || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028|ATLAS-CONF-2013-028]] <<BR>> (EW-inos w/taus, 8 TeV, 20.7/fb) || ||no || || || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] <<BR>> (>=3 leptons, 8 TeV, 9.2/fb) || ||yes || || || || ||
-|| MonoJets8TeV || T2tt || no || || || || SUS-13-009 ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] <<BR>> (?) || T6bbWW ||yes || || || || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105|ATLAS-CONF-2012-105]] <<BR>> (?) || T1tttt ||yes || || || || ||
