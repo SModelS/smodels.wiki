@@ -3,7 +3,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 
 == CMS ==
 ||Analysis  <<BR>>  (√s,lum) ||Tx ||Histogram available? <<BR>> (yes/no) ||Read by ||Date included in database <<BR>> (UND, WW) ||Date included in code <<BR>> (SuK,AL) ||comment ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]] <<BR>> (7 TeV, 4.98/fb) ||T1,T2,T2bb,<<BR>>T2tt,T1bbbb,T1tttt ||yes ||SuK, WW, UND, AL ||04-12-2013 ||04-08-2013 || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]] <<BR>> (7 TeV, 4.98/fb) || [[SmsDictionary#T1|T1]],T2,T2bb,<<BR>>T2tt,T1bbbb,T1tttt ||yes ||SuK, WW, UND, AL ||04-12-2013 ||04-08-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] <<BR>> (8 TeV, 9.2/fb) ||TChiChipmSlepL, TChiChipmSlepStau, TChiChipmStauStau, TChipChimSlepSnu, TChiwz, <<BR>> TSlepSlep ||yes ||AL, SuK, WW, UND ||04-15-2013|| || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|RA48TeV]] <<BR>> (l+jets+b's, 8 TeV, 19.4/fb) ||T1tttt ||yes ||AL || ||04-08-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|RA2b8TeV]] <<BR>> (gluino-mediated stop/sbot, 8 TeV, 19.4/fb) ||T1bbbb,T1tttt ||yes ||AL || ||04-08-2013 || ||
