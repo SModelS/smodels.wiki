@@ -9,6 +9,7 @@
  * a ListOfAnalyses included in the database/code
  * ImportantLiterature -- papers we should be aware of
  * PrePrint progress on our document
+ * LogoCompetition
 
 == Additional info ==
  * TechnicalInfo about svn, ssh, etc.
