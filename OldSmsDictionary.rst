@@ -11,7 +11,7 @@ The dictionary is split up by production:
 ||<tableclass="sortable">Tx name ||Topology ||graph ||Results ||
 ||T2<<Anchor(T2)>> ||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet) || {{attachment:T2_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12005|RAZOR]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|RA2]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]]<<BR>> ||
 ||T1<<Anchor(T1)>> ||Vertices: (2)(2) <<BR>>  insertions: (2,0)(2,0) <<BR>>(jet,jet)(jet,jet) || {{attachment:T1_feyn.png||width="150"}} ||[[http://arxiv.org/abs/1207.1798|MT2]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12005|RAZOR]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|RA2]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]]<<BR>> ||
-||T5WW<<Anchor(T5WW)>> || || {{http://smodels.hephy.at/feyn/T5WW_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
+||T5WW<<Anchor(T5WW)>> || Vertices: (3)(3) <<BR>> insertions: (2,1,0),(2,1,0)<<BR>>(jet,jet,W)(jet,jet,W) || {{http://smodels.hephy.at/feyn/T5WW_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
 
 == Third generation ==
 <<Anchor(third)>>
