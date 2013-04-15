@@ -18,8 +18,9 @@ This page intends to collect information about how we map the Grenoble descripti
 || T6ttWW    ||  Vertices: (3)(3) <<BR>>  Particle insertions: (1,1,0)(1,1,0)   ||  (t,W)(t,W)         || {{attachment:T6ttWW_feyn.png||width=150}} || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11020|SSb]]        ||
 || T6bbWW    ||  Vertices: (3)(3) <<BR>>  Particle insertions: (1,1,0)(1,1,0)   ||  (b,W)(b,W)         || {{attachment:T6bbWW_feyn.png||width=150}} || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUSxxyyy|DileptonicStop8TeV]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUSxxyyy|HadronicStop8TeV]]<<BR>>        ||
 || TChiChipmSlepL    ||  Vertices: (3)(3) <<BR>>  Particle insertions: (1,1,0)(1,1,0)   ||  (L,L)(L,nu) + (L,L)(nu,L)        ||  ||    ||
-
-
+|| TChiChimpSlepStau    ||  Vertices: (3)(3) <<BR>>  Particle insertions: (1,1,0)(1,1,0)   ||  (L,L)(nu,ta)        ||  ||    ||
+|| TChiChipmStauStau    ||  Vertices: (3)(3) <<BR>>  Particle insertions: (1,1,0)(1,1,0)   ||  (ta,ta)(nu,ta)        ||  ||    ||
+|| TChipChimSlepSnu    ||  Vertices: (3)(3) <<BR>>  Particle insertions: (1,1,0)(1,1,0)   ||  (L+,nu)(L-,nu) + (nu,L+)(nu,L-) + (L+,nu)(nu,L-) + (nu,L+)(L-,nu) ||  ||    ||
 
 
 
