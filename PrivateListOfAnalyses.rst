@@ -1,7 +1,7 @@
 = List of Analyses =
 To list the analyses already "analyzed" and included and the ones to be included next.  SmsDictionary to the dictionary.
 
-[[#CMS|CMS]], [[#ATLAS|CMS]]
+[[#CMS|CMS]], [[#ATLAS|ATLAS]]
 
 == CMS ==
 <<Anchor(CMS)>>
