@@ -18,8 +18,9 @@ This page intends to collect information about how we map the Grenoble descripti
 ||TChiChipmSlepStau<<Anchor(TChiChimpSlepStau)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(L,L)(nu,ta) || {{http://smodels.hephy.at/feyn/TChiChipmSlepStau_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
 ||TChiChipmStauStau<<Anchor(TChiChipmStauStau)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(ta,ta)(nu,ta) || {{http://smodels.hephy.at/feyn/TChiChipmStauStau_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
 ||TChipChimSlepSnu<<Anchor(TChipChimSlepSnu)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(L+,nu)(L-,nu) + <<BR>>(nu,L+)(nu,L-) + <<BR>>(L+,nu)(nu,L-) + <<BR>>(nu,L+)(L-,nu) || {{http://smodels.hephy.at/feyn/TChipChimSlepSnu_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
-
-
+||T5bstbst<<Anchor(T5bstbst)>> || || || ||
+||T5WW<<Anchor(T5WW)>> || || || ||
+||T1tbtb<<Anchor(T1tbtb)>> || || || ||
 
 
 Obs: Each "()" group corresponds to a branch
