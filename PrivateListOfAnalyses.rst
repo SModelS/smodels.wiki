@@ -24,7 +24,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] <<BR>> (SS leptons+jets, 8 TeV, 20.7/fb) ||[[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T5bstbst|T5bstbst]], [[SmsDictionary#T1tbtb|T1tbtb]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T5WW|T5WW]] ||yes || || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035|ATLAS-CONF-2013-035]] <<BR>> (trileptons, 8 TeV, 20.7/fb) || [[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]],<<BR>> [[SmsDictionary#TChiWZ|TChiWZ]] ||no || || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025|ATLAS-CONF-2013-025]] <<BR>> (direct stop: Z+b's+MET, 8 TeV, 20.7/fb) || [[SmsDictionary#T6ttZZ|T6ttZZ]] ||no || || || || ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036|ATLAS-CONF-2013-036]] <<BR>> (>=4 leptons, 8 TeV, 20.7/fb) || ||no || || || || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036|ATLAS-CONF-2013-036]] <<BR>> (>=4 leptons, 8 TeV, 20.7/fb) || [[SmsDictionary#TChiChiSlepSlep|TChiChiSlepSlep]] ||no || || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028|ATLAS-CONF-2013-028]] <<BR>> (EW-inos w/taus, 8 TeV, 20.7/fb) || ||no || || || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] <<BR>> (>=3 leptons, 8 TeV, 9.2/fb) || ||yes || || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] <<BR>> (direct stop: 2b's+MET, 8 TeV, 12.8/fb) || [[SmsDictionary#T6bbWW|T6bbWW]] ||yes || || || || ||
