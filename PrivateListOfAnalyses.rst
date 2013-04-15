@@ -1,7 +1,7 @@
 = List of Analyses =
 To list the analyses already "analyzed" and included and the ones to be included next.  SmsDictionary to the dictionary.
 
-[[#CMS]],[[#ATLAS]]
+[[#CMS]], [[#ATLAS]]
 
 == CMS ==
 <<Anchor(CMS)>>
@@ -19,14 +19,14 @@ To list the analyses already "analyzed" and included and the ones to be included
 == ATLAS ==
 <<Anchor(ATLAS)>>
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024|ATLAS-CONF-2013-024]]  <<BR>> (direct stop: ttbar+MET, 8 TeV, 20.5/fb) ||T2tt ||no ||AL || || || ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037|ATLAS-CONF-2013-037]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 20.7/fb) ||T2tt, T6bbWW ||no || || || || ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] <<BR>> (SS leptons+jets, 8 TeV, 20.7/fb) ||T1tttt,T5bstbst,T1tbtb, T6ttWW, T5WW ||yes || || || || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024|ATLAS-CONF-2013-024]]  <<BR>> (direct stop: ttbar+MET, 8 TeV, 20.5/fb) ||[[SmsDictionary#T2tt|T2tt]] ||no ||AL || || || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037|ATLAS-CONF-2013-037]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 20.7/fb) ||[[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||no || || || || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] <<BR>> (SS leptons+jets, 8 TeV, 20.7/fb) ||[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T5bstbst|T5bstbst]], [[SmsDictionary#T1tbtb|T1tbtb]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T5WW|T5WW]] ||yes || || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035|ATLAS-CONF-2013-035]] <<BR>> (trileptons, 8 TeV, 20.7/fb) || ||no || || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025|ATLAS-CONF-2013-025]] <<BR>> (direct stop: Z+b's+MET, 8 TeV, 20.7/fb) || ||no || || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036|ATLAS-CONF-2013-036]] <<BR>> (>=4 leptons, 8 TeV, 20.7/fb) || ||no || || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028|ATLAS-CONF-2013-028]] <<BR>> (EW-inos w/taus, 8 TeV, 20.7/fb) || ||no || || || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] <<BR>> (>=3 leptons, 8 TeV, 9.2/fb) || ||yes || || || || ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] <<BR>> (?) ||T6bbWW ||yes || || || || ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105|ATLAS-CONF-2012-105]] <<BR>> (?) ||T1tttt ||yes || || || || ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS-CONF-2012-166]] <<BR>> (?) ||T2tt, T6bbWW ||yes || || || || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] <<BR>> (?) || [[SmsDictionary#T6bbWW|T6bbWW]] ||yes || || || || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105|ATLAS-CONF-2012-105]] <<BR>> (?) || [[SmsDictionary#T1tttt|T1tttt]] ||yes || || || || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS-CONF-2012-166]] <<BR>> (?) ||[[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||yes || || || || ||
