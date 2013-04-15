@@ -1,5 +1,6 @@
 = List of Analyses =
-To list the analyses already "analyzed" and included and the ones to be included next.
+To list the analyses already "analyzed" and included and the ones to be included next. 
+SmsDictionary to the dictionary.
 
 == CMS ==
 
