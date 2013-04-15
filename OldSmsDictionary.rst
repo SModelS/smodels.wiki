@@ -1,7 +1,7 @@
 #acl +Known:read,write,revert -All:write,read Default
 = SMS dictionary =
 This page intends to collect information about how we map the Grenoble description of events onto the Tx nomenclature. ListOfAnalyses is here.
-||<tableclass="sortable">Tx name ||Global Topology ||Particle Insertions ||graph ||Results ||
+||<tableclass="sortable">Tx name ||Global Topology ||Particle <<BR>> Insertions ||graph ||Results ||
 ||T2<<Anchor(T2)>> ||Vertices: (2)(2) <<BR>>  Particle insertions: (1,0)(1,0) ||(jet)(jet) || {{attachment:T2_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12005|RAZOR]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|RA2]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]]<<BR>> ||
 ||T2bb<<Anchor(T2bb)>> ||Vertices: (2)(2) <<BR>>  Particle insertions: (1,0)(1,0) ||(b)(b) || {{attachment:T2bb_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11024|RAZORb]]<<BR>>[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]]<<BR>> ||
 ||T2tt<<Anchor(T2tt)>> ||Vertices: (2)(2) <<BR>>  Particle insertions: (1,0)(1,0) ||(t)(t) || {{attachment:T2tt_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12005|RAZOR]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11030|HadronicStop]]<<BR>>[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11024|RAZORb]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12009|RAZORjets]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUSxxyyy|HadronicStop8TeV]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]]<<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS_2012_166]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUSxxyyy|DileptonicStop8TeV]]<<BR>> ||
@@ -17,10 +17,8 @@ This page intends to collect information about how we map the Grenoble descripti
 ||TChiChipmSlepL<<Anchor(TChiChipmSlepL)>> ||Vertices: (3)(3) <<BR>>  Particle insertions: (1,1,0)(1,1,0) ||(L,L)(L,nu) + (L,L)(nu,L) || ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
 ||TChiChimpSlepStau<<Anchor(TChiChimpSlepStau)>> ||Vertices: (3)(3) <<BR>>  Particle insertions: (1,1,0)(1,1,0) ||(L,L)(nu,ta) || ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
 ||TChiChipmStauStau<<Anchor(TChiChipmStauStau)>> ||Vertices: (3)(3) <<BR>>  Particle insertions: (1,1,0)(1,1,0) ||(ta,ta)(nu,ta) || ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
-||TChipChimSlepSnu<<Anchor(TChipChimSlepSnu)>> ||Vertices: (3)(3) <<BR>>  Particle insertions: (1,1,0)(1,1,0) ||(L+,nu)(L-,nu) + (nu,L+)(nu,L-) + (L+,nu)(nu,L-) + (nu,L+)(L-,nu) || ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
+||TChipChimSlepSnu<<Anchor(TChipChimSlepSnu)>> ||Vertices: (3)(3) <<BR>>  Particle insertions: (1,1,0)(1,1,0) ||(L+,nu)(L-,nu) + <<BR>>(nu,L+)(nu,L-) + <<BR>>(L+,nu)(nu,L-) + <<BR>>(nu,L+)(L-,nu) || ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
 
-
-Try the anchor: [[#T2]] 
 
 
 
