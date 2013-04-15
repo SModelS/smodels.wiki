@@ -3,6 +3,7 @@
 = SMS dictionary =
 
 This page intends to collect information about how we map the Grenoble description of events onto the Tx nomenclature.
+ListOfAnalyses is here.
 
 ||<tableclass="sortable"> Tx name   ||  Global Topology                                            || Particle Insertions || graph                    || Results ||
 || T2        ||  Vertices: (2)(2) <<BR>>  Particle insertions: (1,0)(1,0)   ||  (jet)(jet)         || {{attachment:T2_feyn.png||width=150}} || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12005|RAZOR]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|RA2]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]]<<BR>>        ||
