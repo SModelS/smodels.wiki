@@ -17,7 +17,7 @@ This page intends to collect information about how we map the Grenoble descripti
 ||TChiChipmSlepL<<Anchor(TChiChipmSlepL)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) ||(L,L)(L,nu) + (L,L)(nu,L) || ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
 ||TChiChimpSlepStau<<Anchor(TChiChimpSlepStau)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) ||(L,L)(nu,ta) || ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
 ||TChiChipmStauStau<<Anchor(TChiChipmStauStau)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) ||(ta,ta)(nu,ta) || ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
-||TChipChimSlepSnu<<Anchor(TChipChimSlepSnu)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) ||(L+,nu)(L-,nu) + <<BR>>(nu,L+)(nu,L-) + <<BR>>(L+,nu)(nu,L-) + <<BR>>(nu,L+)(L-,nu) || ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
+||TChipChimSlepSnu<<Anchor(TChipChimSlepSnu)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) ||(L+,nu)(L-,nu) + <<BR>>(nu,L+)(nu,L-) + <<BR>>(L+,nu)(nu,L-) + <<BR>>(nu,L+)(L-,nu) || {{http://smodels.hephy.at/feyn/TChipChimSlepSnu_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
 
 
 
