@@ -20,7 +20,7 @@ This page intends to collect information about how we map the Grenoble descripti
 ||TChipChimSlepSnu<<Anchor(TChipChimSlepSnu)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(L+,nu)(L-,nu) + <<BR>>(nu,L+)(nu,L-) + <<BR>>(L+,nu)(nu,L-) + <<BR>>(nu,L+)(L-,nu) || {{http://smodels.hephy.at/feyn/TChipChimSlepSnu_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
 ||T5bstbst<<Anchor(T5bstbst)>> || || || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
 ||T5WW<<Anchor(T5WW)>> || || {{http://smodels.hephy.at/feyn/T5WW_feyn.png||width="150"}} || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
-||T1tbtb<<Anchor(T1tbtb)>> || || || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
+||T1tbtb<<Anchor(T1tbtb)>> || || {{http://smodels.hephy.at/feyn/T1tbtb_feyn.png||width="150"}} || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
 
 
 Obs: Each "()" group corresponds to a branch
