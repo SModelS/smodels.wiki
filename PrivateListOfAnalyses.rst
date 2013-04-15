@@ -1,7 +1,10 @@
 = List of Analyses =
 To list the analyses already "analyzed" and included and the ones to be included next.  SmsDictionary to the dictionary.
 
+[[#CMS]],[[#ATLAS]]
+
 == CMS ==
+<<Anchor(CMS)>>
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]] <<BR>> (7 TeV, 4.98/fb) || [[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]],[[SmsDictionary#T2bb|T2bb]],<<BR>>[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T1bbbb|T1bbbb]],[[SmsDictionary#T1tttt|T1tttt]] ||yes ||SuK, WW, UND, AL ||04-12-2013 ||04-08-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] <<BR>> (8 TeV, 9.2/fb) ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]],<<BR>>[[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TChiWZ|TChiWZ]], <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]]||yes ||AL, SuK, WW, UND ||04-15-2013|| || ||
@@ -14,6 +17,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 
 
 == ATLAS ==
+<<Anchor(ATLAS)>>
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024|ATLAS-CONF-2013-024]]  <<BR>> (direct stop: ttbar+MET, 8 TeV, 20.5/fb) ||T2tt ||no ||AL || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037|ATLAS-CONF-2013-037]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 20.7/fb) ||T2tt, T6bbWW ||no || || || || ||
