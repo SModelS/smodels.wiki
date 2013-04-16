@@ -16,6 +16,7 @@
 
  * SystemInfo
  * SystemAdmin
+ * WikiTipOfTheDay
  * EventStats
  * DeveloperGroup
  * T1ttttBranching
