@@ -19,4 +19,5 @@
  * EventStats
  * DeveloperGroup
  * T1ttttBranching
+ * SMSCombination
  * <<MonthCalendar>>
