@@ -1,6 +1,6 @@
 #acl +Known:read,write,revert -All:write,read Default 
 
-||<style="border:none;"> ||<style="border:none;":99%> {{ http://www.hephy.at/user/walten/smodels.png }} ||
+||<style="border:none;"> ||<style="border:none;":99%> {{ http://smodels.hephy.at/images/smodels.gif }} ||
 
 We might want to turn this into the public front page?
 
