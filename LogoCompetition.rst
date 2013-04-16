@@ -5,8 +5,8 @@
 Round 1 ended with a tie plus some comments from SK, so we have a second round.
 Again, we give out 5/3/1 points, more points is better.
 ||Logo ||SuK ||SK ||UL ||DP ||AL ||WW ||'''Total''' ||
-|| {{http://smodels.hephy.at/images/logo1.gif}} ||1 || || || ||  || 1 ||'''1''' ||
-|| {{http://smodels.hephy.at/images/logo2.gif}} ||5 || || || ||  || 5 ||'''5''' ||
+|| {{http://smodels.hephy.at/images/logo1.gif}} ||5 || || || ||  || 1 ||'''1''' ||
+|| {{http://smodels.hephy.at/images/logo2.gif}} ||1 || || || ||  || 5 ||'''5''' ||
 || {{http://smodels.hephy.at/images/logo4.gif}} ||3 || || || ||  || 3 ||'''3''' ||
 || {{http://smodels.hephy.at/images/logo5.gif}} ||0 || || || ||  || ||'''0''' ||
 
