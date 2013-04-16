@@ -1,4 +1,4 @@
-#acl +Known:read,write,revert -All:write,read Default 
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
 
 == People: ==
  * SuK - Suchita (theory)
