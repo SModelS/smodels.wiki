@@ -1,4 +1,4 @@
-#acl +Known:read,write,revert -All:write,read Default 
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
 
 = This is the developers' main wiki page of the SModelS group =
  * The [[ SModelS ]] group introduces itself (this might be a future public "FrontPage")
