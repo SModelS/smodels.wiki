@@ -1,3 +1,5 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+
 = Round 2 =
 
 Round 1 ended with a tie plus some comments from SK, so we have a second round.
