@@ -2,7 +2,7 @@
 = List of Analyses =
 To list the analyses already "analyzed" and included and the ones to be included next.  SmsDictionary to the dictionary.
 
-[[#CMS|CMS]], [[#ATLAS|ATLAS]]
+[[#CMS|CMS]], [[#ATLAS|ATLAS]], [[#CMSFuture|CMS Future]]
 
 == CMS ==
 <<Anchor(CMS)>>
@@ -14,6 +14,9 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T6bbWW|T6bbWW]] ||'''no T2tt and T6bbww''' ||AL || || ||SUS-12-023 is out, <<BR>> follow-up with more data (SUS-13-011)<<BR>>about to be pre-approved ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] <<BR>> (>=3 leptons, 8 TeV, 9.2/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes || || || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]] <<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2tt|T2tt]], <<BR>> [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1bbbb|T1bbbb]] ||yes ||UND||04-16-2013|| || ||
+
+<<Anchor(CMSFuture)>>
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
 ||MonoJets8TeV ||[[SmsDictionary#T2tt|T2tt]] ||no || || || ||SUS-13-009<<BR>>not yet approved ||
 ||RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]],[[SmsDictionary#T1tttt|T1tttt]] ||no || || || ||SUS-13-012, going for preapproval ||
 ||Razor8TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]],[[SmsDictionary#T1tttt|T1tttt]],,[[SmsDictionary#T1bbbb|T1bbbb]] ||no || || || ||SUS-13-004, going for preapproval ||
