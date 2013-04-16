@@ -1,4 +1,5 @@
-#acl +Known:read,write,revert -All:write,read Default
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+
 = SMS dictionary =
 This page intends to collect information about how we map the Grenoble description of events onto the Tx nomenclature. ListOfAnalyses is here.
 
