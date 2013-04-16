@@ -8,4 +8,4 @@
 #format wiki
 #language en
 A list of pages no other page links to: 
-[[OrphanedPages]]
+<<OrphanedPages>>
