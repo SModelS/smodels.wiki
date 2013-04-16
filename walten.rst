@@ -19,3 +19,4 @@
  * EventStats
  * DeveloperGroup
  * calendar
+ * <<MonthCalendar>>
