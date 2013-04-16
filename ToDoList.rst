@@ -10,7 +10,6 @@
 '''Fundamental code parts:'''
 
  * How do we treat the intermediate masses for mass combinations? At the moment the mother bins are used for intermediate masses as well. Any way to improve this? 
- * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Implement the NLO cross-sections, current code is LO xsecs (SuK)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
 
@@ -49,6 +48,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (AL)
  * Include units for masses and cross-sections in output (all). WW: here's what I propose we use (I installed everything on the smodels machine, but see also http://home.scarlet.be/be052320/Unum.html)
  * For the ListOfAnalyses page, include the list of figures corresponding to each topology listed
  * Ask 12-022 if we understand them correctly with their factor of 2 in the ~lL case; does it mean they had simulated also the one-lepton cases and now they correct their A*epsilons for it? [Mail sent, now need to wait for answer] (WW)
