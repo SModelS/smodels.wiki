@@ -73,7 +73,7 @@
  * Theoretical histograms for mass combination (AL)
  * SuK suggests: The log file should remain at the root level however should be called just a log file not !AndreLog. Everyone should list their contribution/technical changes in the code in the log file.
   * WW replies: we have the svn log and the LogPage. I dont think we need a third logging facility. Agreed?
-   * Removed AndreLog. From now on all changes should be listed in the Log page and/or svn log (AL)
+   * Removed !AndreLog. From now on all changes should be listed in the Log page and/or svn log (AL)
  * Add SLHA files to DecompositionChecks (UND)
  * Change element notation to extended bracket format (AL)
  * Correct output in !GetPlotLimits for cases where limits do not apply > Updated SMSHelpers.getUpperLimitAtPoint (AL)
