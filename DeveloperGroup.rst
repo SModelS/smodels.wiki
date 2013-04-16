@@ -1,19 +1,6 @@
 #format wiki
-#acl +DeveloperGroup:read,write,revert -All:write Default 
-
-The developer group
- * [[ walten ]]
+These are people that are trusted to edit pages on this wiki:
+ * walten
  * SuchitaKulkarni
- * LukasLechner
  * UrsulaLaa
  * [[ Andre Lessa ]]
- * DorisProschofsky
- * SabineKraml
- * MichaelKraemer
- * WolfgangMagerl
- * VeronikaMagerl
- * MichaelTraub
- * AlexanderLeopold
- * FedericoAmbrogi
- * [[ lisa ]]
- * [[ jory ]]
