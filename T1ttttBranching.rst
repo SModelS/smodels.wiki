@@ -15,6 +15,4 @@
 ||  2 jets, 3 leptons, total || 10 % ||
 ||  0 jets, 4 leptons, total || 1 % ||
 
-So in 45 % of all cases we will have 4 jets + 2 b-jets, in 15 % there will be 2 b-jets, 2 light jets, and one electron, there is a 1 % chance of having 2 muons + 2-bjets, etc ... (Note that T2tt looks almost exactly like ttbar, it's only to neutralinos added)
-
--->
+So in 45 % of all cases we will have 4 jets + 2 b-jets, in 15 % there will be 2 b-jets, 2 light jets, and one electron, there is a 1 % chance of having 2 muons + 2-bjets, etc ... 
