@@ -1,6 +1,6 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default 
 
-= This is the developers' main wiki page of the SModelS group =
+= Developers' area =
  * The [[ SModelS ]] group introduces itself (this might be a future public "FrontPage")
  * our ToDoList for the random scan
  * a LogPage to keep track of the main code modifications
@@ -14,7 +14,4 @@
 
 == Additional info ==
  * TechnicalInfo about svn, ssh, etc.
- * HelpForBeginners
- * HelpOnEditing
- * HelpOnAdministration
- * http://moinmo.in/ThemeMarket 
+ * HelpForBeginners, HelpOnEditing, HelpOnAdministration
