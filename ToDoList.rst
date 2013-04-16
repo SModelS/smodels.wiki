@@ -15,8 +15,7 @@
 
 '''Essential results:'''
 
- * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?)
- * Ask 12-022 if we understand them correctly with their factor of 2 in the ~lL case; does it mean they had simulated also the one-lepton cases and now they correct their A*epsilons for it? [Mail sent, now need to wait for answer] (WW)
+ * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?) 
  * Follow up on LeptonicStop8TeV, (SUS-12-023, SUS-13-011), they are going for more data, see database entry (UND,WW)
  * Follow up on Monojet8TeV, (EXO-12-048, SUS-13-009) they have shown a first stop reinterpretation, see database entry (UND,WW)
 
@@ -56,6 +55,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Ask 12-022 if we understand them correctly with their factor of 2 in the ~lL case; does it mean they had simulated also the one-lepton cases and now they correct their A*epsilons for it? [Mail sent, now need to wait for answer] (WW)
  * Include function SMSResults.exists and "getBininfo" functions in SMSResults (WW)
   . (right now a fixed bin width = 20 GeV is assumed for all histograms for the binned mass combination)
  * Make sure UND know how to access the results (WW,UND)
