@@ -10,7 +10,7 @@
  * ImportantLiterature -- papers we should be aware of
  * PrePrint progress on our document
  * LogoCompetition
-<<MonthCalendar(SModelS)>>
+<<MonthCalendar(SModelSCalendar)>>
 
 == Additional info ==
  * TechnicalInfo about svn, ssh, etc.
