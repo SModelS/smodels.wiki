@@ -17,4 +17,5 @@
  * SystemInfo
  * SystemAdmin
  * EventStats
+ * DeveloperGroup
  * calendar
