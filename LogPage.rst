@@ -26,10 +26,10 @@
 === 04-06-2013 ===
  * '''Renamed the variable Analysis.plotpath to Analysis.run'''. It should be set to the run type. If not defined, run will be set to "None" and the latest one will be used (affects SMSanalyses.py and SMSgetlimit.py) (AL)
  * Updated output format in SMSmain.py to prettytable (AL)
- * Added function BinMass(massarray,binpars), which replaces a massarray by its binned values, according to the bin parameters set in binpars (binpars = [binwidthX,binwidthY,xmin,ymin]) (AL)
+ * Added function !BinMass(massarray,binpars), which replaces a massarray by its binned values, according to the bin parameters set in binpars (binpars = [binwidthX,binwidthY,xmin,ymin]) (AL)
     (the binning of intermediate masses (not mother or LSP) are done using the bin parameters for X)
- * Added GetPlots method for Class EAnalysis. It checks if the histograms defined in Analysis.plots exist and saves the bin parameters in Analysis.masscomp to be used when combining masses. If there are several analyses for one result entry, the minimum bin width (and xmin,ymin) are kept
- * Implemented the "theory histogram" method for combining masses. It is implemented by the EvalRes function: (AL)
+ * Added GetPlots method for Class !EAnalysis. It checks if the histograms defined in Analysis.plots exist and saves the bin parameters in Analysis.masscomp to be used when combining masses. If there are several analyses for one result entry, the minimum bin width (and xmin,ymin) are kept
+ * Implemented the "theory histogram" method for combining masses. It is implemented by the !EvalRes function: (AL)
      1. For a specific result (entry in Analysis.result), all the elements in Analysis have their masses replaced by binned masses according to the bin parameters stored in Analysis.masscomp[result]
      2. The weight for all identical masses are then combined
      3. The result and conditions are then evaluated for each mass array using the combined weights
