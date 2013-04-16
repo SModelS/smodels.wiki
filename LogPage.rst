@@ -9,6 +9,13 @@
 
 == Code Log: ==
 
+=== 04-16-2013 ===
+ * Fully implemented units. It can be turned on/off by "useUnits" in SMSHelpers (AL)
+ * Included getBin functions in main code (AL)
+ * Implemented linking to SuK NLO code (it can be turned on/off with "donlo" in SMSmain. If donlo = False, there is no need to install NLLfast)
+ * Fixed small bug in SMSResults.getx
+ * Partially implemented new mass combination procedure (turned on/off by "uselimits" in EvalRes input). Still needs to be fixed!
+
 === 04-12-2013 ===
  * SMSResults: getLowX,getLowY,getBinWidthX,getBinwidthY,exists added (WW)
  * added units in SMSResults. Can be turned on via SMSResults.useUnits(). Needs Unum, see svn. (WW)
