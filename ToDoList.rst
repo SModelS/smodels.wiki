@@ -9,6 +9,7 @@
 == To do list: ==
 '''Fundamental code parts:'''
 
+ * How do we treat the intermediate masses for mass combinations? At the moment the mother bins are used for intermediate masses as well. Any way to improve this? 
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (all?)
  * Implement the NLO cross-sections, current code is LO xsecs (SuK)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
@@ -25,13 +26,6 @@
  * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
  * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid)
- * Include units for masses and cross-sections in output (all). WW: here's what I propose we use (I installed everything on the smodels machine, but see also http://home.scarlet.be/be052320/Unum.html):
-{{{#!highlight python
-  from SMSUnits import *
-  Lumi=4.98 / fb
-  xsec = 20 * pb
-  print Lumi,xsec,Lumi*xsec
-}}}
 
 '''Other !ToDos:'''
  
@@ -43,10 +37,10 @@
  * Create automatic webpages describing the functions for the code (SuK) Use [[http://docutils.sourceforge.net/|Docutils]]
  * Update .tex file (AL)
  * Check the puppet master's backup: lxhephy:/.private/.snapshots/ (WW)
- * For the ListOfAnalyses page, include the list of figures corresponding to each topology listed
+
 
 '''Food for thought'''
- * How do we treat the intermediate masses for mass combinations? At the moment the mother bins are used for intermediate masses as well. Any way to improve this? 
+
 
 '''Others/observations:'''
 
@@ -55,6 +49,8 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Include units for masses and cross-sections in output (all). WW: here's what I propose we use (I installed everything on the smodels machine, but see also http://home.scarlet.be/be052320/Unum.html)
+ * For the ListOfAnalyses page, include the list of figures corresponding to each topology listed
  * Ask 12-022 if we understand them correctly with their factor of 2 in the ~lL case; does it mean they had simulated also the one-lepton cases and now they correct their A*epsilons for it? [Mail sent, now need to wait for answer] (WW)
  * Include function SMSResults.exists and "getBininfo" functions in SMSResults (WW)
   . (right now a fixed bin width = 20 GeV is assumed for all histograms for the binned mass combination)
