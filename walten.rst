@@ -18,5 +18,4 @@
  * SystemAdmin
  * EventStats
  * DeveloperGroup
- * calendar
  * <<MonthCalendar>>
