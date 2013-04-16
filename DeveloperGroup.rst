@@ -1,0 +1,6 @@
+#format wiki
+These are people that are trusted to edit pages on this wiki:
+ * walten
+ * SuchitaKulkarni
+ * UrsulaLaa
+ * [[ Andre Lessa ]]
