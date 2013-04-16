@@ -25,7 +25,7 @@ The dictionary is split up by production:
 ||T6bbWW<<Anchor(T6bbWW)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(b,W)(b,W) || {{attachment:T6bbWW_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUSxxyyy|DileptonicStop8TeV]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUSxxyyy|HadronicStop8TeV]]<<BR>> ||
 ||T6ttZZ<<Anchor(T6ttZZ)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(Z,t)(Z,t) || {{http://smodels.hephy.at/feyn/T6ttZZ_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025|ATLAS-CONF-2013-025]] ||
 ||T5bstbst<<Anchor(T5bstbst)>> || || ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
-||T1tbtb<<Anchor(T1tbtb)>> || || {{http://smodels.hephy.at/feyn/T1tbtb_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
+||T1tbtb<<Anchor(T1tbtb)>> || Vertices: (2)(2) <<BR>>  insertions: (2,0)(2,0) <<BR>>(t,b)(t,b)  || {{http://smodels.hephy.at/feyn/T1tbtb_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
 
 == Weakinos and sleptons ==
 <<Anchor(weakinos)>>
