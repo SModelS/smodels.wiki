@@ -1,3 +1,15 @@
+= Round 2 =
+
+Round 1 ended with a tie plus some comments from SK, so we have a second round.
+Again, we give out 5/3/1 points, more is better.
+|| {{http://smodels.hephy.at/images/logo1.gif}} || || || || ||  || ||'''0''' ||
+|| {{http://smodels.hephy.at/images/logo2.gif}} || || || || ||  || ||'''0''' ||
+|| {{http://smodels.hephy.at/images/logo1.gif}} || || || || ||  || ||'''0''' ||
+|| {{http://smodels.hephy.at/images/logo2.gif}} || || || || ||  || ||'''0''' ||
+
+
+= Round 1 =
+
 Favorite gets 5 points, second favorite gets 3 points, last option gets 1 point.
 ||Logo ||SuK ||SK ||UL ||DP ||AL ||WW ||'''Total''' ||
 || {{http://smodels.hephy.at/images/logo1.gif}} ||5 ||3 ||3 ||3 || 5 ||5 ||'''24''' ||
