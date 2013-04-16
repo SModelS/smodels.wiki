@@ -8,9 +8,6 @@
 ||<tablestyle="width: 100%; background: #E6EAF0; font-size: 0.85em;"><<RandomQuote(WikiTipOfTheDay)>>||
 
  * !WikiWiki means “fast” in Hawaiian.
- * Rosewood and Mahogany are beautiful types of wood.
- * Sao Paolo has 16 million inhabitants.
- * Andre Lessa is best friends with Michel Telo.
  * A WikiName is a word composed of two or more words with each separate word beginning with an upper case character.
  * Always use the singular for a WikiName, otherwise multiple pages for one topic might be created.
  * Be bold when updating pages.—Back ups from older versions of each page are created automatically.
