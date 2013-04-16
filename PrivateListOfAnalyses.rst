@@ -1,6 +1,6 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
 = List of Analyses =
-To list the analyses already "analyzed" and included and the ones to be included next.  SmsDictionary to the dictionary.
+To list the analyses already "analyzed" and included and the ones to be included next.  SmsDictionary shows our translation Tx <-> Grenoble language.
 
 [[#CMS|CMS]], [[#ATLAS|ATLAS]], [[#CMSFuture|CMS Future]]
 
