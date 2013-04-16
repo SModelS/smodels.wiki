@@ -4,8 +4,8 @@ Round 1 ended with a tie plus some comments from SK, so we have a second round.
 Again, we give out 5/3/1 points, more points is better.
 || {{http://smodels.hephy.at/images/logo1.gif}} || || || || ||  || ||'''0''' ||
 || {{http://smodels.hephy.at/images/logo2.gif}} || || || || ||  || ||'''0''' ||
-|| {{http://smodels.hephy.at/images/logo1.gif}} || || || || ||  || ||'''0''' ||
-|| {{http://smodels.hephy.at/images/logo2.gif}} || || || || ||  || ||'''0''' ||
+|| {{http://smodels.hephy.at/images/logo4.gif}} || || || || ||  || ||'''0''' ||
+|| {{http://smodels.hephy.at/images/logo5.gif}} || || || || ||  || ||'''0''' ||
 
 
 = Round 1 =
