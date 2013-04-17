@@ -9,8 +9,8 @@
 == To do list: ==
 '''Fundamental code parts:'''
 
- * How do we treat the intermediate masses for mass combinations? At the moment the mother bins are used for intermediate masses as well. Any way to improve this? 
- * Implement the NLO cross-sections, current code is LO xsecs (SuK)
+ * Improve mass combination (maximum linkage?) (AL)
+ * Generalize histograms to interpolation functions (WW)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
 
 '''Essential results:'''
@@ -48,6 +48,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Implement the NLO cross-sections, current code is LO xsecs (SuK)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (AL)
  * Include units for masses and cross-sections in output (all). WW: here's what I propose we use (I installed everything on the smodels machine, but see also http://home.scarlet.be/be052320/Unum.html)
  * For the ListOfAnalyses page, include the list of figures corresponding to each topology listed
