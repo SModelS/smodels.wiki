@@ -12,6 +12,7 @@
  * Improve mass combination (maximum linkage?) (AL)
  * Generalize histograms to interpolation functions (WW)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
+ * Check that all results are indeed in pb (UND,WW)
 
 '''Essential results:'''
 
