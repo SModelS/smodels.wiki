@@ -4,7 +4,7 @@
 
 We might want to turn this into the public front page?
 
-A list of the authors, like
+Maybe a list of the authors, like
 
 || Suchita Kulkarni || LPSC Grenoble ||
 || Andre Lessa || Sao Paolo ||
