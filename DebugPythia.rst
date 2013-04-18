@@ -3,4 +3,7 @@ http://www.hephy.at/user/walten/cgi-bin/pmssm.py?key=1gruAbWaMiiOYPZ1E1UW0vKC7zo
  * Fraction of events that fail fragmentation cuts: pythia >= 6.4.24: 0.97380 
  * Fraction of events that fail fragmentation cuts: pythia  < 6.4.24: 0.00418
 
+|| || 6.4.22 || 6.4.23 || 6.4.24 || 6.4.25 || 6.4.26 || 6.4.27 ||
+|| events failing frag cut || 0.00418 || 0.00418 || 0.97380 ||  0.97380  || 0.97368 || 0.97368 || 
+
 {{ http://www.hephy.at/user/walten/pmssm/plots/ruler.1gruAbWaMiiOYPZ1E1UW0vKC7zoYI6RjJWDq4hV2y0Rg.png }}
