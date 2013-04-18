@@ -9,7 +9,11 @@ http://www.hephy.at/user/walten/cgi-bin/pmssm.py?key=1gruAbWaMiiOYPZ1E1UW0vKC7zo
 || # LSPs || 20k || 20k || 20k || 20k || 20k || 20k ||
 || # e's || 7496 ||     ||     ||     ||     || 4513 ||
 || # b's || 35523||     ||     ||     ||     || 12 ||
-|| ~g~g prod || 880 || || || || 0 ||
+|| ~g~g prod || 880 || || || || || 0 ||
+|| ~qi_L + ~qj_L || 716 || || || || || 2176 ||
+|| ~qj_L + ~g || 2614 || || || || || 0 ||
+
+
 
 b masses are always at 4.8.
 
