@@ -10,4 +10,6 @@ http://www.hephy.at/user/walten/cgi-bin/pmssm.py?key=1gruAbWaMiiOYPZ1E1UW0vKC7zo
 || # e's || 7496 ||     ||     ||     ||     || 4513 ||
 || # b's || 35523||     ||     ||     ||     || 12 ||
 
+b masses are always at 4.8.
+
 {{http://www.hephy.at/user/walten/pmssm/plots/ruler.1gruAbWaMiiOYPZ1E1UW0vKC7zoYI6RjJWDq4hV2y0Rg.png}}
