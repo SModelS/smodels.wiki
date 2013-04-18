@@ -4,4 +4,11 @@
 
 We might want to turn this into the public front page?
 
+A list of the authors, like
+
+|| Suchita Kulkarni || LPSC Grenoble ||
+|| Andre Lessa || Sao Paolo ||
+|| ... || ||
+
+
 ||<style="border:none;":20%> {{ http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg || width=200pt}} ||<style="border:none;":60%> {{ http://smodels.hephy.at/images/usp.gif }} ||<style="border:none;":10%> {{ http://www.hephy.at/fileadmin/img/logo_hephy.png || width=300pt }} ||
