@@ -1,3 +1,5 @@
+[[attachment:andrePT4_var.slha]]
+
  * Fraction of events that fail fragmentation cuts: pythia >= 6.4.24: 0.97380
  * Fraction of events that fail fragmentation cuts: pythia  < 6.4.24: 0.00418
 
