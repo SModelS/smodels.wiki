@@ -14,11 +14,13 @@
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
  * Check that all results are indeed in pb (UND,WW)
 
+
 '''Essential results:'''
 
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?) 
  * Follow up on LeptonicStop8TeV, (SUS-12-023, SUS-13-011), they are going for more data, see database entry (UND,WW)
  * Follow up on Monojet8TeV, (EXO-12-048, SUS-13-009) they have shown a first stop reinterpretation, see database entry (UND,WW)
+ * Follow up on squark antisquark production implementation in NLLfast (mail sent to Anna at the moment) (SuK)
 
 '''Important code improvements:'''
 
