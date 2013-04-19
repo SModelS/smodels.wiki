@@ -16,3 +16,5 @@
 
 
 b masses are always at 4.8.
+
+This problem is solved. Pythia needs a slha file with consistant BR and mass spectrum. The attached file above does not have it. We actually suspect pythia < 6.4.24 has a bug somewhere. For v. >=6.2.24 things seem to be ok.
