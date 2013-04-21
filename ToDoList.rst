@@ -39,6 +39,7 @@
  * Create automatic webpages describing the functions for the code (SuK) Use [[http://docutils.sourceforge.net/|Docutils]]
  * Update .tex file (AL)
  * Check the puppet master's backup: lxhephy:/.private/.snapshots/ (WW)
+ * The code should not proceed if the input file can not be opened. Add a safety switch
 
 
 '''Food for thought'''
