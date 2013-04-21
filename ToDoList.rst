@@ -40,6 +40,7 @@
  * Update .tex file (AL)
  * Check the puppet master's backup: lxhephy:/.private/.snapshots/ (WW)
  * The code should not proceed if the input file can not be opened. Add a safety switch
+ * We need more flexibility in the code? More variable access is needed. Like for example, getting total CS w/o running pythia twice
 
 
 '''Food for thought'''
