@@ -20,7 +20,7 @@
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?) 
  * Follow up on LeptonicStop8TeV, (SUS-12-023, SUS-13-011), they are going for more data, see database entry (UND,WW)
  * Follow up on Monojet8TeV, (EXO-12-048, SUS-13-009) they have shown a first stop reinterpretation, see database entry (UND,WW)
- * Follow up on squark antisquark production implementation in NLLfast (mail sent to Anna at the moment) (SuK)
+
 
 '''Important code improvements:'''
 
@@ -79,3 +79,4 @@
  * Correct output in !GetPlotLimits for cases where limits do not apply > Updated SMSHelpers.getUpperLimitAtPoint (AL)
  * Function interpolation for experimental limits in case of intermediate mass scales (UND)
  * Set up a proposal for DESY talk (SuK writes it, SK, AL, WW revise it) SuK the talk proposal is [[DesyTalk|here]]
+ * Follow up on squark antisquark production implementation in NLLfast - in the gluino decoupling limit only squark-antisquark processes contribute (SuK)
