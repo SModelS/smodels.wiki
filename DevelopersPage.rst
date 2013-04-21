@@ -11,7 +11,7 @@
  * ImportantLiterature -- papers we should be aware of
  * PrePrint progress on our document
  * LogoCompetition
- * Internal code documentation is [[InternalCodDoc|here]]
+ * Internal code documentation and list of various checks being performed is [[InternalCodDoc|here]]
 <<MonthCalendar(SModelSCalendar)>>
 
 == Additional info ==
