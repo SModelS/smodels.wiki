@@ -5,8 +5,6 @@
  * our ToDoList for the random scan
  * a LogPage to keep track of the main code modifications
  * a SmsDictionary for CMS/Grenoble languages
- * a DecompositionChecks page to list comparisons with Walkding
- * a [[NllChecks|NLLcs Checks]] page to list comparisons of NLLcs implementation
  * a ListOfAnalyses included in the database/code
  * ImportantLiterature -- papers we should be aware of
  * PrePrint progress on our document
