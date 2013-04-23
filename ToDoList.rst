@@ -22,13 +22,15 @@
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?) 
  * Follow up on LeptonicStop8TeV, (SUS-12-023, SUS-13-011), they are going for more data, see database entry (UND,WW)
  * Follow up on Monojet8TeV, (EXO-12-048, SUS-13-009) they have shown a first stop reinterpretation, see database entry (UND,WW)
-
+ * In SmsDictionary add *all* feynman graphs that correspond with a certain Tx topology (UND,WW)
+ * add TChiChipmStauStauL to SmsDictionary (UND,WW)
 
 '''Important code improvements:'''
 
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
- * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid)
+ * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid) (WW)
+ * make it possible to add results in which e.g. the mother is kept constant (WW)
 
 '''Other !ToDos:'''
  * Have one account for all accesses, wiki, svn etc for all the users (WW)
