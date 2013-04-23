@@ -15,6 +15,7 @@
  * Check that all results are indeed in pb, check e.g. the weakino 8 tev case (UND)
  * Add the ATLAS results, use the new dictionary facility, see the ATLAS_CONF_2013_024 example (UND)
  * Create regression tests for the results database (UND)
+ * Check the matching code between Andre's decomposition and CMS topology names, turn them into regression tests (UND)
 
 '''Essential results:'''
 
@@ -26,7 +27,6 @@
 '''Important code improvements:'''
 
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
- * Check the matching code between Andre's decomposition and CMS topology names (UND,WW)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
  * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid)
 
