@@ -36,7 +36,6 @@
   . (removed !AndreLog) (AL)
  * Create automatic webpages describing the functions for the code (SuK) Use [[http://docutils.sourceforge.net/|Docutils]]
  * Update .tex file (AL)
- * Check the puppet master's backup: lxhephy:/.private/.snapshots/ (WW)
  * The code should not proceed if the input file can not be opened. Add a safety switch
  * We need more flexibility in the code? More variable access is needed. Like for example, getting total CS w/o running pythia twice
 
@@ -51,6 +50,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Check the puppet master's backup: lxhephy:/.private/.snapshots/ (WW)
  * Implement the NLO cross-sections, current code is LO xsecs (SuK)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (AL)
  * Include units for masses and cross-sections in output (all). WW: here's what I propose we use (I installed everything on the smodels machine, but see also http://home.scarlet.be/be052320/Unum.html)
