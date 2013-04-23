@@ -4,7 +4,7 @@
  * The [[ SModelS ]] group introduces itself (this might be a future public "FrontPage")
  * our ToDoList for the random scan
  * a LogPage to keep track of the main code modifications
- * a SmsDictionary for CMS/Grenoble languages
+ * a SmsDictionary for a mapping between the Tx(CMS) and the SModelS languages
  * a ListOfAnalyses included in the database/code
  * ImportantLiterature -- papers we should be aware of
  * PrePrint progress on our document
