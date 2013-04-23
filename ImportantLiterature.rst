@@ -13,6 +13,7 @@
 
 == Non-LHC ==
  * AMS, positron excess: http://physics.aps.org/articles/v6/40
+ * CDMS, http://arxiv.org/abs/1304.4279
 
 == High-energy msugra ==
 
