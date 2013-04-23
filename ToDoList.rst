@@ -12,8 +12,8 @@
  * Improve mass combination (maximum linkage?) (AL)
  * Generalize histograms to interpolation functions (WW)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
- * Check that all results are indeed in pb (UND,WW)
-
+ * Check that all results are indeed in pb, check e.g. the weakino case (UND)
+ * Create regression tests for the results database (UND)
 
 '''Essential results:'''
 
