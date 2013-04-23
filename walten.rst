@@ -22,4 +22,4 @@
  * T1ttttBranching
  * SmsCombination
  * DebugPythia
- * https://www.google.com/analytics/web/?hl=de&pli=1#report/visitors-overview/a40239761w69374154p71479730/
+ * https://www.google.com/analytics/web/?pli=1#report/visitors-overview/a40239761w69374154p71479730/
