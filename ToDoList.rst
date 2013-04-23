@@ -13,6 +13,7 @@
  * Generalize histograms to interpolation functions (WW)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
  * Check that all results are indeed in pb, check e.g. the weakino 8 tev case (UND)
+ * Add the ATLAS results, use the new dictionary facility, see the ATLAS_CONF_2013_024 example (UND)
  * Create regression tests for the results database (UND)
 
 '''Essential results:'''
