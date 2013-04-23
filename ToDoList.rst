@@ -29,7 +29,6 @@
 
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
- * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid) (WW)
  * make it possible to add results in which e.g. the mother is kept constant (WW)
 
 '''Other !ToDos:'''
@@ -58,6 +57,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid) (WW)
  * Check the puppet master's backup: lxhephy:/.private/.snapshots/ (WW)
  * Implement the NLO cross-sections, current code is LO xsecs (SuK)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (AL)
