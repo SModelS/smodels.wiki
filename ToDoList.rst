@@ -42,6 +42,11 @@
  * The code should not proceed if the input file can not be opened. Add a safety switch
  * We need more flexibility in the code? More variable access is needed. Like for example, getting total CS w/o running pythia twice
 
+'''The far future''' (things to do after we have a first document)
+ * Build up a database of efficiency / upper limit maps that allow us to know when we can generalize SMS results to other topologies.
+ * Go from upper limits to likelihoods
+ * Combinining likelihoods
+
 
 '''Food for thought'''
 
