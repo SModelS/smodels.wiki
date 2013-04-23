@@ -10,7 +10,7 @@
 '''Fundamental code parts:'''
 
  * Improve mass combination (maximum linkage?) (AL)
- * Generalize histograms to interpolation functions (WW)
+ * Implement bilinear interpolation for dictionaries (UND,WW)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
  * Check that all results are indeed in pb, check e.g. the weakino 8 tev case (UND)
  * Add the ATLAS results, use the new dictionary facility, see the ATLAS_CONF_2013_024 example (UND)
