@@ -10,6 +10,16 @@
 == Code Log: ==
 
 === 04-24-2013 ===
+ * Implemented mass combination according to distance in experimental limit space (AL)
+    Now only masses which fall in the histogram range are considered (output is considerably shorter now)
+    The mass distance is defined in MassDist as the relative change in the experimental upper limit for two masses
+    The criterium for considering masses similiar is given by Analysis.masscomp (default = 0.2 = 20% variation in upper limit)
+ * Modified weight combination to avoid double counting
+ * Introduced an overlapping cluster algorithm in DoCluster  (AL)
+
+
+
+=== 04-24-2013 ===
  * added dictionary for the ATLAS results that are not ordered in grids (WW)
  * added interpolations for retrieving upper limits (WW)
 
