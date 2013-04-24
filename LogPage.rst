@@ -14,7 +14,7 @@
     Now only masses which fall in the histogram range are considered (output is considerably shorter now)
     The mass distance is defined in MassDist as the relative change in the experimental upper limit for two masses
     The criterium for considering masses similiar is given by Analysis.masscomp (default = 0.2 = 20% variation in upper limit)
- * Modified weight combination to avoid double counting
+ * Modified weight combination to avoid double counting (AL)
  * Introduced an overlapping cluster algorithm in DoCluster  (AL)
 
 
