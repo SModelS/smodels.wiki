@@ -26,6 +26,7 @@
 
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
+ * Quantify condition violation? (True/False -> [0.,1.]) (AL)
  * make it possible to add results in which e.g. the mother is kept constant (WW)
  * port the walkding to smodels (WW) (started: see here: http://smodels.hephy.at/pmssm-cgi/list_results.py)
  * harmonize the interpolation methods in the histogram / dictionary based approaches, getUpperLimits interpolates
