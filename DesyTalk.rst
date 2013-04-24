@@ -24,21 +24,21 @@ Wishlist at the end of the talk:
 
 Talk outline: 
  * Motivation
-   - SMS philosophy
+  * SMS philosophy
  * Application to real life examples
-   - Normal scenario
-   - Different mother particles leading to same final state - higgsino like chargino for eg. 
-   - Mass compression - small mass difference between neutralino1 and neutralino2 for eg. 
+  * Normal scenario
+  * Different mother particles leading to same final state - higgsino like chargino for eg. 
+  * Mass compression - small mass difference between neutralino1 and neutralino2 for eg. 
  * SMSDecomposition - basic philosophy 
-   - Assumptions involved 
-   - Introduction to the 'language' 
-   - Tools used 
+  * Assumptions involved 
+  * Introduction to the 'language' 
+  * Tools used 
  * SMSDecomposition - analysis implementation 
-   - Implementing constraints 
-   - Treatment for mass compression 
-   - Mass combination 
+  * Implementing constraints 
+  * Treatment for mass compression 
+  * Mass combination 
  * Working examples 
  * Shortcomings 
-   - Theoretical 
-   - Experimental 
+  * Theoretical 
+  * Experimental 
  * Wish-list
