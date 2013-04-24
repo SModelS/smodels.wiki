@@ -58,6 +58,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Improve mass combination (AL)
  * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid) (WW)
  * Implement bilinear interpolation for dictionaries (UND,WW)
  * Check the puppet master's backup: lxhephy:/.private/.snapshots/ (WW)
