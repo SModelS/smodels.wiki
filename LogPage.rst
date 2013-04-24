@@ -9,6 +9,10 @@
 
 == Code Log: ==
 
+=== 04-24-2013 ===
+ * added dictionary for the ATLAS results that are not ordered in grids (WW)
+ * added interpolations for retrieving upper limits (WW)
+
 === 04-16-2013 ===
  * Fully implemented units. It can be turned on/off by "useUnits" in SMSHelpers (AL)
  * Included getBin functions in main code (AL)
