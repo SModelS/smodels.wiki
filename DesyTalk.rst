@@ -21,3 +21,24 @@ Wishlist at the end of the talk:
 
  * Availability of histograms
  * Intermediate masses - more intermediate masses needed
+
+Talk outline: 
+ * Motivation
+   - SMS philosophy
+ * Application to real life examples
+   - Normal scenario
+   - Different mother particles leading to same final state - higgsino like chargino for eg. 
+   - Mass compression - small mass difference between neutralino1 and neutralino2 for eg. 
+ * SMSDecomposition - basic philosophy 
+   - Assumptions involved 
+   - Introduction to the 'language' 
+   - Tools used 
+ * SMSDecomposition - analysis implementation 
+   - Implementing constraints 
+   - Treatment for mass compression 
+   - Mass combination 
+ * Working examples 
+ * Shortcomings 
+   - Theoretical 
+   - Experimental 
+ * Wish-list
