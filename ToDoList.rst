@@ -2,9 +2,14 @@
 == People: ==
  * SuK - [[SuchitaKulkarni|Suchita]] (theory)
  * AL - [[Andre Lessa|Andre]] (theory)
- * SK - [[SabineKraml|Sabine]] (theory)
+ * SK - [[SabineKraml|Sabine]
  * UND - [[UrsulaLaa|Ursula]] and [[DorisProschofsky|Doris]] (experiment)
  * WW - [[walten|Wolfgang]] (experiment)
+
+|| '''theory''' || '''experiment''' ||
+|| SuK - [[SuchitaKulkarni|Suchita]] || UND - [[UrsulaLaa|Ursula]] and [[DorisProschofsky|Doris]] ||
+|| AL - [[Andre Lessa|Andre]]  || WW - [[walten|Wolfgang]]  ||
+|| SK - [[SabineKraml|Sabine]] || ||
 
 == To do list: ==
 '''Fundamental code parts:'''
