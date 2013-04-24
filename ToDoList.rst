@@ -10,7 +10,6 @@
 '''Fundamental code parts:'''
 
  * Improve mass combination (maximum linkage?) (AL)
- * Implement bilinear interpolation for dictionaries (UND,WW)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
  * Check that all results are indeed in pb, check e.g. the weakino 8 tev case (UND)
  * Add the ATLAS results, use the new dictionary facility, see the ATLAS_CONF_2013_024 example (UND)
@@ -58,6 +57,7 @@
 
 == Done: ==
  * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid) (WW)
+ * Implement bilinear interpolation for dictionaries (UND,WW)
  * Check the puppet master's backup: lxhephy:/.private/.snapshots/ (WW)
  * Implement the NLO cross-sections, current code is LO xsecs (SuK)
  * Verify implementation of T2tt (check experimental analyses and verify charge and/or other assumptions) (AL)
