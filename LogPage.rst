@@ -10,6 +10,13 @@
 == Code Log: ==
 
 === 04-25-2013 ===
+ * Implemented topology compression for the case of compressed spectrum and "effective LSPs".
+   The mass compression can be turned on/off by the "DoCompress" variable in SMSglobals.py. Two masses
+   are considered compressed if abs(mass1-mass2) < SMSglobals.minmassgap
+   The effective LSP compression (nu + LSP = LSP') can be turned on/off by the "DoInvisible" variable in SMSglobals.py.
+   If both DoCompress = True and DoInvisible = True, both compressions will be repeateadly applied 
+   to all topologies until no more compressions are possible. To avoid double counting events later, only distinct topologies
+   are kept.
  * made Tx name lookups insensitive to the case of w's and z's, i.e. T6bbww and T6bbWW are treated alike.
    Introduce the uppercase W's and Z's as the "canonical" names. (WW)
 
