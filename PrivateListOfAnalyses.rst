@@ -24,7 +24,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||MonoJets8TeV ||[[SmsDictionary#T2tt|T2tt]] ||no || || || ||SUS-13-009<<BR>>not yet approved ||
 ||RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]],[[SmsDictionary#T1tttt|T1tttt]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13012|SUS-13-012]], conditionally preapproved ||
 ||Razor8TeV ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13004|SUS-13-004]], preapproved ||
-
+|SUS-13-008 ||[[SmsDictionary#T5tttt|T5tttt]], ... ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13008|SUS-13-008]], preapproved ||
 
 
 
@@ -41,5 +41,3 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] <<BR>> (direct stop: 2b's+MET, 8 TeV, 12.8/fb) ||[[SmsDictionary#T6bbWW|T6bbWW]] (T6bbWWoff, T2bb) ||yes ||UND ||04-23-2013 || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105|ATLAS-CONF-2012-105]] <<BR>> (SS+jets+MET, 8 TeV, 5.8/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||UND ||04-23-2013 || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS-CONF-2012-166]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 13/fb) ||[[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||yes ||UND ||04-23-2013 || || ||
-
-
