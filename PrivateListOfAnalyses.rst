@@ -20,6 +20,10 @@ To list the analyses already "analyzed" and included and the ones to be included
 
 == CMS Future ==
 <<Anchor(CMSFuture)>>
+
+http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&dataset=All
+http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2012&dataset=All
+
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
 ||MonoJets8TeV ||[[SmsDictionary#T2tt|T2tt]] ||no || || || ||SUS-13-009<<BR>>not yet approved ||
 ||RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]],[[SmsDictionary#T1tttt|T1tttt]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13012|SUS-13-012]], conditionally preapproved ||
