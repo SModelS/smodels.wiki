@@ -7,7 +7,7 @@ We might want to turn this into the public front page?
 Maybe a list of the authors, like
 
 || Suchita Kulkarni || LPSC Grenoble ||
-|| Andre Lessa || São Paolo ||
+|| Andre Lessa || São Paulo ||
 || Sabine Kraml || LPSC Grenoble ||
 || Ursula Laa || HEPHY Vienna ||
 || Doris Proschofsky || HEPHY Vienna ||
