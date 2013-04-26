@@ -57,7 +57,7 @@
 
 == Done: ==
  * add TChiChipmStauL to SmsDictionary. Use /data/feyn/T*.py, modify a similar case for your needs (UND)
- * Check that all results are indeed in pb, check e.g. the weakino 8 tev case (UND) (corrected for Weakino 8 TeV and MultiLepton 8 TeV)
+ * Check that all results are indeed in pb, check e.g. the weakino 8 tev case (UND) (corrected for Weakinos8TeV and MultiLepton8TeV)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
  * Improve mass combination (AL)
  * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid) (WW)
