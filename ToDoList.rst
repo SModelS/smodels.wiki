@@ -8,7 +8,7 @@
 == To do list: ==
 '''Fundamental code parts:'''
 
- * Check that all results are indeed in pb, check e.g. the weakino 8 tev case (UND)
+
  * Add the ATLAS results, use the new dictionary facility, see the ATLAS_CONF_2013_024 example (UND)
  * Create regression tests for the results database (UND)
  * Check the matching code between Andre's decomposition and CMS topology names, create regression tests (UND)
@@ -56,6 +56,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Check that all results are indeed in pb, check e.g. the weakino 8 tev case (UND) (corrected for Weakino 8 TeV and MultiLepton 8 TeV)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
  * Improve mass combination (AL)
  * Figure out how to work with ATLAS histograms (wrong bin sizes, non-fixed bin width, non-square grid) (WW)
