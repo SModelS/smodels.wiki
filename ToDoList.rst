@@ -18,7 +18,7 @@
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?) 
  * Follow up on CMS approvals, (SUS-12-023, SUS-13-011, SUS-13-009, SUS-13-004, ...) (WW)
  * In SmsDictionary add '''all''' feynman graphs that correspond to a certain Tx topology. Use smodels:/data/feyn/T*.py, adapt them (UND)
- * add TChiChipmStauStauL to SmsDictionary. Use /data/feyn/T*.py, modify a similar case for your needs (UND)
+ * add TChiChipmStauL to SmsDictionary. Use /data/feyn/T*.py, modify a similar case for your needs (UND)
 
 '''Important code improvements:'''
 
