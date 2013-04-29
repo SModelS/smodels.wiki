@@ -8,6 +8,7 @@
  We present a new tool, based on a generic method which we developed, to decompose any given SUSY spectrum into SMS topologies and test it against existing constraints published by the experimental collaborations. We demonstrate our method by applying it to a couple of concrete examples.
 
 Comment WW: its not just SUSY spectra, right? 
+Comment SuK: That's correct, I will be emphasizing this point during my talk. Since the workshop is SUSY oriented, we decided to leave it at SUSY
 
 <<BR>>
 <<BR>>
