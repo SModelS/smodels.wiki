@@ -2,8 +2,6 @@
 
 = Wolfgang's page =
 
-||<style="color: #FF0000;">I need to try this out.||
-
 == TODO ==
 
  * MonoJet8TeV, check for stop re-interpretation
@@ -23,3 +21,6 @@
  * SmsCombination
  * DebugPythia
  * https://www.google.com/analytics/web/?pli=1#report/visitors-overview/a40239761w69374154p71479730/
+ * http://smodels.hephy.at/walkding/pmssm/
+
+||<style="color: #FF0000;">I need to try this out.||
