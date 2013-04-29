@@ -37,8 +37,9 @@
   . (removed !AndreLog) (AL)
  * Create automatic webpages describing the functions for the code (SuK) Use [[http://docutils.sourceforge.net/|Docutils]]
  * Update .tex file (AL)
- * The code should not proceed if the input file can not be opened. Add a safety switch
- * We need more flexibility in the code? More variable access is needed. Like for example, getting total CS w/o running pythia twice
+ * The code should not proceed if the input file can not be opened. Add a safety switch (AL)
+ * We need more flexibility in the code? More variable access is needed. Like for example, getting total CS w/o running pythia twice (SuK)
+ * Start adding CMS RPV scenarios to the database. For a start, we only want to know the exclusion limits, no histograms yet (UND)
 
 '''The far future''' (things to do after we have a first document)
  * Build up a database of efficiency / upper limit maps that allow us to know when we can generalize SMS results to other topologies.
