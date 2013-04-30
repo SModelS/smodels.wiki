@@ -28,9 +28,9 @@ The dictionary is split up by production:
 ||T6bbWWoff<<Anchor(T6bbWWoff)>>||Vertices: (3)(3)<<BR>> insertions: (1,2,0)(1,2,0)<<BR>>(b,L,nu)(b,L,nu)+(b,L,nu)(b,jet,jet)+(b,jet,jet)(b,jet,jet) ||  || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] ||
 ||T6ttZZ<<Anchor(T6ttZZ)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(Z,t)(Z,t) || {{http://smodels.hephy.at/feyn/T6ttZZ_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025|ATLAS-CONF-2013-025]] ||
 ||T1tbtb<<Anchor(T1tbtb)>> ||Vertices: (2)(2) <<BR>>  insertions: (2,0)(2,0) <<BR>>(t,b)(t,b) || {{http://smodels.hephy.at/feyn/T1tbtb_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
-||T5tttt<<Anchor(T5tttt)>> || Vertices: (3)(3) <<BR>> insertions: (1,1,0)(1,1,0) <<BR>> (t,t)(t,t) || ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] || ||
+||T5tttt<<Anchor(T5tttt)>> || Vertices: (3)(3) <<BR>> insertions: (1,1,0)(1,1,0) <<BR>> (t,t)(t,t) || ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
 ||T1t1t<<Anchor(T1t1t)>> ||  || || ||
-||T7tbtbWW<<Anchor(T7tbtbWW)>> || Vertices: (4)(4) <<BR>> insertions: (1,1,1,0)(1,1,1,0) <<BR>> (t,b,W)(t,b,W) || ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] || ||
+||T7tbtbWW<<Anchor(T7tbtbWW)>> || Vertices: (4)(4) <<BR>> insertions: (1,1,1,0)(1,1,1,0) <<BR>> (t,b,W)(t,b,W) || ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
 
 
 == Weakinos and sleptons ==
