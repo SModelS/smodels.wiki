@@ -4,6 +4,8 @@ This page will keep track of bugs found in the code while testing. The bug found
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' WW or UND <<BR>>
 '''Input_file:''' susyhit_slha.out <<BR>>
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
 '''Screen output:''' 
 
 Traceback (most recent call last):
@@ -35,6 +37,9 @@ unum.IncompatibleUnitsError: [GeV] can't be converted to []
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre, WW <<BR>>
 '''Input_file:''' slepton_debug.slha <<BR>>
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+
 '''Screen output:'''
 
 Analysis Label =  ATLAS_CONF_2013_007:T8ChiSlep
