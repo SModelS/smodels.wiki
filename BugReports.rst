@@ -1,14 +1,10 @@
 This page will keep track of bugs found in the code while testing. The bug found should be descried or the screen output should be pasted along with the options in SMSGlobal.py file, like DoCompress or DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found. 
 
-'''Bug:''' Units from SMSAnalysesFactory do not seem to work 
-
-'''Submitted by:''' Suchi
-
-'''For:''' WW or UND
-
-'''SLHA file:''' susyhit_slha.out
-
-'''Screen output:'''
+'''Bug:''' Units from SMSAnalysesFactory do not seem to work <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' WW or UND <<BR>>
+'''Input_file:''' susyhit_slha.out <<BR>>
+'''Screen output:''' 
 
 Traceback (most recent call last):
   File "./SMSmain.py", line 115, in <module>
@@ -31,17 +27,17 @@ Traceback (most recent call last):
     
 unum.IncompatibleUnitsError: [GeV] can't be converted to []
 
-'''Machines tried:''' Both my mac machine and SModelS
-'''Resolved:''' No  '''Date resolved:''' 
+'''Machines tried:''' Both my mac machine and SModelS <<BR>>
+'''Resolved:''' No  '''Date resolved:''' <<BR>>
 
-'''Bug:''' Topology results with more than one intermediate particles don't get processed
-'''Submitted by:''' Suchi
-'''For:''' Andre, WW
-'''SLHA file:''' slepton_debug.slha
+-------------------------------------------------------------------------------------------------------------------------
+'''Bug:''' Topology results with more than one intermediate particles don't get processed  <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' Andre, WW <<BR>>
+'''Input_file:''' slepton_debug.slha <<BR>>
 '''Screen output:'''
 
-+--------+------------+------+-------------------+---------------------+
----------------Analysis Label =  ATLAS_CONF_2013_007:T8ChiSlep
+Analysis Label =  ATLAS_CONF_2013_007:T8ChiSlep
 Traceback (most recent call last):
   File "./SMSmain.py", line 117, in <module>
     theoRes = SMSmethods.EvalRes(res,Analysis)  #Theoretical values for result and conditions
@@ -53,6 +49,6 @@ Traceback (most recent call last):
     for iana in range(len(xmass1)):
 TypeError: object of type 'bool' has no len()
 
-'''Machines tried:''' Both my mac machine and SModelS
-'''Resolved:''' No  '''Date resolved:''' 
-'''Special request:''' Wolfgang and UnD, can we bypass these results for now, until Andre gets back on Skype? 
+'''Machines tried:''' Both my mac machine and SModelS <<BR>>
+'''Resolved:''' No  '''Date resolved:'''  <<BR>>
+'''Special request:''' Wolfgang and UnD, can we bypass these results for now, until Andre gets back on Skype?  <<BR>>
