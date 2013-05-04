@@ -1,2 +1,54 @@
-#format rst
+This page will keep track of bugs found in the code while testing. The bug found should be descried or the screen output should be pasted along with the options in SMSGlobal.py file, like DoCompress or DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found. 
 
+'''Bug:''' Units from SMSAnalysesFactory do not seem to work 
+'''Submitted by:''' Suchi
+'''For:''' WW or UND
+'''SLHA file:''' susyhit_slha.out
+'''Screen output:'''
+
+Traceback (most recent call last):
+  File "./SMSmain.py", line 115, in <module>
+    theoRes = SMSmethods.EvalRes(res,Analysis)  #Theoretical values for result and conditions
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 918, in EvalRes
+    MCluster = DoCluster(Goodmasses,MassDist,dmin)
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 745, in DoCluster
+    line.append(Distfunc(objlist[i],objlist[j]))
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 665, in MassDist
+    xmass1 = SMSgetlimit.GetPlotLimit(mass1,Dana[0],Dana[1])
+  File "/Users/kulkarni/SMSDecomposition/SMSgetlimit.py", line 73, in GetPlotLimit
+    limits.append([analyses,SMSResults.getUpperLimit(analyses,CMSlabel,mx, my, run)])
+  File "/Users/kulkarni/SMSDecomposition/SMSResults.py", line 205, in getUpperLimit
+    return getUpperLimitFromDictionary ( analysis, topo, mx, my, run, interpolate )
+  File "/Users/kulkarni/SMSDecomposition/SMSResults.py", line 187, in getUpperLimitFromDictionary
+    if mx==None: return Dict
+  File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 352, in __cmp__
+    
+  File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 269, in matchUnits
+    
+unum.IncompatibleUnitsError: [GeV] can't be converted to []
+
+'''Machines tried:''' Both my mac machine and SModelS
+'''Resolved:''' No  '''Date resolved:''' 
+
+'''Bug:''' Topology results with more than one intermediate particles don't get processed
+'''Submitted by:''' Suchi
+'''For:''' Andre, WW
+'''SLHA file:''' slepton_debug.slha
+'''Screen output:'''
+
++--------+------------+------+-------------------+---------------------+
+---------------Analysis Label =  ATLAS_CONF_2013_007:T8ChiSlep
+Traceback (most recent call last):
+  File "./SMSmain.py", line 117, in <module>
+    theoRes = SMSmethods.EvalRes(res,Analysis)  #Theoretical values for result and conditions
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 925, in EvalRes
+    MCluster = DoCluster(Goodmasses,MassDist,dmin)
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 752, in DoCluster
+    line.append(Distfunc(objlist[i],objlist[j]))
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 676, in MassDist
+    for iana in range(len(xmass1)):
+TypeError: object of type 'bool' has no len()
+
+'''Machines tried:''' Both my mac machine and SModelS
+'''Resolved:''' No  '''Date resolved:''' 
+'''Special request:''' Wolfgang and UnD, can we bypass these results for now, until Andre gets back on Skype? 
