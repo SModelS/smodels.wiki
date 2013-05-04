@@ -11,6 +11,7 @@
  * PrePrint progress on our document
  * LogoCompetition
  * Internal code documentation and list of various checks being performed is [[InternalCodDoc|here]]
+ * BugReports
 <<MonthCalendar(SModelSCalendar)>>
 
 == Additional info ==
