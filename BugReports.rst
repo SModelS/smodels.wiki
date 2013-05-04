@@ -1,9 +1,13 @@
 This page will keep track of bugs found in the code while testing. The bug found should be descried or the screen output should be pasted along with the options in SMSGlobal.py file, like DoCompress or DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found. 
 
 '''Bug:''' Units from SMSAnalysesFactory do not seem to work 
+
 '''Submitted by:''' Suchi
+
 '''For:''' WW or UND
+
 '''SLHA file:''' susyhit_slha.out
+
 '''Screen output:'''
 
 Traceback (most recent call last):
