@@ -55,5 +55,5 @@ Traceback (most recent call last):
 TypeError: object of type 'bool' has no len()
 
 '''Machines tried:''' Both my mac machine and SModelS <<BR>>
-'''Resolved:''' YEs  '''Date resolved:'''  5-May-2013 <<BR>>
-''Solution:''' Escape condition in SMSmain.py implemented and analysis selection in SMSAnalysisFactory increased. 
+'''Resolved:''' YES    '''Date resolved:'''  5-May-2013 <<BR>>
+'''Solution:''' Escape condition in SMSmain.py implemented and analysis selection in SMSAnalysisFactory increased. 
