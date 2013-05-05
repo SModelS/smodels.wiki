@@ -18,6 +18,7 @@
  * Identify the experimental results that are mission-critical; add all the necessary info in the Grenoble language to the database; validate these results in our database (all?) 
  * Follow up on CMS approvals, (SUS-12-023, SUS-13-011, SUS-13-009, SUS-13-008, SUS-13-004, ...) (WW)
  * In SmsDictionary add '''all''' feynman graphs that correspond to a certain Tx topology. Use smodels:/data/feyn/T*.py, adapt them (UND)
+ * once out, add the simple exclusion limits of the new RPV results to the database: 13-010, 13-005. Approval: 10th may. (UND)
 
 
 '''Important code improvements:'''
