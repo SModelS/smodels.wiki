@@ -22,6 +22,7 @@
 
 '''Important code improvements:'''
 
+ * Make SMS getUpperLimit more fault-proof: fix dictionary-based interpolation. Always return None if masses are out-of-bound (WW)
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
  * Quantify condition violation? (True/False -> [0.,1.]) (AL)
