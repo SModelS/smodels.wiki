@@ -12,7 +12,7 @@ Traceback (most recent call last):
   File "./SMSmain.py", line 115, in <module>
     theoRes = SMSmethods.!EvalRes(res,Analysis)  #Theoretical values for result and conditions
   File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 918, in !EvalRes
-    MCluster = !DoCluster(Goodmasses,MassDist,dmin)
+    MCluster = !DoCluster(Goodmasses,!MassDist,dmin)
   File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 745, in !DoCluster
     line.append(Distfunc(objlist[i],objlist[j]))
   File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 665, in !MassDist
