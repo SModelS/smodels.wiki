@@ -24,6 +24,16 @@
 '''Important code improvements:'''
 
  * Make SMS getUpperLimit more fault-proof: fix dictionary-based interpolation. Always return None if masses are out-of-bound (WW)
+ * Cleanup the overall code structure:
+  * Encapsulate functionality. E.g. the LHE file reader code should go into a separate unit. It has nothing to do with SMS decomposition.
+  * avoid indices wherever possible. "for element in list" is both safer and more readable than for i in range(len(list)): element=list[i]
+  * the "global" keyword is redundant and dangerous. just use variables in the SMSglobals namespace.
+  * avoid redundant information. the number of vertices is already given in the particles dictionary. use convenience functions, if needed: def nVertices (): return len ( ... ). Convenience functions guarantee consistency.
+  * Improve exception handling. If you use file handles, think about what happens when the file reaches its end.
+  * Encapsulate the data into their logical components: doesnt an element consist of two branches? If so, then why are element objects members of the branch objects, and not the other way round? If I want to create an element object, why do I need a topology object and fill it with an element? 
+  * think about what should be printed, when I print a topology object, an element object, etc. Makes a more enjoyable debugging.
+
+
  * Implement the third generation results in SMSanalyses.py (SuK,UND)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
  * Quantify condition violation? (True/False -> [0.,1.]) (AL)
