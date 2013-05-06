@@ -1,6 +1,6 @@
-This page will keep track of bugs found in the code while testing. The bug found should be descried or the screen output should be pasted along with the options in SMSGlobal.py file, like DoCompress or DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found. 
+This page will keep track of bugs found in the code while testing. The bug found should be descried or the screen output should be pasted along with the options in SMSGlobal.py file, like !DoCompress or !DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found. 
 
-'''Bug:''' Units from SMSAnalysesFactory do not seem to work <<BR>>
+'''Bug:''' Units from SMSAnalysisFactory do not seem to work <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' WW or UND <<BR>>
 '''Input_file:''' susyhit_slha.out <<BR>>
@@ -10,27 +10,28 @@ This page will keep track of bugs found in the code while testing. The bug found
 
 Traceback (most recent call last):
   File "./SMSmain.py", line 115, in <module>
-    theoRes = SMSmethods.EvalRes(res,Analysis)  #Theoretical values for result and conditions
-  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 918, in EvalRes
-    MCluster = DoCluster(Goodmasses,MassDist,dmin)
-  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 745, in DoCluster
+    theoRes = SMSmethods.!EvalRes(res,Analysis)  #Theoretical values for result and conditions
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 918, in !EvalRes
+    MCluster = !DoCluster(Goodmasses,MassDist,dmin)
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 745, in !DoCluster
     line.append(Distfunc(objlist[i],objlist[j]))
-  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 665, in MassDist
-    xmass1 = SMSgetlimit.GetPlotLimit(mass1,Dana[0],Dana[1])
-  File "/Users/kulkarni/SMSDecomposition/SMSgetlimit.py", line 73, in GetPlotLimit
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 665, in !MassDist
+    xmass1 = SMSgetlimit.!GetPlotLimit(mass1,Dana[0],Dana[1])
+  File "/Users/kulkarni/SMSDecomposition/SMSgetlimit.py", line 73, in !GetPlotLimit
     limits.append([analyses,SMSResults.getUpperLimit(analyses,CMSlabel,mx, my, run)])
-  File "/Users/kulkarni/SMSDecomposition/SMSResults.py", line 205, in getUpperLimit
+  File "/Users/kulkarni/SMSDecomposition/SMSResults.py", line 205, in !getUpperLimit
     return getUpperLimitFromDictionary ( analysis, topo, mx, my, run, interpolate )
-  File "/Users/kulkarni/SMSDecomposition/SMSResults.py", line 187, in getUpperLimitFromDictionary
+  File "/Users/kulkarni/SMSDecomposition/SMSResults.py", line 187, in !getUpperLimitFromDictionary
     if mx==None: return Dict
   File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 352, in __cmp__
     
   File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 269, in matchUnits
     
-unum.IncompatibleUnitsError: [GeV] can't be converted to []
+unum.!IncompatibleUnitsError: [GeV] can't be converted to []
 
 '''Machines tried:''' Both my mac machine and SModelS <<BR>>
 '''Resolved:''' No  '''Date resolved:''' <<BR>>
+'''Comment:''' cannot reproduce, please upload slha file (WW)
 
 -------------------------------------------------------------------------------------------------------------------------
 '''Bug:''' Topology results with more than one intermediate particles don't get processed  <<BR>>
