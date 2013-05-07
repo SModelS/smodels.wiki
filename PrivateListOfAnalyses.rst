@@ -28,7 +28,7 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 ||Razor8TeV ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13004|SUS-13-004]], preapproved ||
 ||SUS-13-008 ||[[SmsDictionary#T5tttt|T5tttt]], ... ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13008|SUS-13-008]], approval may 10th ||
 ||LeptonicStop8TeV || ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13011|SUS-13-011]], approval may 10th ||
-||RA48TeV || T1tttt, T1t1t, T5tttt ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13007|SUS-13-007]], when? ||
+||RA48TeV-paper || T1tttt, T1t1t, T5tttt ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13007|SUS-13-007]], when? ||
 
 
 
