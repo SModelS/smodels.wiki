@@ -12,6 +12,7 @@
  * LogoCompetition
  * Internal code documentation and list of various checks being performed is [[InternalCodDoc|here]]
  * BugReports
+ * [[TalkMaterial|Talk material]]
 <<MonthCalendar(SModelSCalendar)>>
 
 == Additional info ==
