@@ -31,6 +31,7 @@ The dictionary is split up by production:
 ||T5tttt<<Anchor(T5tttt)>> || Vertices: (3)(3) <<BR>> insertions: (1,1,0)(1,1,0) <<BR>> (t,t)(t,t) || ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
 ||T1t1t<<Anchor(T1t1t)>> ||  || || ||
 ||T7tbtbWW<<Anchor(T7tbtbWW)>> || Vertices: (4)(4) <<BR>> insertions: (1,1,1,0)(1,1,1,0) <<BR>> (t,b,W)(t,b,W) || ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
+||T7btbtWW<<Anchor(T7btbtWW)>> || Vertices: (4)(4) <<BR>> insertions: (1,1,1,0)(1,1,1,0) <<BR>> (b,t,W)(b,t,W) || || ||
 ||T2ccFV<<Anchor(T2ccFV)>> || stop -> c LSP  || || ||
 
 
