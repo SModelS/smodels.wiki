@@ -20,3 +20,4 @@
  * SLHA based decomposition 
  * Drawbacks of efficiency maps approach - Wolfgang has some thoughts about it? 
  * What has been done about contacting the conveners?
+   * List of the results given and the process is in progress
