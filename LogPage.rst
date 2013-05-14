@@ -8,6 +8,13 @@
 
 == Code Log: ==
 === 05-14-2013 ===
+ * Updated code structure:
+    * Removed DBranch class
+    * Now there are 2 element classes: BElement = "1-branch element" (old TElement) and EElement = "event element" (holds 2 or more branches)
+    * Now global topologies (GTop) hold a list of EElements and the number of vertices and particle insertions (as a nested list)
+    * To avoid confusion, EElement has 2 (or more) branches in EElement.B. Each element in EElement.B is a TElement (1-branch element)
+    * I have updated the SMSanalyses.py file accordingly, but '''SMSAnalysisFactory also needs to be updated'''
+    * I tried to make the code flexible for any number of branches (for future generalization), but it was not always simple, so for now the number of branches is assumed to be two. 
  * New method (SMSInterpolation) for looking up experimental results from histograms, to account for various
   . intermediate mass information. See [[attachment:MI.pdf]] (UND).
 
