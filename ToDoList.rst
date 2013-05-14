@@ -32,7 +32,7 @@
 
 
 
-'''Other !ToDos:'''
+'''Other Code !ToDos:'''
 
  * Add the ATLAS results, use the new dictionary facility, see the ATLAS_CONF_2013_024 example (UND)
  * Follow up on CMS approvals, (SUS-12-023, SUS-13-011, SUS-13-009, SUS-13-008, SUS-13-004, ...) (WW)
@@ -40,11 +40,11 @@
  * once out, add the simple exclusion limits of the new RPV results to the database: 13-010, 13-005. Approval: 10th may. (UND)
  * Make SMS getUpperLimit more fault-proof: fix dictionary-based interpolation. Always return None if masses are out-of-bound (WW)
  * make it possible to add results in which e.g. the mother is kept constant (WW)
- * port the walkding to smodels (WW) (started: see here: http://smodels.hephy.at/pmssm-cgi/list_results.py)
  * harmonize the interpolation methods in the histogram / dictionary based approaches, getUpperLimits interpolates
  in different ways now (WW)
 
-'''Other !ToDos 2:'''
+'''Other Other !ToDos:'''
+ * port the walkding to smodels (WW) (started: see here: http://smodels.hephy.at/pmssm-cgi/list_results.py)
  * Have one account for all accesses, wiki, svn etc for all the users (WW)
  * Increase the structure in the svn repository (WW?)
  * Create automatic webpages describing the functions for the code (SuK) Use [[http://docutils.sourceforge.net/|Docutils]]
