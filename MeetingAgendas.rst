@@ -6,7 +6,7 @@
  * Code architecture 
    * The concept of central database: branch, topology and element
    * Current structure: Global topology object, has two branches, each branch has an array of mass/particles, simpler to reorder branches when comparing two topologies, for SLHA based decomposition might be useful to keep separate two branches
-   * Suggestion: Elements could be defined as a pair of objects as there is never one branch? 
+   * Suggestion: Create an object that will describe the event- will include a higher level structure that contains the branches together. 
  * Wiki pages organization 
  * How to proceed with reproducing experimental results, does Wolfgang have any grid or good suggestions about how to proceed? 
  * Next round of results inclusion in the database for UnD, while SuK and Andre catches up with UnD? 
