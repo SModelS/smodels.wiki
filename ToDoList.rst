@@ -43,6 +43,7 @@
  in different ways now (WW)
 
 '''Other Other !ToDos:'''
+ * Clean up svn
  * port the walkding to smodels (WW) (started: see here: http://smodels.hephy.at/pmssm-cgi/list_results.py)
  * Have one account for all accesses, wiki, svn etc for all the users (WW)
  * Increase the structure in the svn repository (WW?)
