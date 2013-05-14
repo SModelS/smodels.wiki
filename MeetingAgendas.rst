@@ -12,6 +12,9 @@
     * We are testing the experimental results access 
     * We are testing the reference cross-section generation 
     * We do NOT test the decomposition itself at the moment
+ * Add a regression test to make sure that the topology structure does not break 
+   * start with SLHA file containing single topology and see is SModelS returns it
+ * Add regression test to compare SLHA based decomposition with event based decomposition
  * Next round of results inclusion in the database for UnD, while SuK and Andre catches up with UnD? 
  * We don't think of RPV within SModelS philosophy right now, we don't have to rush to add those results in database on priority. 
  * SLHA based decomposition 
