@@ -69,14 +69,16 @@ TypeError: object of type 'bool' has no len()
 '''SMSGlobals options:''' Defaults <<BR>>
 
 '''Screen output:'''
+{{{
 ---------------Analysis Label =  ATLAS_CONF_2013_028:TChiChipmStauL
 GetPlotLimit: Number of intermediate masses do not match histogram
 GetPlotLimit: Number of intermediate masses do not match histogram
 GetPlotLimit: Number of intermediate masses do not match histogram
 GetPlotLimit: Number of intermediate masses do not match histogram
+}}}
 
 '''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>>
 '''Resolved:''' No    '''Date resolved:'''   <<BR>>
 '''Solution:''' 
-'''Suggestion:''' check info.txt for this analysis, it should have something like, x: TChiChipmStauStauL: 050, TChipChimSlepSnu: 050, TChiChipmStauL: 050 (UnD/WW can you confirm?)
-'''SLHA file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]]
+'''Suggestion:''' check info.txt for this analysis, it should have something like, x: TChiChipmStauStauL: 050, TChipChimSlepSnu: 050, TChiChipmStauL: 050 (UnD/WW can you confirm?) <<BR>>
+'''SLHA_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]]
