@@ -10,15 +10,15 @@
 '''Temporary to do list:'''
 
 
-* Include e's and mu's (AL)
-* Catch up with UND analyses (AL,SuK)
-* Quantify conditions (AL)
-* Reproduce exclusion curves?
-* SLHA decomposition (+ turn off pythia decays)
-* Add MC error and automatic nevt selection
-* Move LHE reader to distinct unit
-* element = list[i]
-* "remove" global
+ * Include e's and mu's (AL)
+ * Catch up with UND analyses (AL,SuK)
+ * Quantify conditions (AL)
+ * Reproduce exclusion curves?
+ * SLHA decomposition (+ turn off pythia decays)
+ * Add MC error and automatic nevt selection
+ * Move LHE reader to distinct unit
+ * element = list[i]
+ * "remove" global
 
 
 
