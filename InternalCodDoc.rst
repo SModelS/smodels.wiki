@@ -7,3 +7,5 @@ SModelS uses:
 Various checks on the code are being done. A list of checks done can be found below: 
  * a DecompositionChecks page to list comparisons with Walkding
  * a [[NllChecks|NLLcs Checks]] page to list comparisons of NLLcs implementation
+
+BugReports
