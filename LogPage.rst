@@ -9,6 +9,10 @@
 
 == Code Log: ==
 
+=== 05-14-2013 ===
+ * New method (SMSInterpolation) for looking up experimental results from histograms, to account for various
+   intermediate mass information. See
+
 === 04-25-2013 ===
  * Implemented topology compression for the case of compressed spectrum and "effective LSPs".
    The mass compression can be turned on/off by the "DoCompress" variable in SMSglobals.py. Two masses
