@@ -12,7 +12,7 @@
  * LogoCompetition
  * Internal code documentation and list of various checks being performed is [[InternalCodDoc|here]]
  * [[TalkMaterial|Talk material]]
- * [[MeetingAgendas|Agendas for skype meeting to keep a track of what we want to discuss]]
+ * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
 <<MonthCalendar(SModelSCalendar)>>
 
 == Additional info ==
