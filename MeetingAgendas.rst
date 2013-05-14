@@ -9,6 +9,9 @@
    * Suggestion: Create an object that will describe the event- will include a higher level structure that contains the branches together. 
  * Wiki pages organization 
  * How to proceed with reproducing experimental results, does Wolfgang have any grid or good suggestions about how to proceed? 
+    * We are testing the experimental results access 
+    * We are testing the reference cross-section generation 
+    * We do NOT test the decomposition itself at the moment
  * Next round of results inclusion in the database for UnD, while SuK and Andre catches up with UnD? 
  * We don't think of RPV within SModelS philosophy right now, we don't have to rush to add those results in database on priority. 
  * SLHA based decomposition 
