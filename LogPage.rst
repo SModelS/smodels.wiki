@@ -1,5 +1,4 @@
-#acl +DeveloperGroup:read,write,revert -All:write,read Default 
-
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
 == People: ==
  * SuK - Suchita (theory)
  * AL - Andre (theory)
@@ -8,27 +7,20 @@
  * WW - Wolfgang (experiment)
 
 == Code Log: ==
-
 === 05-14-2013 ===
  * New method (SMSInterpolation) for looking up experimental results from histograms, to account for various
-   intermediate mass information. See
+  . intermediate mass information. See [[attachment:MI.pdf]]
 
 === 04-25-2013 ===
  * Implemented topology compression for the case of compressed spectrum and "effective LSPs".
-   The mass compression can be turned on/off by the "DoCompress" variable in SMSglobals.py. Two masses
-   are considered compressed if abs(mass1-mass2) < SMSglobals.minmassgap.
-   The effective LSP compression (nu + LSP = LSP') can be turned on/off by the "DoInvisible" variable in SMSglobals.py.
-   If DoCompress = True and DoInvisible = True, both compressions will be repeateadly applied 
-   to all topologies until no more compressions are possible. To avoid double counting events later, only distinct topologies
-   are kept.
+  . The mass compression can be turned on/off by the "DoCompress" variable in SMSglobals.py. Two masses are considered compressed if abs(mass1-mass2) < SMSglobals.minmassgap. The effective LSP compression (nu + LSP = LSP') can be turned on/off by the "DoInvisible" variable in SMSglobals.py. If DoCompress = True and DoInvisible = True, both compressions will be repeateadly applied  to all topologies until no more compressions are possible. To avoid double counting events later, only distinct topologies are kept.
  * made Tx name lookups insensitive to the case of w's and z's, i.e. T6bbww and T6bbWW are treated alike.
-   Introduce the uppercase W's and Z's as the "canonical" names. (WW)
+  . Introduce the uppercase W's and Z's as the "canonical" names. (WW)
 
 === 04-24-2013 ===
  * Implemented mass combination according to distance in experimental limit space (AL)
-    Now only masses which fall in the histogram range are considered (output is considerably shorter now)
-    The mass distance is defined in MassDist as the relative change in the experimental upper limit for two masses
-    The criterium for considering masses similiar is given by Analysis.masscomp (default = 0.2 = 20% variation in upper limit)
+  . Now only masses which fall in the histogram range are considered (output is considerably shorter now)
+  The mass distance is defined in MassDist as the relative change in the experimental upper limit for two masses The criterium for considering masses similiar is given by Analysis.masscomp (default = 0.2 = 20% variation in upper limit)
  * Modified weight combination to avoid double counting (AL)
  * Introduced an overlapping cluster algorithm in DoCluster  (AL)
  * added dictionary for the ATLAS results that are not ordered in grids (WW)
@@ -59,13 +51,13 @@
  * '''Renamed the variable Analysis.plotpath to Analysis.run'''. It should be set to the run type. If not defined, run will be set to "None" and the latest one will be used (affects SMSanalyses.py and SMSgetlimit.py) (AL)
  * Updated output format in SMSmain.py to prettytable (AL)
  * Added function !BinMass(massarray,binpars), which replaces a massarray by its binned values, according to the bin parameters set in binpars (binpars = [binwidthX,binwidthY,xmin,ymin]) (AL)
-    (the binning of intermediate masses (not mother or LSP) are done using the bin parameters for X)
+  . (the binning of intermediate masses (not mother or LSP) are done using the bin parameters for X)
  * Added !GetPlots method for Class !EAnalysis. It checks if the histograms defined in Analysis.plots exist and saves the bin parameters in Analysis.masscomp to be used when combining masses. If there are several analyses for one result entry, the minimum bin width (and xmin,ymin) are kept
  * Implemented the "theory histogram" method for combining masses. It is implemented by the !EvalRes function: (AL)
-     1. For a specific result (entry in Analysis.result), all the elements in Analysis have their masses replaced by binned masses according to the bin parameters stored in Analysis.masscomp[result]
-     2. The weight for all identical masses are then combined
-     3. The result and conditions are then evaluated for each mass array using the combined weights
-     4. The output is now a list of dictionaries with entries 'mass', 'result' and 'conditions', containing the binned massarray and the theoretical values for the result and conditions
+  1. For a specific result (entry in Analysis.result), all the elements in Analysis have their masses replaced by binned masses according to the bin parameters stored in Analysis.masscomp[result]
+  1. The weight for all identical masses are then combined
+  1. The result and conditions are then evaluated for each mass array using the combined weights
+  1. The output is now a list of dictionaries with entries 'mass', 'result' and 'conditions', containing the binned massarray and the theoretical values for the result and conditions
  * Removed function !EqualMasses (for safety). It should no longer be used for comparing masses, since we are using the binned method now (AL)
 
 === 04-05-2013 ===
@@ -91,10 +83,10 @@
 
  * Changed .constraints to .results in the EAnalysis class (AL)
 
- * Modified matching procedure. Now in 3 steps (AL): 
+ * Modified matching procedure. Now in 3 steps (AL):
   0. When reading the events and generate the topology list -> only combine weights for elements with identical particles and masses (identical means =, while similar means ~)
-  1. Add all elements generated during events to the analysis elements (from Analysis.results) -> only combine weights with particles matching the Analysis element and identical masses
-  2. Get all masses appearing in all elements of a single Analysis and generate a dictionary for equivalent masses, using the analysis-dependent mass comparison. The dictionary groups all equivalent masses and replace them by their averaged mass (with options for standard mean or harmonic mean). The grouping still is sensitive to the order in which equivalent masses appear! But each mass only "belongs" to a single group (which one is order dependent)
-  3. Using the dictionary, the mass entries in each element of the Analysis are combined if they belong to the same averaged mass group. As a result a common mass list (using the averaged masses) is generated for all elements.
+  0. Add all elements generated during events to the analysis elements (from Analysis.results) -> only combine weights with particles matching the Analysis element and identical masses
+  0. Get all masses appearing in all elements of a single Analysis and generate a dictionary for equivalent masses, using the analysis-dependent mass comparison. The dictionary groups all equivalent masses and replace them by their averaged mass (with options for standard mean or harmonic mean). The grouping still is sensitive to the order in which equivalent masses appear! But each mass only "belongs" to a single group (which one is order dependent)
+  0. Using the dictionary, the mass entries in each element of the Analysis are combined if they belong to the same averaged mass group. As a result a common mass list (using the averaged masses) is generated for all elements.
 
  * Included Suchita's cross-section code at LO (added SMSxsec.py file) (AL)
