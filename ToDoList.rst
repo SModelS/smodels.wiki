@@ -9,8 +9,8 @@
 
 '''1st Priority to do list'''
 
- * Code structure (superelement) (AL)
  * Update SMSanalyses.py (AL, SuK)
+ * Update SMSAnalysesFactory for new code structure (GTop does not have branches anymore) (WW,UND)
  * "Loop" regression test  (Tx -> Decomposition -> Tx) (WW,UND)
  * SLHA vs LHE test (SuK)
  * Test database access (reproduce 2D histograms) (WW, UND)
@@ -66,6 +66,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Code structure (superelement) (AL)
  * add TChiChipmStauL to SmsDictionary. Use /data/feyn/T*.py, modify a similar case for your needs (UND)
  * Check that all results are indeed in pb, check e.g. the weakino 8 tev case (UND) (corrected for Weakinos8TeV and MultiLepton8TeV)
  * Include mass-compressed topologies and invisible-compressed topologies (AL)
