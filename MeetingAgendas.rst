@@ -9,8 +9,8 @@
    * Suggestion: Create an object that will describe the event- will include a higher level structure that contains the branches together. 
  * Wiki pages organization 
  * How to proceed with reproducing experimental results, does Wolfgang have any grid or good suggestions about how to proceed? 
-    * We are testing the experimental results access 
-    * We are testing the reference cross-section generation 
+    * We are testing the experimental results access - reproduce the colored grid in SMS results
+    * We are testing the reference cross-section generation - reproduce the exclusion curve
     * We do NOT test the decomposition itself at the moment
  * Add a regression test to make sure that the topology structure does not break 
    * start with SLHA file containing single topology and see is SModelS returns it
