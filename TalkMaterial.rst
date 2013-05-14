@@ -22,3 +22,5 @@ This page will keep track of important points/questions/discussions those are ra
 '''Disadvantages of efficiency maps approach''' 
  * Not clear at the moment how to combine 'elements' within the same topology 
  * It seems that it will always have some model assumptions, perhaps, will not lead to model independent approach
+ * The analysis is not simple cut and count. It is more complicated 
+ * Counter proposal: Come up with an idea of effective efficiency
