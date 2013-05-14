@@ -58,3 +58,25 @@ TypeError: object of type 'bool' has no len()
 '''Machines tried:''' Both my mac machine and SModelS <<BR>>
 '''Resolved:''' YES    '''Date resolved:'''  5-May-2013 <<BR>>
 '''Solution:''' Escape condition in SMSmain.py implemented and analysis selection in SMSAnalysisFactory increased. 
+
+
+-------------------------------------------------------------------------------------------------------------------------
+'''Bug:''' Inconsistant output for the analysis ATLAS_CONF_2013_028:TChiChipmStauL <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' Andre, WW <<BR>>
+'''Input_file:''' slepton_debug.slha <<BR>>
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+
+'''Screen output:'''
+---------------Analysis Label =  ATLAS_CONF_2013_028:TChiChipmStauL
+GetPlotLimit: Number of intermediate masses do not match histogram
+GetPlotLimit: Number of intermediate masses do not match histogram
+GetPlotLimit: Number of intermediate masses do not match histogram
+GetPlotLimit: Number of intermediate masses do not match histogram
+
+'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>>
+'''Resolved:''' No    '''Date resolved:'''   <<BR>>
+'''Solution:''' 
+'''Suggestion:''' check info.txt for this analysis, it should have something like, x: TChiChipmStauStauL: 050, TChipChimSlepSnu: 050, TChiChipmStauL: 050 (UnD/WW can you confirm?)
+'''SLHA file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]]
