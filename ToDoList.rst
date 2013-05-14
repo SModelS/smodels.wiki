@@ -26,8 +26,7 @@
  * Include e's and mu's (AL)
  * Small code structure fixes: move LHE reader to distinct unit, element = list[i], remove globals, printing (WW)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
- * The code should not proceed if the input file can not be opened. Add a safety switch (AL)
- * Check if the input file is present and if it contains branching ratios as well. (SuK)
+ * The code should not proceed if the input file can not be opened or if it does not contain branching ratios. Add a safety switch (AL)
 
 
 
