@@ -9,7 +9,7 @@
 == Code Log: ==
 === 05-14-2013 ===
  * New method (SMSInterpolation) for looking up experimental results from histograms, to account for various
-  . intermediate mass information. See [[attachment:MI.pdf]]
+  . intermediate mass information. See [[attachment:MI.pdf]] (UND).
 
 === 04-25-2013 ===
  * Implemented topology compression for the case of compressed spectrum and "effective LSPs".
