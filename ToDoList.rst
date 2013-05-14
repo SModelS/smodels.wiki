@@ -52,8 +52,8 @@
  * Update .tex file (AL)
  * The code should not proceed if the input file can not be opened. Add a safety switch (AL)
  * Code flexibility:
-    * We need more flexibility in the code? More variable access is needed. Like for example, getting total CS w/o running pythia twice (SuK)
-    * Check if the input file is present and if it contains branching ratios as well. 
+    * We need more flexibility in the code? More variable access is needed. Like for example, getting total CS w/o running pythia twice (SuK) - solution, define n7_evts and n8_evts to be global variables so you can access them from anywhere or extent the return output of SMSxsec.py. PLEASE do NOT extend Wdic, it will mess up the code. 
+    * Check if the input file is present and if it contains branching ratios as well. (SuK)
  * Start adding CMS RPV scenarios to the database. For a start, we only want to know the exclusion limits, no histograms yet (UND)
 
 '''The far future''' (things to do after we have a first document)
