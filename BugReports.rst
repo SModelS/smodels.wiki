@@ -110,9 +110,8 @@ TypeError: object of type 'bool' has no len()
 }}}
 
 '''Machines tried:''' Suchi's mac and SModelS <<BR>>
-'''Resolved:''' No    '''Date resolved:'''   <<BR>>
-'''Solution:''' 
-'''Suggestion:''' Reven dictionary in SMSMethods contains no anti-squark with pdgid -1000001. A typo to be corrected. <<BR>>
+'''Resolved:''' Yes    '''Date resolved:''' 15-May-2013  <<BR>>
+'''Solution:''' Reven dictionary in SMSMethods contains no anti-squark with pdgid -1000001. A typo corrected. <<BR>>
 
 -------------------------------------------------------------------------------------------------------------------------
 '''Bug:''' Updated code SMSAnalysisFactory issue <<BR>>
