@@ -22,6 +22,7 @@
 
  * Implement compression in SLHA decomposition (+ turn off pythia decays) (AL)
  * Quantify condition violation (True/False -> [0.,1.]) (AL)
+ * Generalize code to any number of intermediate masses (AL,UND)
  * Add MC error and automatic nevt selection (AL)
  * Include e's and mu's (AL)
  * Small code structure fixes: move LHE reader to distinct unit, element = list[i], remove globals, printing (WW)
