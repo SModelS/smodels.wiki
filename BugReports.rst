@@ -109,7 +109,7 @@ Traceback (most recent call last):
 TypeError: object of type 'bool' has no len()
 }}}
 
-'''Machines tried:''' Suchi's mac <<BR>>
+'''Machines tried:''' Suchi's mac and SModelS <<BR>>
 '''Resolved:''' No    '''Date resolved:'''   <<BR>>
 '''Solution:''' 
 '''Suggestion:''' Bug in SLHA decomposition, the particle dictionary not well defined? The code works for other andrePT test points. <<BR>>
@@ -145,7 +145,7 @@ Traceback (most recent call last):
     Analysis.Top.B[branch].vertnumb = len(constrarray[branch])+1    #Number of vertices of branch
 AttributeError: GTop instance has no attribute 'B'
 }}}
-'''Machines tried:''' Suchi's mac <<BR>>
+'''Machines tried:''' Suchi's mac and SModelS <<BR>>
 '''Resolved:''' No    '''Date resolved:'''   <<BR>>
 '''Solution:''' 
 '''Suggestion:''' New structure incompatible with existing SMSAnalysisFactory? <<BR>>
