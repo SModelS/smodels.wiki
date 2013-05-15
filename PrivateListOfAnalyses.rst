@@ -8,12 +8,12 @@ To list the analyses already "analyzed" and included and the ones to be included
 <<Anchor(CMS)>>
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]] <<BR>> (7 TeV, 4.98/fb) ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]],[[SmsDictionary#T2bb|T2bb]],<<BR>>[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T1bbbb|T1bbbb]],[[SmsDictionary#T1tttt|T1tttt]] ||yes ||SuK, WW, UND, AL ||04-12-2013 ||04-08-2013 || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] <<BR>> (8 TeV, 9.2/fb) ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]],<<BR>>[[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TChiWZ|TChiWZ]], <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]] ||yes ||AL, SuK, WW, UND ||04-15-2013 || || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] <<BR>> (8 TeV, 9.2/fb) ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]],<<BR>>[[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TChiWZ|TChiWZ]], <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]] ||yes ||AL, SuK, WW, UND ||04-15-2013 ||05-15-2013|| ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|RA48TeV]] <<BR>> (l+jets+b's, 8 TeV, 19.4/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||AL, UND ||04-15-2013 ||04-08-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|RA2b8TeV]] <<BR>> (gluino-mediated stop/sbot, 8 TeV, 19.4/fb) ||[[SmsDictionary#T1bbbb|T1bbbb]],[[SmsDictionary#T1tttt|T1tttt]] ||yes ||AL, UND ||04-15-2013 ||04-08-2013 || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T6bbWW|T6bbWW]] ||'''no T2tt and T6bbww''' ||AL, UND ||04-16-2013 || ||SUS-12-023 is out, <<BR>> follow-up with more data ([[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13011|SUS-13-011]])<<BR>>about to be pre-approved ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] <<BR>> (>=3 leptons, 8 TeV, 9.2/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||UND ||04-16-2013 || || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]] <<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2tt|T2tt]], <<BR>> [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1bbbb|T1bbbb]] ||yes ||UND ||04-16-2013 || || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T6bbWW|T6bbWW]] ||'''no T2tt and T6bbww''' ||AL, UND ||04-16-2013 ||05-15-2013||SUS-12-023 is out, <<BR>> follow-up with more data ([[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13011|SUS-13-011]])<<BR>>about to be pre-approved ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] <<BR>> (>=3 leptons, 8 TeV, 9.2/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||UND ||04-16-2013 ||﻿05-15-2013|| ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]] <<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2tt|T2tt]], <<BR>> [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1bbbb|T1bbbb]] ||yes ||UND ||04-16-2013 ||﻿﻿05-15-2013||||
 
 
 
@@ -26,7 +26,7 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 ||MonoJets8TeV ||[[SmsDictionary#T2ccFV|T2ccFV]] ||no || || || ||SUS-13-009<<BR>>pre-approved? ||
 ||RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]],[[SmsDictionary#T1tttt|T1tttt]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13012|SUS-13-012]], conditionally preapproved ||
 ||Razor8TeV ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13004|SUS-13-004]], preapproved ||
-||SUS-13-008 ||[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]],[[SmsDictionary#T7btbtWW|T7btbtWW]],[[SmsDictionary#T6bbZZ|T6bbZZ]]||yes || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13008|SUS-13-008]], approval may 10th ||
+||SUS-13-008 ||[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]],[[SmsDictionary#T7btbtWW|T7btbtWW]],[[SmsDictionary#T6bbZZ|T6bbZZ]] ||yes || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13008|SUS-13-008]], approval may 10th ||
 ||LeptonicStop8TeV || ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13011|SUS-13-011]], approval may 10th ||
 ||RA48TeV-paper ||T1tttt, T1t1t, T5tttt ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13007|SUS-13-007]], when? ||
 
@@ -46,4 +46,5 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] <<BR>> (direct stop: 2b's+MET, 8 TeV, 12.8/fb) ||[[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T6bbWWoff|T6bbWWoff]] ||yes ||UND ||04-23-2013 || ||Andre's code doesn like 'mu's in constraints/conditions? ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105|ATLAS-CONF-2012-105]] <<BR>> (SS+jets+MET, 8 TeV, 5.8/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||UND ||04-23-2013 || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS-CONF-2012-166]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 13/fb) ||[[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||yes ||UND ||04-23-2013 || || ||
+
 
