@@ -65,7 +65,7 @@ TypeError: object of type 'bool' has no len()
 '''Bug:''' Inconsistant output for the analysis ATLAS_CONF_2013_028:TChiChipmStauL <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre, WW <<BR>>
-'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]]
+'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
 '''Number of events:''' 10k <<BR>>
 '''SMSGlobals options:''' Defaults <<BR>>
 
@@ -88,7 +88,7 @@ GetPlotLimit: Number of intermediate masses do not match histogram
 '''Bug:''' Updated code / SLHA decomposition issues <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre <<BR>>
-'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]]
+'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
 '''Number of events:''' 10k <<BR>>
 '''SMSGlobals options:''' Defaults <<BR>>
 '''Screen output:''' 
@@ -118,7 +118,7 @@ TypeError: object of type 'bool' has no len()
 '''Bug:''' Updated code SMSAnalysisFactory issue <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' WW, UnD <<BR>>
-'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]]
+'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
 '''Number of events:''' 10k <<BR>>
 '''SMSGlobals options:''' Defaults <<BR>>
 '''Screen output:''' 
