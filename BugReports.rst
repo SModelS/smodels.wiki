@@ -7,7 +7,7 @@ This page will keep track of bugs found in the code while testing. The bug found
 '''Number of events:''' 10k <<BR>>
 '''SMSGlobals options:''' Defaults <<BR>>
 '''Screen output:''' 
-
+{{{
 Traceback (most recent call last):
   File "./SMSmain.py", line 115, in <module>
     theoRes = SMSmethods.!EvalRes(res,Analysis)  #Theoretical values for result and conditions
@@ -28,6 +28,7 @@ Traceback (most recent call last):
   File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 269, in matchUnits
     
 unum.!IncompatibleUnitsError: [GeV] can't be converted to []
+}}}
 
 '''Machines tried:''' Both my mac machine and SModelS <<BR>>
 '''Resolved:''' No  '''Date resolved:''' <<BR>>
@@ -42,7 +43,7 @@ unum.!IncompatibleUnitsError: [GeV] can't be converted to []
 '''SMSGlobals options:''' Defaults <<BR>>
 
 '''Screen output:'''
-
+{{{
 Analysis Label =  ATLAS_CONF_2013_007:T8ChiSlep
 Traceback (most recent call last):
   File "./SMSmain.py", line 117, in <module>
@@ -54,7 +55,7 @@ Traceback (most recent call last):
   File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 676, in MassDist
     for iana in range(len(xmass1)):
 TypeError: object of type 'bool' has no len()
-
+}}}
 '''Machines tried:''' Both my mac machine and SModelS <<BR>>
 '''Resolved:''' YES    '''Date resolved:'''  5-May-2013 <<BR>>
 '''Solution:''' Escape condition in SMSmain.py implemented and analysis selection in SMSAnalysisFactory increased. 
@@ -64,7 +65,7 @@ TypeError: object of type 'bool' has no len()
 '''Bug:''' Inconsistant output for the analysis ATLAS_CONF_2013_028:TChiChipmStauL <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre, WW <<BR>>
-'''Input_file:''' slepton_debug.slha <<BR>>
+'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]]
 '''Number of events:''' 10k <<BR>>
 '''SMSGlobals options:''' Defaults <<BR>>
 
@@ -81,4 +82,70 @@ GetPlotLimit: Number of intermediate masses do not match histogram
 '''Resolved:''' No    '''Date resolved:'''   <<BR>>
 '''Solution:''' 
 '''Suggestion:''' check info.txt for this analysis, it should have something like, x: TChiChipmStauStauL: 050, TChipChimSlepSnu: 050, TChiChipmStauL: 050 (UnD/WW can you confirm?) <<BR>>
-'''SLHA_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]]
+
+
+-------------------------------------------------------------------------------------------------------------------------
+'''Bug:''' Updated code / SLHA decomposition issues <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' Andre <<BR>>
+'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]]
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+'''Screen output:''' 
+{{{
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+SMSmethods.py: GetPlots: Histogram for  T2tt  in  LeptonicStop8TeV  for run  None  not found
+SMSmethods.py: GetPlots: Histogram for  T6bbww  in  LeptonicStop8TeV  for run  8TeV  not found
+running pythia
+try to run pythia_lhe at sqrt(s)=8 with 10000 events
+done running
+running pythia
+try to run pythia_lhe at sqrt(s)=7 with 10000 events
+done running
+SLHAdecomp: unknown particle: -1000001
+Traceback (most recent call last):
+  File "./SMSmain.py", line 71, in <module>
+    for i in range(len(SMSTopList)):
+TypeError: object of type 'bool' has no len()
+}}}
+
+'''Machines tried:''' Suchi's mac <<BR>>
+'''Resolved:''' No    '''Date resolved:'''   <<BR>>
+'''Solution:''' 
+'''Suggestion:''' Bug in SLHA decomposition, the particle dictionary not well defined? The code works for other andrePT test points. <<BR>>
+
+-------------------------------------------------------------------------------------------------------------------------
+'''Bug:''' Updated code SMSAnalysisFactory issue <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' WW, UnD <<BR>>
+'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]]
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+'''Screen output:''' 
+{{{
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+SMSmethods.py: GetPlots: Histogram for  T2tt  in  LeptonicStop8TeV  for run  None  not found
+SMSmethods.py: GetPlots: Histogram for  T6bbww  in  LeptonicStop8TeV  for run  8TeV  not found
+running pythia
+try to run pythia_lhe at sqrt(s)=8 with 10000 events
+done running
+running pythia
+try to run pythia_lhe at sqrt(s)=7 with 10000 events
+done running
+SLHAdecomp: unknown particle: -1000001
+Traceback (most recent call last):
+  File "./SMSmain.py", line 71, in <module>
+    for i in range(len(SMSTopList)):
+TypeError: object of type 'bool' has no len()
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+Traceback (most recent call last):
+  File "./SMSmain.py", line 16, in <module>
+    SMSanalyses.load()
+  File "/Users/kulkarni/SMSDecomposition/SMSAnalysisFactory.py", line 63, in load
+    Analysis.Top.B[branch].vertnumb = len(constrarray[branch])+1    #Number of vertices of branch
+AttributeError: GTop instance has no attribute 'B'
+}}}
+'''Machines tried:''' Suchi's mac <<BR>>
+'''Resolved:''' No    '''Date resolved:'''   <<BR>>
+'''Solution:''' 
+'''Suggestion:''' New structure incompatible with existing SMSAnalysisFactory? <<BR>>
