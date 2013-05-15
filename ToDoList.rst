@@ -24,7 +24,6 @@
  * Quantify condition violation (True/False -> [0.,1.]) (AL)
  * Generalize code to any number of intermediate masses (AL,UND)
  * Add MC error and automatic nevt selection (AL)
- * Include e's and mu's (AL)
  * Small code structure fixes: move LHE reader to distinct unit, element = list[i], remove globals, printing (WW)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
  * The code should not proceed if the input file can not be opened or if it does not contain branching ratios. Add a safety switch (AL)
@@ -67,6 +66,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Include e's and mu's (AL)
  * Code structure (superelement) (AL)
  * add TChiChipmStauL to SmsDictionary. Use /data/feyn/T*.py, modify a similar case for your needs (UND)
  * Check that all results are indeed in pb, check e.g. the weakino 8 tev case (UND) (corrected for Weakinos8TeV and MultiLepton8TeV)
