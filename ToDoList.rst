@@ -9,7 +9,7 @@
 
 '''1st Priority to do list'''
 
- * Update SMSanalyses.py (AL, SuK)
+ * Check SMSanalyses.py (AL, SuK)
  * Update SMSAnalysesFactory for new code structure (GTop does not have branches anymore) (WW,UND)
  * "Loop" regression test  (Tx -> Decomposition -> Tx) (WW,UND)
  * SLHA vs LHE test (SuK)
