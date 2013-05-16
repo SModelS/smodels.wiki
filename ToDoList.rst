@@ -1,12 +1,12 @@
 #acl +Known:read,write,revert -All:write,read Default
 == People: ==
-|| '''theory''' || '''experiment''' ||
-|| SuK - [[SuchitaKulkarni|Suchita]] || UND - [[UrsulaLaa|Ursula]] and [[DorisProschofsky|Doris]] ||
-|| AL - [[Andre Lessa|Andre]]  || WW - [[walten|Wolfgang]]  ||
-|| SK - [[SabineKraml|Sabine]] || ||
+||'''theory''' ||'''experiment''' ||
+||SuK - [[SuchitaKulkarni|Suchita]] ||UND - [[UrsulaLaa|Ursula]] and [[DorisProschofsky|Doris]] ||
+||AL - [[Andre Lessa|Andre]] ||WW - [[walten|Wolfgang]] ||
+||SK - [[SabineKraml|Sabine]] || ||
+
 
 == To do list: ==
-
 '''1st Priority to do list'''
 
  * Check SMSanalyses.py (AL, SuK)
@@ -15,12 +15,12 @@
  * SLHA vs LHE test (SuK)
  * Test database access (reproduce 2D histograms) (WW, UND)
  * Reproduce exclusion curves
-     * generate SLHA grid files (WW)
-     * run SMS code and generate exclusion curves (AL, SuK)
+  * generate SLHA grid files (WW)
+  * run SMS code and generate exclusion curves (AL, SuK)
 
 '''2nd Priority to do list'''
 
- * Check T5tttt definition (shouldn't be T6tttt?) (UND)
+ * Check comments on ListOfAnalyses (UND)
  * Implement compression in SLHA decomposition (+ turn off pythia decays) (AL)
  * Quantify condition violation (True/False -> [0.,1.]) (AL)
  * Generalize code to any number of intermediate masses (AL,UND)
@@ -28,9 +28,6 @@
  * Small code structure fixes: move LHE reader to distinct unit, element = list[i], remove globals, printing (WW)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
  * The code should not proceed if the input file can not be opened or if it does not contain branching ratios. Add a safety switch (AL)
-
-
-
 
 '''Other Code !ToDos:'''
 
@@ -40,10 +37,10 @@
  * once out, add the simple exclusion limits of the new RPV results to the database: 13-010, 13-005. Approval: 10th may. (UND)
  * Make SMS getUpperLimit more fault-proof: fix dictionary-based interpolation. Always return None if masses are out-of-bound (WW)
  * make it possible to add results in which e.g. the mother is kept constant (WW)
- * harmonize the interpolation methods in the histogram / dictionary based approaches, getUpperLimits interpolates
- in different ways now (WW)
+ * harmonize the interpolation methods in the histogram / dictionary based approaches, getUpperLimits interpolates in different ways now (WW)
 
 '''Other Other !ToDos:'''
+
  * Clean up svn
  * port the walkding to smodels (WW) (started: see here: http://smodels.hephy.at/pmssm-cgi/list_results.py)
  * Have one account for all accesses, wiki, svn etc for all the users (WW)
@@ -52,13 +49,12 @@
  * Update .tex file (AL)
 
 '''The far future''' (things to do after we have a first document)
+
  * Build up a database of efficiency / upper limit maps that allow us to know when we can generalize SMS results to other topologies.
  * Go from upper limits to likelihoods
  * Combinining likelihoods
 
-
 '''Food for thought'''
-
 
 '''Others/observations:'''
 
