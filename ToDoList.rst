@@ -20,6 +20,7 @@
 
 '''2nd Priority to do list'''
 
+ * Check T5tttt definition (shouldn't be T6tttt?) (UND)
  * Implement compression in SLHA decomposition (+ turn off pythia decays) (AL)
  * Quantify condition violation (True/False -> [0.,1.]) (AL)
  * Generalize code to any number of intermediate masses (AL,UND)
