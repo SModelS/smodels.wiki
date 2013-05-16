@@ -44,7 +44,7 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036|ATLAS-CONF-2013-036]] <<BR>> (>=4 leptons, 8 TeV, 20.7/fb) ||[[SmsDictionary#TChiChiSlepSlep|TChiChiSlepSlep]] ||no ||AL, UND ||04-19-2013 ||﻿﻿05-15-2013 || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028|ATLAS-CONF-2013-028]] <<BR>> (EW-inos w/taus, 8 TeV, 20.7/fb) ||[[SmsDictionary#TChipChimStauSnu|TChipChimStauSnu]], [[SmsDictionary#TChiChipmStauL|TChiChipmStauL]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] <<BR>> (direct stop: 2b's+MET, 8 TeV, 12.8/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 ||The case of off-shell Ws can not be considered (no [[SmsDictionary#T6bbWWoff|T6bbWWoff]]) ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105|ATLAS-CONF-2012-105]] <<BR>> (SS+jets+MET, 8 TeV, 5.8/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013|| ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS-CONF-2012-166]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 13/fb) ||[[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||yes ||UND ||04-23-2013 || || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105|ATLAS-CONF-2012-105]] <<BR>> (SS+jets+MET, 8 TeV, 5.8/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS-CONF-2012-166]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 13/fb) ||[[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013|| ||
 
 
