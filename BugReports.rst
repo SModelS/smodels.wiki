@@ -48,179 +48,6 @@ IndexError: list index out of range
 '''Machines tried:''' Suchi's mac<<BR>>
 '''Resolved:''' No    '''Date resolved:'''   <<BR>>
 '''Solution:''' 
--------------------------------------------------------------------------------------------------------------------------
-'''Bug:''' SMSFactory does not seem to work <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' WW, UnD <<BR>>
-'''Input_file:''' [[attachment:DESY_stop.slha]] <<BR>>
-'''Number of events:''' 100 <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-'''Screen output:''' 
-{{{
-Now generate elements
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_007/sms.py doesnt exist
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_024/sms.py doesnt exist
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2012_166/sms.py doesnt exist
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_037/sms.py doesnt exist
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_037/sms.py doesnt exist
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2012_166/sms.py doesnt exist
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_007/sms.py doesnt exist
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_007/sms.py doesnt exist
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_024/sms.py doesnt exist
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2012_166/sms.py doesnt exist
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_037/sms.py doesnt exist
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_001/sms.py doesnt exist
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_007/sms.py doesnt exist
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_007/sms.py doesnt exist
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_007/sms.py doesnt exist
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_007/sms.py doesnt exist
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_007/sms.py doesnt exist
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_024/sms.py doesnt exist
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2012_166/sms.py doesnt exist
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_037/sms.py doesnt exist
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_001/sms.py doesnt exist
-GenerateElements: Wrong syntax
-GenerateElements: Wrong syntax
-[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_007/sms.py doesnt exist
-running pythia
-try to run pythia_lhe at sqrt(s)=8 with 100 events
-done running
-running pythia
-try to run pythia_lhe at sqrt(s)=7 with 100 events
-done running
-Number of Global topologies =  7
-+----------+-----------+------------------------+-----------+-----------------------+
-| Topology | #Vertices |      #Insertions       | #Elements |     Sum of weights    |
-+----------+-----------+------------------------+-----------+-----------------------+
-|    0     |   [2, 2]  |    [[2, 0], [2, 0]]    |     23    |  {'7 TeV (LO)': 30.7, |
-|          |           |                        |           |  '7 TeV (NLO)': 30.7, |
-|          |           |                        |           |   '8 TeV (LO)': 38.8, |
-|          |           |                        |           |  '8 TeV (NLO)': 38.8} |
-|    1     |   [1, 2]  |     [[0], [2, 0]]      |     12    |  {'7 TeV (LO)': 33.0, |
-|          |           |                        |           |  '7 TeV (NLO)': 33.0, |
-|          |           |                        |           |   '8 TeV (LO)': 41.7, |
-|          |           |                        |           |  '8 TeV (NLO)': 41.7} |
-|    2     |   [1, 2]  |     [[0], [1, 0]]      |     1     |  {'7 TeV (LO)': 0.2,  |
-|          |           |                        |           |   '7 TeV (NLO)': 0.2, |
-|          |           |                        |           |   '8 TeV (LO)': 0.3,  |
-|          |           |                        |           |   '8 TeV (NLO)': 0.3} |
-|    3     |   [2, 2]  |    [[1, 0], [1, 0]]    |     1     |  {'7 TeV (LO)': 0.1,  |
-|          |           |                        |           |   '7 TeV (NLO)': 0.1, |
-|          |           |                        |           |   '8 TeV (LO)': 0.5,  |
-|          |           |                        |           |   '8 TeV (NLO)': 1.0} |
-|    4     |   [2, 3]  |  [[1, 0], [1, 2, 0]]   |     8     |  {'7 TeV (LO)': 0.4,  |
-|          |           |                        |           |   '7 TeV (NLO)': 0.8, |
-|          |           |                        |           |   '8 TeV (LO)': 2.9,  |
-|          |           |                        |           |   '8 TeV (NLO)': 5.5} |
-|    5     |   [3, 3]  | [[1, 2, 0], [1, 2, 0]] |     7     |  {'7 TeV (LO)': 0.5,  |
-|          |           |                        |           |   '7 TeV (NLO)': 1.0, |
-|          |           |                        |           |   '8 TeV (LO)': 3.5,  |
-|          |           |                        |           |   '8 TeV (NLO)': 6.8} |
-|    6     |   [2, 2]  |    [[1, 0], [2, 0]]    |     1     |  {'7 TeV (LO)': 0.2,  |
-|          |           |                        |           |   '7 TeV (NLO)': 0.2, |
-|          |           |                        |           |   '8 TeV (LO)': 0.3,  |
-|          |           |                        |           |   '8 TeV (NLO)': 0.3} |
-+----------+-----------+------------------------+-----------+-----------------------+
-Total Number of Elements =  53
-Total weight =  {'7 TeV (LO)': 65.08952352425483, '8 TeV (LO)': 88.1869574376009, '7 TeV (NLO)': 66.10487159443655, '8 TeV (NLO)': 94.5103000452622}
-
- 
- 
-
-+----------+---------+--------+----------------+
-| Analyses | Element | Masses | Element Weight |
-+----------+---------+--------+----------------+
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-|   ---    |   ---   |  ---   |      ---       |
-+----------+---------+--------+----------------+
-}}}
-'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>>
-'''Resolved:''' No    '''Date resolved:'''   <<BR>>
-'''Solution:''' 
 
 
 -------------------------------------------------------------------------------------------------------------------------
@@ -353,3 +180,25 @@ unum.!IncompatibleUnitsError: [GeV] can't be converted to []
 '''Resolved:''' Yes  '''Date resolved:''' Unknown <<BR>> 
 '''Comment:''' cannot reproduce, please upload slha file (WW)<<BR>> 
 '''Comment:''' The issue resolved itself somehow, no idea how it has happened. (SuK)
+
+
+
+-------------------------------------------------------------------------------------------------------------------------
+'''Bug:''' SMSFactory does not seem to work <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' WW, UnD <<BR>>
+'''Input_file:''' [[attachment:DESY_stop.slha]] <<BR>>
+'''Number of events:''' 100 <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+'''Screen output:''' 
+{{{
+Now generate elements
+GenerateElements: Wrong syntax
+[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2012_166/sms.py doesnt exist
+[SMSHelpers.py] error: dictionary file /afs/hephy.at/user/w/walten/public/sms//None/ATLAS_CONF_2013_037/sms.py doesnt exist
+GenerateElements: Wrong syntax
+running pythia
+}}}
+'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>>
+'''Resolved:''' Yes    '''Date resolved:''' may 17th   <<BR>>
+'''Solution:''' the ATLAS results were looked for in the wrong directory
