@@ -27,7 +27,7 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 ||RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]],[[SmsDictionary#T1tttt|T1tttt]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13012|SUS-13-012]], conditionally preapproved ||
 ||Razor8TeV ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13004|SUS-13-004]], preapproved ||
 ||SUS-13-008 ||[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]],[[SmsDictionary#T7btbtWW|T7btbtWW]],[[SmsDictionary#T6bbZZ|T6bbZZ]] ||yes || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13008|SUS-13-008]], approval may 10th ||
-||LeptonicStop8TeV || ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13011|SUS-13-011]], approval may 10th ||
+||LeptonicStop8TeV || ||no || || || ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|SUS-13-011]], Doris will add to database ||
 ||RA48TeV-paper ||T1tttt, T1t1t, T5tttt ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13007|SUS-13-007]], when? ||
 
 
