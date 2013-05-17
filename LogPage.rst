@@ -7,6 +7,13 @@
  * WW - Wolfgang (experiment)
 
 == Code Log: ==
+=== 05-17-2013 ===
+ * Updated SMSanalyses (check comments on ListOfAnalyses)
+ * Modified analyses.load() function. Now it returns the !ListOfAnalyses and no longer stores results in SMSglobals. This way the user can more easily choose which !ListOfAnalyses to use (from Factory or from SMSanalyses.py). I have modified SMSmain.py accordingly
+ * Included a very rough analysis comparison routine (SMScompAna) to check differences between Factory and SMSanalyses.py. It is not "smart" and only compares strings. But at least checks which analyses are missing or ''might'' differ
+ * Fixed small bugs in SimParticles
+
+
 === 05-14-2013 ===
  * Updated code structure:
     * Removed DBranch class
