@@ -4,43 +4,6 @@ This page will keep track of bugs found in the code while testing. The bug found
 
 = Open Issues =
 
-'''Bug:''' Units from SMSAnalysisFactory do not seem to work <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' WW or UND <<BR>>
-'''Input_file:''' susyhit_slha.out <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-'''Screen output:''' 
-{{{
-Traceback (most recent call last):
-  File "./SMSmain.py", line 115, in <module>
-    theoRes = SMSmethods.!EvalRes(res,Analysis)  #Theoretical values for result and conditions
-  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 918, in !EvalRes
-    MCluster = !DoCluster(Goodmasses,!MassDist,dmin)
-  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 745, in !DoCluster
-    line.append(Distfunc(objlist[i],objlist[j]))
-  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 665, in !MassDist
-    xmass1 = SMSgetlimit.!GetPlotLimit(mass1,Dana[0],Dana[1])
-  File "/Users/kulkarni/SMSDecomposition/SMSgetlimit.py", line 73, in !GetPlotLimit
-    limits.append([analyses,SMSResults.getUpperLimit(analyses,CMSlabel,mx, my, run)])
-  File "/Users/kulkarni/SMSDecomposition/SMSResults.py", line 205, in !getUpperLimit
-    return getUpperLimitFromDictionary ( analysis, topo, mx, my, run, interpolate )
-  File "/Users/kulkarni/SMSDecomposition/SMSResults.py", line 187, in !getUpperLimitFromDictionary
-    if mx==None: return Dict
-  File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 352, in __cmp__
-    
-  File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 269, in matchUnits
-    
-unum.!IncompatibleUnitsError: [GeV] can't be converted to []
-}}}
-
-'''Machines tried:''' Both my mac machine and SModelS <<BR>>
-'''Resolved:''' No  '''Date resolved:''' <<BR>> 
-'''Comment:''' cannot reproduce, please upload slha file (WW)
-
--------------------------------------------------------------------------------------------------------------------------
-
-
 '''Bug:''' Inconsistant output for the analysis ATLAS_CONF_2013_028:TChiChipmStauL <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre, WW <<BR>>
@@ -354,3 +317,39 @@ AttributeError: GTop instance has no attribute 'B'
 '''Machines tried:''' Suchi's mac and SModelS <<BR>>
 '''Resolved:''' Yes    '''Date resolved:''' 16th may  <<BR>>
 '''Solution:''' updated SMSAnalysisFactory to new class structure <<BR>>
+
+-------------------------------------------------------------------------------------------------------------------------
+'''Bug:''' Units from SMSAnalysisFactory do not seem to work <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' WW or UND <<BR>>
+'''Input_file:''' susyhit_slha.out <<BR>>
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+'''Screen output:''' 
+{{{
+Traceback (most recent call last):
+  File "./SMSmain.py", line 115, in <module>
+    theoRes = SMSmethods.!EvalRes(res,Analysis)  #Theoretical values for result and conditions
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 918, in !EvalRes
+    MCluster = !DoCluster(Goodmasses,!MassDist,dmin)
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 745, in !DoCluster
+    line.append(Distfunc(objlist[i],objlist[j]))
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 665, in !MassDist
+    xmass1 = SMSgetlimit.!GetPlotLimit(mass1,Dana[0],Dana[1])
+  File "/Users/kulkarni/SMSDecomposition/SMSgetlimit.py", line 73, in !GetPlotLimit
+    limits.append([analyses,SMSResults.getUpperLimit(analyses,CMSlabel,mx, my, run)])
+  File "/Users/kulkarni/SMSDecomposition/SMSResults.py", line 205, in !getUpperLimit
+    return getUpperLimitFromDictionary ( analysis, topo, mx, my, run, interpolate )
+  File "/Users/kulkarni/SMSDecomposition/SMSResults.py", line 187, in !getUpperLimitFromDictionary
+    if mx==None: return Dict
+  File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 352, in __cmp__
+    
+  File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 269, in matchUnits
+    
+unum.!IncompatibleUnitsError: [GeV] can't be converted to []
+}}}
+
+'''Machines tried:''' Both my mac machine and SModelS <<BR>>
+'''Resolved:''' Yes  '''Date resolved:''' Unknown <<BR>> 
+'''Comment:''' cannot reproduce, please upload slha file (WW)
+'''Comment:''' The issue resolved itself somehow, no idea how it has happened. (SuK)
