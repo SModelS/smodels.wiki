@@ -2,7 +2,7 @@
 
 This page will keep track of bugs found in the code while testing. The bug found should be descried or the screen output should be pasted along with the options in SMSGlobal.py file, like !DoCompress or !DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found. 
 
-== Open Issues ==
+= Open Issues =
 
 '''Bug:''' Units from SMSAnalysisFactory do not seem to work <<BR>>
 '''Submitted by:''' Suchi <<BR>>
@@ -62,35 +62,6 @@ GetPlotLimit: Number of intermediate masses do not match histogram
 '''Solution:''' 
 '''Suggestion:''' check info.txt for this analysis, it should have something like, x: TChiChipmStauStauL: 050, TChipChimSlepSnu: 050, TChiChipmStauL: 050 (UnD/WW can you confirm?) <<BR>>
 
-
--------------------------------------------------------------------------------------------------------------------------
-'''Bug:''' Updated code / SLHA decomposition issues <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' Andre <<BR>>
-'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-'''Screen output:''' 
-{{{
-Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
-SMSmethods.py: GetPlots: Histogram for  T2tt  in  LeptonicStop8TeV  for run  None  not found
-SMSmethods.py: GetPlots: Histogram for  T6bbww  in  LeptonicStop8TeV  for run  8TeV  not found
-running pythia
-try to run pythia_lhe at sqrt(s)=8 with 10000 events
-done running
-running pythia
-try to run pythia_lhe at sqrt(s)=7 with 10000 events
-done running
-SLHAdecomp: unknown particle: -1000001
-Traceback (most recent call last):
-  File "./SMSmain.py", line 71, in <module>
-    for i in range(len(SMSTopList)):
-TypeError: object of type 'bool' has no len()
-}}}
-
-'''Machines tried:''' Suchi's mac and SModelS <<BR>>
-'''Resolved:''' Yes    '''Date resolved:''' 15-May-2013  <<BR>>
-'''Solution:''' Reven dictionary in SMSMethods contains no anti-squark with pdgid -1000001. A typo corrected. <<BR>>
 
 -------------------------------------------------------------------------------------------------------------------------
 '''Bug:''' Updated code SMSAnalysisFactory issue <<BR>>
@@ -180,3 +151,32 @@ TypeError: object of type 'bool' has no len()
 '''Machines tried:''' Both my mac machine and SModelS <<BR>>
 '''Resolved:''' YES    '''Date resolved:'''  5-May-2013 <<BR>>
 '''Solution:''' Escape condition in SMSmain.py implemented and analysis selection in SMSAnalysisFactory increased. 
+
+-------------------------------------------------------------------------------------------------------------------------
+'''Bug:''' Updated code / SLHA decomposition issues <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' Andre <<BR>>
+'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+'''Screen output:''' 
+{{{
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+SMSmethods.py: GetPlots: Histogram for  T2tt  in  LeptonicStop8TeV  for run  None  not found
+SMSmethods.py: GetPlots: Histogram for  T6bbww  in  LeptonicStop8TeV  for run  8TeV  not found
+running pythia
+try to run pythia_lhe at sqrt(s)=8 with 10000 events
+done running
+running pythia
+try to run pythia_lhe at sqrt(s)=7 with 10000 events
+done running
+SLHAdecomp: unknown particle: -1000001
+Traceback (most recent call last):
+  File "./SMSmain.py", line 71, in <module>
+    for i in range(len(SMSTopList)):
+TypeError: object of type 'bool' has no len()
+}}}
+
+'''Machines tried:''' Suchi's mac and SModelS <<BR>>
+'''Resolved:''' Yes    '''Date resolved:''' 15-May-2013  <<BR>>
+'''Solution:''' Reven dictionary in SMSMethods contains no anti-squark with pdgid -1000001. A typo corrected. <<BR>>
