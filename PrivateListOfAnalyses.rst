@@ -14,8 +14,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T6bbWW|T6bbWW]] ||'''no T2tt and T6bbww''' ||AL, UND ||04-16-2013 ||05-15-2013 ||SUS-12-023 is out, <<BR>> follow-up with more data ([[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13011|SUS-13-011]])<<BR>>about to be pre-approved ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] <<BR>> (>=3 leptons, 8 TeV, 9.2/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||AL, UND, SuK ||04-16-2013 ||﻿05-15-2013 ||''No cuts on lepton charges. Not sensitive to top charges'' ||
 ||<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2tt|T2tt]], <<BR>> [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1bbbb|T1bbbb]] ||yes ||AL, UND, SuK ||04-16-2013 ||﻿﻿05-15-2013 || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] ||[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]],[[SmsDictionary#T7btbtWW|T7btbtWW]],[[SmsDictionary#T6bbZZ|T6bbZZ]] ||yes || || || ||UND will add to database ||
-
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] ||[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]],[[SmsDictionary#T7btbtWW|T7btbtWW]],[[SmsDictionary#T6bbZZ|T6bbZZ]] ||yes ||AL||<<BR>>||﻿05-17-2013||''Missing T6bbZZ, T5tttt, T7btbtWW and T6ttWW'' ||
 
 
 
@@ -47,3 +46,5 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] <<BR>> (direct stop: 2b's+MET, 8 TeV, 12.8/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 ||The case of off-shell Ws can not be considered (no [[SmsDictionary#T6bbWWoff|T6bbWWoff]]) ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105|ATLAS-CONF-2012-105]] <<BR>> (SS+jets+MET, 8 TeV, 5.8/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 ||''Sensitive to charges, check top charge assignments in T1tttt'' ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS-CONF-2012-166]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 13/fb) ||[[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 ||Missing root file? ||
+
+
