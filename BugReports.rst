@@ -351,5 +351,5 @@ unum.!IncompatibleUnitsError: [GeV] can't be converted to []
 
 '''Machines tried:''' Both my mac machine and SModelS <<BR>>
 '''Resolved:''' Yes  '''Date resolved:''' Unknown <<BR>> 
-'''Comment:''' cannot reproduce, please upload slha file (WW)
+'''Comment:''' cannot reproduce, please upload slha file (WW)<<BR>> 
 '''Comment:''' The issue resolved itself somehow, no idea how it has happened. (SuK)
