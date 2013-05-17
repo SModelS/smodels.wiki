@@ -64,7 +64,7 @@ GetPlotLimit: Number of intermediate masses do not match histogram
 
 
 -------------------------------------------------------------------------------------------------------------------------
-'''Bug:''' SimEls has problems with order = False option <<BR>>
+'''Bug:''' SimEls and EqualEls has problems with order = False option <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre <<BR>>
 '''Input_file:''' [[attachment:DESY_stop.slha]] <<BR>>
