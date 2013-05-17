@@ -10,10 +10,9 @@
 '''1st Priority to do list'''
 
  * Check SMSanalyses.py (AL, SuK)
- * Update SMSAnalysesFactory for new code structure (GTop does not have branches anymore) (WW,UND)
- * "Loop" regression test  (Tx -> Decomposition -> Tx) (WW,UND)
+ * "Loop" regression test  (Tx -> Decomposition -> Tx) [done for 15 easier cases] (UND, WW)
  * SLHA vs LHE test (SuK)
- * Test database access (reproduce 2D histograms) (WW, UND)
+ * Test database access (reproduce 2D histograms) (UND, WW)
  * Reproduce exclusion curves
   * generate SLHA grid files (WW)
   * run SMS code and generate exclusion curves (AL, SuK)
@@ -63,6 +62,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Update SMSAnalysesFactory for new code structure (GTop does not have branches anymore) (WW,UND)
  * Include e's and mu's (AL)
  * Code structure (superelement) (AL)
  * add TChiChipmStauL to SmsDictionary. Use /data/feyn/T*.py, modify a similar case for your needs (UND)
