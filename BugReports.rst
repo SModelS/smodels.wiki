@@ -35,7 +35,7 @@ unum.!IncompatibleUnitsError: [GeV] can't be converted to []
 }}}
 
 '''Machines tried:''' Both my mac machine and SModelS <<BR>>
-'''Resolved:''' No  '''Date resolved:''' <<BR>>
+'''Resolved:''' <style="color: #FF0000;">No</color>  '''Date resolved:''' <<BR>>
 '''Comment:''' cannot reproduce, please upload slha file (WW)
 
 -------------------------------------------------------------------------------------------------------------------------
