@@ -64,42 +64,6 @@ GetPlotLimit: Number of intermediate masses do not match histogram
 
 
 -------------------------------------------------------------------------------------------------------------------------
-'''Bug:''' Updated code SMSAnalysisFactory issue <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' WW, UnD <<BR>>
-'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-'''Screen output:''' 
-{{{
-Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
-SMSmethods.py: GetPlots: Histogram for  T2tt  in  LeptonicStop8TeV  for run  None  not found
-SMSmethods.py: GetPlots: Histogram for  T6bbww  in  LeptonicStop8TeV  for run  8TeV  not found
-running pythia
-try to run pythia_lhe at sqrt(s)=8 with 10000 events
-done running
-running pythia
-try to run pythia_lhe at sqrt(s)=7 with 10000 events
-done running
-SLHAdecomp: unknown particle: -1000001
-Traceback (most recent call last):
-  File "./SMSmain.py", line 71, in <module>
-    for i in range(len(SMSTopList)):
-TypeError: object of type 'bool' has no len()
-Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
-Traceback (most recent call last):
-  File "./SMSmain.py", line 16, in <module>
-    SMSanalyses.load()
-  File "/Users/kulkarni/SMSDecomposition/SMSAnalysisFactory.py", line 63, in load
-    Analysis.Top.B[branch].vertnumb = len(constrarray[branch])+1    #Number of vertices of branch
-AttributeError: GTop instance has no attribute 'B'
-}}}
-'''Machines tried:''' Suchi's mac and SModelS <<BR>>
-'''Resolved:''' No    '''Date resolved:'''   <<BR>>
-'''Solution:''' 
-'''Suggestion:''' New structure incompatible with existing SMSAnalysisFactory? <<BR>>
-
--------------------------------------------------------------------------------------------------------------------------
 '''Bug:''' SimEls has problems with order = False option <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre <<BR>>
@@ -180,3 +144,39 @@ TypeError: object of type 'bool' has no len()
 '''Machines tried:''' Suchi's mac and SModelS <<BR>>
 '''Resolved:''' Yes    '''Date resolved:''' 15-May-2013  <<BR>>
 '''Solution:''' Reven dictionary in SMSMethods contains no anti-squark with pdgid -1000001. A typo corrected. <<BR>>
+
+
+-------------------------------------------------------------------------------------------------------------------------
+'''Bug:''' Updated code SMSAnalysisFactory issue <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' WW, UnD <<BR>>
+'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+'''Screen output:''' 
+{{{
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+SMSmethods.py: GetPlots: Histogram for  T2tt  in  LeptonicStop8TeV  for run  None  not found
+SMSmethods.py: GetPlots: Histogram for  T6bbww  in  LeptonicStop8TeV  for run  8TeV  not found
+running pythia
+try to run pythia_lhe at sqrt(s)=8 with 10000 events
+done running
+running pythia
+try to run pythia_lhe at sqrt(s)=7 with 10000 events
+done running
+SLHAdecomp: unknown particle: -1000001
+Traceback (most recent call last):
+  File "./SMSmain.py", line 71, in <module>
+    for i in range(len(SMSTopList)):
+TypeError: object of type 'bool' has no len()
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+Traceback (most recent call last):
+  File "./SMSmain.py", line 16, in <module>
+    SMSanalyses.load()
+  File "/Users/kulkarni/SMSDecomposition/SMSAnalysisFactory.py", line 63, in load
+    Analysis.Top.B[branch].vertnumb = len(constrarray[branch])+1    #Number of vertices of branch
+AttributeError: GTop instance has no attribute 'B'
+}}}
+'''Machines tried:''' Suchi's mac and SModelS <<BR>>
+'''Resolved:''' Yes    '''Date resolved:''' 16th may  <<BR>>
+'''Solution:''' updated SMSAnalysisFactory to new class structure <<BR>>
