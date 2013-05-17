@@ -148,3 +148,28 @@ AttributeError: GTop instance has no attribute 'B'
 '''Resolved:''' No    '''Date resolved:'''   <<BR>>
 '''Solution:''' 
 '''Suggestion:''' New structure incompatible with existing SMSAnalysisFactory? <<BR>>
+
+-------------------------------------------------------------------------------------------------------------------------
+'''Bug:''' SimEls has problems with order = False option <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' Andre <<BR>>
+'''Input_file:''' [[attachment:DESY_stop.slha]] <<BR>>
+'''Code_file:''' [[attachment:SimElms.py]] <<BR>>
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+'''Screen output:''' 
+{{{
+Traceback (most recent call last):
+  File "./evt_slha_test.py", line 72, in <module>
+    print "final answer", SMSmethods.SimEls(SMSTopList_SLHA[0].ElList[0],SMSTopList_event[0].ElList[0], order=False)
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 498, in SimEls
+    if SimParticles(ptcsA,ptcs) and mass == massA: 
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 553, in SimParticles
+    if type(ptype2v[i]) == type(list()) and type(ptype2v[i][0]) == type(list()): isNested = True
+IndexError: list index out of range
+}}}
+'''Machines tried:''' Suchi's mac<<BR>>
+'''Resolved:''' No    '''Date resolved:'''   <<BR>>
+'''Solution:''' 
+
+-------------------------------------------------------------------------------------------------------------------------
