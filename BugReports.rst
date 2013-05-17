@@ -1,4 +1,8 @@
+= Bug Reports =
+
 This page will keep track of bugs found in the code while testing. The bug found should be descried or the screen output should be pasted along with the options in SMSGlobal.py file, like !DoCompress or !DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found. 
+
+== Open Issues ==
 
 '''Bug:''' Units from SMSAnalysisFactory do not seem to work <<BR>>
 '''Submitted by:''' Suchi <<BR>>
@@ -35,33 +39,8 @@ unum.!IncompatibleUnitsError: [GeV] can't be converted to []
 '''Comment:''' cannot reproduce, please upload slha file (WW)
 
 -------------------------------------------------------------------------------------------------------------------------
-'''Bug:''' Topology results with more than one intermediate particles don't get processed  <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' Andre, WW <<BR>>
-'''Input_file:''' slepton_debug.slha <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-
-'''Screen output:'''
-{{{
-Analysis Label =  ATLAS_CONF_2013_007:T8ChiSlep
-Traceback (most recent call last):
-  File "./SMSmain.py", line 117, in <module>
-    theoRes = SMSmethods.EvalRes(res,Analysis)  #Theoretical values for result and conditions
-  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 925, in EvalRes
-    MCluster = DoCluster(Goodmasses,MassDist,dmin)
-  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 752, in DoCluster
-    line.append(Distfunc(objlist[i],objlist[j]))
-  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 676, in MassDist
-    for iana in range(len(xmass1)):
-TypeError: object of type 'bool' has no len()
-}}}
-'''Machines tried:''' Both my mac machine and SModelS <<BR>>
-'''Resolved:''' YES    '''Date resolved:'''  5-May-2013 <<BR>>
-'''Solution:''' Escape condition in SMSmain.py implemented and analysis selection in SMSAnalysisFactory increased. 
 
 
--------------------------------------------------------------------------------------------------------------------------
 '''Bug:''' Inconsistant output for the analysis ATLAS_CONF_2013_028:TChiChipmStauL <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre, WW <<BR>>
@@ -173,3 +152,31 @@ IndexError: list index out of range
 '''Solution:''' 
 
 -------------------------------------------------------------------------------------------------------------------------
+
+
+== Closed Reports ==
+
+'''Bug:''' Topology results with more than one intermediate particles don't get processed  <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' Andre, WW <<BR>>
+'''Input_file:''' slepton_debug.slha <<BR>>
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+
+'''Screen output:'''
+{{{
+Analysis Label =  ATLAS_CONF_2013_007:T8ChiSlep
+Traceback (most recent call last):
+  File "./SMSmain.py", line 117, in <module>
+    theoRes = SMSmethods.EvalRes(res,Analysis)  #Theoretical values for result and conditions
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 925, in EvalRes
+    MCluster = DoCluster(Goodmasses,MassDist,dmin)
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 752, in DoCluster
+    line.append(Distfunc(objlist[i],objlist[j]))
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 676, in MassDist
+    for iana in range(len(xmass1)):
+TypeError: object of type 'bool' has no len()
+}}}
+'''Machines tried:''' Both my mac machine and SModelS <<BR>>
+'''Resolved:''' YES    '''Date resolved:'''  5-May-2013 <<BR>>
+'''Solution:''' Escape condition in SMSmain.py implemented and analysis selection in SMSAnalysisFactory increased. 
