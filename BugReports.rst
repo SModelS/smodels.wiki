@@ -125,7 +125,7 @@ IndexError: list index out of range
 -------------------------------------------------------------------------------------------------------------------------
 
 
-== Closed Reports ==
+= Closed Reports =
 
 '''Bug:''' Topology results with more than one intermediate particles don't get processed  <<BR>>
 '''Submitted by:''' Suchi <<BR>>
