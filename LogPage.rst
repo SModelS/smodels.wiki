@@ -7,6 +7,15 @@
  * WW - Wolfgang (experiment)
 
 == Code Log: ==
+
+=== 05-18-2013 ===
+ * Introduced numerical evaluation of conditions. 
+    * Two convenient functions were introduced (Csim and Cgtr) which can be used to compare elements (see examples in new SMSanalyses file). ''If these functions are used, the conditions must be separated by ";" instead of ",".''
+    * The new version should be backward compatible
+ * Removed units from SMSResults.getInterpolatedUpperLimit and SMSgetlimit
+ * Updated SMSanalyses to new notation
+ * Small fix for the case of negative masses
+
 === 05-17-2013 ===
  * Updated SMSanalyses (check comments on ListOfAnalyses)
  * Modified analyses.load() function. Now it returns the !ListOfAnalyses and no longer stores results in SMSglobals. This way the user can more easily choose which !ListOfAnalyses to use (from Factory or from SMSanalyses.py). I have modified SMSmain.py accordingly
