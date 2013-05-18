@@ -20,7 +20,6 @@
 
  * Check comments on ListOfAnalyses (UND)
  * Implement compression in SLHA decomposition (+ turn off pythia decays) (AL)
- * Quantify condition violation (True/False -> [0.,1.]) (AL)
  * Check the SUS-12-022 update (WW)
  * Generalize code to any number of intermediate masses (AL,UND)
  * Add MC error and automatic nevt selection (AL)
@@ -62,6 +61,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Quantify condition violation (True/False -> [0.,1.]) (AL)
  * Check SMSanalyses.py (AL, SuK)
  * Update SMSAnalysesFactory for new code structure (GTop does not have branches anymore) (WW,UND)
  * Include e's and mu's (AL)
