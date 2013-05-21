@@ -4,7 +4,7 @@
  * date: august 26th - 31st
  * location: Trieste, Italy
  * url: http://susy2013.ictp.it/
- * talker: [[ Wolfgang | walten ]] 
+ * talker: [[ walten | WW]] 
  * title: Making systematic use of the experimental simplified models results           
 
 == abstract ==
