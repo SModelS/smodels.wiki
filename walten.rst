@@ -12,6 +12,7 @@
 
 == MoinMoin tools ==
 
+ * SUSY13Conference
  * SystemInfo
  * SystemAdmin
  * WikiTipOfTheDay
