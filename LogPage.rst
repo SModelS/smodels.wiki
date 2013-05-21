@@ -8,6 +8,10 @@
 
 == Code Log: ==
 
+=== 05-21-2013 ===
+ * Included SMSResults.getSmartUpperLimit in SMSgetlimit, instead of the interpolation there. (UND)
+ * Function recreateHist in regression/testGetLimit.py to fill a histogram with the results from SMSgetlimit. (UND)
+
 === 05-18-2013 ===
  * Introduced numerical evaluation of conditions. 
     * Two convenient functions were introduced (Csim and Cgtr) which can be used to compare elements (see examples in new SMSanalyses file). ''If these functions are used, the conditions must be separated by ";" instead of ",".''
