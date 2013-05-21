@@ -9,3 +9,4 @@ The developer group
  * DorisProschofsky
  * SabineKraml
  * MichaelKraemer
+ * WolfgangMagerl
