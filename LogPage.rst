@@ -11,7 +11,7 @@
 === 05-22-2013 ===
  * Slightly modified output for numerical conditions. If the values to be compared are both zero, returns 'N/A' (in the old True/False evaluation it would return False)
  * Included mass and invisible compression for SLHA decomposition
-   * The DoCompress, DoInvisible and minmassgap variables should now be passed through LHEDecomp or SLHADecomp.
+   * The !DoCompress, !DoInvisible and minmassgap variables should now be passed through LHEDecomp or SLHADecomp.
  * Cleaned up SMSglobals
  * Split analyses in 7 and 8 TeV blocks (in SMSanalyses)
  * Implemented proper theoretical value comparison according to the analysis center of mass energy:
