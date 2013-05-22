@@ -9,6 +9,9 @@
 == To do list: ==
 '''1st Priority to do list'''
 
+ * Check comments on ListOfAnalyses and converge on constraints/conditions (UND, AL, SuK)
+ * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
+ * Implement compression in SLHA decomposition (+ turn off pythia decays) (AL)
  * "Loop" regression test  (Tx -> Decomposition -> Tx) [done for 15 easier cases] (UND, WW)
  * SLHA vs LHE test (SuK)
  * Test database access (reproduce 2D histograms) (UND, WW)
@@ -18,12 +21,9 @@
 
 '''2nd Priority to do list'''
 
- * Check comments on ListOfAnalyses (UND)
- * Implement compression in SLHA decomposition (+ turn off pythia decays) (AL)
  * Check the SUS-12-022 update (WW)
  * Generalize code to any number of intermediate masses (AL,UND)
  * Add MC error and automatic nevt selection (AL)
- * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV. Modify the output to make it more readable. Modify the SmsDictionary accordingly as well.
  
 
 '''CodeToDoList'''
