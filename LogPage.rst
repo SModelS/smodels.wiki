@@ -16,6 +16,7 @@
  * Split analyses in 7 and 8 TeV blocks (in SMSanalyses.py)
  * Implemented proper theoretical value comparison according to the analysis center of mass energy:
    * If SMSglobals.CMdic (see below) and the Analysis.sqrts have been defined, only the proper sigma*BR values are kept for the corresponding analysis. For instance, if Analysis.sqrts = 7 TeV, only the sigma*BR values at 7 TeV are used
+   * If either Analysis.sqrts = 0 (default) or CMdic is empty (default), all the values are used, which gives the old output
    * Included a dictionary (CMdic) for the weights/cross-sections in the SMSxsec output to define the sqrts value of the weights ('7 TeV (NLO)' = 7 [TeV],...). The dictionary is stored in SMSglobals (I know, I know) and called by AddToAnalysis to get the sqrts values for the theoretical predictions. I couldn't find a better way to pass this information, except actually looking for "7TeV" and "8TeV" strings in the weight keys. But I think the latter is less general and more dangerous.
    * Included the sqrts value for all analyses. Luckily this has already been defined in the Factory, so no changes are needed there.
 
