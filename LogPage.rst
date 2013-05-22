@@ -8,6 +8,17 @@
 
 == Code Log: ==
 
+=== 05-22-2013 ===
+ * Slightly modified output for numerical conditions. If the values to be compared are both zero, returns 'N/A' (in the old True/False evaluation it would return False)
+ * Included mass and invisible compression for SLHA decomposition
+ * Cleaned up SMSglobals
+ * Split analyses in 7 and 8 TeV blocks (in SMSanalyses)
+ * Implemented proper theoretical value comparison according to the analysis center of mass energy:
+   * If SMSglobals.CMSdic (see below) and the Analysis.sqrts have been defined, only the proper sigma*BR values are kept for the corresponding analysis. For instance, if Analysis.sqrts = 7 TeV, only the sigma*BR values at 7 TeV are used
+   * Included a dictionary for the weights/cross-sections in the SMSxsec output to define the sqrts value of the weights ('7 TeV (NLO)' = 7 [TeV],...). The dictionary is stored in SMSglobals (I know, I know) and called by AddToAnalysis to get the sqrts values for the theoretical predictions. I couldn't find a better way to pass this information, except actually looking for "7TeV" and "8TeV" strings in the weight keys. But I think the latter is less general and more dangerous.
+   * Included the sqrts value for all analyses. Luckily this has already been defined in the Factory, so no changes are needed there.
+
+
 === 05-21-2013 ===
  * Included SMSResults.getSmartUpperLimit in SMSgetlimit, instead of the interpolation there. (UND)
  * Function recreateHist in regression/testGetLimit.py to fill a histogram with the results from SMSgetlimit. (UND)
