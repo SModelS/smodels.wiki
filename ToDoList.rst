@@ -11,7 +11,6 @@
 
  * Check comments on ListOfAnalyses and converge on constraints/conditions. Switch to numerical conditions in Factory? (UND, AL, SuK)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV (AL)
- * Implement compression in SLHA decomposition (+ turn off pythia decays) (AL)
  * "Loop" regression test  (Tx -> Decomposition -> Tx) [done for 15 easier cases] (UND, WW)
  * SLHA vs LHE test (SuK)
  * Test database access (reproduce 2D histograms) (UND, WW)
@@ -37,6 +36,7 @@
  * Make SMS getUpperLimit more fault-proof: fix dictionary-based interpolation. Always return None if masses are out-of-bound (WW)
  * make it possible to add results in which e.g. the mother is kept constant (WW)
  * harmonize the interpolation methods in the histogram / dictionary based approaches, getUpperLimits interpolates in different ways now (WW)
+ * Turn off pythia decays in case of SLHA decomposition (to save time)
 
 '''Other Other !ToDos:'''
 
@@ -62,6 +62,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Implement compression in SLHA decomposition (AL)
  * Quantify condition violation (True/False -> [0.,1.]) (AL)
  * Check SMSanalyses.py (AL, SuK)
  * Update SMSAnalysesFactory for new code structure (GTop does not have branches anymore) (WW,UND)
