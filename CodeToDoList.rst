@@ -9,3 +9,4 @@
  * Access last element of an array by simply array[-1]. The last two elements by array[-2:]
  * Remove classes from SMSmethods (remove SMSmethods altogether?)
  * More meaningful classes/methods names
+ * Trim Add methods?
