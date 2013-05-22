@@ -9,10 +9,10 @@
 == Code Log: ==
 
 === 05-22-2013 ===
+ * Cleaned up SMSglobals
  * Slightly modified output for numerical conditions. If the values to be compared are both zero, returns 'N/A' (in the old True/False evaluation it would return False)
  * Included mass and invisible compression for SLHA decomposition
    * The !DoCompress, !DoInvisible and minmassgap variables should now be passed through LHEDecomp or SLHADecomp.
- * Cleaned up SMSglobals
  * Split analyses in 7 and 8 TeV blocks (in SMSanalyses)
  * Implemented proper theoretical value comparison according to the analysis center of mass energy:
    * If SMSglobals.CMSdic (see below) and the Analysis.sqrts have been defined, only the proper sigma*BR values are kept for the corresponding analysis. For instance, if Analysis.sqrts = 7 TeV, only the sigma*BR values at 7 TeV are used
