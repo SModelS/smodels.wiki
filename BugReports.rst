@@ -27,6 +27,8 @@ GetPlotLimit: Number of intermediate masses do not match histogram
 
 
 -------------------------------------------------------------------------------------------------------------------------
+= Closed Reports =
+
 '''Bug:''' SimEls and EqualEls has problems with order = False option <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre <<BR>>
@@ -380,8 +382,6 @@ Total weight =  {'7 TeV (LO)': 6.38E+01 [fb], '8 TeV (LO)': 8.82E+01 [fb], '7 Te
 
 -------------------------------------------------------------------------------------------------------------------------
 
-
-= Closed Reports =
 
 '''Bug:''' Topology results with more than one intermediate particles don't get processed  <<BR>>
 '''Submitted by:''' Suchi <<BR>>
