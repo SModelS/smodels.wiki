@@ -8,6 +8,9 @@
 
 == Code Log: ==
 
+=== 05-23-2013 ===
+ * moved all slha files to a single directory: slha/ (WW)
+
 === 05-22-2013 ===
  * added LHEReader
  * Cleaned up SMSglobals
