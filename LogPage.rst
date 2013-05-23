@@ -11,6 +11,7 @@
 === 05-23-2013 ===
  * moved all slha files to a single directory: slha/ (WW)
  * the functions addunit and rmvunit now live in SMSUnits, not in SMSHelpers (WW)
+ * Created a module called DatabaseLookup. It's intended to contain all code that is connected with the experimental results and their retrieval from the database. SMSUnits, SMSResults plus helper classes moved there (WW)
 
 === 05-22-2013 ===
  * added LHEReader
