@@ -25,6 +25,93 @@ GetPlotLimit: Number of intermediate masses do not match histogram
 '''Solution:''' 
 '''Suggestion:''' check info.txt for this analysis, it should have something like, x: TChiChipmStauStauL: 050, TChipChimSlepSnu: 050, TChiChipmStauL: 050 (UnD/WW can you confirm?) <<BR>>
 
+-------------------------------------------------------------------------------------------------------------------------
+'''Bug:''' SMSAnalysisFactory does not work <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' WW <<BR>>
+'''Input_file:''' [[attachment:DESY_stop.slha]] <<BR>>
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+
+'''Screen output:'''
+{{{
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+running pythia
+try to run pythia_lhe at sqrt(s)=8 with 10000 events
+done running
+running pythia
+try to run pythia_lhe at sqrt(s)=7 with 10000 events
+done running
+Number of Global topologies =  12
++----------+-----------+------------------------+-----------+--------------------------------+
+| Topology | #Vertices |      #Insertions       | #Elements |         Sum of weights         |
++----------+-----------+------------------------+-----------+--------------------------------+
+|    0     |   [2, 2]  |    [[2, 0], [2, 0]]    |     50    | {'7 TeV (LO)': 3.12E+01 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 3.12E+01 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 4.24E+01 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 4.24E+01 [fb]} |
+|    1     |   [1, 1]  |       [[0], [0]]       |     1     | {'7 TeV (LO)': 6.35E+01 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 6.35E+01 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 8.63E+01 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 8.63E+01 [fb]} |
+|    2     |   [1, 2]  |     [[0], [2, 0]]      |     19    | {'7 TeV (LO)': 3.60E+01 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 3.60E+01 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 4.89E+01 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 4.89E+01 [fb]} |
+|    3     |   [1, 2]  |     [[0], [1, 0]]      |     1     | {'7 TeV (LO)': 2.62E-01 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 2.62E-01 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 3.49E-01 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 3.49E-01 [fb]} |
+|    4     |   [1, 3]  |    [[0], [2, 2, 0]]    |     1     | {'7 TeV (LO)': 1.79E-01 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 1.79E-01 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 2.38E-01 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 2.38E-01 [fb]} |
+|    5     |   [2, 2]  |    [[2, 0], [1, 0]]    |     6     | {'7 TeV (LO)': 5.10E-01 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 5.10E-01 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 6.88E-01 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 6.88E-01 [fb]} |
+|    6     |   [2, 2]  |    [[1, 0], [1, 0]]    |     4     | {'7 TeV (LO)': 3.53E+00 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 7.12E+00 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 7.04E+00 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 1.34E+01 [fb]} |
+|    7     |   [2, 3]  |  [[1, 0], [1, 2, 0]]   |     24    | {'7 TeV (LO)': 1.50E+00 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 3.03E+00 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 2.99E+00 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 5.72E+00 [fb]} |
+|    8     |   [2, 3]  |  [[1, 0], [1, 1, 0]]   |     2     | {'7 TeV (LO)': 9.16E-03 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 1.85E-02 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 1.82E-02 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 3.49E-02 [fb]} |
+|    9     |   [3, 3]  | [[1, 2, 0], [1, 2, 0]] |     36    | {'7 TeV (LO)': 2.01E+00 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 4.04E+00 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 4.00E+00 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 7.64E+00 [fb]} |
+|    10    |   [3, 3]  | [[1, 2, 0], [1, 1, 0]] |     2     | {'7 TeV (LO)': 1.60E-02 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 3.22E-02 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 3.18E-02 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 6.09E-02 [fb]} |
+|    11    |   [3, 2]  |  [[2, 2, 0], [2, 0]]   |     1     | {'7 TeV (LO)': 1.88E-01 [fb],  |
+|          |           |                        |           |  '7 TeV (NLO)': 1.88E-01 [fb], |
+|          |           |                        |           |  '8 TeV (LO)': 2.47E-01 [fb],  |
+|          |           |                        |           |  '8 TeV (NLO)': 2.47E-01 [fb]} |
++----------+-----------+------------------------+-----------+--------------------------------+
+Total Number of Elements =  147
+Total weight =  {'7 TeV (LO)': 1.39E+02 [fb], '8 TeV (LO)': 1.93E+02 [fb], '7 TeV (NLO)': 1.46E+02 [fb], '8 TeV (NLO)': 2.06E+02 [fb]}
+
+ 
+ 
+
+Traceback (most recent call last):
+  File "./SMSmain.py", line 87, in <module>
+    SMSmethods.AddToAnalysis(SMSTopList,Analysis)
+  File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 734, in AddToAnalysis
+    if sqrts.asNumber() and len(CMdic) > 0:
+AttributeError: 'NoneType' object has no attribute 'asNumber'
+}}}
+
+'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>>
+'''Resolved:''' No    '''Date resolved:'''   <<BR>>
+'''Solution:''' 
 
 -------------------------------------------------------------------------------------------------------------------------
 = Closed Reports =
@@ -48,7 +135,7 @@ Traceback (most recent call last):
 IndexError: list index out of range
 }}}
 '''Machines tried:''' Suchi's mac<<BR>>
-'''Resolved:''' No    '''Date resolved:'''   <<BR>>
+'''Resolved:''' Yes    '''Date resolved:'''   <<BR>>
 '''Solution:''' 
 
 -------------------------------------------------------------------------------------------------------------------------
