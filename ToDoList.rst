@@ -9,7 +9,7 @@
 == To do list: ==
 '''1st Priority to do list'''
 
- * Check comments on ListOfAnalyses and converge on constraints/conditions. Switch to numerical conditions in Factory? (UND, AL, SuK)
+ *  Make small fixes in Factory and SMSResults.exist (UND)
  * "Loop" regression test  (Tx -> Decomposition -> Tx) [done for 15 easier cases] (UND, WW)
  * SLHA vs LHE test (SuK)
  * Test database access (reproduce 2D histograms) (UND, WW)
