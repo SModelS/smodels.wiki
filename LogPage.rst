@@ -19,7 +19,8 @@
    The !TopologyBuilder is meant to contain all the code that is needed to create a !SModelS description of an !SMSEvent.
    Some of the compression code still resides in SMSmethods, it should slowly move to !TopologyBuilder.
    I also started to introduce an !SMSDataObjects unit, that is meant to contain "data classes", e.g. !EAnalysis, !GTop, !EElement, and all of those structures needed for SModelS descriptions of events. I started with !EAnalysis, now the rest is meant to follow, but possibly avoiding cyclic dependencies (SMSDataObjects depending on SMSmethods which depends on SMSDataObjects)
- * moved !Experiment.!SMSUnits to !Tools.!PhysicsUnits
+ * added Tools for auxiliary code that cannot be attributed to either Experiment or Theory or Test or ...
+ * moved Experiment.SMSUnits to Tools.PhysicsUnits
 
 
 === 05-23-2013 ===
