@@ -8,15 +8,18 @@
 
 == Code Log: ==
 
+=== 05-24-2013 ===
+ * abandoned 'tools/'. No all executable go to 'bin/', all other auxiliary code resides now in 'Tools/' (WW).
+
 === 05-23-2013 ===
- * MParticle -> Particle
- * Replaced getNextEvent and getMom by LHEReader
- * svn clean up
+ * MParticle -> Particle (AL)
+ * Replaced getNextEvent and getMom by LHEReader (AL)
+ * svn clean up (AL,WW)
  * moved all slha files to a single directory: slha/ (WW)
  * the functions addunit and rmvunit now live in SMSUnits, not in SMSHelpers (WW)
  * Created a module called Experiment. It's intended to contain all code that is connected with the experimental results and their retrieval from the database. SMSUnits, SMSResults plus helper classes moved there (WW)
  * Created a module called Theory. It contains Suchi's cross section calculation code (WW)
- * Introduced a series of Tools units: !ROOTTools, for code that meddles with ROOT objects, SLHATools, for code that deals with SLHA files.
+ * Introduced a series of Tools units: !ROOTTools, for code that meddles with ROOT objects, SLHATools, for code that deals with SLHA files. (WW)
 
 === 05-22-2013 ===
  * added LHEReader
