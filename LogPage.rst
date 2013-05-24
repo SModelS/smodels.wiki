@@ -9,7 +9,8 @@
 == Code Log: ==
 
 === 05-24-2013 ===
- * abandoned 'tools/'. No all executable go to 'bin/', all other auxiliary code resides now in 'Tools/' (WW).
+ * abandoned 'tools/'. All executables moved from 'tools/' to 'bin/', 
+   all other auxiliary code resides now in 'Tools/' (WW).
 
 === 05-23-2013 ===
  * MParticle -> Particle (AL)
