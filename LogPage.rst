@@ -21,6 +21,8 @@
  * Created a module called Experiment. It's intended to contain all code that is connected with the experimental results and their retrieval from the database. SMSUnits, SMSResults plus helper classes moved there (WW)
  * Created a module called Theory. It contains Suchi's cross section calculation code (WW)
  * Introduced a series of Tools units: !ROOTTools, for code that meddles with ROOT objects, SLHATools, for code that deals with SLHA files. (WW)
+ * Created function createSLHAFile in SLHATools (UND)
+ * Created function getTGraphfromContour in ROOTTools (UND)
 
 === 05-22-2013 ===
  * added LHEReader
