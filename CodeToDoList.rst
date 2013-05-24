@@ -1,7 +1,7 @@
 '''Code to do list''': for structural (non-essential) code changes
 
  *  Modules (Theory, Experiment) are capitalised, Units (classes, namespaces) are !CamelCased, like !PhysicsUnit, !TopologyBuilder. memberMethods and membervariables are lower case or camelcase, starting with a lowercase letter. ordinaryvariables are lower case
- *  TopologyBuilder should be the unit that knows how to e.g. create a GTop from an SMSEvent and then I have started another unit called !SMSDataObjects, that's the one that should contain EAnalysis, GTop, et al, the remaining globals will reside with the code that uses these globals
+ *  !TopologyBuilder should be the unit that knows how to e.g. create a GTop from an SMSEvent and then I have started another unit called SMSDataObjects, that's the one that should contain EAnalysis, GTop, et al, the remaining globals will reside with the code that uses these globals
  * Replace SMSxsec dictionary output by class. the user should say something like "result-object, whats the cross section for sbottom-sbottom production, NLO, 8 TeV' in the form of a member function like  <obj>.getXSection ( (100005,-100005), order="NLO", sqrts=8*TeV )
  * you can try and further split up the functionality in SMSmethods. some of the functionality can go to the data objects that will make it simpler e.g. in some part of TopologyBuilder you try to get the moms of the event, and where they are in the list this is all functionality that should go to SMSEvents an SMSEvent should know about her moms
 
