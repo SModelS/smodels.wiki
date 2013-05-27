@@ -12,7 +12,6 @@
  *  Make small fixes in Factory and SMSResults.exist (UND)
  * "Loop" regression test  (Tx -> Decomposition -> Tx) [done for 15 easier cases] (UND, WW)
  * SLHA vs LHE test (SuK)
- * Test database access (reproduce 2D histograms) (UND, WW)
  * Reproduce exclusion curves
   * generate SLHA grid files (WW)
   * run SMS code and generate exclusion curves (AL, SuK)
@@ -63,6 +62,7 @@
  * Implement structure for n(Branches) > 2 and allow for Higgs(es) to decay. (Right now Higgs(es) is a stable particle)
 
 == Done: ==
+ * Test database access (reproduce 2D histograms) (UND, WW)
  * The current analysis limits do not specify which ones are applicable for 8 TeV and which are applicable for 7 TeV (AL)
  * Implement compression in SLHA decomposition (AL)
  * Quantify condition violation (True/False -> [0.,1.]) (AL)
