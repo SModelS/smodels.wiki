@@ -14,7 +14,7 @@
  * Rodd, Reven, !PtDic, ptype, !SimParticles moved to !ParticleNames.py
  * !AddToAnalysis has moved to EAnalysis, as "add".
  * Introduced !ClusterTools that holds all code used for computing mass averages, and performing clustering.
-
+ * Eval_cluster has become GTop.evaluateCluster
 
 === 05-24-2013 ===
  * abandoned 'tools/'. All executables moved from 'tools/' to 'bin/', 
