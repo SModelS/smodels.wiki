@@ -8,6 +8,9 @@
 
 == Code Log: ==
 
+=== 05-27-2013 ===
+ * GTop has checkConsistency which makes sure that all elements comply with the overall topology.(WW)
+
 === 05-24-2013 ===
  * abandoned 'tools/'. All executables moved from 'tools/' to 'bin/', 
    all other auxiliary code resides now in 'Tools/' (WW).
