@@ -13,6 +13,7 @@
  * BElement and EElement now return their canonical SModelS description when cast to a string (e.g. via a 'print element' statement)
  * Rodd, Reven, !PtDic, ptype, !SimParticles moved to !ParticleNames.py
  * !AddToAnalysis has moved to EAnalysis, as "add".
+ * Introduced !ClusterTools that holds all code used for computing mass averages, and performing clustering.
 
 
 === 05-24-2013 ===
