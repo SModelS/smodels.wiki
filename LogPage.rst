@@ -15,7 +15,8 @@
  * !AddToAnalysis has moved to EAnalysis, as "add".
  * Introduced !ClusterTools that holds all code used for computing mass averages, and performing clustering.
  * Eval_cluster has become GTop.evaluateCluster
- * EvalRes has become EAnalysis.evaluateResult. Then there is also EAnalysis.evaluateResults
+ * !EvalRes has become EAnalysis.evaluateResult. Then there is also EAnalysis.evaluateResults
+ * split up eltostr and strtoel. eltostr is obsolete, the __str__() members of BElement, EElement, etc take care of this. 
 
 === 05-24-2013 ===
  * abandoned 'tools/'. All executables moved from 'tools/' to 'bin/', 
