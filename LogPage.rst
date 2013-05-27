@@ -12,6 +12,7 @@
  * added GTop.checkConsistency which makes sure that all elements comply with the overall topology.(WW)
  * BElement and EElement now return their canonical SModelS description when cast to a string (e.g. via a 'print element' statement)
  * Rodd, Reven, !PtDic, ptype moved to !ParticleNames.py
+ * AddToAnalysis has moved to EAnalysis, as "add".
 
 
 === 05-24-2013 ===
