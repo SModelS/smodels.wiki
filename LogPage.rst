@@ -10,6 +10,8 @@
 
 === 05-27-2013 ===
  * added GTop.checkConsistency which makes sure that all elements comply with the overall topology.(WW)
+ * BElement and EElement now return their canonical SModelS description when cast to a string (e.g. via a 'print element' statement)
+
 
 === 05-24-2013 ===
  * abandoned 'tools/'. All executables moved from 'tools/' to 'bin/', 
