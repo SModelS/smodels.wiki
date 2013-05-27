@@ -18,6 +18,7 @@
  * !EvalRes has become EAnalysis.evaluateResult. Then there is also EAnalysis.evaluateResults
  * split up eltostr and strtoel. eltostr is obsolete, the __str__() members of BElement, EElement, etc take care of this.
  * can construct EElement and BElement from strings now. Will make strtoel obsolete 
+ * Moved remaining global variables from SMSglobals to ClusterTools
 
 === 05-24-2013 ===
  * abandoned 'tools/'. All executables moved from 'tools/' to 'bin/', 
