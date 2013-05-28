@@ -9,6 +9,7 @@
 == Code Log: ==
 
 === 05-28-2013 ===
+ * removed SMSResults.ResultsForSqrt, use SMSResults.considerRuns instead. (UND)
  * made strtoel obsolete, since one can always produce an EElement, or a BElement, and ask for the particles.
  * implemented == operators for EElement, GTop, BElement. They call .isEqual with default arguments. 
 
