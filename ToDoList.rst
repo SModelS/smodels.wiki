@@ -14,7 +14,14 @@
  * SLHA vs LHE test (SuK)
  * Reproduce exclusion curves
   * generate SLHA grid files (WW)
+
+---- /!\ '''Edit conflict - other version:''' ----
   * run SMS code and generate exclusion curves (AL, SuK): done [[attachment:alphaT8TeV_T2bb.png]]
+
+---- /!\ '''Edit conflict - your version:''' ----
+  * run SMS code and generate exclusion curves (AL, SuK): done [[attachment:alphaT8TeV_T2bb.png]]
+
+---- /!\ '''End of edit conflict''' ----
 
 '''2nd Priority to do list'''
 
