@@ -8,6 +8,10 @@
 
 == Code Log: ==
 
+=== 05-28-2013 ===
+ * made strtoel obsolete, since one can always produce an EElement, or a BElement, and ask for the particles.
+ * implemented == operators for EElement, GTop, BElement. They call .isEqual with default arguments. 
+
 === 05-27-2013 ===
  * added GTop.checkConsistency which makes sure that all elements comply with the overall topology.(WW)
  * BElement and EElement now return their canonical SModelS description when cast to a string (e.g. via a 'print element' statement)
