@@ -10,6 +10,7 @@
 
 === 05-28-2013 ===
  * added !RefXsecCalculator to bin/ (UND)
+ * added test/runRecreate, to produce plots that compare original and reproduced exclusion lines (UND)
  * removed SMSResults.!ResultsForSqrts, use SMSResults.considerRuns instead. (UND)
  * made strtoel obsolete, since one can always produce an EElement, or a BElement, and ask for the particles.
  * implemented == operators for EElement, GTop, BElement. They call .isEqual with default arguments. 
