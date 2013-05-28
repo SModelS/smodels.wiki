@@ -30,7 +30,7 @@
 '''Other Code !ToDos:'''
 
  * Add the ATLAS results, use the new dictionary facility, see the ATLAS_CONF_2013_024 example (UND)
- * Follow up on CMS approvals, (SUS-12-023, SUS-13-011, SUS-13-009, SUS-13-008, SUS-13-004, ...) (WW)
+ * Follow up on CMS approvals, (SUS-12-023, SUS-13-011, SUS-13-009, SUS-13-008, SUS-13-004, ...), https://indico.cern.ch/getFile.py/access?contribId=0&resId=0&materialId=slides&confId=254130 (WW)
  * In SmsDictionary add '''all''' feynman graphs that correspond to a certain Tx topology. Use smodels:/data/feyn/T*.py, adapt them (UND)
  * once out, add the simple exclusion limits of the new RPV results to the database: 13-010, 13-005. Approval: 10th may. (UND)
  * Make SMS getUpperLimit more fault-proof: fix dictionary-based interpolation. Always return None if masses are out-of-bound (WW)
