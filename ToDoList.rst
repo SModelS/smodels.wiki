@@ -14,7 +14,7 @@
  * SLHA vs LHE test (SuK)
  * Reproduce exclusion curves
   * generate SLHA grid files (WW)
-  * run SMS code and generate exclusion curves (AL, SuK)
+  * run SMS code and generate exclusion curves (AL, SuK): done [[attachment:alphaT8TeV_T2bb.png]]
 
 '''2nd Priority to do list'''
 
