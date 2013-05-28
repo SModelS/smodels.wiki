@@ -16,6 +16,8 @@
  * introduced !TopologyList that knows how to add topologies
  * split up SMSDecomp into LHEDecomposer and SLHADecomposer
  * cleanup, cleanup, cleanup, cleanup, cleanup
+ * in SMSXSecs and NLLXSecs moved to absolulte paths, plus added some exception safety
+ * started a plots/ directory
 
 === 05-27-2013 ===
  * added GTop.checkConsistency which makes sure that all elements comply with the overall topology.(WW)
