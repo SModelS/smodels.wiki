@@ -21,7 +21,7 @@
  * in SMSXSecs and NLLXSecs moved to absolulte paths, plus added some exception safety
  * started a plots/ directory
  * SMSXSec moved to XSecComputer. Can now also do sandboxing, for parallelization (or use with the web)
- * XSecComputer now returns a CrossSection object which behaves much like a dictionary, plus it has some extras.
+ * XSecComputer now returns a !CrossSection object which behaves much like a dictionary, plus it has some convenience methods.
 
 === 05-27-2013 ===
  * added GTop.checkConsistency which makes sure that all elements comply with the overall topology.(WW)
