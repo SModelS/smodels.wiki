@@ -1,3 +1,4 @@
 DESY SUSY workshop. First public presentation of our work:
 
 https://indico.desy.de/conferenceDisplay.py?confId=7204
+[[attachment:Kulkarni_DESY.pdf]]
