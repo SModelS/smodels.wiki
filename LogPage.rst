@@ -8,6 +8,9 @@
 
 == Code Log: ==
 
+=== 05-31-2013 ===
+ * SMSgetlimit -> LimitGetter
+
 === 05-28-2013 ===
  * added !RefXsecCalculator to bin/ (UND)
  * added test/runRecreate, to produce plots that compare original and reproduced exclusion lines (UND)
