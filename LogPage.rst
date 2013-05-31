@@ -9,7 +9,7 @@
 == Code Log: ==
 
 === 05-31-2013 ===
- * SMSgetlimit -> LimitGetter
+ * SMSgetlimit -> !LimitGetter
 
 === 05-28-2013 ===
  * added !RefXsecCalculator to bin/ (UND)
