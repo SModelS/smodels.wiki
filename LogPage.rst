@@ -13,6 +13,7 @@
  * !TheoryPrediction introduced to allow for a simpler way to access the reference cross section
  * SMSAnalyses -> SMSAnalysisList
  * SMSDataObjects.EAnalysis -> SMSAnalysis.SMSAnalysis
+ * SMScompAna.py -> compareAnalysisListWithFactory
 
 === 05-31-2013 ===
  * SMSgetlimit -> !LimitGetter
