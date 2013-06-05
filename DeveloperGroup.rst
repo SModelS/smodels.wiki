@@ -10,5 +10,5 @@ The developer group
  * SabineKraml
  * MichaelKraemer
  * WolfgangMagerl
- * lisa
- * jory
+ * [[ lisa ]]
+ * [[ jory ]]
