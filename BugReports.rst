@@ -4,28 +4,6 @@ This page will keep track of bugs found in the code while testing. The bug found
 
 = Open Issues =
 
-'''Bug:''' TChipmSnuSlep.slha does not go through the decomposition with SMSmain.py <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' WW <<BR>>
-'''Input_file:''' /slha/ TChipmSnuSlep.slha<<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-
-'''Screen output:'''
-{{{
-Traceback (most recent call last):
-  File "./SMSmain.py", line 89, in <module>
-    Analysis.add(SMSTopList)
-  File "/Users/kulkarni/SMSDecomposition/Theory/SMSAnalysis.py", line 126, in add
-    if sqrts.asNumber() and len(CMdic) > 0:
-AttributeError: 'NoneType' object has no attribute 'asNumber'
-}}}
-
-'''Machines tried:''' Suchi's mac machine  <<BR>>
-'''Resolved:''' No    '''Date resolved:'''   <<BR>>
-'''Solution:''' 
-
--------------------------------------------------------------------------------------------------------------------------
 
 '''Bug:''' Inconsistant output for the analysis ATLAS_CONF_2013_028:TChiChipmStauL <<BR>>
 '''Submitted by:''' Suchi <<BR>>
@@ -50,6 +28,29 @@ GetPlotLimit: Number of intermediate masses do not match histogram
 
 -------------------------------------------------------------------------------------------------------------------------
 = Closed Reports =
+'''Bug:''' TChipmSnuSlep.slha does not go through the decomposition with SMSmain.py <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' WW <<BR>>
+'''Input_file:''' /slha/ TChipmSnuSlep.slha<<BR>>
+'''Number of events:''' 10k <<BR>>
+'''SMSGlobals options:''' Defaults <<BR>>
+
+'''Screen output:'''
+{{{
+Traceback (most recent call last):
+  File "./SMSmain.py", line 89, in <module>
+    Analysis.add(SMSTopList)
+  File "/Users/kulkarni/SMSDecomposition/Theory/SMSAnalysis.py", line 126, in add
+    if sqrts.asNumber() and len(CMdic) > 0:
+AttributeError: 'NoneType' object has no attribute 'asNumber'
+}}}
+
+'''Machines tried:''' Suchi's mac machine  <<BR>>
+'''Resolved:''' Yes    '''Date resolved:'''   <<BR>>
+'''Solution:''' 
+
+-------------------------------------------------------------------------------------------------------------------------
+
 '''Bug:''' SMSAnalysisFactory does not work <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' WW <<BR>>
