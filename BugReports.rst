@@ -3,7 +3,40 @@
 This page will keep track of bugs found in the code while testing. The bug found should be descried or the screen output should be pasted along with the options in SMSGlobal.py file, like !DoCompress or !DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found. 
 
 = Open Issues =
+'''Bug:''' Event decomposition does not work, Unum bug? <<BR>>
+'''Submitted by:''' Suchi <<BR>>
+'''For:''' Andre, WW <<BR>>
+'''Input_file:''' T1.slha <<BR>>
+'''Number of events:''' 50 K<<BR>>
+'''SMSGlobals options:''' Defaults specific analysis selected by command <<BR>>
+Tx = "T1"
+ana=["alphaT", "alphaT8TeV"]
 
+ListOfAnalyses = SMSAnalysisFactory.load( anas=ana, topos=Tx)
+<<BR>>
+
+'''Screen output:'''
+{{{
+gluinos decoupling limit 7 TeV
+Xsec   {'7 TeV (LO)': {(1000021, 1000021): 2.34E-02 [fb], (1000022, 1000022): 1.77E-01 [fb]}, '8 TeV (LO)': {(1000021, 1000021): 4.03E-02 [fb], (1000022, 1000022): 1.60E-01 [fb]}, '7 TeV (NLL)': {(1000021, 1000021): 5.31E-02 [fb], (1000022, 1000022): 1.77E-01 [fb]}, '8 TeV (NLL)': {(1000021, 1000021): 8.76E-02 [fb], (1000022, 1000022): 1.60E-01 [fb]}}
+Traceback (most recent call last):
+  File "./SMSmain.py", line 58, in <module>
+    SMSTopList = LHEDecomposer.decompose(lhefile,W,nevts,DoCompress,DoInvisible,minmassgap)
+  File "/Users/kulkarni/SMSDecomposition/Theory/LHEDecomposer.py", line 37, in decompose
+    SMSTopListEv = TopologyBuilder.fromEvent(Event, weight, doCompress, doInvisible, minmassgap)
+  File "/Users/kulkarni/SMSDecomposition/Theory/TopologyBuilder.py", line 33, in fromEvent
+    if DoCompress and minmassgap==None: 
+  File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 352, in __cmp__
+    
+  File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 269, in matchUnits
+}}}
+
+'''Machines tried:'''  Suchi's mac <<BR>>
+'''Resolved:''' No    '''Date resolved:'''   <<BR>>
+'''Solution:''' 
+'''Suggestion/observation:''' SLHA based decomposition seems to go through, although does not give any results for T1 in alphaT analysis.  <<BR>>
+
+-------------------------------------------------------------------------------------------------------------------------
 
 '''Bug:''' !DoCluster can decide to stop the clustering procedure when the cluster list is too large. SMSAnalysis.evaluateResults doesnt deal with the situation though, see line 191 <<BR>>
 '''Submitted by:''' WW <<BR>>
