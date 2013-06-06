@@ -8,6 +8,9 @@
 
 == Code Log: ==
 
+=== 06-06-2013 ===
+ * .smodelsrc mechanism introduced, see example in etc/smodelsrc (WW)
+
 === 06-03-2013 ===
  * XSecPrediction -> ReferenceXSec
  * !TheoryPrediction introduced to allow for a simpler way to access the reference cross section
