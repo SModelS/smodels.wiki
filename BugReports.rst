@@ -4,6 +4,7 @@ This page will keep track of bugs found in the code while testing. The bug found
 
 = Open Issues =
 '''Bug:''' Event decomposition does not work, Unum bug? <<BR>>
+<<Anchor(UnumBug)>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre, WW <<BR>>
 '''Input_file:''' T1.slha <<BR>>
@@ -57,6 +58,7 @@ Traceback (most recent call last):
 -------------------------------------------------------------------------------------------------------------------------
 
 '''Bug:''' Inconsistant output for the analysis ATLAS_CONF_2013_028:TChiChipmStauL <<BR>>
+<<Anchor(ATLAS2013028Bug)>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre, WW <<BR>>
 '''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
