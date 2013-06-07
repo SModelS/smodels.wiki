@@ -4,7 +4,7 @@ This page will keep track of bugs found in the code while testing. The bug found
 
 = Open Issues =
 '''Bug:''' Event decomposition does not work, Unum bug? <<BR>>
-<<Anchor(UnumBug)>>
+'''Anchor:''' UnumBug<<Anchor(UnumBug)>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre, WW <<BR>>
 '''Input_file:''' T1.slha <<BR>>
@@ -38,8 +38,9 @@ Traceback (most recent call last):
 '''Suggestion/observation:''' SLHA based decomposition seems to go through, although does not give any results for T1 in alphaT analysis. (WW: maybe this is fixed, plus we know that for massless neutralinos we run into problems?)  <<BR>>
 
 -------------------------------------------------------------------------------------------------------------------------
-
+''Anchor:''' 
 '''Bug:''' !DoCluster can decide to stop the clustering procedure when the cluster list is too large. SMSAnalysis.evaluateResults doesnt deal with the situation though, see line 191 <<BR>>
+'''Anchor:''' ClusterBug<<Anchor(ClusterBug)>> 
 '''Submitted by:''' WW <<BR>>
 '''For:''' Andre <<BR>>
 '''Input_file:''' FIXME will have to write the rest of the bug report later <<BR>>
