@@ -12,7 +12,7 @@ This page will keep track of bugs found in the code while testing. The bug found
 Tx = "T1"
 ana=["alphaT", "alphaT8TeV"]
 
-ListOfAnalyses = SMSAnalysisFactory.load( anas=ana, topos=Tx)
+!ListOfAnalyses = SMSAnalysisFactory.load( anas=ana, topos=Tx)
 <<BR>>
 
 '''Screen output:'''
@@ -32,9 +32,9 @@ Traceback (most recent call last):
 }}}
 
 '''Machines tried:'''  Suchi's mac <<BR>>
-'''Resolved:''' No    '''Date resolved:'''   <<BR>>
+'''Resolved:''' Maybe?   '''Date resolved:'''   <<BR>>
 '''Solution:''' 
-'''Suggestion/observation:''' SLHA based decomposition seems to go through, although does not give any results for T1 in alphaT analysis.  <<BR>>
+'''Suggestion/observation:''' SLHA based decomposition seems to go through, although does not give any results for T1 in alphaT analysis. (WW: maybe this is fixed, plus we know that for massless neutralinos we run into problems?)  <<BR>>
 
 -------------------------------------------------------------------------------------------------------------------------
 
