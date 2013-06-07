@@ -4,7 +4,7 @@ This page will keep track of bugs found in the code while testing. The bug found
 
 = Open Issues =
 '''Bug:''' Event decomposition does not work, Unum bug? <<BR>>
-'''Anchor:''' UnumBug<<Anchor(UnumBug)>>
+'''Anchor:''' UnumBug<<Anchor(UnumBug)>> <<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre, WW <<BR>>
 '''Input_file:''' T1.slha <<BR>>
@@ -40,7 +40,7 @@ Traceback (most recent call last):
 -------------------------------------------------------------------------------------------------------------------------
 ''Anchor:''' 
 '''Bug:''' !DoCluster can decide to stop the clustering procedure when the cluster list is too large. SMSAnalysis.evaluateResults doesnt deal with the situation though, see line 191 <<BR>>
-'''Anchor:''' ClusterBug<<Anchor(ClusterBug)>> 
+'''Anchor:''' ClusterBug<<Anchor(ClusterBug)>> <<BR>>
 '''Submitted by:''' WW <<BR>>
 '''For:''' Andre <<BR>>
 '''Input_file:''' FIXME will have to write the rest of the bug report later <<BR>>
@@ -59,7 +59,7 @@ Traceback (most recent call last):
 -------------------------------------------------------------------------------------------------------------------------
 
 '''Bug:''' Inconsistant output for the analysis ATLAS_CONF_2013_028:TChiChipmStauL <<BR>>
-<<Anchor(ATLAS2013028Bug)>>
+'''Anchor:''' ATLAS2013028Bug <<Anchor(ATLAS2013028Bug)>><<BR>>
 '''Submitted by:''' Suchi <<BR>>
 '''For:''' Andre, WW <<BR>>
 '''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
