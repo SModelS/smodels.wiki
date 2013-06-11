@@ -10,7 +10,7 @@
 
 === 06-11-2013 ===
  * factorized XSecComputer (WW)
- * ParticleNames.ptype -> ParticleNames.getName (WW)
+ * !ParticleNames.ptype -> !ParticleNames.getName (WW)
 
 === 06-06-2013 ===
  * .smodelsrc mechanism introduced, see example in etc/smodelsrc (WW)
