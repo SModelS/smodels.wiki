@@ -9,7 +9,7 @@
  * a CodeDiagram to map the overall code structure
  * ImportantLiterature -- papers we should be aware of
  * PrePrint progress on our document
- * a [[http://smodels.hephy.at/SMSDecomposition|DocPage]] for code documentation 
+ * a [[http://smodels.hephy.at/SMSDecomposition|Documentation Page]]
  * List of various checks being performed is [[InternalCodDoc|here]], 
  * [[TalkMaterial|Talk material]]
  *   http://smodels.hephy.at/gallery/photos/
