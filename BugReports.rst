@@ -1,36 +1,12 @@
 = Bug Reports =
-
-This page will keep track of bugs found in the code while testing. The bug found should be described or the screen output should be pasted along with the options in SMSGlobal.py file, like !DoCompress or !DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found. 
+This page will keep track of bugs found in the code while testing. The bug found should be described or the screen output should be pasted along with the options in SMSGlobal.py file, like !DoCompress or !DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found.
 
 = Open Issues =
-'''Bug:''' !DoCluster can decide to stop the clustering procedure when the cluster list is too large. SMSAnalysis.evaluateResults doesnt deal with the situation though, see line 191 <<BR>>
-'''Anchor:''' !ClusterBug <<Anchor(ClusterBug)>> <<BR>>
-'''Submitted by:''' WW <<BR>>
-'''For:''' Andre <<BR>>
-'''Input_file:''' FIXME will have to write the rest of the bug report later <<BR>>
-'''Number of events:''' <<BR>>
-'''SMSGlobals options:''' <<BR>>
+
+'''Bug:''' Inconsistant output for the analysis ATLAS_CONF_2013_028:TChiChipmStauL <<BR>> '''Anchor:''' ATLAS2013028Bug <<Anchor(ATLAS2013028Bug)>><<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' Andre, WW <<BR>> '''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>> '''Number of events:''' 10k <<BR>> '''SMSGlobals options:''' Defaults <<BR>>
 
 '''Screen output:'''
-{{{
-}}}
 
-'''Machines tried:'''  <<BR>>
-'''Resolved:''' No    '''Date resolved:'''   <<BR>>
-'''Solution:''' 
-'''Suggestion:'''  <<BR>>
-
--------------------------------------------------------------------------------------------------------------------------
-
-'''Bug:''' Inconsistant output for the analysis ATLAS_CONF_2013_028:TChiChipmStauL <<BR>>
-'''Anchor:''' ATLAS2013028Bug <<Anchor(ATLAS2013028Bug)>><<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' Andre, WW <<BR>>
-'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-
-'''Screen output:'''
 {{{
 ---------------Analysis Label =  ATLAS_CONF_2013_028:TChiChipmStauL
 GetPlotLimit: Number of intermediate masses do not match histogram
@@ -38,28 +14,26 @@ GetPlotLimit: Number of intermediate masses do not match histogram
 GetPlotLimit: Number of intermediate masses do not match histogram
 GetPlotLimit: Number of intermediate masses do not match histogram
 }}}
+'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>> '''Resolved:''' No    '''Date resolved:'''   <<BR>> '''Solution:'''  '''Suggestion:''' check info.txt for this analysis, it should have something like, x: TChiChipmStauStauL: 050, TChipChimSlepSnu: 050, TChiChipmStauL: 050 (UnD/WW can you confirm?) <<BR>>
 
-'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>>
-'''Resolved:''' No    '''Date resolved:'''   <<BR>>
-'''Solution:''' 
-'''Suggestion:''' check info.txt for this analysis, it should have something like, x: TChiChipmStauStauL: 050, TChipChimSlepSnu: 050, TChiChipmStauL: 050 (UnD/WW can you confirm?) <<BR>>
-
--------------------------------------------------------------------------------------------------------------------------
+----------
 = Closed Reports =
-'''Bug:''' Event decomposition does not work, Unum bug? <<BR>>
-'''Anchor:''' !UnumBug <<Anchor(UnumBug)>> <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' Andre, WW <<BR>>
-'''Input_file:''' T1.slha <<BR>>
-'''Number of events:''' 50 K<<BR>>
-'''SMSGlobals options:''' Defaults specific analysis selected by command <<BR>>
-Tx = "T1"
-ana=["alphaT", "alphaT8TeV"]
-
-!ListOfAnalyses = SMSAnalysisFactory.load( anas=ana, topos=Tx)
-<<BR>>
+'''Bug:''' !DoCluster can decide to stop the clustering procedure when the cluster list is too large. SMSAnalysis.evaluateResults doesnt deal with the situation though, see line 191 <<BR>> '''Anchor:''' !ClusterBug <<Anchor(ClusterBug)>> <<BR>> '''Submitted by:''' WW <<BR>> '''For:''' Andre<<BR>> '''Input_file:''' FIXME will have to write the rest of the bug report later <<BR>> '''Number of events:''' <<BR>> '''SMSGlobals options:'''<<BR>>
 
 '''Screen output:'''
+
+{{{
+}}}
+'''Machines tried:''' <<BR>> '''Resolved:''' Yes '''Date resolved:''' 6-11-2013 '''Solution:''' Use unclustered (individual) masses, if clustering fails '''Suggestion:''' <<BR>>
+
+
+
+'''Bug:''' Event decomposition does not work, Unum bug? <<BR>> '''Anchor:''' !UnumBug <<Anchor(UnumBug)>> <<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' Andre, WW <<BR>> '''Input_file:''' T1.slha <<BR>> '''Number of events:''' 50 K<<BR>> '''SMSGlobals options:''' Defaults specific analysis selected by command <<BR>> Tx = "T1" ana=["alphaT", "alphaT8TeV"]
+
+!ListOfAnalyses = SMSAnalysisFactory.load( anas=ana, topos=Tx) <<BR>>
+
+'''Screen output:'''
+
 {{{
 gluinos decoupling limit 7 TeV
 Xsec   {'7 TeV (LO)': {(1000021, 1000021): 2.34E-02 [fb], (1000022, 1000022): 1.77E-01 [fb]}, '8 TeV (LO)': {(1000021, 1000021): 4.03E-02 [fb], (1000022, 1000022): 1.60E-01 [fb]}, '7 TeV (NLL)': {(1000021, 1000021): 5.31E-02 [fb], (1000022, 1000022): 1.77E-01 [fb]}, '8 TeV (NLL)': {(1000021, 1000021): 8.76E-02 [fb], (1000022, 1000022): 1.60E-01 [fb]}}
@@ -69,27 +43,18 @@ Traceback (most recent call last):
   File "/Users/kulkarni/SMSDecomposition/Theory/LHEDecomposer.py", line 37, in decompose
     SMSTopListEv = TopologyBuilder.fromEvent(Event, weight, doCompress, doInvisible, minmassgap)
   File "/Users/kulkarni/SMSDecomposition/Theory/TopologyBuilder.py", line 33, in fromEvent
-    if DoCompress and minmassgap==None: 
+    if DoCompress and minmassgap==None:
   File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 352, in __cmp__
-    
+
   File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 269, in matchUnits
 }}}
+'''Machines tried:'''  Suchi's mac <<BR>> '''Resolved:''' Maybe?   '''Date resolved:'''   <<BR>> '''Solution:'''  '''Suggestion/observation:''' SLHA based decomposition seems to go through, although does not give any results for T1 in alphaT analysis. (WW: maybe this is fixed, plus we know that for massless neutralinos we run into problems?)  <<BR>>
 
-'''Machines tried:'''  Suchi's mac <<BR>>
-'''Resolved:''' Maybe?   '''Date resolved:'''   <<BR>>
-'''Solution:''' 
-'''Suggestion/observation:''' SLHA based decomposition seems to go through, although does not give any results for T1 in alphaT analysis. (WW: maybe this is fixed, plus we know that for massless neutralinos we run into problems?)  <<BR>>
-
--------------------------------------------------------------------------------------------------------------------------
-
-'''Bug:''' TChipmSnuSlep.slha does not go through the decomposition with SMSmain.py <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' WW <<BR>>
-'''Input_file:''' /slha/ TChipmSnuSlep.slha<<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
+----------
+'''Bug:''' TChipmSnuSlep.slha does not go through the decomposition with SMSmain.py <<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' WW <<BR>> '''Input_file:''' /slha/ TChipmSnuSlep.slha<<BR>> '''Number of events:''' 10k <<BR>> '''SMSGlobals options:''' Defaults <<BR>>
 
 '''Screen output:'''
+
 {{{
 Traceback (most recent call last):
   File "./SMSmain.py", line 89, in <module>
@@ -98,23 +63,15 @@ Traceback (most recent call last):
     if sqrts.asNumber() and len(CMdic) > 0:
 AttributeError: 'NoneType' object has no attribute 'asNumber'
 }}}
+'''Machines tried:''' Suchi's mac machine  <<BR>> '''Resolved:''' Yes    '''Date resolved:'''   <<BR>> '''Solution:'''
 
-'''Machines tried:''' Suchi's mac machine  <<BR>>
-'''Resolved:''' Yes    '''Date resolved:'''   <<BR>>
-'''Solution:''' 
-
--------------------------------------------------------------------------------------------------------------------------
-
-'''Bug:''' SMSAnalysisFactory does not work <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' WW <<BR>>
-'''Input_file:''' [[attachment:DESY_stop.slha]] <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
+----------
+'''Bug:''' SMSAnalysisFactory does not work <<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' WW <<BR>> '''Input_file:''' [[attachment:DESY_stop.slha]] <<BR>> '''Number of events:''' 10k <<BR>> '''SMSGlobals options:''' Defaults <<BR>>
 
 '''Screen output:'''
+
 {{{
-Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py
 running pythia
 try to run pythia_lhe at sqrt(s)=8 with 10000 events
 done running
@@ -177,8 +134,8 @@ Number of Global topologies =  12
 Total Number of Elements =  147
 Total weight =  {'7 TeV (LO)': 1.39E+02 [fb], '8 TeV (LO)': 1.93E+02 [fb], '7 TeV (NLO)': 1.46E+02 [fb], '8 TeV (NLO)': 2.06E+02 [fb]}
 
- 
- 
+
+
 
 Traceback (most recent call last):
   File "./SMSmain.py", line 87, in <module>
@@ -187,48 +144,30 @@ Traceback (most recent call last):
     if sqrts.asNumber() and len(CMdic) > 0:
 AttributeError: 'NoneType' object has no attribute 'asNumber'
 }}}
+'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>> '''Resolved:''' Yes    '''Date resolved:'''   <<BR>> '''Solution:'''
 
-'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>>
-'''Resolved:''' Yes    '''Date resolved:'''   <<BR>>
-'''Solution:''' 
+----------
+'''Bug:''' SimEls and EqualEls has problems with order = False option <<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' Andre <<BR>> '''Input_file:''' [[attachment:DESY_stop.slha]] <<BR>> '''Code_file:''' [[attachment:SimElms.py]] <<BR>> '''Number of events:''' 10k <<BR>> '''SMSGlobals options:''' Defaults <<BR>> '''Screen output:'''
 
--------------------------------------------------------------------------------------------------------------------------
-
-
-'''Bug:''' SimEls and EqualEls has problems with order = False option <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' Andre <<BR>>
-'''Input_file:''' [[attachment:DESY_stop.slha]] <<BR>>
-'''Code_file:''' [[attachment:SimElms.py]] <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-'''Screen output:''' 
 {{{
 Traceback (most recent call last):
   File "./evt_slha_test.py", line 72, in <module>
     print "final answer", SMSmethods.SimEls(SMSTopList_SLHA[0].ElList[0],SMSTopList_event[0].ElList[0], order=False)
   File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 498, in SimEls
-    if SimParticles(ptcsA,ptcs) and mass == massA: 
+    if SimParticles(ptcsA,ptcs) and mass == massA:
   File "/Users/kulkarni/SMSDecomposition/SMSmethods.py", line 553, in SimParticles
     if type(ptype2v[i]) == type(list()) and type(ptype2v[i][0]) == type(list()): isNested = True
 IndexError: list index out of range
 }}}
-'''Machines tried:''' Suchi's mac<<BR>>
-'''Resolved:''' Yes    '''Date resolved:'''   <<BR>>
-'''Solution:''' 
+'''Machines tried:''' Suchi's mac<<BR>> '''Resolved:''' Yes    '''Date resolved:'''   <<BR>> '''Solution:'''
 
--------------------------------------------------------------------------------------------------------------------------
-'''Bug:''' SMSanalysis factory does not give results <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' Andre, WW <<BR>>
-'''Input_file:''' DESY_stop.slha <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
+----------
+'''Bug:''' SMSanalysis factory does not give results <<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' Andre, WW <<BR>> '''Input_file:''' DESY_stop.slha <<BR>> '''Number of events:''' 10k <<BR>> '''SMSGlobals options:''' Defaults <<BR>>
 
 '''Screen output:'''
 
 {{{
-Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py
 Error in <TH2F::Interpolate>: Cannot interpolate outside histogram domain.
 Error in <TH2F::Interpolate>: Cannot interpolate outside histogram domain.
 Error in <TH2F::Interpolate>: Cannot interpolate outside histogram domain.
@@ -328,12 +267,12 @@ Total weight =  {'7 TeV (LO)': 6.38E+01 [fb], '8 TeV (LO)': 8.82E+01 [fb], '7 Te
 |   ---    |   ---   |      ---       |       ---        |       ---        |            ---            |              ---               |
 +----------+---------+----------------+------------------+------------------+---------------------------+--------------------------------+
 
- 
- 
 
 
- 
- 
+
+
+
+
 
 ---------------Analysis Label =  ATLAS_CONF_2013_037:T2tt
 +--------+------------+------+-------------------+---------------------+
@@ -541,22 +480,13 @@ Total weight =  {'7 TeV (LO)': 6.38E+01 [fb], '8 TeV (LO)': 8.82E+01 [fb], '7 Te
 +--------+------------+------+-------------------+---------------------+
 +--------+------------+------+-------------------+---------------------+
 }}}
+'''Machines tried:''' Suchi's mac and SModelS (outputs are slightly different but the moral of the story is the same)<<BR>> '''Resolved:''' No    '''Date resolved:'''   <<BR>> '''Solution:'''
 
-'''Machines tried:''' Suchi's mac and SModelS (outputs are slightly different but the moral of the story is the same)<<BR>>
-'''Resolved:''' No    '''Date resolved:'''   <<BR>>
-'''Solution:''' 
-
--------------------------------------------------------------------------------------------------------------------------
-
-
-'''Bug:''' Topology results with more than one intermediate particles don't get processed  <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' Andre, WW <<BR>>
-'''Input_file:''' slepton_debug.slha <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
+----------
+'''Bug:''' Topology results with more than one intermediate particles don't get processed  <<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' Andre, WW <<BR>> '''Input_file:''' slepton_debug.slha <<BR>> '''Number of events:''' 10k <<BR>> '''SMSGlobals options:''' Defaults <<BR>>
 
 '''Screen output:'''
+
 {{{
 Analysis Label =  ATLAS_CONF_2013_007:T8ChiSlep
 Traceback (most recent call last):
@@ -570,20 +500,13 @@ Traceback (most recent call last):
     for iana in range(len(xmass1)):
 TypeError: object of type 'bool' has no len()
 }}}
-'''Machines tried:''' Both my mac machine and SModelS <<BR>>
-'''Resolved:''' YES    '''Date resolved:'''  5-May-2013 <<BR>>
-'''Solution:''' Escape condition in SMSmain.py implemented and analysis selection in SMSAnalysisFactory increased. 
+'''Machines tried:''' Both my mac machine and SModelS <<BR>> '''Resolved:''' YES    '''Date resolved:'''  5-May-2013 <<BR>> '''Solution:''' Escape condition in SMSmain.py implemented and analysis selection in SMSAnalysisFactory increased.
 
--------------------------------------------------------------------------------------------------------------------------
-'''Bug:''' Updated code / SLHA decomposition issues <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' Andre <<BR>>
-'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-'''Screen output:''' 
+----------
+'''Bug:''' Updated code / SLHA decomposition issues <<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' Andre <<BR>> '''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>> '''Number of events:''' 10k <<BR>> '''SMSGlobals options:''' Defaults <<BR>> '''Screen output:'''
+
 {{{
-Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py
 SMSmethods.py: GetPlots: Histogram for  T2tt  in  LeptonicStop8TeV  for run  None  not found
 SMSmethods.py: GetPlots: Histogram for  T6bbww  in  LeptonicStop8TeV  for run  8TeV  not found
 running pythia
@@ -598,22 +521,13 @@ Traceback (most recent call last):
     for i in range(len(SMSTopList)):
 TypeError: object of type 'bool' has no len()
 }}}
+'''Machines tried:''' Suchi's mac and SModelS <<BR>> '''Resolved:''' Yes    '''Date resolved:''' 15-May-2013  <<BR>> '''Solution:''' Reven dictionary in SMSMethods contains no anti-squark with pdgid -1000001. A typo corrected. <<BR>>
 
-'''Machines tried:''' Suchi's mac and SModelS <<BR>>
-'''Resolved:''' Yes    '''Date resolved:''' 15-May-2013  <<BR>>
-'''Solution:''' Reven dictionary in SMSMethods contains no anti-squark with pdgid -1000001. A typo corrected. <<BR>>
+----------
+'''Bug:''' Updated code SMSAnalysisFactory issue <<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' WW, UnD <<BR>> '''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>> '''Number of events:''' 10k <<BR>> '''SMSGlobals options:''' Defaults <<BR>> '''Screen output:'''
 
-
--------------------------------------------------------------------------------------------------------------------------
-'''Bug:''' Updated code SMSAnalysisFactory issue <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' WW, UnD <<BR>>
-'''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-'''Screen output:''' 
 {{{
-Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py
 SMSmethods.py: GetPlots: Histogram for  T2tt  in  LeptonicStop8TeV  for run  None  not found
 SMSmethods.py: GetPlots: Histogram for  T6bbww  in  LeptonicStop8TeV  for run  8TeV  not found
 running pythia
@@ -627,7 +541,7 @@ Traceback (most recent call last):
   File "./SMSmain.py", line 71, in <module>
     for i in range(len(SMSTopList)):
 TypeError: object of type 'bool' has no len()
-Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py 
+Suchitas-MacBook-Pro:SMSDecomposition kulkarni$ ./SMSmain.py
 Traceback (most recent call last):
   File "./SMSmain.py", line 16, in <module>
     SMSanalyses.load()
@@ -635,18 +549,11 @@ Traceback (most recent call last):
     Analysis.Top.B[branch].vertnumb = len(constrarray[branch])+1    #Number of vertices of branch
 AttributeError: GTop instance has no attribute 'B'
 }}}
-'''Machines tried:''' Suchi's mac and SModelS <<BR>>
-'''Resolved:''' Yes    '''Date resolved:''' 16th may  <<BR>>
-'''Solution:''' updated SMSAnalysisFactory to new class structure <<BR>>
+'''Machines tried:''' Suchi's mac and SModelS <<BR>> '''Resolved:''' Yes    '''Date resolved:''' 16th may  <<BR>> '''Solution:''' updated SMSAnalysisFactory to new class structure <<BR>>
 
--------------------------------------------------------------------------------------------------------------------------
-'''Bug:''' Units from SMSAnalysisFactory do not seem to work <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' WW or UND <<BR>>
-'''Input_file:''' susyhit_slha.out <<BR>>
-'''Number of events:''' 10k <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-'''Screen output:''' 
+----------
+'''Bug:''' Units from SMSAnalysisFactory do not seem to work <<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' WW or UND <<BR>> '''Input_file:''' susyhit_slha.out <<BR>> '''Number of events:''' 10k <<BR>> '''SMSGlobals options:''' Defaults <<BR>> '''Screen output:'''
+
 {{{
 Traceback (most recent call last):
   File "./SMSmain.py", line 115, in <module>
@@ -664,27 +571,16 @@ Traceback (most recent call last):
   File "/Users/kulkarni/SMSDecomposition/SMSResults.py", line 187, in !getUpperLimitFromDictionary
     if mx==None: return Dict
   File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 352, in __cmp__
-    
+
   File "build/bdist.macosx-10.7-intel/egg/unum/__init__.py", line 269, in matchUnits
-    
+
 unum.!IncompatibleUnitsError: [GeV] can't be converted to []
 }}}
+'''Machines tried:''' Both my mac machine and SModelS <<BR>> '''Resolved:''' Yes  '''Date resolved:''' Unknown <<BR>>  '''Comment:''' cannot reproduce, please upload slha file (WW)<<BR>>  '''Comment:''' The issue resolved itself somehow, no idea how it has happened. (SuK)
 
-'''Machines tried:''' Both my mac machine and SModelS <<BR>>
-'''Resolved:''' Yes  '''Date resolved:''' Unknown <<BR>> 
-'''Comment:''' cannot reproduce, please upload slha file (WW)<<BR>> 
-'''Comment:''' The issue resolved itself somehow, no idea how it has happened. (SuK)
+----------
+'''Bug:''' SMSFactory does not seem to work <<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' WW, UnD <<BR>> '''Input_file:''' [[attachment:DESY_stop.slha]] <<BR>> '''Number of events:''' 100 <<BR>> '''SMSGlobals options:''' Defaults <<BR>> '''Screen output:'''
 
-
-
--------------------------------------------------------------------------------------------------------------------------
-'''Bug:''' SMSFactory does not seem to work <<BR>>
-'''Submitted by:''' Suchi <<BR>>
-'''For:''' WW, UnD <<BR>>
-'''Input_file:''' [[attachment:DESY_stop.slha]] <<BR>>
-'''Number of events:''' 100 <<BR>>
-'''SMSGlobals options:''' Defaults <<BR>>
-'''Screen output:''' 
 {{{
 Now generate elements
 GenerateElements: Wrong syntax
@@ -693,6 +589,4 @@ GenerateElements: Wrong syntax
 GenerateElements: Wrong syntax
 running pythia
 }}}
-'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>>
-'''Resolved:''' Yes    '''Date resolved:''' may 17th   <<BR>>
-'''Solution:''' the ATLAS results were looked for in the wrong directory
+'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>> '''Resolved:''' Yes    '''Date resolved:''' may 17th   <<BR>> '''Solution:''' the ATLAS results were looked for in the wrong directory
