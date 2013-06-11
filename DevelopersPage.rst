@@ -9,10 +9,10 @@
  * a CodeDiagram to map the overall code structure
  * ImportantLiterature -- papers we should be aware of
  * PrePrint progress on our document
- * a DocPage for code documentation 
+ * a [[http://smodels.hephy.at/SMSDecomposition|DocPage]] for code documentation 
  * List of various checks being performed is [[InternalCodDoc|here]], 
  * [[TalkMaterial|Talk material]]
- * http://smodels.hephy.at/SMSDecomposition  http://smodels.hephy.at/gallery/photos/
+ *   http://smodels.hephy.at/gallery/photos/
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
 <<MonthCalendar(SModelSCalendar)>>
 
