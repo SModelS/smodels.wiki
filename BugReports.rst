@@ -20,13 +20,9 @@ GetPlotLimit: Number of intermediate masses do not match histogram
 = Closed Reports =
 '''Bug:''' !DoCluster can decide to stop the clustering procedure when the cluster list is too large. SMSAnalysis.evaluateResults doesnt deal with the situation though, see line 191 <<BR>> '''Anchor:''' !ClusterBug <<Anchor(ClusterBug)>> <<BR>> '''Submitted by:''' WW <<BR>> '''For:''' Andre<<BR>> '''Input_file:''' FIXME will have to write the rest of the bug report later <<BR>> '''Number of events:''' <<BR>> '''SMSGlobals options:'''<<BR>>
 
-'''Screen output:'''
-
-{{{
-}}}
 '''Machines tried:''' <<BR>> '''Resolved:''' Yes '''Date resolved:''' 6-11-2013 '''Solution:''' Use unclustered (individual) masses, if clustering fails '''Suggestion:''' <<BR>>
 
-
+-----------
 
 '''Bug:''' Event decomposition does not work, Unum bug? <<BR>> '''Anchor:''' !UnumBug <<Anchor(UnumBug)>> <<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' Andre, WW <<BR>> '''Input_file:''' T1.slha <<BR>> '''Number of events:''' 50 K<<BR>> '''SMSGlobals options:''' Defaults specific analysis selected by command <<BR>> Tx = "T1" ana=["alphaT", "alphaT8TeV"]
 
