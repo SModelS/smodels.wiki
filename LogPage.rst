@@ -8,6 +8,12 @@
 
 == Code Log: ==
 
+=== 06-12-2013 ===
+ * All EAnalysis objects should contain a simple result/plot entry (one constraint and one plot). This is already taken care by Factory and by the split() function in SMSAnalysisList.py
+ * Moved MassDist to EAnalysis object (no more need to use ClusterTolls.DistAnalyses), since now each EAnalysis object just contains one plot
+ * Cleaned up GetPlotLimit and simplified the output. Now it only returns a single value = the plot limit for the input mass (Before it returned a list with several limits, one for each plot in EAnalysis. But since now EAnalysis corresponds to a simple plot, the old output has become redundant). '''This required a small change in the SMSmain.py file''' ''(sigmalimit = [Analysis.plots.values()[1][0],sigmalimit])''
+ 
+
 === 06-11-2013 ===
  * factorized XSecComputer (WW)
  * !ParticleNames.ptype -> !ParticleNames.getName (WW)
