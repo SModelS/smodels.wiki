@@ -14,7 +14,7 @@ GetPlotLimit: Number of intermediate masses do not match histogram
 GetPlotLimit: Number of intermediate masses do not match histogram
 GetPlotLimit: Number of intermediate masses do not match histogram
 }}}
-'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>> '''Resolved:''' No    '''Date resolved:'''   <<BR>> '''Solution:'''  '''Suggestion:''' check info.txt for this analysis, it should have something like, x: TChiChipmStauStauL: 050, TChipChimSlepSnu: 050, TChiChipmStauL: 050 (UnD/WW can you confirm?) <<BR>>
+'''Machines tried:''' Both Suchi's mac machine and SModelS <<BR>> '''Resolved:''' Maybe?    '''Date resolved:'''   <<BR>> '''Solution:'''  '''Suggestion:''' check info.txt for this analysis, it should have something like, x: TChiChipmStauStauL: 050, TChipChimSlepSnu: 050, TChiChipmStauL: 050 (UnD/WW can you confirm?) <<BR>> WW: I cannot reproduce the bug, can you try with the svn head to see if the problem still exists?
 
 ----------
 = Closed Reports =
