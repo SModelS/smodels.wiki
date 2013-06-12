@@ -9,6 +9,7 @@
 == To do list: ==
 '''1st Priority to do list'''
 
+ * Add output class for results and conditions (AL)
  *  Make small fixes in Factory and SMSResults.exist (UND)
  * "Loop" regression test  (Tx -> Decomposition -> Tx) [done for 15 easier cases] (UND, WW)
  * SLHA vs LHE test (SuK)
