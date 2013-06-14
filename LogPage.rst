@@ -8,6 +8,12 @@
 
 == Code Log: ==
 
+=== 06-13-2013 ===
+ * Introduced an output class to store the theoretical prediction and the corresponding upper limit for a given cluster in a given analysis.
+ * Introduced !ResultList in EAnalysis to store all the information about the theoretical predictions for the analysis and the corresponding experimental upper limit
+ * The old ouput format can be restored by using !ClusterOutput.oldformat(). '''See example in the new version of SMSmain.py'''
+     Even with oldformat there has been a small change in the conditions output, to make it more standard. Now it always returns a dictionary with a list of conditions for each weight
+
 === 06-12-2013 ===
  * All EAnalysis objects should contain a simple result/plot entry (one constraint and one plot). This is already taken care by Factory and by the split() function in SMSAnalysisList.py
  * Moved !MassDist to EAnalysis object (no more need to use !ClusterTools.!DistAnalyses), since now each EAnalysis object just contains one plot
