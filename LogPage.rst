@@ -8,6 +8,9 @@
 
 == Code Log: ==
 
+=== 06-16-2013 ===
+ * !FeynmanGraphs.draw now catches import errors: if pyfeyn is not installed, then .draw will simply do nothing.
+
 === 06-13-2013 ===
  * Introduced an output class to store the theoretical prediction and the corresponding upper limit for a given cluster in a given analysis.
  * Introduced !ResultList in EAnalysis to store all the information about the theoretical predictions for the analysis and the corresponding experimental upper limit
