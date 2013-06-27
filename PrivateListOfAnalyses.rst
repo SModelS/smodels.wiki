@@ -35,6 +35,12 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 == ATLAS ==
 <<Anchor(ATLAS)>>
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062|ATLAS-CONF-2013-062]] <<BR>> () || ||no || || ||﻿ || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061|ATLAS-CONF-2013-061]] <<BR>> () || ||no || || ||﻿ || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053|ATLAS-CONF-2013-053]] <<BR>> () || ||no || || ||﻿ || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049|ATLAS-CONF-2013-049]] <<BR>> () || ||no || || ||﻿ || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048|ATLAS-CONF-2013-048]] <<BR>> () || ||no || || ||﻿ || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047|ATLAS-CONF-2013-047]] <<BR>> () || ||no || || ||﻿ || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024|ATLAS-CONF-2013-024]]  <<BR>> (direct stop: ttbar+MET, 8 TeV, 20.5/fb) ||[[SmsDictionary#T2tt|T2tt]] ||yes ||AL, UND, SuK ||04-17-2013 ||05-15-2013 || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037|ATLAS-CONF-2013-037]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 20.7/fb) ||[[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||yes ||AL, UND ||04-17-2013 ||﻿05-15-2013 || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] <<BR>> (SS leptons+jets, 8 TeV, 20.7/fb) ||[[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T1tbtb|T1tbtb]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T7ChiSlep|T7ChiSlep]], [[SmsDictionary#T8ChiSlep|T8ChiSlep]] ||yes ||AL, UND ||06-07-2013 ||﻿﻿05-15-2013 ||'''Still can't find T5tttt''' ||
