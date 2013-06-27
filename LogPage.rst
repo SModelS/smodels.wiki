@@ -8,6 +8,9 @@
 
 == Code Log: ==
 
+=== 06-27-2013 ===
+ * introduced caching in SMSResults
+
 === 06-16-2013 ===
  * !FeynmanGraphs.draw now catches import errors: if pyfeyn is not installed, then .draw will simply do nothing.
 
