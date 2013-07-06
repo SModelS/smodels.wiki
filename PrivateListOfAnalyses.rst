@@ -27,7 +27,7 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 ||MonoJets8TeV ||[[SmsDictionary#T2ccFV|T2ccFV]] ||no || || || ||SUS-13-009<<BR>>pre-approved? ||
 ||SS8TeV ||[[SmsDictionary#T5WW|T5WW]] ||no || || || ||SUS-13-013<<BR>>pre-approved ||
 ||RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]],[[SmsDictionary#T1tttt|T1tttt]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13012|SUS-13-012]], conditionally preapproved ||
-||Razor8TeV ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13004|SUS-13-004]], preapproved ||
+||Razor8TeV ||[[SmsDictionary#T6bbHH|T6bbHH]],[[SmsDictionary#T2bb|T2bb]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13004|SUS-13-004]], preapproved ||
 ||RA48TeV-paper ||T1tttt, T1t1t, T5tttt ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13007|SUS-13-007]], when? ||
 
 
