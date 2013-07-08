@@ -4,6 +4,7 @@ This page contains UML diagrams for different parts of the project.
 
 <<TableOfContents()>>
 
+
 == EAnalysis class diagram ==
 
 {{attachment:EAnalysis class diagram.png}}
@@ -15,5 +16,13 @@ This page contains UML diagrams for different parts of the project.
 
 === vertical ===
 
+{{attachment:SMSDecomposition activity diagram.png}}
+
+[[attachment:SMSDecomposition activity diagram.png]]
+
 
 === horizontal ===
+
+{{attachment:SMSDecomposition activity diagram 2.png}}
+
+[[attachment:SMSDecomposition activity diagram 2.png]]
