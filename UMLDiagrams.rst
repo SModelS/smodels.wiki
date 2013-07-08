@@ -1,34 +1,9 @@
-#acl +DeveloperGroup:read,write,revert -All:write,read Default
-<<LockedPage()>>
-
 = UML diagrams =
-
-This page contains UML diagrams for different parts of the project.
-
-<<TableOfContents()>>
-
-
 == EAnalysis class diagram ==
-
-{{attachment:EAnalysis class diagram 3.png}}
-
-Original image: [[attachment:EAnalysis class diagram 3.png]]
-
-MS Visio 2010: [[attachment:EAnalysis class diagram 3.vsd]]
-
-PDF: [[attachment:EAnalysis class diagram 3.pdf]]
 
 
 == SMSmain activity diagram ==
+=== vertical ===
 
 
 === horizontal ===
-
-
-{{attachment:SMSDecomposition activity diagram 2-1.png}}
-
-Original image: [[attachment:SMSDecomposition activity diagram 2-1.png]]
-
-MS Visio 2010: [[attachment:SMSDecomposition activity diagram 2-1.vsd]]
-
-PDF: [[attachment:SMSDecomposition activity diagram 2-1.pdf]]
