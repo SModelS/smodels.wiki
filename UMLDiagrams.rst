@@ -10,6 +10,7 @@ This page contains UML diagrams for different parts of the project.
 {{attachment:EAnalysis class diagram.png}}
 
 Original image: [[attachment:EAnalysis class diagram.png]]
+
 MS Visio 2010: [[attachment:EAnalysis class diagram.vsd]]
 
 
@@ -20,6 +21,7 @@ MS Visio 2010: [[attachment:EAnalysis class diagram.vsd]]
 {{attachment:SMSDecomposition activity diagram.png}}
 
 Original image: [[attachment:SMSDecomposition activity diagram.png]]
+
 MS Visio 2010: [[attachment:SMSDecomposition activity diagram.vsd]]
 
 
@@ -28,4 +30,5 @@ MS Visio 2010: [[attachment:SMSDecomposition activity diagram.vsd]]
 {{attachment:SMSDecomposition activity diagram 2.png}}
 
 Original image: [[attachment:SMSDecomposition activity diagram 2.png]]
+
 MS Visio 2010: [[attachment:SMSDecomposition activity diagram 2.vsd]]
