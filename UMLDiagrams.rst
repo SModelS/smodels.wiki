@@ -9,7 +9,8 @@ This page contains UML diagrams for different parts of the project.
 
 {{attachment:EAnalysis class diagram.png}}
 
-[[attachment:EAnalysis class diagram.png]]
+Original image: [[attachment:EAnalysis class diagram.png]]
+MS Visio 2010: [[attachment:EAnalysis class diagram.vsd]]
 
 
 == SMSmain activity diagram ==
@@ -18,11 +19,13 @@ This page contains UML diagrams for different parts of the project.
 
 {{attachment:SMSDecomposition activity diagram.png}}
 
-[[attachment:SMSDecomposition activity diagram.png]]
+Original image: [[attachment:SMSDecomposition activity diagram.png]]
+MS Visio 2010: [[attachment:SMSDecomposition activity diagram.vsd]]
 
 
 === horizontal ===
 
 {{attachment:SMSDecomposition activity diagram 2.png}}
 
-[[attachment:SMSDecomposition activity diagram 2.png]]
+Original image: [[attachment:SMSDecomposition activity diagram 2.png]]
+MS Visio 2010: [[attachment:SMSDecomposition activity diagram 2.vsd]]
