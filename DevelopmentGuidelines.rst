@@ -5,6 +5,10 @@
  * Messages should be capitalized, short (50 chars or less) summaries.
  * The first word should be a verb (e.g. ` "Added" `, ` "Fixed" `, ` "Removed" `, ` "Implemented" `).
 
+||<#000000>||
+||<#00FF00> Git favors messages in imperative over past tense, as it matches the style of Git's internal log. I (Wolfgang Magerl) think it's more ''natural'' to write in past tense as it states what the person who wrote the commit message ''has'' done and not ''is'' doing right now (or what should be done).||
+||<#000000>||
+
 
 == Code documentation ==
 
@@ -19,6 +23,10 @@ If the name of a method or function alone does not clearly state its meaning, ad
 ||<#FFFF00> '''IMPORTANT:''' These coding guidelines do '''NOT''' yet apply!||
 ||<#000000>||
 ||<#FFFF00>||
+||<#000000>||
+
+||<#000000>||
+||<#00FF00> Some parts need further discussion. They are marked with a box like this one.||
 ||<#000000>||
 
 The general rules are listed in this article: [[http://www.python.org/dev/peps/pep-0008/]]
@@ -40,6 +48,11 @@ Here's an overview of the most important rules.
 || '''Methods''' || Same as functions. Use one leading underscore for pseudo private methods and instance variables. || `_private_method(self)` ||
 || '''Global variables''' || Same as functions. || `some_variable = 0` ||
 || '''Constants''' || Constants are usually defined on a module level and written in all capital letters with underscores separating words. || `SPEED_OF_LIGHT = 299792458` ||
+
+||<#000000>||
+||<#00FF00> [[PEP 8|http://www.python.org/dev/peps/pep-0008/]] favors underscores over camel case. As I (Wolfgang Magerl) ''grew up'' with Java, I'm more used to camel case and still think it's more appealing.||
+||<#000000>||
+
 
 
 === Code layout ===
