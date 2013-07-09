@@ -10,6 +10,7 @@
 
 === 07-09-2013 ===
  * SLHAdecomposer can now deal with xsec information
+ * SLHATools has now a method (FIXME which one?) to add xsec information to SLHA file
 
 === 06-27-2013 ===
  * introduced caching in SMSResults
