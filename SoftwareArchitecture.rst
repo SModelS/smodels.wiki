@@ -22,7 +22,7 @@
 == Technologies ==
 
  * Programming language: Python 2.7
- * Framework: ROOT
+ * Framework: ROOT (http://root.cern.ch)
  * External libraries: 
     * pyslha (http://www.insectnation.org/projects/pyslha)
     * pyfeyn (https://pyfeyn.hepforge.org/)
