@@ -13,7 +13,7 @@
  * Data access layer (DAO, if complexity demands it)
 
 
-== Vertical structure
+== Vertical structure ==
 
  * Entities
  * Domain model
