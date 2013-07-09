@@ -17,7 +17,8 @@
 
 == Software development ==
  * [[DevelopmentGuidelines|Development guidelines]]
- * [[UMLDiagrams|UML diagrams]]
+ * [[UMLDiagrams|UML diagrams]] for the current code
+ * [[SoftwareArchitecture|Software architecture]]
 
 <<MonthCalendar(SModelSCalendar)>>
 
