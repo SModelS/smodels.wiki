@@ -23,9 +23,10 @@
 
  * Programming language: Python 2.7
  * Framework: ROOT
- * External libraries:
-    * ?
-
+ * External libraries: 
+    * pyslha (http://www.insectnation.org/projects/pyslha)
+    * pyfeyn (https://pyfeyn.hepforge.org/)
+    * unum (http://home.scarlet.be/be052320/Unum.html)
 
 == Data persistence ==
 
