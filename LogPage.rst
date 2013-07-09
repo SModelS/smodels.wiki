@@ -8,6 +8,9 @@
 
 == Code Log: ==
 
+=== 07-09-2013 ===
+ * SLHAdecomposer can now deal with xsec information
+
 === 06-27-2013 ===
  * introduced caching in SMSResults
 
