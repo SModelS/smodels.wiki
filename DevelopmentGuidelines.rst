@@ -11,6 +11,7 @@
 
 ||<#000000>||
 ||<#00FF00> Git favors messages in imperative over past tense, as it matches the style of Git's internal log. I (Wolfgang Magerl) think it's more ''natural'' to write in past tense as it states what the person who wrote the commit message ''has'' done and not ''is'' doing right now (or what should be done).||
+|<#00FF00> Past tense seems to me more natural than imperative (WW).||
 ||<#000000>||
 
 
@@ -51,6 +52,7 @@ Here's an overview of the most important rules.
 
 ||<#000000>||
 ||<#00FF00> [[PEP 8|http://www.python.org/dev/peps/pep-0008/]] favors underscores over camel case. As I (Wolfgang Magerl) ''grew up'' with Java, I'm more used to camel case and still think it's more appealing.||
+||<#00FF00> We've used camel case throughout, so I propose we stick with it (WW). ||
 ||<#000000>||
 
 
