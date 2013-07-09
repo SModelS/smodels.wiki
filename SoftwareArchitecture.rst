@@ -11,3 +11,29 @@
  * Presentation layer (text output or UI, if necessary)
  * Service layer (only main program if no user interaction)
  * Data access layer (DAO, if complexity demands it)
+
+
+== Vertical structure
+
+ * Entities
+ * Domain model
+
+
+== Technologies ==
+
+ * Programming language: Python 2.7
+ * Framework: ROOT
+ * External libraries:
+    * ?
+
+
+== Data persistence ==
+
+||<#000000>||
+||<#00FF00> ?||
+||<#000000>||
+
+ * Files
+ * Database
+    * SQL
+    * NoSQL
