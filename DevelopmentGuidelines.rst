@@ -1,3 +1,7 @@
+||<#000000>||
+||<#00FF00> Some parts need further discussion. They are marked with a box like this one.||
+||<#000000>||
+
 == SVN ==
 
  * Always write commit messages: ` svn commit -m "Added class Test" `
@@ -20,13 +24,9 @@ If the name of a method or function alone does not clearly state its meaning, ad
 ||<#000000>||
 ||<#FFFF00>||
 ||<#000000>||
-||<#FFFF00> '''IMPORTANT:''' These coding guidelines do '''NOT''' yet apply!||
+||<#FFFF00> '''IMPORTANT:''' These coding conventions do '''NOT''' yet apply!||
 ||<#000000>||
 ||<#FFFF00>||
-||<#000000>||
-
-||<#000000>||
-||<#00FF00> Some parts need further discussion. They are marked with a box like this one.||
 ||<#000000>||
 
 The general rules are listed in this article: [[http://www.python.org/dev/peps/pep-0008/]]
