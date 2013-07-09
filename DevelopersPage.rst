@@ -20,6 +20,7 @@
  * [[UMLDiagrams|UML diagrams]] for the current code
  * [[SoftwareArchitecture|Software architecture]]
  * [[DesignDocument|Design document]]
+ * [[Requirements]]
 
 <<MonthCalendar(SModelSCalendar)>>
 
