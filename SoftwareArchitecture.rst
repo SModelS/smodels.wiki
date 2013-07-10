@@ -31,7 +31,7 @@
 == Data persistence ==
 
 ||<#000000>||
-||<#00FF00> ?||
+||<#00FF00> Are there any benefits in favoring a DBMS over the current file based structure? (WM) ||
 ||<#000000>||
 
  * Files
