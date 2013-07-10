@@ -12,7 +12,7 @@
 
 == Exception handling ==
 
-The current code features little exception handling and there seems to be no pattern behind it.
+The current code features little exception handling and there seems to be no pattern behind it. Maybe the implementation of runtime exceptions could reduce duplicated code.
 
 
 == Logging ==
