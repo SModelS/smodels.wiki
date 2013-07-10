@@ -1,3 +1,5 @@
+= Software architecture =
+
 ||<#000000>||
 ||<#00FF00> ''Some parts need further discussion. They are marked with a green box like this one.''||
 ||<#000000>||
