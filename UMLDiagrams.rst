@@ -13,6 +13,8 @@ Original image: [[attachment:EAnalysis class diagram.png]]
 
 MS Visio 2010: [[attachment:EAnalysis class diagram.vsd]]
 
+XML Drawing: [[attachment:EAnalysis class diagram.vdx]]
+
 
 == SMSmain activity diagram ==
 
