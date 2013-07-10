@@ -1,11 +1,11 @@
 ||<#000000>||
-||<#00FF00> Some parts need further discussion. They are marked with a box like this one.||
+||<#00FF00> ''Some parts need further discussion. They are marked with a green box like this one.''||
 ||<#000000>||
 
 == Horizontal structure ==
 
 ||<#000000>||
-||<#00FF00> I (WM) suggest a 3-tier architecture. The the details depend on the final requirements.||
+||<#00FF00> I suggest a 3-tier architecture. The the details depend on the final requirements. (WM)||
 ||<#000000>||
 
  * Presentation layer (text output or UI, if necessary)
