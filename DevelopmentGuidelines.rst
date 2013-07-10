@@ -1,6 +1,7 @@
 ||<#000000>||
-||<#00FF00> Some parts need further discussion. They are marked with a box like this one.||
+||<#00FF00> ''Some parts need further discussion. They are marked with a green box like this one.''||
 ||<#000000>||
+
 
 == SVN ==
 
@@ -10,7 +11,7 @@
  * The first word should be a verb (e.g. ` "Added" `, ` "Fixed" `, ` "Removed" `, ` "Implemented" `).
 
 ||<#000000>||
-||<#00FF00> Git favors messages in imperative over past tense, as it matches the style of Git's internal log. I (WM) think it's more ''natural'' to write in past tense as it states what the person who wrote the commit message ''has'' done and not ''is'' doing right now (or what should be done).||
+||<#00FF00> Git favors messages in imperative over past tense, as it matches the style of Git's internal log. I think it's more ''natural'' to write in past tense as it states what the person who wrote the commit message ''has'' done and not ''is'' doing right now (or what should be done). (WM)||
 ||<#00FF00> Past tense seems to me more natural than imperative (WW).||
 ||<#000000>||
 
