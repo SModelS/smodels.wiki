@@ -52,7 +52,7 @@ Here's an overview of the most important rules.
 || '''Constants''' || Constants are usually defined on a module level and written in all capital letters with underscores separating words. || `SPEED_OF_LIGHT = 299792458` ||
 
 ||<#000000>||
-||<#00FF00> [[PEP 8|http://www.python.org/dev/peps/pep-0008/]] favors underscores over camel case. As I (Wolfgang Magerl) ''grew up'' with Java, I'm more used to camel case and still think it's more appealing.||
+||<#00FF00> [[http://www.python.org/dev/peps/pep-0008/|PEP 8]] favors underscores over camel case. As I ''grew up'' with Java, I'm more used to camel case and still think it's more appealing. (WM)||
 ||<#00FF00> We've used camel case throughout, so I propose we stick with it (WW). ||
 ||<#000000>||
 
