@@ -12,6 +12,8 @@
 
 == Exception handling ==
 
+The current code features little exception handling and there seems to be no pattern behind it.
+
 
 == Logging ==
 
