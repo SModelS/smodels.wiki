@@ -14,6 +14,13 @@
  * Service layer (only main program if no user interaction)
  * Data access layer (DAO, if complexity demands it)
 
+=== Presentation layer ===
+
+Currently, the main program can only be executed and additional parameters are not being parsed. Although there are several options throughout the program, they are hardcoded and have to be changed by hand. There are basically two ways to improve this behavior:
+
+ # Parse command line arguments (` argv `)
+ # Implement a simple command line interface to wait for user input (` input `)
+
 
 == Vertical structure ==
 
