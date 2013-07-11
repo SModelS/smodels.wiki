@@ -47,6 +47,6 @@ logger.info('Updating records ...')
 logger.info('Finish updating records')
 }}}
 
- * ` logging.basicConfig(level=logging.INFO) ` sets the logging level to ` INFO `: only log messages with level ` INFO ` and higher (` WARNING `, ` ERROR `, ` CRITICAL `) are being displayed. If you want to display ` DEBUG ` messages as well, set ` level=logging.DEBUG `.
- * ` logger = logging.getLogger(__name__) ` sets the name of the logger to the name of the current module. This is important, when you use loggers in multiple modules.
+ * `logging.basicConfig(level=logging.INFO) ` sets the logging level to ` INFO `: only log messages with level ` INFO ` and higher (` WARNING `, ` ERROR `, ` CRITICAL `) are being displayed. If you want to display ` DEBUG ` messages as well, set ` level=logging.DEBUG `.
+ * `logger = logging.getLogger(__name__) ` sets the name of the logger to the name of the current module. This is important, when you use loggers in multiple modules.
  * Output: ` severity:logger name:message `
