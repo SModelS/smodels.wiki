@@ -27,6 +27,11 @@ In ''test driven development'' (TDD) each method in a class should be testes by 
 
 Unit tests should be written by the developer, who wrote the corresponding methods. For example, if someone else makes changes to these methods, the tests should still be intact. This can be checked easily just by running the automated test. If these changed methods are used in various locations in the code, it can be rather difficult to check the integrity by hand. Unit tests can produce relief in this case, when used appropriately.
 
+=== Test driven development (TDD) ===
+
+ ''"Test-driven development (TDD) is a software development process that relies on the repetition of a very short development cycle: first the developer writes an (initially failing) automated test case that defines a desired improvement or new function, then produces the minimum amount of code to pass that test, and finally refactors the new code to acceptable standards."''
+   [[http://en.wikipedia.org/wiki/Test-driven_development]]
+
 
 === Basic example ===
 
