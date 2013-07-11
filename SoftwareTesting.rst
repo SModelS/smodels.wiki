@@ -15,3 +15,45 @@
 ||<#000000>||
 ||<#00FF00> If necessary, we could apply ''test driven development'' (TDD). Although the development time seems to rise in this process, it allows others to make changes in the code while maintaining overall integrity. (WM)  Yes, I very much want to go in that direction. Currently we have these simple regression test scripts (see above), but there's much room for improvement (WW). ||
 ||<#000000>||
+
+[[http://docs.python.org/2/library/unittest.html]]
+
+
+=== How unit tests work ===
+
+In ''test driven development'' (TDD) each method in a class should be testes by unit tests in a ''test suite''. These test suites are then run by a ''test runner''. In the test suites you perform different operations with the method, which should be tested. At the end of each test you check if the results are intended by calling an [[http://docs.python.org/2/library/unittest.html#assert-methods|assert method]]. Unit tests are usually placed in a separate package often called ` test `.
+
+
+=== Basic example ===
+
+{{{
+import random
+import unittest
+
+class TestSequenceFunctions(unittest.TestCase):
+
+    def setUp(self):
+        self.seq = range(10)
+
+    def test_shuffle(self):
+        # make sure the shuffled sequence does not lose any elements
+        random.shuffle(self.seq)
+        self.seq.sort()
+        self.assertEqual(self.seq, range(10))
+
+        # should raise an exception for an immutable sequence
+        self.assertRaises(TypeError, random.shuffle, (1,2,3))
+
+    def test_choice(self):
+        element = random.choice(self.seq)
+        self.assertTrue(element in self.seq)
+
+    def test_sample(self):
+        with self.assertRaises(ValueError):
+            random.sample(self.seq, 20)
+        for element in random.sample(self.seq, 5):
+            self.assertTrue(element in self.seq)
+
+if __name__ == '__main__':
+    unittest.main()
+}}}
