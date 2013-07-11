@@ -19,28 +19,30 @@ The current code features little exception handling and there seems to be no pat
 
 [[http://docs.python.org/2/library/logging.html]]
 
+[[http://docs.python.org/2/howto/logging.html#logging-basic-tutorial]]
+
 Use log levels according to these specifications:
 
  * '''DEBUG''': for development purposes, output is usually disabled
- * '''INFO''': general information on program events (especially if they're computationally intensive)
- * '''WARNING''': important notice but not an '''ERROR''', e.g. wrong input data format
- * '''ERROR''': program error, that does not cause the program to halt , e.g. when an exception is thrown, I/O error
+ * '''INFO''': general information on program events, confirms that something is working as intended
+ * '''WARNING''': important notice but not an '''ERROR''', something unexpected has happened, may result in problems in the near future, but the program is continuing, e.g. wrong input data format, disk space low
+ * '''ERROR''': program error, some action could not be performed, but it does not cause the program to halt , e.g. when an exception is thrown, I/O error
  * '''CRITICAL''': something really bad happens and the program cannot continue, e.g. no remaining space on hard drive
  
-Use `log` as default name for logger object.
+Use `logger` as default name for logger object.
 
 Example:
 
 {{{#!highlight python
 import logging
 logging.basicConfig(level=logging.INFO)
-log = logging.getLogger(__name__)
+logger = logging.getLogger(__name__)
 
-log.info('Start reading database')
+logger.info('Start reading database')
 # read database here
 records = {'john': 55, 'tom': 66}
-log.debug('Records: %s', records)
-log.info('Updating records ...')
+logger.debug('Records: %s', records)
+logger.info('Updating records ...')
 # update records here
-log.info('Finish updating records')
+logger.info('Finish updating records')
 }}}
