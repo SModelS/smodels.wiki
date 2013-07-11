@@ -11,8 +11,8 @@
  * The first word should be a verb (e.g. ` "Added" `, ` "Fixed" `, ` "Removed" `, ` "Implemented" `).
 
 ||<#000000>||
-||<#00FF00> Git favors messages in imperative over past tense, as it matches the style of Git's internal log. I think it's more ''natural'' to write in past tense as it states what the person who wrote the commit message ''has'' done and not ''is'' doing right now (or what should be done). (WM)||
-||<#00FF00> Past tense seems to me more natural than imperative (WW).||
+||<#AAFFAA> Git favors messages in imperative over past tense, as it matches the style of Git's internal log. I think it's more ''natural'' to write in past tense as it states what the person who wrote the commit message ''has'' done and not ''is'' doing right now (or what should be done). (WM)||
+||<#FFCCFF> Past tense seems to me more natural than imperative (WW).||
 ||<#000000>||
 
 
@@ -52,8 +52,8 @@ Here's an overview of the most important rules.
 || '''Constants''' || Constants are usually defined on a module level and written in all capital letters with underscores separating words. || `SPEED_OF_LIGHT = 299792458` ||
 
 ||<#000000>||
-||<#00FF00> [[http://www.python.org/dev/peps/pep-0008/|PEP 8]] favors underscores over camel case. As I ''grew up'' with Java, I'm more used to camel case and still think it's more appealing. (WM)||
-||<#00FF00> We've used camel case throughout, so I propose we stick with it (WW). ||
+||<#AAFFAA> [[http://www.python.org/dev/peps/pep-0008/|PEP 8]] favors underscores over camel case. As I ''grew up'' with Java, I'm more used to camel case and still think it's more appealing. (WM)||
+||<#FFCCFF> We've used camel case throughout, so I propose we stick with it (WW). ||
 ||<#000000>||
 
 
