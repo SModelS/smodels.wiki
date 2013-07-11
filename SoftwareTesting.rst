@@ -6,7 +6,7 @@
 
 ||<#000000>||
 ||<#00FF00> How is the code tested at this point? Who will be notified about bugs when they're discovered? (WM).||
-||<#AAFFAA> Currently there are these simple hand-made tests in ./regression, but nobody is notified, and they are not used by anyone but me (WW).||
+||<#FFAAFF> Currently there are these simple hand-made tests in ./regression, but nobody is notified, and they are not used by anyone but me (WW).||
 ||<#00FF00> Also, a migration from these hand-made tests to a standard solution should be envisaged. So on summary: there is much room for improvement here, suggestions are welcome (WW). ||
 ||<#000000>||
 
