@@ -26,7 +26,7 @@ In ''test driven development'' (TDD) each method in a class should be testes by 
 
 === Basic example ===
 
-{{{
+{{{#!highlight python
 import random
 import unittest
 
