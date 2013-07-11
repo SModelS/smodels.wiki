@@ -23,6 +23,10 @@
 
 In ''test driven development'' (TDD) each method in a class should be testes by unit tests in a ''test suite''. These test suites are then run by a ''test runner''. In the test suites you perform different operations with the method, which should be tested. At the end of each test you check if the results are intended by calling an [[http://docs.python.org/2/library/unittest.html#assert-methods|assert method]]. Unit tests are usually placed in a separate package often called ` test `.
 
+=== Why unit tests? ===
+
+Unit tests should be written by the developer, who wrote the corresponding methods. For example, if someone else makes changes to these methods, the tests should still be intact. This can be checked easily just by running the automated test. If these changed methods are used in various locations in the code, it can be rather difficult to check the integrity by hand. Unit tests can produce relief in this case, when used appropriately.
+
 
 === Basic example ===
 
