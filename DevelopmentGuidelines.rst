@@ -44,16 +44,17 @@ Here's an overview of the most important rules.
 === Naming conventions ===
 
 || ''Entity'' || ''Rule'' || ''Example'' ||
-|| '''Packages and modules''' || Modules should have short, all-lowercase names. Underscores can be used in the module name if it improves readability. Python packages should also have short, all-lowercase names, although the use of underscores is discouraged. || `sms_data_objects` ||
+|| '''Packages and modules''' || Modules should have short, all-lowercase names. --(Underscores)-- Lower camelCase can be used in the module name if it improves readability. Python packages should also have short, all-lowercase names, although the use of --(underscores)-- lower camelCase is discouraged. || `smsDataObjects` ||
 || '''Classes''' || Almost without exception, class names use the ''upper `CamelCase`'' convention. Classes for internal use have a leading underscore in addition. || `ClusterOutput` ||
-|| '''Functions''' || Function names should be lowercase, with words separated by underscores as necessary to improve readability. || `evaluate_cluster(self)` ||
-|| '''Methods''' || Same as functions. Use one leading underscore for pseudo private methods and instance variables. || `_private_method(self)` ||
-|| '''Global variables''' || Same as functions. || `some_variable = 0` ||
+|| '''Functions''' || Function names should be lowercase, with --(words separated by underscores)-- lower camelCase as necessary to improve readability. || `someFunction(self)` ||
+|| '''Methods''' || Same as functions. Use one leading underscore for pseudo private methods and instance variables. || `_privateMethod(self)` ||
+|| '''Global variables''' || Same as functions. || `someVariable = 0` ||
 || '''Constants''' || Constants are usually defined on a module level and written in all capital letters with underscores separating words. || `SPEED_OF_LIGHT = 299792458` ||
 
 ||<#000000>||
 ||<#AAFFAA> [[http://www.python.org/dev/peps/pep-0008/|PEP 8]] favors underscores over camel case. As I ''grew up'' with Java, I'm more used to camel case and still think it's more appealing. (WM)||
 ||<#FFCCFF> We've used camel case throughout, so I propose we stick with it (WW). ||
+||<#AAFFAA> I've changed the conventions. They all use camelCase now. Packages and modules should still be all lowercase. (WM) ||
 ||<#000000>||
 
 
