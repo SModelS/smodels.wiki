@@ -33,7 +33,7 @@
 == Data persistence ==
 
 ||<#000000>||
-||<#00FF00> Are there any benefits in favoring a DBMS over the current file based structure? (WM) ||
+||<#00FF00> Are there any benefits in favoring a DBMS over the current file based structure? (WM) I think not: performance is not an issue. For 'production', the database is read-only, so we can even cache everything (added a caching feature recently). And I see it as a big plus to be able to access the data with regular unix tools like grep, cat, etc (WW) ||
 ||<#000000>||
 
  * Files
