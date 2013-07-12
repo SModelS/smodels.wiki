@@ -9,6 +9,9 @@
 == Code Log: ==
 
 === 07-11-2013 ===
+ * SLHATools.uniqueName gives a unique identifier to an SLHA file, based on the parameters
+
+=== 07-11-2013 ===
  * Important structural changes. Should have minimal effect on the end-user, except for:
     * '''Now XSecComputer.compute MUST BE called before SMSAnalysisxx.load()!!'''
     * The output in !ListOfAnalysis has been modified. Now the elements in each analysis are simpler structures containing a !MassWeightList and a particle string (more below).
@@ -26,7 +29,7 @@
 
 === 07-09-2013 ===
  * SLHAdecomposer can now deal with xsec information
- * SLHATools has now a method (FIXME which one?) to add xsec information to SLHA file
+ * SLHATools has now the method writeXSectionToSLHAFile to add xsec information to SLHA file
 
 === 06-27-2013 ===
  * introduced caching in SMSResults
