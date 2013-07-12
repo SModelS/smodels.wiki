@@ -29,7 +29,7 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 ||RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]],[[SmsDictionary#T1tttt|T1tttt]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13012|SUS-13-012]], approval jul 15th ||
 ||Razor8TeV ||[[SmsDictionary#T6bbHH|T6bbHH]],[[SmsDictionary#T2bb|T2bb]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13004|SUS-13-004]], preapproved ||
 ||RA48TeV-paper ||T1tttt, T1t1t, T5tttt ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13007|SUS-13-007]], when? ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|Weakinos8TeV]] <<BR>> (8 TeV, 19.2/fb) ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]],<<BR>>[[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TChiWZ|TChiWZ]], <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]] ||no || || ||  || approval jul 15th ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|Weakinos8TeV]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]],<<BR>>[[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TChiWZ|TChiWZ]], <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]] ||no || || ||  || approval jul 15th ||
 
 
 
