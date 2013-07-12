@@ -11,13 +11,13 @@
 === 07-11-2013 ===
  * Important structural changes. Should have minimal effect on the end-user, except for:
     * Now XSecComputer.compute MUST BE called before SMSAnalysisxx.load()!!
-    * The output in ListOfAnalysis has been modified. Now the elements in each analysis are simpler structures containing a MassWeightList and a particle string (more below).
+    * The output in !ListOfAnalysis has been modified. Now the elements in each analysis are simpler structures containing a !MassWeightList and a particle string (more below).
        I have adapted SMSmain to properly print the output
  * ''There have been no changes in the final result structure (Analysis.ResultList)''
  * The main changes include:
     * Added 2 new topology classes: ATop (to hold analysis topologies) and CTop (to hold cluster topologies)
     * Each new topology now holds a list of elements and have different addElement methods. Now GTop is more economical and the relevant methods haven been moved to the new topologies
-    * ATop holds analysis elements (AElement), each one containing just the particle list in string format and a list of "MassWeight" objects. MassWeight objects just hold a mass array and its respective weight. This way all the clumsiness of nested mass arrays and nested weights in EElements (inside EAnalysis.Top.ElList) has been avoided
+    * ATop holds analysis elements (AElement), each one containing just the particle list in string format and a list of "!MassWeight" objects. !MassWeight objects just hold a mass array and its respective weight. This way all the clumsiness of nested mass arrays and nested weights in EElements (inside EAnalysis.Top.ElList) has been avoided
     * CTop hols cluster elements (CElement), which are even simpler: just contain the particle list in string format and the respective weight. At this level the element no longer holds information about its mass, since all elements in the same CTop must contain the same mass, which is now stored in CTop.clustermass
  * clusterTopology has become obsolete. Now to generate a CTop object from a ATop object one can simply call CTop(ATop,masscluster)
  * evaluateCluster now belongs to CTop
