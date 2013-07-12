@@ -10,7 +10,7 @@
 
 === 07-11-2013 ===
  * Important structural changes. Should have minimal effect on the end-user, except for:
-    * Now XSecComputer.compute MUST BE called before SMSAnalysisxx.load()!!
+    * '''Now XSecComputer.compute MUST BE called before SMSAnalysisxx.load()!!'''
     * The output in !ListOfAnalysis has been modified. Now the elements in each analysis are simpler structures containing a !MassWeightList and a particle string (more below).
        I have adapted SMSmain to properly print the output
  * ''There have been no changes in the final result structure (Analysis.!ResultList)''
