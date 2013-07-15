@@ -7,7 +7,7 @@
 == Horizontal structure ==
 
 ||<#000000>||
-||<#AAFFAA> I suggest a 3-tier architecture. The the details depend on the final requirements. (WM)||
+||<#AAFFAA> I suggest a 3-tier architecture. The details depend on the final requirements. (WM)||
 ||<#000000>||
 
  * Presentation layer (text output or UI, if necessary)
