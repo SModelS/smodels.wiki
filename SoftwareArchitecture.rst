@@ -42,9 +42,7 @@ Currently, the main program can only be executed and additional parameters are n
 ||<#000000>||
 ||<#AAFFAA> Are there any benefits in favoring a DBMS over the current file based structure? (WM)||
 ||<#FFCCFF> I think not: performance is not an issue. The database is actually very small. For 'production', the database is read-only, so we can even cache everything (added a caching feature recently). And I see it as a big plus to be able to access the data with regular unix primitives like grep, cat, cp, etc (WW) ||
+||<#AAFFAA> So files it is.
 ||<#000000>||
 
- * Files
- * Database
-    * SQL
-    * NoSQL
+Data is stored in files directly in the project folder. 
