@@ -75,5 +75,6 @@ if __name__ == '__main__':
 
  * A class derived from ` unittest.TestCase ` like ` TestSequenceFunctions ` in the example above is called a test case. It is the smallest testable unit.
  * A test case can contain several test methods like ` testShuffle()`, ` testChoice() ` or ` testChoice() ` in the example above.
- * Before each test method ` setUp() ` is called. You can override it and prepare objects or variables, which are used in the test methods below.
- * After each test method ` tearDown() ` is called. You can close resources in here or revert changes made to the file system during test methods.
+ * Before each test method ` setUp() ` is called. You can override it to prepare objects or variables, which are used in the test methods below.
+ * After each test method ` tearDown() ` is called. You can override it to close resources in here or revert changes made to the file system during test methods.
+ * `setUp() ` and ` tearDown() ` do not have to be implemented.
