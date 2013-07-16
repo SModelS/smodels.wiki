@@ -16,7 +16,7 @@
    * Instead of returning the CMdic dictionary with cross-section information, now a XSecInfoList object is returned with key !XsecList
  * Major changes in how the cross-section information is generated and stored:
    * The cross-sections to be computed/analysed can be defined in the main file using !CrossSection.XSecInfoList('string listing the cross-sections') and storing the result in !CrossSection.XSectionInfo. If not defined, whenever this information is required, it will be generated with default values and a warning message will be printed.
-    * The !CrossSection.!XSectionInfo object is used by:
+   * The !CrossSection.XSectionInfo object is used by:
        * XSecComputer.compute to decide which cross-sections to compute
        * SLHATools.writeXSecToSLHAFile to decide which cross-sections to compute and write to file
        * SLHADecomposer.decompose: ONLY if reading cross-sections from file, it is used to select which cross-sections to get from file
