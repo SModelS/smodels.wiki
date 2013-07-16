@@ -50,7 +50,7 @@ class TestSequenceFunctions(unittest.TestCase):
     def tearDown(self):
         pass
 
-    def test_shuffle(self):
+    def testShuffle(self):
         # make sure the shuffled sequence does not lose any elements
         random.shuffle(self.seq)
         self.seq.sort()
@@ -59,11 +59,11 @@ class TestSequenceFunctions(unittest.TestCase):
         # should raise an exception for an immutable sequence
         self.assertRaises(TypeError, random.shuffle, (1,2,3))
 
-    def test_choice(self):
+    def testChoice(self):
         element = random.choice(self.seq)
         self.assertTrue(element in self.seq)
 
-    def test_sample(self):
+    def testChoice(self):
         with self.assertRaises(ValueError):
             random.sample(self.seq, 20)
         for element in random.sample(self.seq, 5):
@@ -73,4 +73,7 @@ if __name__ == '__main__':
     unittest.main()
 }}}
 
- * setUp() and tearDown() are executed 
+ * A class derived from ` unittest.TestCase ` like ` TestSequenceFunctions ` in the example above is called a test case. It is the smallest testable unit.
+ * A test case can contain several test methods like ` testShuffle()`, ` testChoice() ` or ` testChoice() ` in the example above.
+ * Before each test method ` setUp() ` is called. You can override it and prepare objects or variables, which are used in the test methods below.
+ * After each test method ` tearDown() ` is called. You can close resources in here or revert changes made to the file system during test methods.
