@@ -20,7 +20,7 @@
        * XSecComputer.compute to decide which cross-sections to compute
        * SLHATools.writeXSecToSLHAFile to decide which cross-sections to compute and write to file
        * SLHADecomposer.decompose to select which cross-sections to get from SLHA file (''ONLY if reading cross-sections from file'')
-       * SMSAnalysis.generateElements to decide which labels refer to the sqrts value of the analysis and generate the appropriate WeightFormat dictionary
+       * SMSAnalysis.generateElements to decide which labels refer to the sqrts value of the analysis and generate the appropriate !WeightFormat dictionary
 
 === 07-12-2013 ===
  * SLHATools.uniqueName gives a unique identifier to an SLHA file, based on the parameters
