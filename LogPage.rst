@@ -9,15 +9,21 @@
 == Code Log: ==
 
 === 07-16-2013 ===
+ * New classes introduced in CrossSection.py to store cross-section information (!SingleXSecInfo and !XSecInfoList). Replaces old CMdic dictionary.
  * Major changes in XSecComputer.compute:
-   * Now the sqrts values and the order of the cross-sections to be computed are no longer hard-coded. They can be selected by XsecsInfo or !CrossSection.!XSecInfoList.
+   * Now the sqrts values and the order of the cross-sections to be computed are no longer hard-coded. They can be selected by !XsecsInfo or !CrossSection.!XSectionInfo.
     Any list of cross-sections can be chosen. However for now we just have NLO and NLL k-factors for 7 and 8 TeV. If no cross-section information is found,
     default values will be used and a warning message will be printed
    * There is an additional option to generate random (tempfile) lhe file names: tmpfiles (default=False -> fort_xx.68 format is used)
    * Instead of returning the CMdic dictionary with cross-section information, now a !XSecInfoList object is returned with key !XsecList
-
- * Major changes in how the cross-section information is generated and stored. The cross-sections to be computed/analysed can be defined in the main file using !CrossSection.XSecInfoList('string listing the cross-sections'). This information is used by:
-    * 
+ * Major changes in how the cross-section information is generated and stored:
+   * The cross-sections to be computed/analysed can be defined in the main file using !CrossSection.!XSecInfoList('string listing the cross-sections') and storing the result in 
+     !CrossSection.!XSectionInfo. If not defined, whenever this information is required, it will be generated with default values and a warning message will be printed.
+    * The !CrossSection.!XSectionInfo object is used by:
+       * XSecComputer.compute to decide which cross-sections to compute
+       * SLHATools.writeXSecToSLHAFile to decide which cross-sections to compute and write to file
+       * SLHADecomposer.decompose: ONLY if reading cross-sections from file, it is used to select which cross-sections to get from file
+       * SMSAnalysis.generateElements to decide which labels refer to the sqrts value of the analysis
 
 === 07-12-2013 ===
  * SLHATools.uniqueName gives a unique identifier to an SLHA file, based on the parameters
