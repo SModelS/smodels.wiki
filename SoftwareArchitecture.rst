@@ -23,7 +23,7 @@ Currently, the main program can only be executed and additional parameters are n
 
 ||<#000000>||
 ||<#AAFFAA> WW: I tend to see SMSDecomposition as a library, rather than a program. The current main program is Suchi's routine for running everything, maybe, if Suchi's ok with it, we move the current SMSmain.py to svn/PioneerScan/code/  and replace 
-SMSDecomposition/SMSmain.py with a basic skeleton executable, documenting our default use case: take an SLHA file, decompose with the SLHADecomposer, compute the cross sections, check against the experimental results. 
+SMSDecomposition/SMSmain.py with a basic skeleton executable, documenting our default use case: take an SLHA file, decompose with the SLHADecomposer, compute the cross sections, check against the experimental results. ||
 ||<#000000>||
 
 
