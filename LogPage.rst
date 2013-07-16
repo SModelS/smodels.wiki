@@ -19,7 +19,7 @@
    * The !CrossSection.XSectionInfo object is used by:
        * XSecComputer.compute to decide which cross-sections to compute
        * SLHATools.writeXSecToSLHAFile to decide which cross-sections to compute and write to file
-       * SLHADecomposer.decompose: ONLY if reading cross-sections from file, it is used to select which cross-sections to get from file
+       * SLHADecomposer.decompose to select which cross-sections to get from SLHA file (''ONLY if reading cross-sections from file, it is'')
        * SMSAnalysis.generateElements to decide which labels refer to the sqrts value of the analysis
 
 === 07-12-2013 ===
