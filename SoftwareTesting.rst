@@ -47,6 +47,9 @@ class TestSequenceFunctions(unittest.TestCase):
     def setUp(self):
         self.seq = range(10)
 
+    def tearDown(self):
+        pass
+
     def test_shuffle(self):
         # make sure the shuffled sequence does not lose any elements
         random.shuffle(self.seq)
@@ -69,3 +72,5 @@ class TestSequenceFunctions(unittest.TestCase):
 if __name__ == '__main__':
     unittest.main()
 }}}
+
+ * setUp() and tearDown() are executed 
