@@ -9,7 +9,7 @@
 == Code Log: ==
 
 === 07-16-2013 ===
- * New classes introduced in CrossSection.py to store cross-section information (!SingleXSecInfo and !XSecInfoList). Replaces old CMdic dictionary.
+ * New classes introduced in !CrossSection.py to store cross-section information (SingleXSecInfo and XSecInfoList). Replaces old CMdic dictionary.
  * Major changes in XSecComputer.compute:
    * Now the sqrts values and the order of the cross-sections to be computed are no longer hard-coded. They can be selected by !XsecsInfo or !CrossSection.!XSectionInfo.
     Any list of cross-sections can be chosen. However for now we just have NLO and NLL k-factors for 7 and 8 TeV. If no cross-section information is found,
