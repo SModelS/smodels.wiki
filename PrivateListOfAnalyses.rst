@@ -15,7 +15,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] <<BR>> (>=3 leptons, 8 TeV, 9.2/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||AL, UND, SuK ||04-16-2013 ||﻿05-15-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2tt|T2tt]], <<BR>> [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1bbbb|T1bbbb]] ||yes ||AL, UND, SuK ||04-16-2013 ||﻿﻿05-15-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] ||[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]],[[SmsDictionary#T7btbtWW|T7btbtWW]],[[SmsDictionary#T6bbZZ|T6bbZZ]] ||yes ||AL, UND ||06-07-2013 ||﻿05-17-2013 || ||
-
+|| RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]] ||yes || 18-07-2013|| || ||
 
 
 
