@@ -17,7 +17,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] ||[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]],[[SmsDictionary#T7btbtWW|T7btbtWW]],[[SmsDictionary#T6bbZZ|T6bbZZ]] ||yes ||AL, UND ||06-07-2013 ||﻿05-17-2013 || ||
 || RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]] ||yes || || 07-18-2013|| || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]],<<BR>>[[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TChiWZ|TChiWZ]], <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]] ||yes || || 07-18-2013  ||  || some additional observed lines are still missing ||
-||SUS-13-013 ||[[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T7btWbtW|T7btWbtW]],  [[SmsDictionary#T1tsttst|T1tsttst]] || yes || || 07-18-2ß13 || || ||
+||SUS-13-013 ||[[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T7btWbtW|T7btWbtW]],  [[SmsDictionary#T1tsttst|T1tsttst]] || yes || || 07-18-2013 || || ||
 == CMS Future ==
 <<Anchor(CMSFuture)>>
 
