@@ -23,7 +23,6 @@ To list the analyses already "analyzed" and included and the ones to be included
 
 http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&dataset=All
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
-||RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]]||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13012|SUS-13-012]], approval jul 15th ||
 ||Razor8TeV ||[[SmsDictionary#T6bbHH|T6bbHH]],[[SmsDictionary#T2bb|T2bb]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13004|SUS-13-004]], preapproved ||
 ||RA48TeV-paper ||T1tttt, T1t1t, T5tttt ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13007|SUS-13-007]], when? ||
 ||MonoJets8TeV ||[[SmsDictionary#T2ccFV|T2ccFV]] ||no || || || ||SUS-13-009<<BR>>pre-approved? ||
