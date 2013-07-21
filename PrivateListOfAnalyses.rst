@@ -15,9 +15,9 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] <<BR>> (>=3 leptons, 8 TeV, 9.2/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||AL, UND, SuK ||04-16-2013 ||﻿05-15-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2tt|T2tt]], <<BR>> [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1bbbb|T1bbbb]] ||yes ||AL, UND, SuK ||04-16-2013 ||﻿﻿05-15-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] ||[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]],[[SmsDictionary#T7btbtWW|T7btbtWW]],[[SmsDictionary#T6bbZZ|T6bbZZ]] ||yes ||AL, UND ||06-07-2013 ||﻿05-17-2013 || ||
-||RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]] ||yes || ||07-18-2013 || || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]],<<BR>>[[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TChiWZ|TChiWZ]], <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]] ||yes || ||07-18-2013 || ||some additional observed lines are still missing ||
-||SUS-13-013 ||[[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T7btWbtW|T7btWbtW]],  [[SmsDictionary#T1tsttst|T1tsttst]] ||yes || ||07-18-2013 || || ||
+||RA28TeV ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]] ||yes || || || || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]],<<BR>>[[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TChiWZ|TChiWZ]], <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]] ||yes || || || ||some additional observed lines are still missing ||
+||SUS-13-013 ||[[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T7btWbtW|T7btWbtW]],  [[SmsDictionary#T1tsttst|T1tsttst]] ||yes || || || || ||
 
 
 
@@ -37,7 +37,7 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 == ATLAS ==
 <<Anchor(ATLAS)>>
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062|ATLAS-CONF-2013-062]] <<BR>> (8TeV, 20/fb ) ||T5WW, T6WW, T7ChiChipmSlepL, T8ChiChipmSlepL, T7WWZZ, T8WWZZ, T2bb||yes||AL, UND ||<<BR>> ||﻿ || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062|ATLAS-CONF-2013-062]] <<BR>> (8TeV, 20/fb ) ||T5WW, T6WW, T7ChiChipmSlepL, T8ChiChipmSlepL, T7WWZZ, T8WWZZ, T2bb ||yes ||AL, UND ||<<BR>> ||﻿ || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061|ATLAS-CONF-2013-061]] <<BR>> () || ||no ||AL || ||﻿ || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053|ATLAS-CONF-2013-053]] <<BR>> () || ||no ||﻿AL || ||﻿ || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049|ATLAS-CONF-2013-049]] <<BR>> () || ||no ||﻿AL || ||﻿ || ||
