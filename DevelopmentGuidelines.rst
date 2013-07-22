@@ -15,6 +15,8 @@ If your local username is different to the remote one on models:
 
   `svn checkout svn+ssh://username@models.hephy.at/home/svnuser/SMSDecomposition`
 
+=== Committing ===
+
  * Always write commit messages: ` svn commit -m "Added class Test" `
  * Write your commit message in the past tense: ` "Fixed bug" ` and not ` "Fix bug" ` or ` "Fixes bug" `.
  * Messages should be capitalized, short (50 chars or less) summaries.
