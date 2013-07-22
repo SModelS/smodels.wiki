@@ -1,3 +1,5 @@
+<<TableOfContents()>>
+
 = Development guidelines =
 
 ||<#000000>||
