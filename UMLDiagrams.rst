@@ -20,7 +20,7 @@ XML Drawing: [[attachment:EAnalysis class diagram.vdx]]
 
 === vertical ===
 
-''deprecated''
+''deprecated:''
 
 Original image: [[attachment:SMSDecomposition activity diagram.png]]
 
@@ -29,8 +29,11 @@ MS Visio 2010: [[attachment:SMSDecomposition activity diagram.vsd]]
 
 === horizontal ===
 
-''deprecated''
+''deprecated:''
 
 Original image: [[attachment:SMSDecomposition activity diagram 2.png]]
 
 MS Visio 2010: [[attachment:SMSDecomposition activity diagram 2.vsd]]
+
+
+{{attachment:SMSDecomposition activity diagram 2.pdf}}
