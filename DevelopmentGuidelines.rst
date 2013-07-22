@@ -4,7 +4,7 @@
 ||<#00FF00> ''Some parts need further discussion. They are marked with a box like this one.''||
 ||<#000000>||
 
-<<TableOfContents()>>
+<<TableOfContents(2)>>
 
 
 == SVN ==
