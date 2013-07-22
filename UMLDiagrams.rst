@@ -18,22 +18,8 @@ XML Drawing: [[attachment:EAnalysis class diagram.vdx]]
 
 == SMSmain activity diagram ==
 
-=== vertical ===
-
-''deprecated:''
-
-Original image: [[attachment:SMSDecomposition activity diagram.png]]
-
-MS Visio 2010: [[attachment:SMSDecomposition activity diagram.vsd]]
-
 
 === horizontal ===
-
-''deprecated:''
-
-Original image: [[attachment:SMSDecomposition activity diagram 2.png]]
-
-MS Visio 2010: [[attachment:SMSDecomposition activity diagram 2.vsd]]
 
 
 {{attachment:SMSDecomposition activity diagram 2-1.png}}
@@ -43,3 +29,19 @@ Original image: [[attachment:SMSDecomposition activity diagram 2-1.png]]
 MS Visio 2010: [[attachment:SMSDecomposition activity diagram 2-1.vsd]]
 
 PDF: [[attachment:SMSDecomposition activity diagram 2-1.pdf]]
+
+
+''deprecated:''
+
+Original image: [[attachment:SMSDecomposition activity diagram 2.png]]
+
+MS Visio 2010: [[attachment:SMSDecomposition activity diagram 2.vsd]]
+
+
+=== vertical ===
+
+''deprecated:''
+
+Original image: [[attachment:SMSDecomposition activity diagram.png]]
+
+MS Visio 2010: [[attachment:SMSDecomposition activity diagram.vsd]]
