@@ -7,7 +7,13 @@
 
 == SVN ==
 
-Get the repository: ` svn checkout svn+ssh://models.hephy.at/home/svnuser/SMSDecomposition `
+Get the repository:
+
+  `svn checkout svn+ssh://models.hephy.at/home/svnuser/SMSDecomposition`
+
+If your local username is different to the remote one on models:
+
+  `svn checkout svn+ssh://username@models.hephy.at/home/svnuser/SMSDecomposition`
 
  * Always write commit messages: ` svn commit -m "Added class Test" `
  * Write your commit message in the past tense: ` "Fixed bug" ` and not ` "Fix bug" ` or ` "Fixes bug" `.
