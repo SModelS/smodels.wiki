@@ -5,8 +5,16 @@
 
 == Design patterns ==
 
+=== Factory pattern ===
 
-=== Managed attributes ===
+Further reading:
+
+  http://ginstrom.com/scribbles/2007/10/08/design-patterns-python-style/
+
+
+=== Repeating structures ===
+
+==== Managed attributes =====
 
 
 If complex calculations are performed when setting or getting an object's attribute (instantiated class variable), don't do this directly! Don't use getters or setters either. Use properties instead. Here's an example:
@@ -92,13 +100,28 @@ Client code does not have to be changed at all. Properties serve as a kind of wr
 
 Further reading:
 
-  http://ginstrom.com/scribbles/2007/10/08/design-patterns-python-style/
-
   http://google-styleguide.googlecode.com/svn/trunk/pyguide.html
 
+==== Boolean evaluations ====
 
-=== Repeating structures ===
-... code samples, snippets ...
+{{{#!highlight python
+Yes: if not users:
+         print 'no users'
+
+     if foo == 0:
+         self.handle_zero()
+
+     if i % 10 == 0:
+         self.handle_multiple_of_ten()
+No:  if len(users) == 0:
+         print 'no users'
+
+     if foo is not None and not foo:
+         self.handle_zero()
+
+     if not i % 10:
+         self.handle_multiple_of_ten()
+}}}
 
 == Domain model ==
 == Exception handling ==
