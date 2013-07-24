@@ -9,7 +9,7 @@
 === Managed attributes ===
 
 
-If complex calculations are performed when setting or accessing an object's attribute (instantiated class variable), don't do this directly! Don't use getters or setters either. Use properties instead. Here's an example:
+If complex calculations are performed when setting or getting an object's attribute (instantiated class variable), don't do this directly! Don't use getters or setters either. Use properties instead. Here's an example:
 
 {{{#!highlight python
 class Contact(object):
@@ -34,9 +34,68 @@ class Contact(object):
 
     email = property(get_email, set_email)
 }}}
+
+The latter applies to setting and getting attributes. Read-only properties should be created with the ` @property ` decorator:
+
+{{{#!highlight python
+Yes: import math
+
+     class Square(object):
+         """A square with two properties: a writable area and a read-only perimeter.
+
+         To use:
+         >>> sq = Square(3)
+         >>> sq.area
+         9
+         >>> sq.perimeter
+         12
+         >>> sq.area = 16
+         >>> sq.side
+         4
+         >>> sq.perimeter
+         16
+         """
+
+         def __init__(self, side):
+             self.side = side
+
+         def __get_area(self):
+             """Calculates the 'area' property."""
+             return self.side ** 2
+
+         def ___get_area(self):
+             """Indirect accessor for 'area' property."""
+             return self.__get_area()
+
+         def __set_area(self, area):
+             """Sets the 'area' property."""
+             self.side = math.sqrt(area)
+
+         def ___set_area(self, area):
+             """Indirect setter for 'area' property."""
+             self.__set_area(area)
+
+         area = property(___get_area, ___set_area,
+                         doc="""Gets or sets the area of the square.""")
+
+         @property
+         def perimeter(self):
+             return self.side * 4
+}}}
+
 Client code does not have to be changed at all. Properties serve as a kind of wrapper for attributes.
 
 ||<#AAFFAA> '''Important:''' Properties only work with new style classes, meaning you have to derive your classes from ` object`.||
+
+||<#FFAAAA> '''Warning:''' Inheritance with properties can be non-obvious if the property itself is not overridden.||
+
+
+Further reading:
+
+  http://ginstrom.com/scribbles/2007/10/08/design-patterns-python-style/
+
+  http://google-styleguide.googlecode.com/svn/trunk/pyguide.html
+
 
 === Repeating structures ===
 ... code samples, snippets ...
