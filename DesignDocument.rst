@@ -1,4 +1,5 @@
 = Design document =
+<<TableOfContents()>>
 == Design patterns ==
 === Managed attributes ===
 If complex calculations are performed when setting or accessing an object's attribute (instantiated class variable), don't do this directly! Don't use getters or setters either. Use properties instead. Here's an example:
