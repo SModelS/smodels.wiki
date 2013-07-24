@@ -14,7 +14,7 @@ Further reading:
 
 === Repeating structures ===
 
-==== Managed attributes =====
+==== Managed attributes ====
 
 
 If complex calculations are performed when setting or getting an object's attribute (instantiated class variable), don't do this directly! Don't use getters or setters either. Use properties instead. Here's an example:
