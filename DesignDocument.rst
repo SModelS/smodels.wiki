@@ -12,9 +12,9 @@ Further reading:
   http://ginstrom.com/scribbles/2007/10/08/design-patterns-python-style/
 
 
-=== Repeating structures ===
+== Repeating structures ==
 
-==== Managed attributes ====
+=== Managed attributes ===
 
 
 If complex calculations are performed when setting or getting an object's attribute (instantiated class variable), don't do this directly! Don't use getters or setters either. Use properties instead. Here's an example:
@@ -102,7 +102,7 @@ Further reading:
 
   http://google-styleguide.googlecode.com/svn/trunk/pyguide.html
 
-==== Boolean evaluations ====
+=== Boolean evaluations ===
 
 {{{#!highlight python
 Yes: if not users:
