@@ -2,6 +2,37 @@
 
 == Design patterns ==
 
+=== Managed attributes ===
+
+If complex calculations are performed when setting or accessing an object's attribute (instantiated class variable), don't do this directly! Don't use getters or setters either. Use properties instead. Here's an example:
+
+{{{#!highlight python
+class Contact(object):
+
+    def __init__(self, first_name=None, last_name=None, 
+                 display_name=None, email=None):
+        self.first_name = first_name
+        self.last_name = last_name
+        self.display_name = display_name
+        self.email = email
+
+    def print_info(self):
+        print self.display_name, "<" + self.email + ">"            
+
+    def set_email(self, value):
+        if '@' not in value:
+            raise Exception("This doesn't look like an email address.")
+        self._email = value
+
+    def get_email(self):
+        return self._email
+
+    email = property(get_email, set_email)
+}}}
+Client code does not have to be changed at all. Properties serve as a kind of wrapper for attributes.
+
+'''Important:''' Properties only work with new style classes, meaning you have to derive your classes from ` object`.
+
 === Repeating structures ===
 
 ... code samples, snippets ...
