@@ -139,8 +139,6 @@ No:  def complex(real, imag = 0.0):
          return magic(r = real, i = imag)
 }}}
 
-
-
 === Suggested settings for Vim ===
 <<Anchor(vim)>>
 
