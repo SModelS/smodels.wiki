@@ -28,7 +28,7 @@ class Contact(object):
 }}}
 Client code does not have to be changed at all. Properties serve as a kind of wrapper for attributes.
 
-|<#FFFFAA> '''Important:''' Properties only work with new style classes, meaning you have to derive your classes from ` object`.|
+||<#AAFFAA> '''Important:''' Properties only work with new style classes, meaning you have to derive your classes from ` object`.||
 
 === Repeating structures ===
 ... code samples, snippets ...
