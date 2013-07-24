@@ -16,9 +16,10 @@
 == Unit testing ==
 
 ||<#000000>||
-||<#AAFFAA> If necessary, we could apply ''test driven development'' (TDD). Although the development time seems to rise in this process, it allows others to make changes in the code while maintaining overall integrity. (WM)||
+||<#AAFFAA> If necessary, we could apply ''test driven development'' (TDD). Although the development time seems to rise in this process, it allows others to make changes in the code while maintaining overall integrity (WM).||
 ||<#FFCCFF> Yes, I very much want to go in that direction. Currently we have these simple regression test scripts (see above), but there's much room for improvement (WW). ||
 ||<#000000>||
+||<#AAFFAA> The regression tests are not an ideal application for unit tests. Unit tests should test the functionality of single methods (WM).||
 
 [[http://docs.python.org/2/library/unittest.html]]
 
