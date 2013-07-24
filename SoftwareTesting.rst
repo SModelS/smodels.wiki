@@ -8,7 +8,7 @@
 ||<#AAFFAA> How is the code tested at this point? Who will be notified about bugs when they're discovered? (WM).||
 ||<#FFCCFF> Currently there are these simple hand-made tests in ./regression, but nobody is notified, and they are not used by anyone but me (WW).||
 ||<#FFCCFF> Also, a migration from these hand-made tests to a standard solution should be envisaged. So on summary: there is much room for improvement here, suggestions are welcome (WW). ||
-||<#AAFFAA> Unit tests have been implemented successfully. (WM).||
+||<#AAFFAA> Unit tests have been implemented successfully (WM).||
 ||<#000000>||
 
 
