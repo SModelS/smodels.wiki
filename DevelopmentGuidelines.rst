@@ -37,14 +37,6 @@ If the name of a method or function alone does not clearly state its meaning, ad
 
 == Python coding conventions ==
 
-||<#000000>||
-||<#FFFF00>||
-||<#000000>||
-||<#FFFF00> '''IMPORTANT:''' These coding conventions do '''NOT''' yet apply!||
-||<#000000>||
-||<#FFFF00>||
-||<#000000>||
-
 The general rules are listed in this article: [[http://www.python.org/dev/peps/pep-0008/]]
 
 Here's an overview of the most important rules.
