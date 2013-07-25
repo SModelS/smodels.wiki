@@ -33,12 +33,6 @@ class Image(object):
         print("displaying {}".format(self._filename))
 }}}
 
-
-Further reading:
-
-  Lazy Evaluation
-
-
 == Repeating structures ==
 
 === Managed attributes ===
