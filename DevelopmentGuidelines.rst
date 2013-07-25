@@ -65,6 +65,10 @@ Here's an overview of the most important rules.
 || '''Global variables''' || Same as functions. || `someVariable = 0` ||
 || '''Constants''' || Constants are usually defined on a module level and written in all capital letters with underscores separating words. || `SPEED_OF_LIGHT = 299792458` ||
 
+==== Summary ====
+
+`packagename, moduleName, ClassName, functionName, methodName, _privateMethodName, variableName, _privateVariableName, CONSTANT_NAME`
+
 ||<#000000>||
 ||<#AAFFAA> [[http://www.python.org/dev/peps/pep-0008/|PEP 8]] favors underscores over camel case. As I ''grew up'' with Java, I'm more used to camel case and still think it's more appealing. (WM)||
 ||<#FFCCFF> We've used camel case throughout, so I propose we stick with it (WW). ||
