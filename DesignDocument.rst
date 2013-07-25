@@ -105,27 +105,76 @@ Further reading:
 === Boolean evaluations ===
 
 {{{#!highlight python
-Yes: if not users:
-         print 'no users'
+Yes: if not users: pass
+No:  if len(users) == 0: pass
 
-     if foo == 0:
-         self.handle_zero()
+Yes: if foo == 0: pass
+No:  if foo is not None and not foo: pass
 
-     if i % 10 == 0:
-         self.handle_multiple_of_ten()
-No:  if len(users) == 0:
-         print 'no users'
-
-     if foo is not None and not foo:
-         self.handle_zero()
-
-     if not i % 10:
-         self.handle_multiple_of_ten()
+Yes: if i % 10 == 0: pass
+No:  if not i % 10: pass
 }}}
 
 == Domain model ==
 == Exception handling ==
 The current code features little exception handling and there seems to be no pattern behind it. Maybe the implementation of runtime exceptions could reduce duplicated code.
+
+What I've seen so far and you should NOT do, if you're not absolutely sure about this:
+
+{{{#!highlight python
+try:
+    # do something
+except:
+    # do something else
+}}}
+
+Also catching the base exception class ` Exception ` is not a good practice either:
+
+{{{#!highlight python
+try:
+    # do something
+except Exception:
+    # do something else
+}}}
+
+It's much better to catch an exception, that will most likely be thrown. If you're accessing your own code, you should be aware of the exceptions that may be thrown anyway.
+
+{{{#!highlight python
+try:
+    division = 1 / denominator
+except ZeroDivisonError:
+    # do something else
+}}}
+
+You can also catch multiple exceptions for one try-clause:
+
+{{{#!highlight python
+try:
+    division = 1 / denominator
+except ZeroDivisonError:
+    # do something else
+except TypeError:
+    # this may happen if denominator is of type ` string`
+}}}
+
+You can append an optional ` else`-clause, which has to be executed if there is no error in ` try`:
+
+{{{#!highlight python
+try:
+    f = open(arg, 'r')
+except IOError:
+    print 'cannot open', arg
+else:
+    print arg, 'has', len(f.readlines()), 'lines'
+    f.close()
+}}}
+
+Then there's the ` finally`-clause
+
+
+Further reading:
+
+  http://docs.python.org/2/tutorial/errors.html
 
 == Logging ==
 
