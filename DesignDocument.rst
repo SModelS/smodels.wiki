@@ -137,8 +137,14 @@ No:  if not i % 10: pass
 }}}
 
 == Domain model ==
+
+A domain model should be created in order to get an overview of the framework. This has to be done together with the [[Requirements]].
+
 == Exception handling ==
+
 The current code features little exception handling and there seems to be no pattern behind it. Maybe the implementation of runtime exceptions could reduce duplicated code.
+
+=== Catching exceptions ===
 
 What I've seen so far and you should NOT do, if you're not absolutely sure about this:
 
@@ -201,6 +207,41 @@ except SomeError:
     # do something
 finally:
     f.close()
+}}}
+
+=== Throwing exceptions ===
+
+You can also throw exceptions by yourself, to indicate wrong usage of your methods for instance:
+
+{{{#!highlight python
+def someFunction(argument):
+    """argument should be of type str"""
+    if not isinstance(argument, str):
+        raise TypeError
+
+>>> someFunction(1)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "<stdin>", line 4, in someFunction
+TypeError
+}}}
+
+=== User-defined exceptions ===
+
+Sometimes it can be useful to create your own exceptions to further specify the cause of a problem. Your exception class needs to inherit from `Exception`:
+
+{{{#!highlight python
+class MyError(Exception):
+    pass
+}}}
+
+You can also pass arguments to exceptions to give more detail on how why the exception was thrown:
+
+{{{#!highlight python
+>>> raise IndexError("some message")
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+IndexError: some message
 }}}
 
 Further reading:
