@@ -5,11 +5,38 @@
 
 == Design patterns ==
 
-=== Factory pattern ===
+=== Factory method pattern ===
+
+Using this pattern should reduce code and add a general repeating structure throughout the framework.
 
 Further reading:
 
   http://ginstrom.com/scribbles/2007/10/08/design-patterns-python-style/
+
+=== Proxy pattern ===
+
+This can be used in multiple occasions throughout the code. It's main purpose is to force lazy evaluation and thus reduce overhead.
+
+{{{#!highlight python
+class Image(object):
+    def __init__(self, filename):
+        self._filename = filename
+        self._loaded = False
+
+    def load(self):
+        print("loading {}".format(self._filename))
+        self._loaded = True
+
+    def display(self):
+        if not self._loaded:
+            self.load()
+        print("displaying {}".format(self._filename))
+}}}
+
+
+Further reading:
+
+  Lazy Evaluation
 
 
 == Repeating structures ==
