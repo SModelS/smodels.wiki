@@ -128,9 +128,11 @@ No:  if len(users) == 0:
 The current code features little exception handling and there seems to be no pattern behind it. Maybe the implementation of runtime exceptions could reduce duplicated code.
 
 == Logging ==
-http://docs.python.org/2/library/logging.html
 
-http://docs.python.org/2/howto/logging.html#logging-basic-tutorial
+Using a logger can be very helpful in different scenarios:
+
+ * Development process: Create debug output without having to clean up later on.
+ * Productive version: Provide clean system state output in log files.
 
 Use log levels according to these specifications:
 
@@ -140,7 +142,7 @@ Use log levels according to these specifications:
  * '''ERROR''': program error, some action could not be performed, but it does not cause the program to halt , e.g. when an exception is thrown, I/O error
  * '''CRITICAL''': something really bad happens and the program cannot continue, e.g. no remaining space on hard drive
 
-Use `logger` as default name for logger object.
+Use ` logger ` as default name for logger object.
 
 === Example ===
 {{{#!highlight python
@@ -156,6 +158,16 @@ logger.info('Updating records ...')
 # update records here
 logger.info('Finish updating records')
 }}}
+
+What this example does:
+
  * `logging.basicConfig(level=logging.INFO) ` sets the logging level to ` INFO `: only log messages with level ` INFO ` and higher (` WARNING `, ` ERROR `, ` CRITICAL `) are being displayed. If you want to display ` DEBUG ` messages as well, set ` level=logging.DEBUG `.
  * `logger = logging.getLogger(__name__) ` sets the name of the logger to the name of the current module. This is important, when you use loggers in multiple modules.
  * Output: ` severity:logger name:message `
+
+
+Further reading:
+
+  http://docs.python.org/2/library/logging.html
+
+  http://docs.python.org/2/howto/logging.html#logging-basic-tutorial
