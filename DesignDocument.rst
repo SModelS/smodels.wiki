@@ -157,7 +157,7 @@ except TypeError:
     # this may happen if denominator is of type ` string`
 }}}
 
-You can append an optional ` else`-clause, which has to be executed if there is no error in ` try`:
+You can append an optional `else`-clause, which has to be executed if there is no error in `try`:
 
 {{{#!highlight python
 try:
@@ -169,8 +169,18 @@ else:
     f.close()
 }}}
 
-Then there's the ` finally`-clause
+Then there's the `finally`-clause. It is used to clean up after the exception handling, e.g. closing resources:
 
+{{{#!highlight python
+try:
+    f = open(arg, 'r')
+    denominator = f.read(1)
+    division = 1 / denominator
+except SomeError:
+    # do something
+finally:
+    f.close()
+}}}
 
 Further reading:
 
