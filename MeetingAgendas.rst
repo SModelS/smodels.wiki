@@ -1,3 +1,10 @@
+''' Agendas for Grenoble SModelS mid-term meeting''' 
+
+'''People present:''' WW, Andre, UnD, SuK, SK, WM
+
+'''To be discussed:'''
+
+------------------------------------------------------------------------------------------------------------------------
 '''Meeting date:''' 14- May - 2013 <<BR>>
 
 '''People present:''' WW, Andre, UnD, SuK
