@@ -5,7 +5,7 @@
 '''To be discussed:'''
  * Code architecture 
  * Improving Sigmacut treatment 
-
+ * Kick out ROOT from the infrastructure? 
 ------------------------------------------------------------------------------------------------------------------------
 '''Meeting date:''' 14- May - 2013 <<BR>>
 
