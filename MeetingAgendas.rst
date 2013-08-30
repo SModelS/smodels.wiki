@@ -29,5 +29,6 @@
  * We don't think of RPV within SModelS philosophy right now, we don't have to rush to add those results in database on priority. 
  * SLHA based decomposition 
  * Drawbacks of efficiency maps approach - Wolfgang has some thoughts about it? 
+ * Can we start thinking about approximate likelihoods?
  * What has been done about contacting the conveners?
    * List of the results given and the process is in progress
