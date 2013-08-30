@@ -3,6 +3,8 @@
 '''People present:''' WW, Andre, UnD, SuK, SK, WM
 
 '''To be discussed:'''
+ * Code architecture 
+ * Improving Sigmacut treatment 
 
 ------------------------------------------------------------------------------------------------------------------------
 '''Meeting date:''' 14- May - 2013 <<BR>>
