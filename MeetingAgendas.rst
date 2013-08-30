@@ -9,14 +9,15 @@
 ------------------------------------------------------------------------------------------------------------------------
 '''Meeting date:''' 14- May - 2013 <<BR>>
 
-'''People present:''' WW, Andre, UnD, SuK
+'''People present:''' WW, Andre, UnD, SuK, WM
 
 '''To be discussed:''' 
  * Code architecture 
    * The concept of central database: branch, topology and element
    * Current structure: Global topology object, has two branches, each branch has an array of mass/particles, simpler to reorder branches when comparing two topologies, for SLHA based decomposition might be useful to keep separate two branches
    * Suggestion: Create an object that will describe the event- will include a higher level structure that contains the branches together. 
- * Wiki pages organization 
+ * The sigmacut issue. Do we want to switch to cutting on the number of elements? Lets thing about the algorithmic complexity of the code.
+ * Wiki pages organization  
  * How to proceed with reproducing experimental results, does Wolfgang have any grid or good suggestions about how to proceed? 
     * We are testing the experimental results access - reproduce the colored grid in SMS results
     * We are testing the reference cross-section generation - reproduce the exclusion curve
