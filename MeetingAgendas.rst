@@ -3,9 +3,19 @@
 '''People present:''' WW, Andre, UnD, SuK, SK, WM
 
 '''To be discussed:'''
+ * Status review
+ * Analyses implementation review
+ * Current discrepancy between EW cross-sections
  * Code architecture 
  * Improving Sigmacut treatment 
  * Kick out ROOT from the infrastructure? 
+ * Building a simpler user interface
+ * Additional functions for easier code applications
+   * Getting results for one analysis
+   * Getting results for one topology
+   * Easier looping structure and output as an array/dictionary of the code 
+   * Get results for the 'most sensitive' topology 
+   * Get results for the lowest mass combination 
 ------------------------------------------------------------------------------------------------------------------------
 '''Meeting date:''' 14- May - 2013 <<BR>>
 
