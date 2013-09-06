@@ -19,7 +19,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]],<<BR>>[[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TChiWZ|TChiWZ]], <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]] ||yes ||UND ||07-26-2013 || ||some additional observed lines are still missing ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS-13-013]] ||[[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T7btWbtW|T7btbtWW]],  [[SmsDictionary#T1tsttst|T1tsttst]] ||yes ||UND ||07-25-2013 || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS-13-002]] <<BR>> (>=3 leptons, 8 TeV, 19.5/fb) ||[[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T6ttWW|T6ttWW]] ||yes || || ||﻿ || ||
-
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS-13-017]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmHW|TChiChipmHW]] ||yes || || ||﻿ || ||
 
 
 == CMS Future ==
@@ -53,4 +53,3 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] <<BR>> (direct stop: 2b's+MET, 8 TeV, 12.8/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105|ATLAS-CONF-2012-105]] <<BR>> (SS+jets+MET, 8 TeV, 5.8/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS-CONF-2012-166]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 13/fb) ||[[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 || ||
-
