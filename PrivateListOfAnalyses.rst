@@ -40,6 +40,7 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 == ATLAS ==
 <<Anchor(ATLAS)>>
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-065|ATLAS-CONF-2013-065]] <<BR>> (8TeV, 20.3/fb ) ||T6bbWW, T2tt || no|| UND ||09-09-2013 ||﻿ || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062|ATLAS-CONF-2013-062]] <<BR>> (8TeV, 20/fb ) ||T5WW, T6WW, T7ChiChipmSlepL, T8ChiChipmSlepL, T7WWZZ, T8WWZZ, T2bb ||yes ||AL, UND ||07-22-2013 ||﻿ ||topologies with more than one intermediate mass not (yet) included in database ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061|ATLAS-CONF-2013-061]] <<BR>> (>=3 b's, 8TeV, 20.1/fb) ||T1bbbb, T1tttt, T1tbtb ||yes ||AL, UND ||07-22-2013 ||﻿ ||exclusion lines for other topologies as well, but no upper limit numbers available? ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053|ATLAS-CONF-2013-053]] <<BR>> (2 b's, 8TeV, 20.1/fb) ||T2bb ||yes ||﻿AL, UND ||07-22-2013 ||﻿ ||second T2bb histogram? ||
@@ -56,5 +57,3 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] <<BR>> (direct stop: 2b's+MET, 8 TeV, 12.8/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105|ATLAS-CONF-2012-105]] <<BR>> (SS+jets+MET, 8 TeV, 5.8/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS-CONF-2012-166]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 13/fb) ||[[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 || ||
-
-
