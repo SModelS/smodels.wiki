@@ -20,7 +20,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS-13-013]] ||[[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T7btWbtW|T7btbtWW]],  [[SmsDictionary#T1tsttst|T1tsttst]] ||yes ||UND ||07-25-2013 || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS-13-002]] <<BR>> (>=3 leptons, 8 TeV, 19.5/fb) ||[[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T6ttWW|T6ttWW]] ||yes || || ||﻿ || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS-13-017]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmHW|TChiChipmHW]] ||yes ||UND ||09-06-2013 ||﻿ || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|Razor8TeV]] <<BR>> (8 TeV, 19.3/fb) ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||yes ||UND ||09-06-2013 || || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|RazorInclusive8TeV]] <<BR>> (8 TeV, 19.3/fb) ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||yes ||UND ||09-06-2013 || || ||
 
 
 
@@ -30,8 +30,6 @@ To list the analyses already "analyzed" and included and the ones to be included
 
 http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&dataset=All
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
-||Razor8TeV ||[[SmsDictionary#T6bbHH|T6bbHH]],[[SmsDictionary#T2bb|T2bb]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13004|SUS-13-004]], preapproved ||
-||RA48TeV-paper ||T1tttt, T1t1t, T5tttt ||no || || || ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/SUS13007|SUS-13-007]], when? ||
 ||MonoJets8TeV ||[[SmsDictionary#T2ccFV|T2ccFV]] ||no || || || ||SUS-13-009<<BR>>pre-approved? ||
 
 
