@@ -38,6 +38,7 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 == ATLAS ==
 <<Anchor(ATLAS)>>
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05|SUSY-2013-05]] <<BR>> (8TeV, 20.1/fb ) ||T2bb, T6bbWWoff||no ||UND ||09-10-2013 ||﻿ || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093|ATLAS-CONF-2013-093]] <<BR>> (8TeV, 20.3/fb ) ||TChiChipmHW||yes ||UND ||09-10-2013 ||﻿ || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-089|ATLAS-CONF-2013-089]] <<BR>> (Razor, 8TeV, 20.3/fb ) ||T6WW, T5WW||yes ||UND ||09-09-2013 ||﻿ ||additional T7/T8 not in database||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-068|ATLAS-CONF-2013-068]] <<BR>> (c-tagging, 8TeV, 20.3/fb ) ||T2cc ||no ||UND ||09-09-2013 ||﻿ ||no digitized data online||
