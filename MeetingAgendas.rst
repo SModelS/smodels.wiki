@@ -23,8 +23,9 @@
    * Methods for getting various 'not tested' cross-sections
  * Building a virtual environment? 
  * Applicability of the SMS approach, what we can say and what not. 
- * Possible improvements
+ * Possible improvements, future improvements, efficiency maps,  application to UED
  * Comparison studies with fastsim, any ideas, tests, questions?
+ * Co-ordinate effort, where can and do we fit - an overview before CERN workshop
 ------------------------------------------------------------------------------------------------------------------------
 '''Meeting date:''' 14- May - 2013 <<BR>>
 
