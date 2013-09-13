@@ -3,12 +3,16 @@
 '''People present:''' WW, Andre, UnD, SuK, SK, WM
 
 '''To be discussed:'''
- * Status review
+ * Status review - an introduction to where we stand
+    * Various updated done over last one month
+    * Arbitrary interpolation, ROOTless version
+ * Update SMSmain.py - include the newer auxilliary functions, kick out the obsolete methods etc. cleanup; we should be able to use SMSmain.py as a template
  * Analyses implementation review
- * Current discrepancy between EW cross-sections
+ * Regression tests review
+ * Current discrepancy between EW cross-sections -- Done, regression tests performed
  * Code architecture 
  * Improving Sigmacut treatment 
- * Kick out ROOT from the infrastructure? 
+ * Kick out ROOT from the infrastructure? -- Done, Doris implementation
  * Building a simpler user interface
  * Additional functions for easier code applications
    * Getting results for one analysis
@@ -16,6 +20,8 @@
    * Easier looping structure and output as an array/dictionary of the code 
    * Get results for the 'most sensitive' topology 
    * Get results for the lowest mass combination 
+   * Methods for getting various 'not tested' cross-sections
+ * Building a virtual environment? 
 ------------------------------------------------------------------------------------------------------------------------
 '''Meeting date:''' 14- May - 2013 <<BR>>
 
