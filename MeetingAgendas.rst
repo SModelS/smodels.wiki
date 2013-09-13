@@ -22,6 +22,9 @@
    * Get results for the lowest mass combination 
    * Methods for getting various 'not tested' cross-sections
  * Building a virtual environment? 
+ * Applicability of the SMS approach, what we can say and what not. 
+ * Possible improvements
+ * Comparison studies with fastsim, any ideas, tests, questions?
 ------------------------------------------------------------------------------------------------------------------------
 '''Meeting date:''' 14- May - 2013 <<BR>>
 
