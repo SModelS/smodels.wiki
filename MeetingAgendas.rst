@@ -1,4 +1,4 @@
-''' Agendas for Grenoble SModelS Fest I'''
+''' Agendas for Grenoble SModelS Fest I: 15-19 Sept, 2013'''
 
 '''People present:''' WW, Andre, Ursula, Doris, SuK, SK, WM
 
@@ -61,7 +61,7 @@
 
  * UED plans
 
- * Co-ordinate effort, where do we fit? (an overview before CERN workshop)
+ * Coordinate effort, where do we fit? (an overview before CERN workshop)
 
 
 
