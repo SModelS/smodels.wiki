@@ -41,7 +41,6 @@
   * Conceptual Improvements
     * Calculation of theoretical uncertainties (?)
     * Use of expected upper limit
-    * User interface
 
   * Mid-to-Long Term Improvements
     * Inclusion of ''theoretical'' SMS results
@@ -67,11 +66,7 @@
 
 
 ----------
-'''Meeting date:''' 14- May - 2013 <<BR>>
-
-'''People present:''' WW, Andre, UnD, SuK, WM
-
-'''To be discussed:'''
+'''Comments:'''
 
   * Suggestion: Create an object that will describe the event- will include a higher level structure that contains the branches together.
  * How to proceed with reproducing experimental results, does Wolfgang have any grid or good suggestions about how to proceed?
