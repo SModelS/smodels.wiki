@@ -66,6 +66,12 @@
 
 
 ----------
+
+'''Questions:'''
+  * The Vienna T2 does not have a global filesystem. This seems needed to me (WW), though, when running 
+    smodels with anaconda (anaconda is big). Does Grenoble or Sao Paolo have a cluster with a global filesystem?
+
+
 '''Comments:'''
 
   * Suggestion: Create an object that will describe the event- will include a higher level structure that contains the branches together.
