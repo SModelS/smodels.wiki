@@ -52,7 +52,7 @@
 '''Physics (and others)'''
 
  * Pioneer scan results
-   * Scan profiling
+   * Cache interpolation?
    * What is missing?
    * What needs to be checked?
 
