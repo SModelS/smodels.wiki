@@ -48,6 +48,7 @@
     * R-even (non-SM Higgs) decays
     * Likelihoods?
     * RPV
+    * include asymmetric decays
 
 '''Physics (and others)'''
 
