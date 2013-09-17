@@ -24,6 +24,9 @@
  * Decide which sigmacut value to use in case of SLHA decomposition + compression:
    * Since with compression several elements with tiny sigma*BR can be combined into one, reliable results require a much smaller value of sigmacut. Which value to use? A very small value is not acceptable (running time becomes ~infinite).
  
+'''regression tests'''
+
+ *SUS-12-028 T2tt need to be checked
 
 '''CodeToDoList'''
 
