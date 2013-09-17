@@ -1,18 +1,19 @@
-#acl +Known:read,write,revert -All:write,read Default 
+#acl +Known:read,write,revert -All:write,read Default
+||<style="border:none;"> ||<99%  style="border:none; ;text-align:center"> {{http://smodels.hephy.at/images/smodels.gif}} ||
 
-||<style="border:none;"> ||<style="border:none;":99%> {{ http://smodels.hephy.at/images/smodels.gif }} ||
 
-We might want to turn this into the public front page?
+== A tool for interpreting simplified-model results from the LHC ==
+Suchita Kulkarni(1), Andre Lessa(2), Sabine Kraml(1), Ursula Laa(3), Doris Proschofsky(3), Wolfgang Waltenberger(3)
 
-Maybe a list of the authors, like
+(1) LPSC Genoble
 
-|| Suchita Kulkarni || LPSC Grenoble ||
-|| Andre Lessa || São Paulo ||
-|| Sabine Kraml || LPSC Grenoble ||
-|| Ursula Laa || HEPHY Vienna ||
-|| Doris Proschofsky || HEPHY Vienna ||
-|| Wolfgang Waltenberger || HEPHY Vienna ||
+(2) São Paulo
 
-||<style="border:none;":20%> {{ http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg || width=200pt}} ||
-||<style="border:none;":10%> {{ http://www.hephy.at/fileadmin/img/logo_hephy.png || width=300pt }} ||
-||<style="border:none;":60%> {{ http://smodels.hephy.at/images/usp.gif }} ||
+(3) HEPHY Vienna
+
+
+||<20%  style="border:none; ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="200pt"}} ||
+||<10%  style="border:none; ;text-align:center"> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
+||<60%  style="border:none; ;text-align:center"> {{http://smodels.hephy.at/images/usp.gif}} ||
+
+
