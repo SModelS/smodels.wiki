@@ -26,7 +26,8 @@
  
 '''regression tests'''
 
- *SUS-12-028 T2tt need to be checked
+ * SUS-12-028 T2tt needs to be checked
+ * alphaT8TeV T1 needs to be checked
 
 '''CodeToDoList'''
 
