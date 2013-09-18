@@ -2,7 +2,7 @@
 List of analyses, topologies included in the database
 == CMS ==
 <<Anchor(CMS)>>
-|| Analysis || Histogram || Exclusion line ||
+|| Analysis || Topology || Histogram || Exclusion line ||
 ||<|2> MonoJet8TeV || T2FVttcc || Yes || Yes ||
 || T2llnunubb || Yes || Yes ||
 ||<|6> Weakinos8TeV || TChiWZ || Yes || Yes ||
@@ -50,7 +50,7 @@ List of analyses, topologies included in the database
 || T1tttt || Yes || Yes ||
 || T7btbtWW || Yes || No ||
 || T1tsttst || Yes || No ||
-||<|0> PhotonsMET8TeV ||<|1> RA48TeV || T1tttt || Yes || Yes ||
+||<|1> RA48TeV || T1tttt || Yes || Yes ||
 ||<|2> DileptonicStop8TeV || T2tt || No || No ||
 || T6bbWW || Yes || No ||
 ||<|1> SUS13017 || TChiChipmHW || Yes || Yes ||
