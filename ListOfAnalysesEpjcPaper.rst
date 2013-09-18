@@ -1,4 +1,4 @@
-== List of Analyses =
+= List of Analyses =
 List of analyses, topologies included in the database
 == CMS ==
 <<Anchor(CMS)>>
