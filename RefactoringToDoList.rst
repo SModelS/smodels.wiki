@@ -7,5 +7,7 @@
 
   * Fix formatting issues: import position, indentation, variable names...
 
+  * Replace prints by logging
+
   * Include (hash?)ID for elements to avoid combining the weight for the same element twice (in the case of compression).
     Can probably be easily implemented through .combineWith method
