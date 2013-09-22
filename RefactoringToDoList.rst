@@ -1,8 +1,7 @@
 == Refactoring To Do List ==
 
   * Rewrite all LHEDecomposer related methods according to the new format
-    * Allow for the option of reading cross-sections from the LHE file itself
-     (remove cross-section dictionary requirement). It will require doing the decomposition twice? (one for 8 TeV and one for 7 TeV?)
+    * Allow for the option of reading cross-sections from the LHE file itself (remove cross-section dictionary requirement). It will require doing the decomposition twice? (one for 8 TeV and one for 7 TeV?)
 
   * Clean up Experiment methods written by UnD and WW (remove obsolete methods)
 
