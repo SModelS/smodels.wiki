@@ -58,55 +58,59 @@ List of analyses, topologies included in the database
 ||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS13006]] || TSlepSlep || Yes || Yes || {{{[[['l+']],[['l-']]]}}} ||
 == ATLAS ==
 <<Anchor(ATLAS)>>
+=== hadronic ===
 || '''Analysis''' || '''Topology''' || '''Histogram''' || '''Exclusion line''' || '''Constraint''' ||
-||<|3> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS_CONF_2013_035]] || TChiWZoff || Yes || No || {{{71.*([[['mu+','mu-']],[['l','nu']]] + [[['e+','e-']],[['l','nu']]])}}} ||
-|| TChiWZon || Yes || No || {{{[[['W']],[['Z']]]}}} ||
-|| TChiChipmSlepL || Yes || No || {{{2.*([[['L'],['L']],[['L'],['nu']]] + [[['L'],['L']],[['nu'],['L']]])}}} ||
-||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036/|ATLAS_CONF_2013_036]] || TChiChiSlepSlep || Yes || No || {{{[[['l+'],['l-']],[['l+'],['l-']]]+[[['l-'],['l+']],[['l-'],['l+']]]+[[['l+'],['l-']],[['l-'],['l+']]]}}} ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS_CONF_2013_037]] || T2tt || Yes || Yes || {{{[[['t']],[['t']]]}}} ||
-|| T6bbWW || Yes || Yes || {{{[[['b'],['W']],[['b'],['W']]]}}} ||
-||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS_CONF_2013_053]] || T2bb || Yes || No || {{{[[['b']],[['b']]]}}} ||
-||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/|SUSY_2013_04]] || T1tttt || Yes || No || {{{[[['t','t']],[['t','t']]]}}} ||
-||<|3> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY_2013_05]] || T6bbWWon || Yes || No || {{{[[['b'],['W']],[['b'],['W']]]}}} ||
-|| T6bbWWoff || Yes || No || {{{[[['b'],['L','nu']],[['b'],['L','nu']]] + [[['b'],['L','nu']],[['b'],['jet','jet']]] + [[['b'],['jet','jet']],[['b'],['jet','jet']]]}}} ||
-|| T2bb || Yes || No || {{{[[['b']],[['b']]]}}} ||
-||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/|ATLAS_CONF_2013_093]] || TChiChipmHW || Yes || Yes || {{{[[['higgs']],[['W']]]}}} ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS_CONF_2013_049]] || TSlepSlep || Yes || Yes || {{{[[['e+']],[['e-']]]+[[['mu+']],[['mu-']]]}}} ||
-|| TChipChimSlepSnu || Yes || No || {{{Not yet assigned}}} ||
-||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025/|ATLAS_CONF_2013_025]] || T6ttZZ || Yes || No || {{{[[['Z'],['t']],[['Z'],['t']]]}}} ||
-||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/|ATLAS_CONF_2013_024]] || T2tt || Yes || Yes || {{{[[['t']],[['t']]]}}} ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/|ATLAS_CONF_2013_001]] || T6bbWWoff || Yes || No || {{{Not yet assigned}}} ||
-|| T2bb || Yes || No || {{{[[['b']],[['b']]]}}} ||
-||<|5> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS_CONF_2013_007]] || T1tttt || Yes || Yes || {{{[[['t+','t-']],[['t+','t-']]]}}} ||
-|| T6ttWW || Yes || Yes || {{{[[['t+'],['W-']],[['t+'],['W-']]]+[[['t-'],['W+']],[['t-'],['W+']]]+[[['t+'],['W-']],[['t-'],['W+']]]}}} ||
+||<|6> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS_CONF_2013_007]] || T8ChiSlep || No || No || {{{Not yet assigned}}} ||
 || T1tbtb || Yes || Yes || {{{[[['t','b']],[['t','b']]]}}} ||
+|| T1tttt || Yes || Yes || {{{[[['t+','t-']],[['t+','t-']]]}}} ||
 || T5tttt || Yes || Yes || {{{[[['t+'],['t-']],[['t+'],['t-']]]+[[['t-'],['t+']],[['t-'],['t+']]]+[[['t+'],['t-']],[['t-'],['t+']]]}}} ||
+|| T7ChiSlep || No || No || {{{Not yet assigned}}} ||
 || T5WW || Yes || Yes || {{{[[['jet','jet'],['W']],[['jet','jet'],['W']]]}}} ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/|ATLAS_CONF_2013_028]] || TChiChipmStauL || Yes || No || {{{2.*([[['nu'],['ta']],[['ta+'],['ta-']]] + [[['ta'],['nu']],[['ta+'],['ta-']]]+[[['nu'],['ta']],[['ta-'],['ta+']]] + [[['ta'],['nu']],[['ta-'],['ta+']]])}}} ||
-|| TChipChimStauSnu || Yes || No || {{{[[['ta-'],['nu']],[['nu'],['ta+']]] + [[['ta+'],['nu']],[['nu'],['ta-']]] + [[['ta+'],['nu']],[['ta-'],['nu']]] + [[['nu'],['ta+']],[['nu'],['ta-']]]}}} ||
-||<|3> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS_CONF_2013_061]] || T1tbtb || Yes || No || {{{[[['t','b']],[['t','b']]]}}} ||
-|| T1bbbb || Yes || No || {{{[[['b','b']],[['b','b']]]}}} ||
-|| T1tttt || Yes || No || {{{[[['t','t']],[['t','t']]]}}} ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166/|ATLAS_CONF_2012_166]] || T2tt || Yes || No || {{{[[['t']],[['t']]]}}} ||
-|| T6bbWW || Yes || No || {{{[[['b'],['W']],[['b'],['W']]]}}} ||
+||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/|SUSY_2013_04]] || T1tttt || Yes || No || {{{[[['t','t']],[['t','t']]]}}} ||
 ||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/|ATLAS_CONF_2012_105]] || T1tttt || Yes || Yes || {{{[[['t+','t-']],[['t+','t-']]]}}} ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS_CONF_2013_048]] || T2bbWW || Yes || No || {{{[[['b','W+']],[['b','W-']]]}}} ||
-|| T6bbWW || Yes || No || {{{[[['b'],['W+']],[['b'],['W-']]]}}} ||
 ||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-089/|ATLAS_CONF_2013_089]] || T6WW || Yes || No || {{{[[['jet','jet'],['W']],[['jet','jet'],['W']]]}}} ||
 || T5WW || Yes || No || {{{[[['jet'],['W+']],[['jet'],['W-']]]}}} ||
-||<|8> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS_CONF_2013_062]] || T8WWZZ || Yes || No || {{{Not yet assigned}}} ||
-|| T6bbWWoff || Yes || No || {{{Not yet assigned}}} ||
-|| T8ChiChipmSlepL || Yes || No || {{{Not yet assigned}}} ||
-|| T6WW || Yes || No || {{{[[['jet'], ['W']], [['jet'], ['W']]]}}} ||
-|| T7WWZZ || Yes || No || {{{Not yet assigned}}} ||
-|| T7ChiChipmSlepL || Yes || No || {{{Not yet assigned}}} ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS_CONF_2013_062]] || T6WW || Yes || No || {{{[[['jet'], ['W']], [['jet'], ['W']]]}}} ||
 || T5WW || Yes || No || {{{[[['jet', 'jet'], ['W']], [['jet', 'jet'], ['W']]]}}} ||
-|| T2bb || Yes || No || {{{[[['b']],[['b']]]}}} ||
 ||<|6> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS_CONF_2013_047]] || TGQ || Yes || Yes || {{{[[['jet','jet']],[['jet']]]}}} ||
 || T6WW || Yes || No || {{{[[['jet'],['W']],[['jet'],['W']]]}}} ||
 || T2 || Yes || Yes || {{{[[['jet']],[['jet']]]}}} ||
 || T1 || Yes || No || {{{[[['jet','jet']],[['jet','jet']]]}}} ||
 || T5WW || Yes || No || {{{[[['jet','jet'],['W']],[['jet','jet'],['W']]]}}} ||
 || T5tctc || Yes || No || {{{[[['t'],['jet']],[['t'],['jet']]]}}} ||
+||<|3> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS_CONF_2013_061]] || T1bbbb || Yes || No || {{{[[['b','b']],[['b','b']]]}}} ||
+|| T1tbtb || Yes || No || {{{[[['t','b']],[['t','b']]]}}} ||
+|| T1tttt || Yes || No || {{{[[['t','t']],[['t','t']]]}}} ||
+=== thirdgen ===
+|| '''Analysis''' || '''Topology''' || '''Histogram''' || '''Exclusion line''' || '''Constraint''' ||
+||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS_CONF_2013_053]] || T2bb || Yes || No || {{{[[['b']],[['b']]]}}} ||
+||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025/|ATLAS_CONF_2013_025]] || T6ttZZ || Yes || No || {{{[[['Z'],['t']],[['Z'],['t']]]}}} ||
+||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/|ATLAS_CONF_2013_024]] || T2tt || Yes || Yes || {{{[[['t']],[['t']]]}}} ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166/|ATLAS_CONF_2012_166]] || T2tt || Yes || No || {{{[[['t']],[['t']]]}}} ||
+|| T6bbWW || Yes || No || {{{[[['b'],['W']],[['b'],['W']]]}}} ||
+||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/|ATLAS_CONF_2013_001]] || T2bb || Yes || No || {{{[[['b']],[['b']]]}}} ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS_CONF_2013_007]] || T6ttWW || Yes || Yes || {{{[[['t+'],['W-']],[['t+'],['W-']]]+[[['t-'],['W+']],[['t-'],['W+']]]+[[['t+'],['W-']],[['t-'],['W+']]]}}} ||
+|| T5tttt || Yes || Yes || {{{[[['t+'],['t-']],[['t+'],['t-']]]+[[['t-'],['t+']],[['t-'],['t+']]]+[[['t+'],['t-']],[['t-'],['t+']]]}}} ||
+||<|3> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY_2013_05]] || T6bbWWon || Yes || No || {{{[[['b'],['W']],[['b'],['W']]]}}} ||
+|| T2bb || Yes || No || {{{[[['b']],[['b']]]}}} ||
+|| T6bbWWoff || Yes || No || {{{[[['b'],['L','nu']],[['b'],['L','nu']]] + [[['b'],['L','nu']],[['b'],['jet','jet']]] + [[['b'],['jet','jet']],[['b'],['jet','jet']]]}}} ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS_CONF_2013_037]] || T2tt || Yes || Yes || {{{[[['t']],[['t']]]}}} ||
+|| T6bbWW || Yes || Yes || {{{[[['b'],['W']],[['b'],['W']]]}}} ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS_CONF_2013_048]] || T2bbWW || Yes || No || {{{[[['b','W+']],[['b','W-']]]}}} ||
+|| T6bbWW || Yes || No || {{{[[['b'],['W+']],[['b'],['W-']]]}}} ||
+||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS_CONF_2013_062]] || T2bb || Yes || No || {{{[[['b']],[['b']]]}}} ||
+||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS_CONF_2013_047]] || T5tctc || Yes || No || {{{[[['t'],['jet']],[['t'],['jet']]]}}} ||
 ||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-065/|ATLAS_CONF_2013_065]] || T2tt || Yes || No || {{{[[['t+']],[['t-']]]}}} ||
 || T6bbWW || Yes || No || {{{[[['b'],['W+']],[['b'],['W-']]]}}} ||
+=== eweakino ===
+|| '''Analysis''' || '''Topology''' || '''Histogram''' || '''Exclusion line''' || '''Constraint''' ||
+||<|3> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS_CONF_2013_035]] || TChiWZoff || Yes || No || {{{71.*([[['mu+','mu-']],[['l','nu']]] + [[['e+','e-']],[['l','nu']]])}}} ||
+|| TChiWZon || Yes || No || {{{[[['W']],[['Z']]]}}} ||
+|| TChiChipmSlepL || Yes || No || {{{2.*([[['L'],['L']],[['L'],['nu']]] + [[['L'],['L']],[['nu'],['L']]])}}} ||
+||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036/|ATLAS_CONF_2013_036]] || TChiChiSlepSlep || Yes || No || {{{[[['l+'],['l-']],[['l+'],['l-']]]+[[['l-'],['l+']],[['l-'],['l+']]]+[[['l+'],['l-']],[['l-'],['l+']]]}}} ||
+||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/|ATLAS_CONF_2013_093]] || TChiChipmHW || Yes || Yes || {{{[[['higgs']],[['W']]]}}} ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/|ATLAS_CONF_2013_028]] || TChiChipmStauL || Yes || No || {{{2.*([[['nu'],['ta']],[['ta+'],['ta-']]] + [[['ta'],['nu']],[['ta+'],['ta-']]]+[[['nu'],['ta']],[['ta-'],['ta+']]] + [[['ta'],['nu']],[['ta-'],['ta+']]])}}} ||
+|| TChipChimStauSnu || Yes || No || {{{[[['ta-'],['nu']],[['nu'],['ta+']]] + [[['ta+'],['nu']],[['nu'],['ta-']]] + [[['ta+'],['nu']],[['ta-'],['nu']]] + [[['nu'],['ta+']],[['nu'],['ta-']]]}}} ||
+=== directslep ===
+|| '''Analysis''' || '''Topology''' || '''Histogram''' || '''Exclusion line''' || '''Constraint''' ||
+||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS_CONF_2013_049]] || TSlepSlep || Yes || Yes || {{{[[['e+']],[['e-']]]+[[['mu+']],[['mu-']]]}}} ||
