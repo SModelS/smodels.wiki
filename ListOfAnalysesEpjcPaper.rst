@@ -2,50 +2,60 @@
 List of analyses, topologies included in the database
 == CMS ==
 <<Anchor(CMS)>>
+=== hadronic ===
 || '''Analysis''' || '''Topology''' || '''Histogram''' || '''Exclusion line''' || '''Constraint''' ||
-||<|6> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] || TChiWZ || Yes || Yes || {{{[[['W']],[['Z']]]}}} ||
-|| TChiChipmStauStau || Yes || Yes || {{{[[['ta'],['ta']],[['nu'],['ta']]]}}} ||
-|| TSlepSlep || Yes || Yes || {{{[[['l+']],[['l-']]]}}} ||
-|| TChiChipmSlepStau || Yes || Yes || {{{[[['L'],['L']],[['nu'],['ta']]]}}} ||
-|| TChiChipmSlepL || Yes || Yes || {{{2.*([[['L'],['L']],[['L'],['nu']]] + [[['L'],['L']],[['nu'],['L']]])}}} ||
-|| TChipChimSlepSnu || Yes || Yes || {{{[[['L-'],['nu']],[['nu'],['L+']]] + [[['L+'],['nu']],[['nu'],['L-']]] + [[['L+'],['nu']],[['L-'],['nu']]] + [[['nu'],['L+']],[['nu'],['L-']]]}}} ||
 ||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] || T1tttt || Yes || Yes || {{{[[['t+','t-']],[['t+','t-']]]}}} ||
-||<|5> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS13008]] || T6ttWW || Yes || Yes || {{{[[['t'],['W']],[['t'],['W']]]}}} ||
-|| T1tttt || Yes || Yes || {{{[[['t','t']],[['t','t']]]}}} ||
-|| T6bbZZ || Yes || Yes || {{{[[['b'],['Z']],[['b'],['Z']]]}}} ||
+||<|3> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS13008]] || T1tttt || Yes || Yes || {{{[[['t','t']],[['t','t']]]}}} ||
 || T7btbtWW || Yes || Yes || {{{[[['b'],['t'],['W']],[['b'],['t'],['W']]]}}} ||
 || T5tttt || Yes || Yes || {{{[[['t'],['t']],[['t'],['t']]]}}} ||
-||<|3> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|RazorInclusive8TeV]] || T1bbbb || Yes || Yes || {{{[[['b','b']],[['b','b']]]}}} ||
-|| T2tt || Yes || Yes || {{{[[['t']],[['t']]]}}} ||
+||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|RazorInclusive8TeV]] || T1bbbb || Yes || Yes || {{{[[['b','b']],[['b','b']]]}}} ||
 || T1tttt || Yes || Yes || {{{[[['t','t']],[['t','t']]]}}} ||
 ||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|RA2b8TeV]] || T1bbbb || Yes || Yes || {{{[[['b','b']],[['b','b']]]}}} ||
 || T1tttt || Yes || Yes || {{{[[['t','t']],[['t','t']]]}}} ||
-||<|6> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS13006]] || TChiWZ || Yes || Yes || {{{[[['W']],[['Z']]]}}} ||
+||<|4> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]] || T1tttt || Yes || Yes || {{{[[['t','t']],[['t','t']]]}}} ||
+|| T1bbbb || Yes || Yes || {{{[[['b','b']],[['b','b']]]}}} ||
+|| T2 || Yes || Yes || {{{[[['jet']],[['jet']]]}}} ||
+|| T1 || Yes || Yes || {{{[[['jet','jet']],[['jet','jet']]]}}} ||
+||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|RA28TeV]] || T2 || Yes || Yes || {{{[[['jet']],[['jet']]]}}} ||
+|| T1 || Yes || Yes || {{{[[['jet','jet']],[['jet','jet']]]}}} ||
+||<|4> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]] || T1tsttst || Yes || Yes || {{{[[['t+'],['t-']],[['t+'],['t-']]]+[[['t-'],['t+']],[['t-'],['t+']]]+[[['t+'],['t-']],[['t-'],['t+']]]}}} ||
+|| T7btbtWW || Yes || Yes || {{{Not yet assigned}}} ||
+|| T1tttt || Yes || Yes || {{{[[['t+','t-']],[['t+','t-']]]}}} ||
+|| T5WW || Yes || Yes || {{{[[['jet','jet'],['W']],[['jet','jet'],['W']]]}}} ||
+||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS13002]] || T1tttt || Yes || Yes || {{{[[['t+','t-']],[['t+','t-']]]}}} ||
+||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|RA48TeV]] || T1tttt || Yes || Yes || {{{[[['t','t']],[['t','t']]]}}} ||
+=== thirdgen ===
+|| '''Analysis''' || '''Topology''' || '''Histogram''' || '''Exclusion line''' || '''Constraint''' ||
+||<|4> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS13008]] || T6ttWW || Yes || Yes || {{{[[['t'],['W']],[['t'],['W']]]}}} ||
+|| T6bbZZ || Yes || Yes || {{{[[['b'],['Z']],[['b'],['Z']]]}}} ||
+|| T7btbtWW || Yes || Yes || {{{[[['b'],['t'],['W']],[['b'],['t'],['W']]]}}} ||
+|| T5tttt || Yes || Yes || {{{[[['t'],['t']],[['t'],['t']]]}}} ||
+||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|RazorInclusive8TeV]] || T2tt || Yes || Yes || {{{[[['t']],[['t']]]}}} ||
+||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS13002]] || T6ttWW || Yes || Yes || {{{[[['t+'],['W-']],[['t+'],['W-']]]}}} ||
+||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|LeptonicStop8TeV]] || T2tt || Yes || Yes || {{{[[['t']],[['t']]]}}} ||
+|| T6bbWW || Yes || Yes || {{{[[['b'],['W']],[['b'],['W']]]}}} ||
+||<|3> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]] || T6ttWW || Yes || Yes || {{{[[['t+'],['W-']],[['t+'],['W-']]]+[[['t-'],['W+']],[['t-'],['W+']]]+[[['t+'],['W-']],[['t-'],['W+']]]}}} ||
+|| T1tsttst || Yes || Yes || {{{[[['t+'],['t-']],[['t+'],['t-']]]+[[['t-'],['t+']],[['t-'],['t+']]]+[[['t+'],['t-']],[['t-'],['t+']]]}}} ||
+|| T7btbtWW || Yes || Yes || {{{Not yet assigned}}} ||
+||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]] || T2tt || Yes || No || {{{[[['t']],[['t']]]}}} ||
+|| T2bb || Yes || Yes || {{{[[['b']],[['b']]]}}} ||
+=== eweakino ===
+|| '''Analysis''' || '''Topology''' || '''Histogram''' || '''Exclusion line''' || '''Constraint''' ||
+||<|5> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] || TChiWZ || Yes || Yes || {{{[[['W']],[['Z']]]}}} ||
 || TChiChipmStauStau || Yes || Yes || {{{[[['ta'],['ta']],[['nu'],['ta']]]}}} ||
-|| TSlepSlep || Yes || Yes || {{{[[['l+']],[['l-']]]}}} ||
 || TChiChipmSlepStau || Yes || Yes || {{{[[['L'],['L']],[['nu'],['ta']]]}}} ||
 || TChiChipmSlepL || Yes || Yes || {{{2.*([[['L'],['L']],[['L'],['nu']]] + [[['L'],['L']],[['nu'],['L']]])}}} ||
 || TChipChimSlepSnu || Yes || Yes || {{{[[['L-'],['nu']],[['nu'],['L+']]] + [[['L+'],['nu']],[['nu'],['L-']]] + [[['L+'],['nu']],[['L-'],['nu']]] + [[['nu'],['L+']],[['nu'],['L-']]]}}} ||
-||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12029|SSb8TeV]] || T1tttt || Yes || Yes || {{{Not yet assigned}}} ||
-||<|6> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]] || T1bbbb || Yes || Yes || {{{[[['b','b']],[['b','b']]]}}} ||
-|| T2tt || Yes || No || {{{[[['t']],[['t']]]}}} ||
-|| T1tttt || Yes || Yes || {{{[[['t','t']],[['t','t']]]}}} ||
-|| T2 || Yes || Yes || {{{[[['jet']],[['jet']]]}}} ||
-|| T1 || Yes || Yes || {{{[[['jet','jet']],[['jet','jet']]]}}} ||
-|| T2bb || Yes || Yes || {{{[[['b']],[['b']]]}}} ||
-||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS13002]] || T6ttWW || Yes || Yes || {{{[[['t+'],['W-']],[['t+'],['W-']]]}}} ||
-|| T1tttt || Yes || Yes || {{{[[['t+','t-']],[['t+','t-']]]}}} ||
-||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|LeptonicStop8TeV]] || T2tt || Yes || Yes || {{{[[['t']],[['t']]]}}} ||
-|| T6bbWW || Yes || Yes || {{{[[['b'],['W']],[['b'],['W']]]}}} ||
-||<|5> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]] || T5WW || Yes || Yes || {{{[[['jet','jet'],['W']],[['jet','jet'],['W']]]}}} ||
-|| T6ttWW || Yes || Yes || {{{[[['t+'],['W-']],[['t+'],['W-']]]+[[['t-'],['W+']],[['t-'],['W+']]]+[[['t+'],['W-']],[['t-'],['W+']]]}}} ||
-|| T1tttt || Yes || Yes || {{{[[['t+','t-']],[['t+','t-']]]}}} ||
-|| T7btbtWW || Yes || Yes || {{{Not yet assigned}}} ||
-|| T1tsttst || Yes || Yes || {{{[[['t+'],['t-']],[['t+'],['t-']]]+[[['t-'],['t+']],[['t-'],['t+']]]+[[['t+'],['t-']],[['t-'],['t+']]]}}} ||
-||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|RA48TeV]] || T1tttt || Yes || Yes || {{{[[['t','t']],[['t','t']]]}}} ||
+||<|5> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS13006]] || TChiWZ || Yes || Yes || {{{[[['W']],[['Z']]]}}} ||
+|| TChiChipmStauStau || Yes || Yes || {{{[[['ta'],['ta']],[['nu'],['ta']]]}}} ||
+|| TChiChipmSlepStau || Yes || Yes || {{{[[['L'],['L']],[['nu'],['ta']]]}}} ||
+|| TChiChipmSlepL || Yes || Yes || {{{2.*([[['L'],['L']],[['L'],['nu']]] + [[['L'],['L']],[['nu'],['L']]])}}} ||
+|| TChipChimSlepSnu || Yes || Yes || {{{[[['L-'],['nu']],[['nu'],['L+']]] + [[['L+'],['nu']],[['nu'],['L-']]] + [[['L+'],['nu']],[['L-'],['nu']]] + [[['nu'],['L+']],[['nu'],['L-']]]}}} ||
 ||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS13017]] || TChiChipmHW || Yes || Yes || {{{[[['higgs']],[['W']]]}}} ||
-||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|RA28TeV]] || T2 || Yes || Yes || {{{[[['jet']],[['jet']]]}}} ||
-|| T1 || Yes || Yes || {{{[[['jet','jet']],[['jet','jet']]]}}} ||
+=== directslep ===
+|| '''Analysis''' || '''Topology''' || '''Histogram''' || '''Exclusion line''' || '''Constraint''' ||
+||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] || TSlepSlep || Yes || Yes || {{{[[['l+']],[['l-']]]}}} ||
+||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS13006]] || TSlepSlep || Yes || Yes || {{{[[['l+']],[['l-']]]}}} ||
 == ATLAS ==
 <<Anchor(ATLAS)>>
 || '''Analysis''' || '''Topology''' || '''Histogram''' || '''Exclusion line''' || '''Constraint''' ||
