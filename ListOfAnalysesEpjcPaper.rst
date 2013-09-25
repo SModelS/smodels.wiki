@@ -5,8 +5,7 @@ List of analyses, topologies included in the database
 == CMS ==
 <<Anchor(CMS)>>
 [[#CMShadronic|hadronic]], [[#CMSthirdgen|thirdgen]], [[#CMSeweakino|eweakino]], [[#CMSdirectslep|directslep]]
-=== hadronic ===
-<<Anchor(CMShadronic)>>
+=== hadronic ===<<Anchor(CMShadronic)>>
 || '''Analysis''' || '''Topology''' || '''Histogram''' || '''Exclusion line''' || '''Constraint''' ||
 ||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|MultiLepton8TeV]] || {{http://smodels.hephy.at/feyn/T1tttt_feyn.png||height="150"}} || Yes || Yes || {{{[[['t+','t-']],[['t+','t-']]]}}} ||
 ||<|3> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS13008]] || {{http://smodels.hephy.at/feyn/T1tttt_feyn.png||height="150"}} || Yes || Yes || {{{[[['t','t']],[['t','t']]]}}} ||
