@@ -138,3 +138,4 @@ This merges the branch `<branch>` into the current branch.
 
 {{{
 git branch -d <branch>
+}}}
