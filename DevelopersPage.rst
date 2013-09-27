@@ -18,6 +18,7 @@
 
 == Software development ==
  * [[RefactoringToDoList| Refactoring To Do List]]
+ * [[Git]]
  * [[DevelopmentGuidelines|Development guidelines]]
  * [[UMLDiagrams|UML diagrams]] for the current code
  * [[SoftwareArchitecture|Software architecture]]
