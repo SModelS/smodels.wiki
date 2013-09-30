@@ -151,6 +151,23 @@ Besides these two main branches there is currently `refactoring`. It is mainly u
 
 Merging `develop` into `master` should not be performed without consulting the team and letting others test the software thoroughly.
 
+=== Basic workflow ===
+
+Before starting your work you should always get the recent version of the branches with
+{{{
+git pull
+}}}
+While working, commit early and often:
+{{{
+git commit -am "My message"
+}}}
+When you have finished, push your changes to the remote repository:
+{{{
+git push
+}}}
+
+=== Personal branches ===
+
 You can also create your own branches. This can be useful if you want to present your changes to someone else before pushing them to `develop`. In the following example I'm creating a local branch `wolfgang` out of `develop` and then I'll push it to the remote repository (assuming I've committed changes to my branch):
 {{{
 git checkout -b wolfgang develop
@@ -161,17 +178,9 @@ Now someone else can checkout my branch and review the code:
 git checkout -b wolfgang origin/wolfgang
 }}}
 
-Before starting your work you should always get the recent version of the branches with
-{{{
-git pull
-}}}
-While working, commit early and often:
-{{{
-git commit -am "My message"
-}}}
-When you have finished
+=== Hotfix ===
 
-If hotfixes need to be applied (e.g. errors in simple calculations), a new branch called `hotfix` should be included. It has to be created out of the `master` branch:
+If a hotfix needs to be applied (e.g. errors in simple calculations), a new branch called `hotfix` should be created. It has to be branched out of the `master` branch:
 {{{
 git checkout -b hotfix master
 }}}
