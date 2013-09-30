@@ -4,6 +4,7 @@ I've started with a summary of git commands to provide you with everything you n
 
 If you need an in-depth tutorial, I can provide you with resources. I will also gladly answer all your questions regarding git via e-mail or Skype.
 
+
 == Command Summary ==
 
 === Get the repository ===
@@ -138,6 +139,51 @@ This merges the branch `<branch>` into the current branch.
 
 {{{
 git branch -d <branch>
+}}}
+
+
+== Branching workflow ==
+
+There are two main branches. These are `master` and `develop`. `master` should always be kept in a stable state. `develop` is used for ongoing development purposes. Only when the software state in `develop` is considered stable it can be merged into `master`.
+
+Besides these two main branches there is currently `refactoring`. It is mainly used by Andre and Wolfgang M.
+
+Merging `develop` into `master` should not be performed without consulting the team and letting others test the software thoroughly.
+
+You can also create your own branches. This can be useful if you want to present your changes to someone else before pushing them to `develop`. In the following example I'm creating a local branch `wolfgang` out of `develop` and then I'll push it to the remote repository (assuming I've committed changes to my branch):
+{{{
+git checkout -b wolfgang develop
+git push 
+}}}
+Now someone else can checkout my branch and review the code:
+{{{
+git checkout -b wolfgang origin/wolfgang
+}}}
+
+Before starting your work you should always get the recent version of the branches with
+{{{
+git pull
+}}}
+While working, commit early and often:
+{{{
+git commit -am "My message"
+}}}
+When you have finished
+
+If hotfixes need to be applied (e.g. errors in simple calculations), a new branch called `hotfix` should be included. It has to be created out of the `master` branch:
+{{{
+git checkout -b hotfix master
+}}}
+After applying the changes in the `hotfix` branch it can be merged into all the other branches:
+{{{
+git checkout master
+git merge hotfix
+...
+git checkout develop
+git merge hotfix
+...
+git checkout refactoring
+git merge hotfix
 }}}
 
 == Pretty branch graphs ==
