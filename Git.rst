@@ -4,6 +4,7 @@ I've started with a summary of git commands to provide you with everything you n
 
 If you need an in-depth tutorial, I can provide you with resources. I will also gladly answer all your questions regarding git via e-mail or Skype.
 
+<<TableOfContents()>>
 
 == Command Summary ==
 
