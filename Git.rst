@@ -153,7 +153,7 @@ Merging `develop` into `master` should not be performed without consulting the t
 You can also create your own branches. This can be useful if you want to present your changes to someone else before pushing them to `develop`. In the following example I'm creating a local branch `wolfgang` out of `develop` and then I'll push it to the remote repository (assuming I've committed changes to my branch):
 {{{
 git checkout -b wolfgang develop
-git push 
+git push origin wolfgang
 }}}
 Now someone else can checkout my branch and review the code:
 {{{
