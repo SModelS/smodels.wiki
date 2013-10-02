@@ -23,8 +23,9 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
 
 === Publications using SModelS ===
- * LHC constraints on light neutralino dark matter in the MSSM <br> by 
-Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
+
+[[http://arxiv.org/abs/arXiv:1308.3735|LHC constraints on light neutralino dark matter in the MSSM]] by 
+Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni ['''arXiv:1308.3735''']
 
 === Currently implemented analyses ===
 An overview of which SMS results are currently available in the database is given on the ListOfAnalysesPublic page.
