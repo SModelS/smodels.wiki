@@ -3,9 +3,9 @@
 
 
 == SModelS: A tool for interpreting simplified-model results from the LHC ==
-Ursula Laa^2^, Andre Lessa^3^, Sabine Kraml^1^, Suchita Kulkarni^1^,  Wolfgang Magerl^2^, Doris Proschofsky^2^, Wolfgang Waltenberger^2^
+Ursula Laa^1^, Andre Lessa^2^, Sabine Kraml^3^, Suchita Kulkarni^3^,  Wolfgang Magerl^1^, Doris Proschofsky^1^, Wolfgang Waltenberger^1^
 
-(1) LPSC Genoble  (2) HEPHY Vienna  (3) São Paulo
+(1) HEPHY Vienna  (2) São Paulo (3) LPSC Genoble
 
 <<TableOfContents>>
 
