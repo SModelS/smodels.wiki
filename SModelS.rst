@@ -29,8 +29,13 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 An overview of which SMS results are currently available in the database is given on the ListOfAnalysesPublic page.
 
 === SMS wishlist ===
-A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]]
+A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]] 
+
+=== For developers (internal) ===
+ 
+'''Developers please visit the DevelopersPage'''
+
+
 ||<20%  style="border:none;                  ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="200pt"}} ||
 ||<10%  style="border:none;                  ;text-align:center"> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
 ||<60%  style="border:none;                  ;text-align:center"> {{http://smodels.hephy.at/images/usp.gif}} ||
-
