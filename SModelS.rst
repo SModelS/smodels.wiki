@@ -1,5 +1,5 @@
 #acl Known:read,write,revert All:read
-||<style="border:none;"> ||<99%  style="border:none;                  ;text-align:center"> {{http://smodels.hephy.at/images/smodels.gif}} ||
+||<style="border:none;"> ||<99%  style="border:none;                         ;text-align:center"> {{http://smodels.hephy.at/images/smodels.gif}} ||
 
 
 == SModelS: A tool for interpreting simplified-model results from the LHC ==
@@ -14,9 +14,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
  * the decomposition of the BSM spectrum into SMS topologies
  * a database of experimental SMS results
- * the interface between decomposition and results database (to check limits)
-
-{{attachment:scheme.png|SModelS working scheme|width=400}}
+ * the interface between decomposition and results database (to check limits)<<BR>><<BR>>{{attachment:scheme.png|SModelS working scheme|width="540"}}
 
 === Talks on SModelS ===
  * ''Making systematic use of the experimental simplified model results.''<<BR>>Wolfgang Waltenberger in the CMS SUSY group, 1 Oct 2013 [[attachment:susypag.pdf]]
@@ -30,13 +28,10 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 An overview of which SMS results are currently available in the database is given on the ListOfAnalysesPublic page.
 
 === SMS wishlist ===
-A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]]. 
+A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
 
 === For developers (internal) ===
- 
 Developers please visit the DevelopersPage.
-
-
-||<20%  style="border:none;                  ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="200pt"}} ||
-||<10%  style="border:none;                  ;text-align:center"> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
-||<60%  style="border:none;                  ;text-align:center"> {{http://smodels.hephy.at/images/usp.gif}} ||
+||<20%  style="border:none;                         ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="200pt"}} ||
+||<10%  style="border:none;                         ;text-align:center"> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
+||<60%  style="border:none;                         ;text-align:center"> {{http://smodels.hephy.at/images/usp.gif}} ||
