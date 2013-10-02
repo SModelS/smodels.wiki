@@ -18,10 +18,13 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
 
 
-=== Talks ===
+=== Talks on SModelS ===
  * ''Making systematic use of the experimental simplified model results.'' Wolfgang Waltenberger in the CMS SUSY group, 1 Oct 2013 [[attachment:susypag.pdf]] 
 
 
+=== Publications using SModelS ===
+ * LHC constraints on light neutralino dark matter in the MSSM <br> by 
+Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
 
 === Currently implemented analyses ===
 An overview of which SMS results are currently available in the database is given on the ListOfAnalysesPublic page.
