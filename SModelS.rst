@@ -16,6 +16,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
  * a database of experimental SMS results
  * the interface between decomposition and results database (to check limits)
 
+{{attachment:Scheme1.png|SModelS working scheme|width=400}}
 
 === Talks on SModelS ===
  * ''Making systematic use of the experimental simplified model results.''<<BR>>Wolfgang Waltenberger in the CMS SUSY group, 1 Oct 2013 [[attachment:susypag.pdf]]
