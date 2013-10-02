@@ -14,12 +14,13 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
  * the decomposition of the BSM spectrum into SMS topologies
  * a database of experimental SMS results
- * the interface between decomposition and results database (to check limits)<<BR>><<BR>>{{attachment:scheme.png|SModelS working scheme|width="540"}}
+ * the interface between decomposition and results database (to check limits)<<BR>><<BR>>{{attachment:scheme.png|SModelS working scheme|width="740"}}
 
 === Talks on SModelS ===
  * ''Making systematic use of the experimental simplified model results.''<<BR>>Wolfgang Waltenberger in the CMS SUSY group, 1 Oct 2013 [[attachment:susypag.pdf]]
  * ''Application of ATLAS and CMS simplified models results to theories beyond the Standard Model''<<BR>>Ursula Laa at the [[http://www.oepg.at/index.php?item=156&lang=en|OePG / SPS annual meeting]] in Linz, 4 Sep 2013  [[attachment:uschi_oepg2013.pdf]]
  * ''Making systematic use of the experimental simplified model results.'' <<BR>> Andre Lessa (for W Waltenberger) at [[http://susy2013.ictp.it|SUSY13]], 26-31 Aug 2013, Trieste [[http://susy2013.ictp.it/lecturenotes/01_Monday/SUSY_Phenomenology/Lessa.pdf|Slides]]
+ * ''A generic SMS decomposition of SUSY spectra.'' <<BR>> Suchita Kulkarni at [[https://indico.desy.de/getFile.py/access?contribId=27&sessionId=3&resId=0&materialId=slides&confId=7204|SUSY Workshop]], 6-8 May 2013, DESY
 
 === Publications using SModelS ===
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
