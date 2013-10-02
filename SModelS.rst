@@ -1,5 +1,5 @@
 #acl Known:read,write,revert All:read
-||<style="border:none;"> ||<99%  style="border:none;              ;text-align:center"> {{http://smodels.hephy.at/images/smodels.gif}} ||
+||<style="border:none;"> ||<99%  style="border:none;                  ;text-align:center"> {{http://smodels.hephy.at/images/smodels.gif}} ||
 
 
 == SModelS: A tool for interpreting simplified-model results from the LHC ==
@@ -16,12 +16,11 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
  * a database of experimental SMS results
  * the interface between decomposition and results database (to check limits)
 
+
 === Talks on SModelS ===
  * ''Making systematic use of the experimental simplified model results.''<<BR>>Wolfgang Waltenberger in the CMS SUSY group, 1 Oct 2013 [[attachment:susypag.pdf]]
  * ''Application of ATLAS and CMS simplified models results to theories beyond the Standard Model''<<BR>>Ursula Laa at the [[http://www.oepg.at/index.php?item=156&lang=en|OePG / SPS annual meeting]] in Linz, 4 Sep 2013  [[attachment:uschi_oepg2013.pdf]]
- * ''Making systematic use of the experimental simplified model results.'' <<BR>> 
-Andre Lessa (for W Waltenberger) at [[http://susy2013.ictp.it|SUSY13]], 26-31 Aug 2013, Trieste  [[http://susy2013.ictp.it/lecturenotes/01_Monday/SUSY_Phenomenology/Lessa.pdf|Slides
-]]
+ * ''Making systematic use of the experimental simplified model results.'' <<BR>> Andre Lessa (for W Waltenberger) at [[http://susy2013.ictp.it|SUSY13]], 26-31 Aug 2013, Trieste [[http://susy2013.ictp.it/lecturenotes/01_Monday/SUSY_Phenomenology/Lessa.pdf|Slides]]
 
 === Publications using SModelS ===
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
@@ -29,8 +28,9 @@ Andre Lessa (for W Waltenberger) at [[http://susy2013.ictp.it|SUSY13]], 26-31 Au
 === Currently implemented SMS results ===
 An overview of which SMS results are currently available in the database is given on the ListOfAnalysesPublic page.
 
-=== Further information ===
-none yet
-||<20%  style="border:none;              ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="200pt"}} ||
-||<10%  style="border:none;              ;text-align:center"> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
-||<60%  style="border:none;              ;text-align:center"> {{http://smodels.hephy.at/images/usp.gif}} ||
+=== SMS wishlist ===
+A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]]
+||<20%  style="border:none;                  ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="200pt"}} ||
+||<10%  style="border:none;                  ;text-align:center"> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
+||<60%  style="border:none;                  ;text-align:center"> {{http://smodels.hephy.at/images/usp.gif}} ||
+
