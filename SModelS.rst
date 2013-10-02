@@ -10,7 +10,7 @@ Sabine Kraml^1^, Suchita Kulkarni^1^,  Ursula Laa^2^, Andre Lessa^3^, Wolfgang M
 <<TableOfContents>>
 
 === Introduction ===
-SModelS is based on a general procedure to decompose Beyond the Standard Model (BSM) collider signatures presenting a Z2 symmetry into Simplified Model Spectrum (SMS) topologies. Our method provides a way to cast BSM predictions for the LHC in a model independent framework,  which can be directly confronted with the relevant experimental constraints.  Our concrete implementation currently focusses on supersymmetry searches with missing energy, for which a large variety of SMS results from ATLAS and CMS are available. The main ingredients are
+SModelS is based on a general procedure to decompose Beyond the Standard Model (BSM) collider signatures presenting a Z,,2,, symmetry into Simplified Model Spectrum (SMS) topologies. Our method provides a way to cast BSM predictions for the LHC in a model independent framework,  which can be directly confronted with the relevant experimental constraints.  Our concrete implementation currently focusses on supersymmetry searches with missing energy, for which a large variety of SMS results from ATLAS and CMS are available. The main ingredients are
 
  * the decomposition of the BSM spectrum into SMS topologies
  * a database of experimental SMS results
@@ -29,11 +29,11 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 An overview of which SMS results are currently available in the database is given on the ListOfAnalysesPublic page.
 
 === SMS wishlist ===
-A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]] 
+A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]]. 
 
 === For developers (internal) ===
  
-'''Developers please visit the DevelopersPage'''
+Developers please visit the DevelopersPage.
 
 
 ||<20%  style="border:none;                  ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="200pt"}} ||
