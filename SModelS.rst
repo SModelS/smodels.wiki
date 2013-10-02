@@ -1,15 +1,29 @@
-#acl +All:read +Known:read,write,revert -All:write Default
-||<style="border:none;"> ||<99%  style="border:none;    ;text-align:center"> {{http://smodels.hephy.at/images/smodels.gif}} ||
+#acl Known:read,write,revert All:read
+||<style="border:none;"> ||<99%  style="border:none;         ;text-align:center"> {{http://smodels.hephy.at/images/smodels.gif}} ||
 
 
-== A tool for interpreting simplified-model results from the LHC ==
-Suchita Kulkarni^1^, Andre Lessa^2^, Sabine Kraml^1^, Ursula Laa^3^, Doris Proschofsky^3^, Wolfgang Waltenberger^3^
+== SModelS: A tool for interpreting simplified-model results from the LHC ==  
 
-(1) LPSC Genoble
+Sabine Kraml^1^, Suchita Kulkarni^1^,  Ursula Laa^2^, Andre Lessa^3^, Wolfgang Magerl^2^, Doris Proschofsky^2^, Wolfgang Waltenberger^2^
 
-(2) São Paulo
+(1) LPSC Genoble (2) HEPHY Vienna (3) São Paulo
 
-(3) HEPHY Vienna
-||<20%  style="border:none;    ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="200pt"}} ||
-||<10%  style="border:none;    ;text-align:center"> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
-||<60%  style="border:none;    ;text-align:center"> {{http://smodels.hephy.at/images/usp.gif}} ||
+<<TableOfContents>>
+
+=== Introduction ==
+
+=== Talks ==
+
+=== Currently implemented analyses ===
+
+An overview of which SMS results are currently available in the database is given on the ListOfAnalysesPublic page.
+
+=== Further information ===
+
+none yet
+
+
+||<20%  style="border:none;         ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="200pt"}} ||
+||<10%  style="border:none;         ;text-align:center"> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
+||<60%  style="border:none;         ;text-align:center"> {{http://smodels.hephy.at/images/usp.gif}} ||
+
