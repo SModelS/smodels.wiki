@@ -6,8 +6,8 @@
 Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang Magerl^2^, Doris Proschofsky^2^, Wolfgang Waltenberger^2^
 
 ^1^LPSC Genoble   
-^2^ HEPHY Vienna  
-^3^ USP São Paulo
+^2^HEPHY Vienna  
+^3^USP São Paulo
 
 <<TableOfContents>>
 
