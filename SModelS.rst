@@ -19,8 +19,8 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 === Talks on SModelS ===
  * ''Making systematic use of the experimental simplified model results.''<<BR>>Wolfgang Waltenberger in the CMS SUSY group, 1 Oct 2013 [[attachment:susypag.pdf]]
  * ''Application of ATLAS and CMS simplified models results to theories beyond the Standard Model''<<BR>>Ursula Laa at the [[http://www.oepg.at/index.php?item=156&lang=en|OePG / SPS annual meeting]] in Linz, 4 Sep 2013  [[attachment:uschi_oepg2013.pdf]]
- * ''Making systematic use of the experimental simplified model results.'' <<BR>> Andre Lessa (for W Waltenberger) at [[http://susy2013.ictp.it|SUSY13]], 26-31 Aug 2013, Trieste [[http://susy2013.ictp.it/lecturenotes/01_Monday/SUSY_Phenomenology/Lessa.pdf|Slides]]
- * ''A generic SMS decomposition of SUSY spectra.'' <<BR>> Suchita Kulkarni at [[https://indico.desy.de/getFile.py/access?contribId=27&sessionId=3&resId=0&materialId=slides&confId=7204|SUSY Workshop]], 6-8 May 2013, DESY
+ * ''Making systematic use of the experimental simplified model results.'' <<BR>> Andre Lessa (for W Waltenberger) at [[http://susy2013.ictp.it|SUSY13]], 26-31 Aug 2013, Trieste [[http://susy2013.ictp.it/lecturenotes/01_Monday/SUSY_Phenomenology/Lessa.pdf|slides]]
+ * ''A generic SMS decomposition of SUSY spectra.'' <<BR>> Suchita Kulkarni at the Helmholtz Allianz [[https://indico.desy.de/conferenceDisplay.py?confId=7204|SUSY Workshop]], 6-8 May 2013, DESY [[https://indico.desy.de/getFile.py/access?contribId=27&sessionId=3&resId=0&materialId=slides&confId=7204|slides]]
 
 === Publications using SModelS ===
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
@@ -33,6 +33,6 @@ A wishlist regarding the presentation of SMS results was worked out at the 2013 
 
 === For developers (internal) ===
 Developers please visit the DevelopersPage.
-||<20%  style="border:none;                         ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="200pt"}} ||
+||<20%  style="border:none;                         ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="180pt"}} ||
 ||<10%  style="border:none;                         ;text-align:center"> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
 ||<60%  style="border:none;                         ;text-align:center"> {{http://smodels.hephy.at/images/usp.gif}} ||
