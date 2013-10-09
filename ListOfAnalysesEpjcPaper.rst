@@ -106,7 +106,7 @@ List of analyses, topologies included in the database
 || {{http://smodels.hephy.at/feyn/T6bbWWoff_feyn.png||height="150"}} || Yes || No || {{{[[['b'],['L','nu']],[['b'],['L','nu']]] + [[['b'],['L','nu']],[['b'],['jet','jet']]] + [[['b'],['jet','jet']],[['b'],['jet','jet']]]}}} ||
 ||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS_CONF_2013_037]] || {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || Yes || Yes || {{{[[['t']],[['t']]]}}} ||
 || {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || Yes || Yes || {{{[[['b'],['W']],[['b'],['W']]]}}} ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS_CONF_2013_048]] || {{http://smodels.hephy.at/feyn/T2bbWW_feyn.png||height="150"}} || Yes || No || {{{[[['b','W+']],[['b','W-']]]}}} ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS_CONF_2013_048]] || {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || Yes || No || {{{[[['b','W+']],[['b','W-']]]}}} ||
 || {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || Yes || No || {{{[[['b'],['W+']],[['b'],['W-']]]}}} ||
 ||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS_CONF_2013_062]] || {{http://smodels.hephy.at/feyn/T2bb_feyn.png||height="150"}} || Yes || No || {{{[[['b']],[['b']]]}}} ||
 ||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS_CONF_2013_047]] || {{http://smodels.hephy.at/feyn/T5tctc_feyn.png||height="150"}} || Yes || No || {{{[[['t'],['jet']],[['t'],['jet']]]}}} ||
