@@ -11,3 +11,5 @@
 
   * Include (hash?)ID for elements to avoid combining the weight for the same element twice (in the case of compression).
     Can probably be easily implemented through .combineWith method
+
+  * Replace copy.deepcopy by object-owned method (improves performance?)
