@@ -7,7 +7,7 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047|ATLAS-CONF-2013-047]] <<BR>> (jets, 8TeV, 20.3/fb) ||[[SmsDictionary#T5WW|T5WW]] ||yes ||[[attachment:T5WW050.png|NLL,x=0.5]] <<BR>> [[attachment:T5WW070.png|NLL,x=0.7]] ||(no  experimental <<BR>> curve for x=0.7) ||Good ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047|ATLAS-CONF-2013-047]] <<BR>> (jets, 8TeV, 20.3/fb) ||[[SmsDictionary#TGQ|TGQ]] ||yes ||[[attachment:TGQ.png|NLL]] <<BR>> [[attachment:TGQSbAll.png|NLL(All)]] ||NLL(All) includes <<BR>> sqsq + sqsg + sgsg ||Good ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049|ATLAS-CONF-2013-049]] <<BR>> (OS leptons, 8TeV, 20.3/fb) ||[[SmsDictionary#TSlepSlep|TSlepSlep]] ||yes ||[[attachment:TSlepSlep.png|LO*1.2]] || ||Very Good ||
-||[[http://arxiv.org/abs/1308.2631|SUSY-2013-05]] <<BR>> (8TeV, 20.1/fb ) ||[[SmsDictionary#T6bbWWoff|T6bbWWoff]] ||no ||[[http://smodels.hephy.at/gallery/photos/ATLAS/closure/SUSY_2013_05_T6bbWWoffD17_10000evts_smodels.html|NLL,mC1-mLSP = 17 GeV]], <<BR>> [[http://smodels.hephy.at/gallery/photos/ATLAS/closure/SUSY_2013_05_T6bbWWoffD5_10000evts_smodels.html|NLL,mC1-mLSP = 5 GeV]] ||Error interpolating the analysis ||Wrong ||
+||[[http://arxiv.org/abs/1308.2631|SUSY-2013-05]] <<BR>> (8TeV, 20.1/fb ) ||[[SmsDictionary#T6bbWWoff|T6bbWWoff]] ||no ||[[attachment:T6bbWWoffD17.png|NLL,mC1-mLSP = 17 GeV]], <<BR>> [[attachment:T6bbWWoffD5.png|NLL,mC1-mLSP = 5 GeV]] ||  || Good ||
 
 
 === CMS ===
