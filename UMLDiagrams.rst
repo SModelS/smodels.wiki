@@ -9,11 +9,11 @@ This page contains UML diagrams for different parts of the project.
 
 {{attachment:EAnalysis class diagram.png}}
 
-Original image: [[attachment:EAnalysis class diagram.png]]
+Original image: [[attachment:EAnalysis class diagram 3.png]]
 
-MS Visio 2010: [[attachment:EAnalysis class diagram.vsd]]
+MS Visio 2010: [[attachment:EAnalysis class diagram 3.vsd]]
 
-XML Drawing: [[attachment:EAnalysis class diagram.vdx]]
+XML Drawing: [[attachment:EAnalysis class diagram 3.vdx]]
 
 
 == SMSmain activity diagram ==
