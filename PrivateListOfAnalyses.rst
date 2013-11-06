@@ -21,7 +21,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS-13-002]] <<BR>> (>=3 leptons, 8 TeV, 19.5/fb) ||[[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T6ttWW|T6ttWW]] ||yes ||UND ||09-12-2013 ||﻿ || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS-13-017]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmHW|TChiChipmHW]] ||yes ||UND ||09-06-2013 ||﻿ || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|RazorInclusive8TeV]] <<BR>> (8 TeV, 19.3/fb) ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||yes ||UND ||09-06-2013 || || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13016|SUS-13-016]] <<BR>> (8 TeV, 19.7/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes || ||06-11-2013 || || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13016|SUS-13-016]] <<BR>> (8 TeV, 19.7/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes || ||11-06-2013 || || ||
 
 
 
