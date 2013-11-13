@@ -40,7 +40,7 @@ List of analyses, topologies included in the database
 ||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|LeptonicStop8TeV]] || {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || Yes || Yes || Yes ||
 || {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || Yes || Yes || Yes ||
 ||<|3> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]] || {{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||height="150"}} || No || No || No ||
-|| {{http://smodels.hephy.at/feyn/T1tsttst_feyn.png||height="150"}} || No || No || No ||
+|| {{http://smodels.hephy.at/feyn/T5tttt_feyn.png||height="150"}} || No || No || No ||
 || {{http://smodels.hephy.at/feyn/T7btbtWW_feyn.png||height="150"}} || Yes || Yes || No ||
 ||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]] || {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || Yes || No || Yes ||
 || {{http://smodels.hephy.at/feyn/T2bb_feyn.png||height="150"}} || Yes || Yes || Yes ||
