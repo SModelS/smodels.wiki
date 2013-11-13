@@ -22,7 +22,7 @@ List of analyses, topologies included in the database
 || {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || Yes || Yes || Yes ||
 ||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|RA28TeV]] || {{http://smodels.hephy.at/feyn/T2_feyn.png||height="150"}} || Yes || Yes || No ||
 || {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || Yes || Yes || No ||
-||<|4> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]] || {{http://smodels.hephy.at/feyn/T1tsttst_feyn.png||height="150"}} || No || No || No ||
+||<|4> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]] || {{http://smodels.hephy.at/feyn/T5tttt_feyn.png||height="150"}} || No || No || No ||
 || {{http://smodels.hephy.at/feyn/T7btbtWW_feyn.png||height="150"}} || Yes || Yes || No ||
 || {{http://smodels.hephy.at/feyn/T1tttt_feyn.png||height="150"}} || Yes || Yes || No ||
 || {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || Yes || Yes || No ||
