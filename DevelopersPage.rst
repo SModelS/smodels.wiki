@@ -1,6 +1,7 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default 
 
 = Developers' area =
+ * SmodelsWorkshopVie2013
  * The [[ SModelS ]] group introduces itself (this might be a future public "FrontPage")
  * our ToDoList for the random scan
  * a LogPage to keep track of the main code modifications 
@@ -16,6 +17,7 @@
  * [[Validation]]
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
  * ListOfAnalysesPublic
+
 
 == Software development ==
  * [[RefactoringToDoList| Refactoring To Do List]]
