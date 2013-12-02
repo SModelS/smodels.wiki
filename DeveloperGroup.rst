@@ -11,5 +11,8 @@ The developer group
  * MichaelKraemer
  * WolfgangMagerl
  * VeronikaMagerl
+ * WolfgangAdam
+ * brigitte.demonte
+ * [[ brigitte.demonte ]]
  * [[ lisa ]]
  * [[ jory ]]
