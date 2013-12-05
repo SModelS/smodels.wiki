@@ -20,7 +20,7 @@ An overview of the locations mentioned above can be found [[https://maps.google.
  * likelihoods
  * other extensions to the framework
  * prepare the framework for positive results?
- * compare some SModelS results to that obtained by a fastsim? 
+ * compare some SModelS results to that obtained by a fast simulation? 
  * case of gluino and squark results where squarks or gluinos are assumed to be decoupled. How does this affect the U.L.? 
  * extension to non-minimal models (NMSSM), other LSP's e.g. sneutrinos
 
