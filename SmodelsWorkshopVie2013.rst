@@ -12,4 +12,15 @@
 
 An overview of the locations mentioned above can be found [[https://maps.google.com/maps/ms?ie=UTF&msa=0&msid=216936291460109491352.0004eca2cd7bc7c547c2e|on this map]] .
 
+'''Topics''':
+ * finishing the publication
+ * refactorization of the code
+ * interfacing with fittino
+ * UED scenarios
+ * likelihoods
+ * other extensions to the framework
+ * prepare the framework for positive results?
+
+
+
 See you soon in Vienna!
