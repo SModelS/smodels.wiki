@@ -23,7 +23,6 @@ An overview of the locations mentioned above can be found [[https://maps.google.
  * compare some SModelS results to that obtained by a fast simulation? 
  * case of gluino and squark results where squarks or gluinos are assumed to be decoupled. How does this affect the U.L.? 
  * extension to non-minimal models (NMSSM), other LSP's e.g. sneutrinos
-
-
+ * A quantitive estimate of the effect of polarization on the U.L.?
 
 See you soon in Vienna!
