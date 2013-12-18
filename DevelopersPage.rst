@@ -2,7 +2,7 @@
 
 = Developers' area =
  * SmodelsWorkshopVie2013
- * The [[ SModelS ]] group introduces itself (this might be a future public "FrontPage")
+ * The [[ SModelS ]] group introduces itself
  * our ToDoList for the random scan
  * a LogPage to keep track of the main code modifications 
  * a SmsDictionary for a mapping between the Tx(CMS) names and the SModelS language
