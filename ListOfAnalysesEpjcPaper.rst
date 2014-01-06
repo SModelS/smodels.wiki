@@ -1,3 +1,4 @@
+## page was renamed from ListOfAnalysesPublic
 = List of Analyses =
 List of analyses, topologies included in the database
 
