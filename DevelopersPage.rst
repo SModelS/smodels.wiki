@@ -6,7 +6,7 @@
  * our ToDoList for the random scan
  * a LogPage to keep track of the main code modifications 
  * a SmsDictionary for a mapping between the Tx(CMS) names and the SModelS language
- * a ListOfAnalyses included in the database/code
+ * a PrivateListOfAnalyses included in the database/code
  * a CodeDiagram to map the overall code structure
  * ImportantLiterature -- papers we should be aware of
  * PrePrint progress on our document
@@ -16,7 +16,7 @@
  *   http://smodels.hephy.at/gallery/photos/
  * [[Validation]]
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
- * ListOfAnalysesPublic
+ * ListOfAnalyses
 
 
 == Software development ==
