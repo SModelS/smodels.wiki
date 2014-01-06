@@ -33,7 +33,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
 
 === Currently implemented SMS results ===
-An overview of which SMS results are currently available in the database is given on the ListOfAnalysesPublic page.
+An overview of which SMS results are currently available in the database is given on the ListOfAnalyses page.
 
 === SMS wishlist ===
 A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
