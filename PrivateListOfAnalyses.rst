@@ -1,3 +1,4 @@
+## page was renamed from ListOfAnalyses
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
 = List of Analyses =
 To list the analyses already "analyzed" and included and the ones to be included next.  SmsDictionary shows our translation Tx <-> SModelS language.
