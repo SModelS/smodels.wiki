@@ -28,7 +28,7 @@ To CMS section: [[#CMShadronic|hadronic]], [[#CMSthirdgen|thirdgen]], [[#CMSewea
 || {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || `[[[jet,jet]],[[jet,jet]]]` || Yes || Yes ||
 ||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|RA28TeV]] || {{http://smodels.hephy.at/feyn/T2_feyn.png||height="150"}} || `[[[jet]],[[jet]]]` || Yes || No ||
 || {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || `[[[jet,jet]],[[jet,jet]]]` || Yes || No ||
-||<|4> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]] || {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || `[[[jet,jet],[W]],[[jet,jet],[W]]]` || Yes || No ||
+||<|3> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]] || {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || `[[[jet,jet],[W]],[[jet,jet],[W]]]` || Yes || No ||
 || {{http://smodels.hephy.at/feyn/T1tttt_feyn.png||height="150"}} || `[[[t+,t-]],[[t+,t-]]]` || Yes || No ||
 || {{http://smodels.hephy.at/feyn/T5tttt_feyn.png||height="150"}} || `[[[t+],[t-]],[[t+],[t-]]]+[[[t-],[t+]],[[t-],[t+]]]+[[[t+],[t-]],[[t-],[t+]]]` || Yes || No ||
 ||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS13002]] || {{http://smodels.hephy.at/feyn/T1tttt_feyn.png||height="150"}} || `[[[t+,t-]],[[t+,t-]]]` || Yes || Yes ||
@@ -40,7 +40,7 @@ To CMS section: [[#CMShadronic|hadronic]], [[#CMSthirdgen|thirdgen]], [[#CMSewea
 || {{http://smodels.hephy.at/feyn/T6bbZZ_feyn.png||height="150"}} || `[[[b],[Z]],[[b],[Z]]]` || Yes || Yes ||
 || {{http://smodels.hephy.at/feyn/T7btbtWW_feyn.png||height="150"}} || `[[[b],[t],[W]],[[b],[t],[W]]]` || Yes || Yes ||
 || {{http://smodels.hephy.at/feyn/T5tttt_feyn.png||height="150"}} || `[[[t],[t]],[[t],[t]]]` || Yes || Yes ||
-||<|3> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]] || {{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||height="150"}} || `[[[t+],[W-]],[[t+],[W-]]]+[[[t-],[W+]],[[t-],[W+]]]+[[[t+],[W-]],[[t-],[W+]]]` || Yes || No ||
+||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]] || {{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||height="150"}} || `[[[t+],[W-]],[[t+],[W-]]]+[[[t-],[W+]],[[t-],[W+]]]+[[[t+],[W-]],[[t-],[W+]]]` || Yes || No ||
 || {{http://smodels.hephy.at/feyn/T5tttt_feyn.png||height="150"}} || `[[[t+],[t-]],[[t+],[t-]]]+[[[t-],[t+]],[[t-],[t+]]]+[[[t+],[t-]],[[t-],[t+]]]` || Yes || No ||
 ||<|1> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|RA2b8TeV]] || {{http://smodels.hephy.at/feyn/T5tttt_feyn.png||height="150"}} || `[[[t],[t]],[[t],[t]]]` || Yes || Yes ||
 ||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]] || {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || `[[[t]],[[t]]]` || Yes || Yes ||
@@ -74,7 +74,7 @@ To ATLAS section: [[#ATLAShadronic|hadronic]], [[#ATLASthirdgen|thirdgen]], [[#A
 === hadronic ===
 <<Anchor(ATLAShadronic)>>
 || '''Analysis''' || '''Topology''' || '''Constraint''' || '''Has Condition?''' || '''Data published in digital form?''' ||
-||<|6> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS_CONF_2013_007]] || {{http://smodels.hephy.at/feyn/T1tbtb_feyn.png||height="150"}} || `[[[t,b]],[[t,b]]]` || Yes || No ||
+||<|4> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS_CONF_2013_007]] || {{http://smodels.hephy.at/feyn/T1tbtb_feyn.png||height="150"}} || `[[[t,b]],[[t,b]]]` || Yes || No ||
 || {{http://smodels.hephy.at/feyn/T1tttt_feyn.png||height="150"}} || `[[[t+,t-]],[[t+,t-]]]` || Yes || No ||
 || {{http://smodels.hephy.at/feyn/T5tttt_feyn.png||height="150"}} || `[[[t+],[t-]],[[t+],[t-]]]+[[[t-],[t+]],[[t-],[t+]]]+[[[t+],[t-]],[[t-],[t+]]]` || Yes || No ||
 || {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || `[[[jet,jet],[W]],[[jet,jet],[W]]]` || Yes || No ||
