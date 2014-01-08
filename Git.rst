@@ -10,7 +10,7 @@ If you need an in-depth tutorial, I can provide you with resources. I will also 
 
 === Get the repository ===
 {{{
-git clone smodels.hephy.at:/home/git/SMSDecomposition.git <optional: folder name>
+git clone smodels.hephy.at:smodels <optional: folder name>
 }}}
 
 === Get a remote branch ===
