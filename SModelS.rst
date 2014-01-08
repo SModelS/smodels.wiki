@@ -1,18 +1,18 @@
 #acl Known:read,write,revert All:read
-||<style="border:none;"> ||<99%  style="border:none;                         ;text-align:center"> {{http://smodels.hephy.at/images/smodels.gif}} ||
+||<style="&quot; &amp; quot;  &amp; amp;  quot;border:none;   &amp; amp;  quot;  &amp; quot; &quot;"> ||<99%  style="&quot; &amp; quot;  &amp; amp;  quot;border:none;                            ;text-align:center&amp; amp;  quot;   &amp; quot;  &quot; "> {{http://smodels.hephy.at/images/smodels.gif}} ||
 
 
 == SModelS: A tool for interpreting simplified-model results from the LHC ==
 Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang Magerl^2^, Doris Proschofsky^2^, Wolfgang Waltenberger^2^
 
-^1^LPSC Genoble   
-^2^HEPHY Vienna  
-^3^USP São Paulo
+^1^LPSC Genoble    ^2^HEPHY Vienna   ^3^USP São Paulo
+
+[[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]
 
 <<TableOfContents>>
 
 === Mailing List ===
-''To receive future announcements about SModelS (such as the public release), you can subscribe to''   
+''To receive future announcements about SModelS (such as the public release), you can subscribe to''
 
 [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
 
@@ -21,7 +21,10 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
  * the decomposition of the BSM spectrum into SMS topologies
  * a database of experimental SMS results
- * the interface between decomposition and results database (to check limits)<<BR>><<BR>>{{attachment:scheme.png|SModelS working scheme|width="740"}}
+ * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{attachment:scheme.png|SModelS working scheme|width="740"}}
+
+=== SModelS Publication ===
+ * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''', the SModelS team,   [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]
 
 === Talks on SModelS ===
  * ''Making systematic use of the experimental simplified model results.''<<BR>>Wolfgang Waltenberger in the CMS SUSY group, 1 Oct 2013 [[attachment:susypag.pdf]]
@@ -40,6 +43,6 @@ A wishlist regarding the presentation of SMS results was worked out at the 2013 
 
 === For developers (internal) ===
 Developers please visit the DevelopersPage.
-||<20%  style="border:none;                         ;text-align:center"> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="180pt"}} ||
-||<10%  style="border:none;                         ;text-align:center"> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
-||<60%  style="border:none;                         ;text-align:center"> {{http://smodels.hephy.at/images/usp.gif}} ||
+||<20%  style="&quot; &amp; quot;  &amp; amp;  quot;border:none;                            ;text-align:center&amp; amp;  quot;   &amp; quot;  &quot; "> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="180pt"}} ||
+||<10%  style="&quot; &amp; quot;  &amp; amp;  quot;border:none;                            ;text-align:center&amp; amp;  quot;   &amp; quot;  &quot; "> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
+||<60%  style="&quot; &amp; quot;  &amp; amp;  quot;border:none;                            ;text-align:center&amp; amp;  quot;   &amp; quot;  &quot; "> {{http://smodels.hephy.at/images/usp.gif}} ||
