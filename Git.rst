@@ -191,9 +191,6 @@ git merge hotfix
 ...
 git checkout develop
 git merge hotfix
-...
-git checkout refactoring
-git merge hotfix
 }}}
 
 == Pretty branch graphs ==
