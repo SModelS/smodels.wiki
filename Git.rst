@@ -166,11 +166,12 @@ When you have finished, push your changes to the remote repository:
 git push
 }}}
 
-=== Personal branches ===
+=== Feature branches and personal branches ===
 
-You can also create your own branches. This can be useful if you want to present your changes to someone else before pushing them to `develop`. In the following example I'm creating a local branch `wolfgang` out of `develop` and then I'll push it to the remote repository (assuming I've committed changes to my branch):
+You can also create feature branches or your own personal branches. Feature branches are dedicated to a specific feature that is to be worked on. Personal branches can be useful if you want to present your changes to someone else before pushing them to `develop`. Both feature branches and personal branches follow the same workflow. In the following example I'm creating a local branch `wolfgang` out of `develop` and then I'll push it to the remote repository (assuming I've committed changes to my branch):
 {{{
 git checkout -b wolfgang develop
+... (performing changes and committing them)
 git push origin wolfgang
 }}}
 Now someone else can checkout my branch and review the code:
