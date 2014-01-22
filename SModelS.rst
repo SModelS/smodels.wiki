@@ -44,8 +44,12 @@ An overview of which SMS results are currently available in the database is give
 
 === SModelS online ===
 You can try out SModelS online:
- * [[http://smodels.hephy.at/pmssm-cgi/pmssm.py|pmssm online]]
- * Here is a more generic [[http://smodels.hephy.at/pmssm-cgi/slha.py|SLHA web interface]]
+ * If you wish to input soft parameters for a pMSSM point, use the [[http://smodels.hephy.at/pmssm-cgi/pmssm.py|pmssm online]]. The spectrum will be calculated using [[https://spheno.hepforge.org/ | SPheno - 3.2.3 ]] and the branching ratios will be computed using [[http://www.itp.kit.edu/~maggie/SUSY-HIT/ | SUSYHIT - 1.2]]. 
+ * Here is a more generic [[http://smodels.hephy.at/pmssm-cgi/slha.py|SLHA web interface]]. Please make sure that the input file contains branching ratios as well. In this case, no input parameters are recomputed, all the parameters are used directly from the input file.
+
+SModelS online uses: pythia 6.4.27, [[http://web.physik.rwth-aachen.de/service/wiki/bin/view/Kraemer/SquarksandGluinos | nllfast 1.2 and 2.1]], root 5.34/09, [[http://www.insectnation.org/projects/pyslha| pyslha 2.1.2]] in addition to the above codes. 
+
+Please cite the relevant backend codes as well, if you decide to use this SModelS online interface for your studies. 
 
 === SMS wishlist ===
 A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
