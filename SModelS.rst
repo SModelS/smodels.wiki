@@ -40,6 +40,7 @@ An overview of which SMS results are currently available in the database is give
 
 === Walkding ===
 A sample web application based on SModelS: the [[http://smodels.hephy.at/pmssm-cgi/pmssm.py|walkding]]
+There is also an [[http://smodels.hephy.at/pmssm-cgi/slha.py|SLHA webinterface]] for the walkding.
 
 === SMS wishlist ===
 A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
