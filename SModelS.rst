@@ -27,6 +27,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
  * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''', the SModelS team,   [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]
 
 === Talks on SModelS ===
+ * ''Progress Report from SModelS and Aachen''<<BR>>Suchita Kulkarni at the CERN, co-ordinating simplified models effort 29 Oct 2013 [[attachment:Kulkarni_CERN.pdf]]
  * ''Making systematic use of the experimental simplified model results.''<<BR>>Wolfgang Waltenberger in the CMS SUSY group, 1 Oct 2013 [[attachment:susypag.pdf]]
  * ''Application of ATLAS and CMS simplified models results to theories beyond the Standard Model''<<BR>>Ursula Laa at the [[http://www.oepg.at/index.php?item=156&lang=en|OePG / SPS annual meeting]] in Linz, 4 Sep 2013  [[attachment:uschi_oepg2013.pdf]]
  * ''Making systematic use of the experimental simplified model results.'' <<BR>> Andre Lessa (for W Waltenberger) at [[http://susy2013.ictp.it|SUSY13]], 26-31 Aug 2013, Trieste [[http://susy2013.ictp.it/lecturenotes/01_Monday/SUSY_Phenomenology/Lessa.pdf|slides]]
