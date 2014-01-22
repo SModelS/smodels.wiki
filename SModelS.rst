@@ -49,7 +49,8 @@ You can try out SModelS online:
 
 SModelS online uses: pythia 6.4.27, [[http://web.physik.rwth-aachen.de/service/wiki/bin/view/Kraemer/SquarksandGluinos | nllfast 1.2 and 2.1]], root 5.34/09, [[http://www.insectnation.org/projects/pyslha| pyslha 2.1.2]] in addition to the above codes. 
 
-Please cite the relevant backend codes as well, if you decide to use this SModelS online interface for your studies. 
+Please cite the relevant backend codes as well, if you decide to use this SModelS online interface for your studies. Let us know about any comments or suggestions you have. 
+Have fun!
 
 === SMS wishlist ===
 A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
