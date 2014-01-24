@@ -42,7 +42,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 === Currently implemented SMS results ===
 An overview of which SMS results are currently available in the database is given on the ListOfAnalyses page.
 
-=== SModelS online ===
+=== SModelS online === (Currently in maintenance until Monday, please come back later to try this)
 ||<style="color: #FF3333; font-weight: bold; border: none;"> You can try out SModelS online: ||
 
  * If you wish to input soft parameters for a pMSSM point, use the [[http://smodels.hephy.at/pmssm-cgi/pmssm.py|pmssm web interface]] of SModelS. The spectrum will be calculated using [[https://spheno.hepforge.org/ | SPheno - 3.2.3 ]] and the branching ratios will be computed using [[http://www.itp.kit.edu/~maggie/SUSY-HIT/ | SUSYHIT - 1.2]]. 
