@@ -8,7 +8,7 @@
 
 ||<tablestyle="width: 99%; background: #E6EAF0; font-size: 0.85em;"> <<RandomQuote(WikiTipOfTheDay)>>||
 
-<<Recent-Changes>> FIXME doesnt work??
+<<RecentChanges>> FIXME doesnt work??
 
 ##last, but not least, a randomly chosen page: <<RandomPage(1)>>
 
