@@ -23,7 +23,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS-13-017]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmHW|TChiChipmHW]] ||yes ||UND ||09-06-2013 ||﻿ || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|RazorInclusive8TeV]] <<BR>> (8 TeV, 19.3/fb) ||[[SmsDictionary#T2tt|T2tt]],[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T1bbbb|T1bbbb]] ||yes ||UND ||09-06-2013 || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13016|SUS-13-016]] <<BR>> (8 TeV, 19.7/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||UND||11-06-2013 || || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#T1|T2|T1tttt|T1bbbb|T2tt|T5WH|]] ||yes ||VM ||12-02-2014 ||﻿ || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T5WH|T5WH]] ||yes ||VM ||12-02-2014 ||﻿ || ||
 
 
 
