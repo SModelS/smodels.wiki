@@ -8,11 +8,11 @@ The dictionary is split up by production:
 
 == Colored production ==
 <<Anchor(colored)>>
-||<tableclass="sortable">Tx name ||Topology ||graph ||Results ||
+||<tableclass="&quot;sortable&quot;">Tx name ||Topology ||graph ||Results ||
 ||T2<<Anchor(T2)>> ||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet) || {{attachment:T2_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12005|RAZOR]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|RA2]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]]<<BR>> ||
 ||T1<<Anchor(T1)>> ||Vertices: (2)(2) <<BR>>  insertions: (2,0)(2,0) <<BR>>(jet,jet)(jet,jet) || {{attachment:T1_feyn.png||width="150"}} ||[[http://arxiv.org/abs/1207.1798|MT2]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12005|RAZOR]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|RA2]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]]<<BR>>[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]]<<BR>> ||
 ||T5WW<<Anchor(T5WW)>> ||Vertices: (3)(3) <<BR>> insertions: (2,1,0),(2,1,0)<<BR>>(jet,jet,W)(jet,jet,W) || {{http://smodels.hephy.at/feyn/T5WW_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
-||T5WH<<Anchor(T5WH)>> ||Vertices: (3)(3) <<BR>> insertions: (2,1,0),(2,1,0)<<BR>>(jet,jet,W)(jet,jet,H) || {{http://smodels.hephy.at/feyn/T5wh_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] ||
+||T5WH<<Anchor(T5WH)>> ||Vertices: (3)(3) <<BR>> insertions: (2,1,0),(2,1,0)<<BR>>(jet,jet,W)(jet,jet,higgs) || {{http://smodels.hephy.at/feyn/T5wh_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] ||
 ||T7ChiSlep<<Anchor(T7ChiSlep)>> ||Vertices: (4)(4) <<BR>> insertions: (2,1,1,0),(2,1,1,0)<<BR>>(jet,jet,nu,l)(jet,jet,l,nu)+(jet,jet,l,l)(jet,jet,nu,nu)+(jet,jet,nu,l)(jet,jet,l,l)+(jet,jet,l,nu)(jet,jet,l,l)+(jet,jet,nu,l)(jet,jet,nu,l)+(jet,jet,l,nu)(jet,jet,l,nu)+(jet,jet,l,l)(jet,jet,l,l) || ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
 ||T8ChiSlep<<Anchor(T8ChiSlep)>> ||Vertices: (4)(4) <<BR>> insertions: (1,1,1,0),(1,1,1,0)<<BR>>(jet,nu,l)(jet,l,nu)+(jet,l,l)(jet,nu,nu)+(jet,nu,l)(jet,l,l)+(jet,l,nu)(jet,l,l)+(jet,nu,l)(jet,nu,l)+(jet,l,nu)(jet,l,nu)+(jet,l,l)(jet,l,l) || ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
 
@@ -21,7 +21,7 @@ The dictionary is split up by production:
 
 == Third generation ==
 <<Anchor(third)>>
-||<tableclass="sortable">Tx name ||Topology ||graph ||Results ||
+||<tableclass="&quot;sortable&quot;">Tx name ||Topology ||graph ||Results ||
 ||T2bb<<Anchor(T2bb)>> ||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (b)(b) || {{attachment:T2bb_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11024|RAZORb]]<<BR>>[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]]<<BR>> ||
 ||T2tt<<Anchor(T2tt)>> ||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (t)(t) || {{attachment:T2tt_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12005|RAZOR]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11030|HadronicStop]]<<BR>>[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11024|RAZORb]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12009|RAZORjets]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUSxxyyy|HadronicStop8TeV]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12023|LeptonicStop8TeV]]<<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS_2012_166]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUSxxyyy|DileptonicStop8TeV]]<<BR>> ||
 ||T1bbbb<<Anchor(T1bbbb)>> ||Vertices: (2)(2) <<BR>>  insertions: (2,0)(2,0)<<BR>>(b,b)(b,b) || {{attachment:T1bbbb_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12003|RA2b]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|alphaT]]<<BR>> [[http://arxiv.org/abs/1207.1798|MT2b]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11024|RAZORb]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|RA2b8TeV]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|RA2]]<<BR>> ||
@@ -32,7 +32,7 @@ The dictionary is split up by production:
 ||T6ttZZ<<Anchor(T6ttZZ)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(Z,t)(Z,t) || {{http://smodels.hephy.at/feyn/T6ttZZ_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025|ATLAS-CONF-2013-025]] ||
 ||T6bbZZ<<Anchor(T6bbZZ)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(b,Z)(b,Z) || || ||
 ||T1tbtb<<Anchor(T1tbtb)>> ||Vertices: (2)(2) <<BR>>  insertions: (2,0)(2,0) <<BR>>(t,b)(t,b) || {{http://smodels.hephy.at/feyn/T1tbtb_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
-||T5tttt<<Anchor(T5tttt)>> ||Vertices: (3)(3) <<BR>> insertions: (1,1,0)(1,1,0) <<BR>> (t,t)(t,t) || {{http://smodels.hephy.at/feyn/T5tttt_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS13008]]||
+||T5tttt<<Anchor(T5tttt)>> ||Vertices: (3)(3) <<BR>> insertions: (1,1,0)(1,1,0) <<BR>> (t,t)(t,t) || {{http://smodels.hephy.at/feyn/T5tttt_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS13008]] ||
 ||T1t1t<<Anchor(T1t1t)>> || || || ||
 ||T7tbtbWW<<Anchor(T7tbtbWW)>> ||Vertices: (4)(4) <<BR>> insertions: (1,1,1,0)(1,1,1,0) <<BR>> (t,b,W*)(t,b,W*) || ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]] ||
 ||T7btbtWW<<Anchor(T7btbtWW)>> ||Vertices: (4)(4) <<BR>> insertions: (1,1,1,0)(1,1,1,0) <<BR>> (b,t,W)(b,t,W) || || ||
@@ -43,7 +43,7 @@ The dictionary is split up by production:
 
 == Weakinos and sleptons ==
 <<Anchor(weakinos)>>
-||<tableclass="sortable">Tx name ||Topology ||graph ||Results ||
+||<tableclass="&quot;sortable&quot;">Tx name ||Topology ||graph ||Results ||
 ||TChiZZ<<Anchor(TChiZZ)>> ||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (Z)(Z) || {{http://smodels.hephy.at/feyn/TChizz_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsEXO11045SUS11013|MULTILEPTON]]<<BR>> ||
 ||TChiWW<<Anchor(TChiWW)>> ||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>>(W)(W) || {{http://smodels.hephy.at/feyn/TChiww_feyn.png||width="150"}} || ||
 ||TChiWZ<<Anchor(TChiWZ)>> ||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>>(W)(Z) || {{attachment:TChiwz_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsEXO11045SUS11013|MULTILEPTON]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12006|LeptonsMT]]<<BR>> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
@@ -55,7 +55,8 @@ The dictionary is split up by production:
 ||TChipChimSlepSnu<<Anchor(TChipChimSlepSnu)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(L+,nu)(L-,nu) + <<BR>>(nu,L+)(nu,L-) + <<BR>>(L+,nu)(nu,L-) + <<BR>>(nu,L+)(L-,nu) || {{http://smodels.hephy.at/feyn/TChipChimSlepSnu1_feyn.png||width="150"}} {{http://smodels.hephy.at/feyn/TChipChimSlepSnu2_feyn.png||width="150"}} {{http://smodels.hephy.at/feyn/TChipChimSlepSnu3_feyn.png||width="150"}} ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] ||
 ||TChipChimStauSnu<<Anchor(TChipChimStauSnu)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(ta+,nu)(ta-,nu) + <<BR>>(nu,ta+)(nu,ta-) + <<BR>>(ta+,nu)(nu,ta-) + <<BR>>(nu,ta+)(ta-,nu) || {{http://smodels.hephy.at/feyn/TChipChimStauSnu1_feyn.png||width="150"}} {{http://smodels.hephy.at/feyn/TChipChimStauSnu2_feyn.png||width="150"}} {{http://smodels.hephy.at/feyn/TChipChimStauSnu3_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028|ATLAS-CONF-2013-028]] ||
 ||TChiChiSlepSlep<<Anchor(TChiChiSlepSlep)>> ||Vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>>(L+,L-)(L+,L-) || {{http://smodels.hephy.at/feyn/TChiChiSlepSlep_feyn.png||width="150"}} {{http://smodels.hephy.at/feyn/TChiChiSlepSlep2_feyn.png||width="150"}} ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036|ATLAS-CONF-2013-036]] ||
-||TChiChipmHW<<Anchor(TChiChipmHW)>> ||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>>(higgs)(W) || || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS13017]]||
+||TChiChipmHW<<Anchor(TChiChipmHW)>> ||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>>(higgs)(W) || ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS13017]] ||
+
 
 
 
