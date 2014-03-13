@@ -4,7 +4,7 @@
 List of analyses and topologies in the SMS results database that has been used in [[ http://arxiv.org/abs/1312.4175 | arXiv.org:hep-ph/1312.4175 ]] 
 
  * Has Condition: lists, whether a special condition is required in order for the constraint to be applicable.
- * Data published in digital form: lists, whether the experiment have published the data in digital form (e.g. as a ROOT file, or a HEPDATA table).
+ * Data published in digital form: has the experiment published the data in digital form? (e.g. as a ROOT file, or a HEPDATA table).
 '''To experiment:''' [[#CMS|CMS]], [[#ATLAS|ATLAS]]
 == CMS ==
 <<Anchor(CMS)>>
