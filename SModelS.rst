@@ -45,8 +45,8 @@ An overview of which SMS results are currently available in the database is give
 === SModelS online ===
 ||<style="color: #FF3333; font-weight: bold; border: none;"> You can try out SModelS online: ||
 
- * If you wish to input soft parameters for a pMSSM point, use the [[http://smodels.hephy.at/pmssm-cgi/pmssm.py|pmssm web interface]] of SModelS. The spectrum will be calculated using [[https://spheno.hepforge.org/ | SPheno - 3.2.3 ]] and the branching ratios will be computed using [[http://www.itp.kit.edu/~maggie/SUSY-HIT/ | SUSYHIT - 1.2]]. 
- * Here is a more generic [[http://smodels.hephy.at/pmssm-cgi/slha.py|SLHA web interface]] to SModelS. Please make sure that the input file contains branching ratios as well. In this case, no input parameters are recomputed, all the parameters are used directly from the input file.
+ * If you wish to input soft parameters for a pMSSM point, use the [[http://smodels.hephy.at/online/pmssm.py|pmssm web interface]] of SModelS. The spectrum will be calculated using [[https://spheno.hepforge.org/ | SPheno - 3.2.3 ]] and the branching ratios will be computed using [[http://www.itp.kit.edu/~maggie/SUSY-HIT/ | SUSYHIT - 1.2]]. 
+ * Here is a more generic [[http://smodels.hephy.at/online/slha.py|SLHA web interface]] to SModelS. Please make sure that the input file contains branching ratios as well. In this case, no input parameters are recomputed, all the parameters are used directly from the input file.
 
 SModelS online uses: [[ http://pythia6.hepforge.org/ | pythia 6.4.27]], [[http://web.physik.rwth-aachen.de/service/wiki/bin/view/Kraemer/SquarksandGluinos | nllfast 1.2 and 2.1]], [[http://root.cern.ch|root 5.34/09]], and [[http://www.insectnation.org/projects/pyslha| pyslha 2.1.2]] in addition to the above programs 
 
