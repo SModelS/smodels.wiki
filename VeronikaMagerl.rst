@@ -1,4 +1,4 @@
-Veronika Magerl
+= Veronika Magerl =
 
 TODO List:
  * in smodels-database/.gitignore dont ignore per default (first line: *). Be more explicit in your ignores.
