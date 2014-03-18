@@ -1,10 +1,7 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default 
 
 = Developers' area =
- * SmodelsWorkshopVie2013
  * The [[ SModelS ]] group introduces itself
- * our ToDoList for the random scan
- * a LogPage to keep track of the main code modifications 
  * a SmsDictionary for a mapping between the Tx(CMS) names and the SModelS language
  * a PrivateListOfAnalyses included in the database/code
  * a CodeDiagram to map the overall code structure
@@ -28,6 +25,11 @@
  * [[DesignDocument|Design document]]
  * [[Requirements]]
  * [[SoftwareTesting|Software testing]]
+
+== Obsolete links ==
+ * SmodelsWorkshopVie2013
+ * a LogPage to keep track of the main code modifications
+ * our ToDoList for the random scan
 
 <<MonthCalendar(SModelSCalendar)>>
 
