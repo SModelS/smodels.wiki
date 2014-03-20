@@ -1,4 +1,4 @@
-Page Wolfgang Magerl
+= Wolfgang Magerl =
 
 TODO:
  * make smodels comply with our naming conventions, and indentation convention
