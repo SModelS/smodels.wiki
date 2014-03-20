@@ -1,10 +1,10 @@
 = Wolfgang Magerl =
 
-TODO:
+== TODO ==
  * make smodels comply with our naming conventions, and indentation convention
  * make sure all methods have meaningful names
  * test everything with python 3.0
 
-Done:
+== Done ==
  * this has been done
  * that has been done
