@@ -1,6 +1,6 @@
 #acl Known:read,write,revert All:read
-||<style="&quot; &amp; quot;  &amp; amp;  quot;border:none;   &amp; amp;  quot;  &amp; quot; &quot;"> ||<99%  style="&quot; &amp; quot;  &amp; amp;  quot;border:none;                            ;text-align:center&amp; amp;  quot;   &amp; quot;  &quot; "> {{http://smodels.hephy.at/images/smodels.gif}} ||
 
+||<style="border:none;">  ||<style="width: 99%; text-align: center; border:none;"> {{http://smodels.hephy.at/images/smodels.gif}} ||
 
 == SModelS: A tool for interpreting simplified-model results from the LHC ==
 Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang Magerl^2^, Doris Proschofsky^2^, Wolfgang Waltenberger^2^
