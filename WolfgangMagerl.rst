@@ -7,6 +7,7 @@
  * we want sphinx documentation also for the develop branch, e.g. http://smodels.hephy.at/develop/documentation
  * we also want sphinx documentation for smodels-tools. 
  * fix how we create logger objects. I am doing it differently now. Please convince me that your way is the better one.
+ * one of your more recent commits broke the border feature of asciiGraph.py (try asciiGraph.py -b) please fix.
 
 == Done ==
  * this has been done
