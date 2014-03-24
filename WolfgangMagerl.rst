@@ -5,6 +5,8 @@
  * make sure all methods have meaningful names
  * test everything with python 3.0. We want python3.0 '''and''' 2.x compliance.
  * we also want sphinx documentation for smodels-tools. 
+ * can we have a logger that works with html? This will imply that all logging output
+   starts with <log> and ends with </log>. Can we have this?
 
 == Done ==
  * we want sphinx documentation also for the develop branch, e.g. http://smodels.hephy.at/develop/documentation
