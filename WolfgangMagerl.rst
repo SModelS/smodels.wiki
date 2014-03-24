@@ -4,8 +4,7 @@
  * make smodels comply with our naming conventions, and indentation convention
  * make sure all methods have meaningful names
  * test everything with python 3.0. We want python3.0 '''and''' 2.x compliance.
- * can we have a logger that works with html? This will imply that all logging output
-   starts with <log> and ends with </log>. Can we have this?
+ * can we have a logger that works with html? This will imply that all logging output starts with <log> and ends with </log>. Can we have this?
  * fix how we create logger objects. I am doing it differently now. Please convince me that your way is the better one.
 
 == Done ==
