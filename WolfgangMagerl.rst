@@ -3,7 +3,6 @@
 == TODO ==
  * make smodels comply with our naming conventions, and indentation convention
  * make sure all methods have meaningful names
- * can we have a logger that works with html? This will imply that all logging output starts with <log> and ends with </log>. Can we have this?
 
 == Done ==
  * we want sphinx documentation also for the develop branch, e.g. http://smodels.hephy.at/develop/documentation
@@ -11,3 +10,4 @@
  * we also want sphinx documentation for smodels-tools. 
  * test everything with python 3.0. We want python3.0 '''and''' 2.x compliance.
  * fix how we create logger objects. I am doing it differently now. Please convince me that your way is the better one.
+ * can we have a logger that works with html? This will imply that all logging output starts with <log> and ends with </log>. Can we have this?
