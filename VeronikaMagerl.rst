@@ -14,7 +14,8 @@ TODO List:
    to work.
  * In smodels-tools/bin create a simple example that uses your code to access the database in an extended fashion.
  * write an slha-based production mechanism counter (yes, this needs more explanations)
- * write an slhaChecker tool.
+ * write an slhaChecker tool. For the time being lets only check that the LSP is what we think it is.
+   (yes this also needs more explanations).
 
 Done:
  * mark all analyses listed in ListOfAnalyses as "checked" (checked by: VM)
