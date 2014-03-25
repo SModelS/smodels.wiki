@@ -13,7 +13,8 @@ TODO List:
  * Now base your remaining summaryplots code on smodels-tools. I.e. summaryplots should need smodels-tools in order
    to work.
  * In smodels-tools/bin create a simple example that uses your code to access the database in an extended fashion.
-
+ * write an slha-based production mechanism counter (yes, this needs more explanations)
+ * write an slhaChecker tool.
 
 Done:
  * mark all analyses listed in ListOfAnalyses as "checked" (checked by: VM)
