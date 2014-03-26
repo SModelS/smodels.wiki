@@ -5,8 +5,8 @@
  * a SmsDictionary for a mapping between the Tx(CMS) names and the SModelS language
  * a PrivateListOfAnalyses included in the database/code
  * a CodeDiagram to map the overall code structure
+ * HscpDiscussion -- discussion on heavy stable charged particles
  * ImportantLiterature -- papers we should be aware of
- * PrePrint progress on our document
  * [[http://smodels.hephy.at/documentation/|Documentation Page]]
  * List of various checks being performed is [[InternalCodDoc|here]], 
  * [[TalkMaterial|Talk material]]
@@ -30,6 +30,7 @@
  * SmodelsWorkshopVie2013
  * a LogPage to keep track of the main code modifications
  * our ToDoList for the random scan
+ * PrePrint progress on our document
 
 <<MonthCalendar(SModelSCalendar)>>
 
