@@ -3,6 +3,7 @@
 == TODO ==
  * make smodels comply with our naming conventions, and indentation convention
  * make sure all methods have meaningful names
+ * http://smodels.hephy.at/develop/documentation doesnt work?
 
 == Done ==
  * we want sphinx documentation also for the develop branch, e.g. http://smodels.hephy.at/develop/documentation
