@@ -2,13 +2,14 @@
 
 = Wolfgang's page =
 
-== TODO ==
+== Questions ==
+ * I want to obtain the xsecs for a given SLHA file. Currently I do:
+      xsecComputer.addXSecToFile ( sqrts,2, n,slhafile )
+      xsecs=crossSection.getXsecFromSLHAFile ( slhafile )
+   is there a direct way to obtain the xsecs? If not, does it make sense to introduce one,
+   e.g. by splitting up the functionality of .addXSecToFile ?
 
- * Jo-Anne, pmssm: http://arxiv.org/pdf/1211.1981.pdf
- * Wino mass splitting, second loop order: http://arxiv.org/abs/1212.5989, 
- * Snow mass meeting: https://indico.bnl.gov/conferenceDisplay.py?confId=571
- * polarized tops/charginos in stop decays http://arxiv.org/abs/arXiv:1304.0491
- * HCSP search: http://cds.cern.ch/record/1545325
+== TODO ==
 
 == MoinMoin tools ==
 
