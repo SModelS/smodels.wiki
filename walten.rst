@@ -10,6 +10,9 @@
  * is there a direct way to obtain the xsecs? If not, does it make sense to introduce one,
   e.g. by splitting up the functionality of .addXSecToFile ?
 
+ * have the trailing zeros in the number of particles per vertex disappeared? The LSP is not 
+   a null-vertex anymore?
+
 == TODO ==
 
 == MoinMoin tools ==
