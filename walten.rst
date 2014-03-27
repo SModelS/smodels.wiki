@@ -13,9 +13,6 @@
  * have the trailing zeros in the number of particles per vertex disappeared? The LSP is not 
    a null-vertex anymore?
 
-== TODO ==
- * decay plot with 
-
 == MoinMoin tools ==
 
  * Susy13Conference
