@@ -4,10 +4,11 @@
 
 == Questions ==
  * I want to obtain the xsecs for a given SLHA file. Currently I do:
-      xsecComputer.addXSecToFile ( sqrts,2, n,slhafile )
-      xsecs=crossSection.getXsecFromSLHAFile ( slhafile )
-   is there a direct way to obtain the xsecs? If not, does it make sense to introduce one,
-   e.g. by splitting up the functionality of .addXSecToFile ?
+  * xsecComputer.addXSecToFile ( sqrts,2, n,slhafile )
+  * xsecs=crossSection.getXsecFromSLHAFile ( slhafile )
+  
+ * is there a direct way to obtain the xsecs? If not, does it make sense to introduce one,
+  e.g. by splitting up the functionality of .addXSecToFile ?
 
 == TODO ==
 
