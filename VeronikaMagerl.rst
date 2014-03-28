@@ -1,6 +1,8 @@
 = Veronika Magerl =
 TODO List:
 
+ * xsecComputer.addXSecToFile: add a overwrite flag, defaulting to True. Implement the overwrite mode
+   and the non-overwrite (=ignore if already exists).
  * checkout latest develop branch of smodels, checkout master branch of smodels-tools
  * all the summaryplots functionality that is already covered by "smodels/experiment", remove from summaryplots.
   . Summaryplots code should be based on smodels/experiment wherever it makes sense.
