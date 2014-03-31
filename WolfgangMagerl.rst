@@ -4,7 +4,7 @@
  * make smodels comply with our naming conventions, and indentation convention
  * make sure all methods have meaningful names
  * http://smodels.hephy.at/develop/documentation doesnt work?
- * for deployment, what tool do you propose, if any? E.g. what do you think about from distutils.core import setup ?
+ * for deployment, what tool do you propose, if any? E.g. what do you think about '''from distutils.core import setup''' ?
 
 == Done ==
  * we want sphinx documentation also for the develop branch, e.g. http://smodels.hephy.at/develop/documentation
