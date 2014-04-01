@@ -23,15 +23,19 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
 
 === SModelS online ===
-||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">You can try out SModelS online: ||
+||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">You can try out SModelS online ||
 
+Currently there are two options available:
 
- * If you wish to input soft parameters for a pMSSM point, use the [[http://smodels.hephy.at/online/pmssm.py|pmssm web interface]] of SModelS. The spectrum will be calculated using [[https://spheno.hepforge.org/|SPheno - 3.2.3]] and the branching ratios will be computed using [[http://www.itp.kit.edu/~maggie/SUSY-HIT/|SUSYHIT - 1.2]].
- * Here is a more generic [[http://smodels.hephy.at/online/slha.py|SLHA web interface]] to SModelS. Please make sure that the input file contains branching ratios as well. In this case, no input parameters are recomputed, all the parameters are used directly from the input file.
+ * the generic [[http://smodels.hephy.at/online/slha.py|SLHA web interface]] to SModelS, where you can upload a SUSY spectrum in SLHA format (we recommend that input file contains the decay branching ratios as well) and 
 
-SModelS online uses: [[http://pythia6.hepforge.org/|pythia 6.4.27]], [[http://web.physik.rwth-aachen.de/service/wiki/bin/view/Kraemer/SquarksandGluinos|nllfast 1.2, 2.1, 3.0, 4.01dcpl, 5.01dcpl]], [[http://root.cern.ch|root 5.34/09]], and [[http://www.insectnation.org/projects/pyslha|pyslha 3.0.0]] in addition to the above programs
+ * the [[http://smodels.hephy.at/online/pmssm.py|pMSSM web interface]], where you can input MSSM soft terms at the weak scale, and the spectrum will be calculated using [[https://spheno.hepforge.org/|SPheno 3.2.3]] before being run through SModelS.
 
-Please cite the relevant backend codes as well, if you decide to use this SModelS online interface for your studies. Let us know about any comments or suggestions you have.  Have fun!
+SModelS online uses [[http://pythia6.hepforge.org/|Pythia 6.4.27]], [[http://web.physik.rwth-aachen.de/service/wiki/bin/view/Kraemer/SquarksandGluinos|nllfast 1.2, 2.1, 3.0, 4.01dcpl, 5.01dcpl]], [[http://root.cern.ch|Root 5.34/09]], and [[http://www.insectnation.org/projects/pyslha|pyslha 3.0.0]] (in addition to SPheno). 
+Please cite also these backend codes if you use the SModelS online interface for your studies.  
+
+Finally, let us know about any comments or suggestions you have.  Have fun!
+
 
 === Mailing List ===
 ''To receive future announcements about SModelS (such as the public release), you can subscribe to'' [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
