@@ -34,7 +34,7 @@ Currently there are two options available:
 SModelS online uses [[http://pythia6.hepforge.org/|Pythia 6.4.27]], [[http://web.physik.rwth-aachen.de/service/wiki/bin/view/Kraemer/SquarksandGluinos|nllfast 1.2, 2.1, 3.0, 4.01dcpl, 5.01dcpl]], [[http://root.cern.ch|Root 5.34/09]], and [[http://www.insectnation.org/projects/pyslha|pyslha 3.0.0]] (in addition to SPheno). 
 Please cite also these backend codes if you use the SModelS online interface for your studies.  
 
-Finally, let us know about any comments or suggestions you have.  Have fun!
+Finally, let us know about any comments or suggestions.  Have fun!
 
 
 === Mailing List ===
