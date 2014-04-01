@@ -38,7 +38,7 @@ Finally, let us know about any comments or suggestions you have.  Have fun!
 
 
 === Mailing List ===
-''To receive future announcements about SModelS (such as the public release), you can subscribe to'' [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
+To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
 
 === Currently implemented SMS results ===
 An overview of which SMS results are currently available in the database is given on the ListOfAnalyses page.
