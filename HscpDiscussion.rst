@@ -1,2 +1,1 @@
-#format rst
-
+== Heavy Stable Charged Particles ==
