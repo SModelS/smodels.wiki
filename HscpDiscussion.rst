@@ -17,11 +17,7 @@
 === SModelS Implementation of HCSP Analyses ===
 ==== (In collaboration with Jan Heisig and Loic Quertenmont) ====
 
- * Introduction of a final state class with information about the last BSM state in the cascade decay chain
-(charge, color, spin,...) 
-
+ * Introduction of a final state class with information about the last BSM state in the cascade decay chain (charge, color, spin,...) 
  * Include decay width/lifetime in the decomposition 
-
  * Flag possible ill-defined scenarios (intermediate lifetimes) 
-
  * Include final state information in the analysis database (specify which type of final state the analysis assumes: MET, HSCP, ...)
