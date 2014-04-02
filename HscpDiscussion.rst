@@ -2,6 +2,8 @@
 
 == Heavy Stable Charged Particles ==
 
+(Developers' area)
+
 === Meta-stable Charginos ===
  * lifetime from hep-ph/9906270v2.pdf
 
