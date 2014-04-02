@@ -1,3 +1,5 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+
 == Heavy Stable Charged Particles ==
 
 === Meta-stable Charginos ===
