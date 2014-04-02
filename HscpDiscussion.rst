@@ -7,6 +7,6 @@
 
 {{attachment:9906270v2.png}}
 
- * calculated lifetimes
+ * simulated lifetimes (SPheno or susyhit):
 
 {{attachment:Tau.png}}
