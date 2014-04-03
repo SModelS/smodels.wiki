@@ -2,7 +2,7 @@
 #acl +DeveloperGroup:read,write,revert -All:write Default 
 
 The developer group
- * walten
+ * [[ walten ]]
  * SuchitaKulkarni
  * UrsulaLaa
  * [[ Andre Lessa ]]
