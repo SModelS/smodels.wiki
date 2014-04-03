@@ -1,6 +1,5 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default 
 {{http://smodels.hephy.at/images/lock.jpg}}
-
 == Heavy Stable Charged Particles ==
 
 (Developers' area)
