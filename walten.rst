@@ -8,7 +8,6 @@
 
 == MoinMoin tools ==
 
- * <<Hits>>
  * SystemInfo
  * SystemAdmin
  * WikiTipOfTheDay
