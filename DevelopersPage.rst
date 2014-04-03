@@ -1,4 +1,5 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default 
+{{attachment:lock.jpg}}
 
 = Developers' area =
  * The [[ SModelS ]] group introduces itself
