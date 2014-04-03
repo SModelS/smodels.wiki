@@ -3,6 +3,7 @@
 = Wolfgang's page =
 
 == Questions ==
+
  * currently no open questions
 
 == MoinMoin tools ==
