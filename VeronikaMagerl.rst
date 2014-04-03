@@ -10,10 +10,6 @@ TODO List:
  * checkout latest develop branch of smodels, checkout master branch of smodels-tools
  * all the summaryplots functionality that is already covered by "smodels/experiment", remove from summaryplots.
   . Summaryplots code should be based on smodels/experiment wherever it makes sense.
- * all your summaryplots code that has to do with getting access to the smodels-database,
-  . migrate to smodels-tools. Also, scripts like "copy-database.py", "list_analyses.py", etc, move from smodels to smodels-tools.
- * Introduce filtering in copy-database.py: not all lines of the info.txt files are to be copied. We discussed
-  . in emails which lines should remain, and which shouldnt.
  * Now base your remaining summaryplots code on smodels-tools. I.e. summaryplots should need smodels-tools in order
   . to work.
  * In smodels-tools/bin create a simple example that uses your code to access the database in an extended fashion.
@@ -27,3 +23,7 @@ Done:
 
  * mark all analyses listed in ListOfAnalyses as "checked" (checked by: VM)
  * in smodels-database/.gitignore dont ignore per default (first line: *). Be more explicit in your ignores.
+ * all your summaryplots code that has to do with getting access to the smodels-database,
+  . migrate to smodels-tools. Also, scripts like "copy-database.py", "list_analyses.py", etc, move from smodels to smodels-tools.
+ * Introduce filtering in copy-database.py: not all lines of the info.txt files are to be copied. We discussed
+  . in emails which lines should remain, and which shouldnt.
