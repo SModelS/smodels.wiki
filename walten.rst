@@ -3,19 +3,11 @@
 = Wolfgang's page =
 
 == Questions ==
- * I want to obtain the xsecs for a given SLHA file. Currently I do:
-  * xsecComputer.addXSecToFile ( sqrts,2, n,slhafile )
-  * xsecs=crossSection.getXsecFromSLHAFile ( slhafile )
-  
- * is there a direct way to obtain the xsecs? If not, does it make sense to introduce one,
-  e.g. by splitting up the functionality of .addXSecToFile ?
-
- * have the trailing zeros in the number of particles per vertex disappeared? The LSP is not 
-   a null-vertex anymore?
+ * currently no open questions
 
 == MoinMoin tools ==
 
- * Susy13Conference
+ * <<Hits>>
  * SystemInfo
  * SystemAdmin
  * WikiTipOfTheDay
