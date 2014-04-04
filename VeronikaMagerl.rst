@@ -1,7 +1,7 @@
 = Veronika Magerl =
 TODO List:
 
- * dictionaries.py: the name tells me how you solve a problem, but not what problem the code solves.
+ * dictionaries.py: the file name tells me how you solve a problem, but not what problem the code solves.
    Please name your modules according to what they do, not how they do it. In the case of dictionaries.py,
    split up the code: the part that has to do with sparticle names, move it to sparticleNames.py.
    The part that has to do with analysis names, move merge it with txNames. We may want to rename the module, though.
