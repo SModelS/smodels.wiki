@@ -15,9 +15,10 @@ TODO List:
  * In smodels-tools/bin create a simple example that uses your code to access the database in an extended fashion.
  * can you please create a clean copy of the current database, and tag it, or put it in a separate branch?
    (pls ask Wolfi about whats the best solution, tagging or branching)
- * write an slha-based production mechanism counter (yes, this needs more explanations)
- * write an slhaChecker tool. For the time being lets only check that the LSP is what we think it is.
+ * write an slhaChecker tool. Before you start, check back with Uschi, she might have started this already. 
+   For the time being lets only check that the LSP is what we think it is.
   . (yes this also needs more explanations).
+ * add https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018 to our database
 
 Done:
 
