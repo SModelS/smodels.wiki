@@ -47,3 +47,7 @@ Decisions taken:
  * testing: run pioneer scan (AL)
  * regression (integration) tests -> automated validation (WW)
  * compare exclusion curve with experimental values
+ * IO implementation
+ * SLHA checker
+ * example scripts
+ * manual/tutorial on Sphinx documentation
