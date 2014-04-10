@@ -1,9 +1,17 @@
 == Skype meeting april 10th 2014 ==
 
-suchi, wolfgang w, andre ....
+People involved: Suchi, Wolfgang W, Andre, Ursula, Wolfgang M.
 
 
 === IO ===
+ * Is there any possibility for simplifying the current (implemented by Uschi) IO interface?
+ * What should be the IO structure for the refactored version?
+ * Can we write an SLHA type block as an output? 
+ * When in output there are more than one results for the same analysis:topology (but with different mother particle masses) there should be some indication of that. How do we want to do that?
+
+=== Cross-section handling ===
+ * How do we handle the NLL and LO cross-sections? 
+ * Can the user provide part of the cross-sections and let SModelS calculate the rest?
 
 === exceptions ===
  * what should we do with "strange" particle ids?
