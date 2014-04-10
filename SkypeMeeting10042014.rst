@@ -33,3 +33,4 @@ Decisions taken:
  * develop branch will be "1.x" branch
 
 === HSCP? ===
+ * why do we want to define the signatures, when the element with the particle masses already contains all information?
