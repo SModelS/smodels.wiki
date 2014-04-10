@@ -39,3 +39,8 @@ Decisions taken:
 
 === HSCP? ===
  * why do we want to define the signatures, when the element with the particle masses already contains all information?
+
+
+=== Finishing 1.0 ===
+ * ensuring quality of docstring and log messages
+ * experiment: only needed: limitGetter.getLimit(), smsAnalysis.load(), remove everything else
