@@ -9,8 +9,11 @@ People involved: Suchi, Wolfgang W, Andre, Ursula, Wolfgang M.
  * Can we write an SLHA type block as an output? 
  * When in output there are more than one results for the same analysis:topology (but with different mother particle masses) there should be some indication of that. How do we want to do that?
 
-Result: Uschi and Suchi are finishing the IO interface for the 0.1 branch.
-
+Decisions taken:
+ * Uschi and Suchi are finishing the IO interface for the 0.1 branch.
+ * the slha checker should be transformed into an OO design, Uschi will do this with help Veronika and Wolfgang M,
+suchi will check the physics. 
+ * we will have a minimal configuration of the slha checker in simpleExample.py in develop.
 
 === Cross-section handling ===
  * How do we handle the NLL and LO cross-sections? 
