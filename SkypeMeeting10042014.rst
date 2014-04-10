@@ -9,6 +9,9 @@ People involved: Suchi, Wolfgang W, Andre, Ursula, Wolfgang M.
  * Can we write an SLHA type block as an output? 
  * When in output there are more than one results for the same analysis:topology (but with different mother particle masses) there should be some indication of that. How do we want to do that?
 
+Result: Uschi and Suchi are finishing the IO interface for the 0.1 branch.
+
+
 === Cross-section handling ===
  * How do we handle the NLL and LO cross-sections? 
  * Can the user provide part of the cross-sections and let SModelS calculate the rest?
