@@ -47,8 +47,8 @@ Decisions taken:
  * testing: run pioneer scan (fix something in the code before) (AL)
  * regression (integration) tests -> automated validation (WW)
  * compare exclusion curve with experimental values
- * IO implementation (SK, UL)
- * SLHA checker (SK, UL)
+ * IO implementation (SU, UL)
+ * SLHA checker (SU, UL)
  * example scripts (AL, WW)
  * tutorial on Sphinx documentation (WM)
  * include (extend) efficiency map (maybe deliver after first release) (AL)
