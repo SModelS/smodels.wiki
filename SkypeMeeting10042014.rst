@@ -22,7 +22,7 @@ Decisions taken:
 
 Decisions taken:
  * In the master branch we dont mix NLL with LO cross sections, we dont write e.g. electroweak LO cross sections as NLL cross sections into our SLHA files.
- * For the develop branch we *do* want to mix NLL and LO cross sections.
+ * For the develop branch we '''do''' want to mix NLL and LO cross sections.
 
 === exceptions ===
  * what should we do with "strange" particle ids? Examples are susyhits 3000001 and 4000001 particles.
