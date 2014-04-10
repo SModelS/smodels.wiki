@@ -20,7 +20,7 @@ Decisions taken:
  * Can the user provide part of the cross-sections and let SModelS calculate the rest?
 
 === exceptions ===
- * what should we do with "strange" particle ids?
+ * what should we do with "strange" particle ids? Examples are susyhits 3000001 and 4000001 particles.
 
 === releases ===
 
