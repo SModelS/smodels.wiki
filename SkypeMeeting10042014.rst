@@ -21,7 +21,6 @@ Decisions taken:
 
 === exceptions ===
  * what should we do with "strange" particle ids?
- * what should we do with missing decay tables?
 
 === releases ===
 
