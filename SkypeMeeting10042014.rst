@@ -51,4 +51,4 @@ Decisions taken:
  * SLHA checker (SK, UL)
  * example scripts (AL, WW)
  * tutorial on Sphinx documentation (WM)
- * include efficiency map (maybe deliver after first release)
+ * include (extend) efficiency map (maybe deliver after first release) (AL)
