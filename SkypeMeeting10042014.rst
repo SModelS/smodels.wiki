@@ -1,6 +1,15 @@
-= Skype meeting april 10th 2014 =
+== Skype meeting april 10th 2014 ==
 
-== IO ==
+suchi, wolfgang w, andre ....
 
 
-== exceptions ==
+=== IO ===
+
+=== exceptions ===
+ * what should we do with "strange" particle ids?
+ * what should we do with missing decay tables?
+
+=== releases ===
+
+ * tag and use current stable as "0.1"
+ * develop branch will be "1.x" branch
