@@ -36,14 +36,6 @@ Decisions taken:
  * tag and use current stable as "0.1"
  * develop branch will be "1.x" branch
 
-=== Main steps missing in develop ===
-
- * Documentation (docstrings)
- * Error handling
-
-=== HSCP? ===
- * why do we want to define the signatures, when the element with the particle masses already contains all information?
-
 
 === Finishing 1.0 ===
  * ensuring quality of docstring and log messages (WM)
