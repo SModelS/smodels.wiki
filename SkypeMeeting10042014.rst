@@ -21,3 +21,5 @@ People involved: Suchi, Wolfgang W, Andre, Ursula, Wolfgang M.
 
  * tag and use current stable as "0.1"
  * develop branch will be "1.x" branch
+
+=== HSCP? ===
