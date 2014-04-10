@@ -46,3 +46,4 @@ Decisions taken:
  * experiment: only needed: limitGetter.getLimit(), smsAnalysis.load(), remove everything else (WM)
  * testing: run pioneer scan (AL)
  * regression (integration) tests -> automated validation (WW)
+ * compare exclusion curve with experimental values
