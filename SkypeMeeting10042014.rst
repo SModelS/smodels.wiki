@@ -12,7 +12,7 @@ People involved: Suchi, Wolfgang W, Andre, Ursula, Wolfgang M.
 Decisions taken:
  * Uschi and Suchi are finishing the IO interface for the 0.1 branch.
  * the slha checker should be transformed into an OO design, Uschi will do this with help Veronika and Wolfgang M, Suchi will check the physics. 
- * we will have a minimal configuration of the slha checker in simpleExample.py in develop.
+ * we will have a minimal configuration of the slha checker in simpleExample.py in '''develop'''.
 
 === Cross-section handling ===
  * How do we handle the NLL and LO cross-sections? 
