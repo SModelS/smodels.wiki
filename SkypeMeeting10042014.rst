@@ -50,5 +50,5 @@ Decisions taken:
  * IO implementation (SK, UL)
  * SLHA checker (SK, UL)
  * example scripts (AL, WW)
- * manual/tutorial on Sphinx documentation (WM)
+ * tutorial on Sphinx documentation (WM)
  * include efficiency map (maybe deliver after first release)
