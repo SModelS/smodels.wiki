@@ -44,7 +44,7 @@ Decisions taken:
 === Finishing 1.0 ===
  * ensuring quality of docstring and log messages (WM)
  * experiment: only needed: limitGetter.getLimit(), smsAnalysis.load(), remove everything else (WM)
- * testing: run pioneer scan (AL)
+ * testing: run pioneer scan (fix something in the code before) (AL)
  * regression (integration) tests -> automated validation (WW)
  * compare exclusion curve with experimental values
  * IO implementation (SK, UL)
