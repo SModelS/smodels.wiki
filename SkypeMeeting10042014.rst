@@ -20,7 +20,7 @@ Decisions taken:
  * How do we handle the NLL and LO cross-sections? 
  * Can the user provide part of the cross-sections and let SModelS calculate the rest?
 
-Decisions:
+Decisions taken:
  * In the master branch we dont mix NLL with LO cross sections, we dont write e.g. electroweak LO cross sections as NLL cross sections into our SLHA files.
  * For the develop branch we *do* want to mix NLL and LO cross sections.
 
