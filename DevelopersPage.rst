@@ -1,6 +1,5 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default 
 {{attachment:lock.jpg}}
-{{http://smodels.hephy.at/online/test.py}}
 
 = Developers' area =
  * The [[ SModelS ]] group introduces itself
@@ -16,7 +15,6 @@
  * [[Validation]]
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
  * ListOfAnalyses
-
 
 == Software development ==
  * [[RefactoringToDoList| Refactoring To Do List]]
