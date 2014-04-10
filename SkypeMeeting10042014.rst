@@ -28,6 +28,9 @@ Decisions taken:
 === exceptions ===
  * what should we do with "strange" particle ids? Examples are susyhits 3000001 and 4000001 particles.
 
+Decisions taken:
+ * Ignore unknown (non R-parity conserving) decay patterns in the DECAY blocks (AL)
+
 === releases ===
 
  * tag and use current stable as "0.1"
