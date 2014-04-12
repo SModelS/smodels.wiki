@@ -1,6 +1,6 @@
 = Veronika Magerl =
 TODO List:
-
+ * use git-python in smsHelpers.databaseVersion() to obtain the git tag name for the database used
  * dictionaries.py: the file name tells me how you solve a problem, but not what problem the code solves.
    Please name your modules according to what they do, not how they do it. In the case of dictionaries.py,
    split up the code: the part that has to do with sparticle names, move it to sparticleNames.py.
