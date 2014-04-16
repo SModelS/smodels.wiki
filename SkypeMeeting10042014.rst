@@ -22,8 +22,8 @@ Decisions taken:
 
 Decisions taken:
  * In the master branch we dont mix NLL with LO cross sections, we dont write e.g. electroweak LO cross sections as NLL cross sections into our SLHA files -> '''DONE'''
- * For the develop branch we '''do''' want to mix NLL and LO cross sections. We can write several orders in the SLHA file, but when reading xsecs from the SLHA file, we only read in the highest order. Suchi will also talk with Sabine about this.
- * Do not add cross-sections for any process with a cross-section BLOCK already present in the SLHA file (AL) ('''DONE''' for master branch only)
+ * For the develop branch we '''do''' want to mix NLL and LO cross sections. We can write several orders in the SLHA file, but when reading xsecs from the SLHA file, we only read in the highest order. Suchi will also talk with Sabine about this  -> '''DONE'''
+ * Do not add cross-sections for any process with a cross-section BLOCK already present in the SLHA file (AL)  -> '''DONE'''
 
 === exceptions ===
  * what should we do with "strange" particle ids? Examples are susyhits 3000001 and 4000001 particles.
