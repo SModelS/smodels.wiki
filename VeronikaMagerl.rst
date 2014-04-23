@@ -6,7 +6,8 @@ TODO List:
    split up the code: the part that has to do with sparticle names, move it to sparticleNames.py.
    The part that has to do with analysis names, move merge it with txNames. We may want to rename the module, though.
  * xsecComputer.addXSecToFile: add a overwrite flag, defaulting to True. Implement the overwrite mode
-   and the non-overwrite (=ignore if already exists).
+   and the non-overwrite (=ignore if already exists). Before you code this, reconnect with Andre to see
+   if he hasnt already started on this.
  * checkout latest develop branch of smodels, checkout master branch of smodels-tools
  * all the summaryplots functionality that is already covered by "smodels/experiment", remove from summaryplots.
   . Summaryplots code should be based on smodels/experiment wherever it makes sense.
