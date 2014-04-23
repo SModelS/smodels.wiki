@@ -20,7 +20,8 @@ TODO List:
    For the time being lets only check that the LSP is what we think it is.
   . (yes this also needs more explanations).
  * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
- * add https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018 to our database
+ * add https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018 to our database. If we only have expected limits,
+put an empty Dict dictionary in the sms.py file.
 
 Done:
 
