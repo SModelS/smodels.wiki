@@ -7,7 +7,8 @@ Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang M
 
 ^1^LPSC Genoble    ^2^HEPHY Vienna   ^3^USP São Paulo
 
-[[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]
+[[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]] (to appear as EPJC-14-01-039)
+
 
 <<TableOfContents>>
 
