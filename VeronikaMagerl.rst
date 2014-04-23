@@ -18,6 +18,7 @@ TODO List:
  * write an slhaChecker tool. Before you start, check back with Uschi, she might have started this already. 
    For the time being lets only check that the LSP is what we think it is.
   . (yes this also needs more explanations).
+ * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
  * add https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018 to our database
 
 Done:
