@@ -25,6 +25,7 @@
  * [[DesignDocument|Design document]]
  * [[Requirements]]
  * [[SoftwareTesting|Software testing]]
+ * [[SkypeMeeting10042014|Skype Meeting 10.04.2014]]
 
 == Obsolete links ==
  * SmodelsWorkshopVie2013
