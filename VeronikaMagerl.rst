@@ -1,5 +1,5 @@
 = Veronika Magerl =
-TODO List:
+'''TODO List:'''
  * in smsResults: getURL, getPAS, getExperiment, getJournal, getLumi,  getComment are deprecated. Show 
    me how I can have the same functionality with your Analysis and Topology objects.
  * use git-python in smsHelpers.databaseVersion() to obtain the git tag name for the database used
@@ -24,8 +24,8 @@ TODO List:
  * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
  * add https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018 to our database. If we only have expected limits, put an empty Dict dictionary in the sms.py file.
 
-Done:
 
+'''Done:'''
  * mark all analyses listed in ListOfAnalyses as "checked" (checked by: VM)
  * in smodels-database/.gitignore dont ignore per default (first line: *). Be more explicit in your ignores.
  * all your summaryplots code that has to do with getting access to the smodels-database,
