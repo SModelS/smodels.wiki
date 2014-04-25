@@ -2,7 +2,6 @@
 '''TODO List:'''
  * in smsResults: getURL, getPAS, getExperiment, getJournal, getLumi,  getComment are deprecated. Show 
    me how I can have the same functionality with your Analysis and Topology objects.
- * use git-python in smsHelpers.databaseVersion() to obtain the git tag name for the database used
  * dictionaries.py: the file name tells me how you solve a problem, but not what problem the code solves.
    Please name your modules according to what they do, not how they do it. In the case of dictionaries.py,
    split up the code: the part that has to do with sparticle names, move it to sparticleNames.py.
@@ -10,25 +9,25 @@
  * xsecComputer.addXSecToFile: add a overwrite flag, defaulting to True. Implement the overwrite mode
    and the non-overwrite (=ignore if already exists). Before you code this, reconnect with Andre to see
    if he hasnt already started on this.
- * checkout latest develop branch of smodels, checkout master branch of smodels-tools
  * all the summaryplots functionality that is already covered by "smodels/experiment", remove from summaryplots.
   . Summaryplots code should be based on smodels/experiment wherever it makes sense.
  * Now base your remaining summaryplots code on smodels-tools. I.e. summaryplots should need smodels-tools in order
   . to work.
  * In smodels-tools/bin create a simple example that uses your code to access the database in an extended fashion.
- * can you please create a clean copy of the current database, and tag it, or put it in a separate branch?
-   (pls ask Wolfi about whats the best solution, tagging or branching)
- * write an slhaChecker tool. Before you start, check back with Uschi, she might have started this already. 
-   For the time being lets only check that the LSP is what we think it is.
-  . (yes this also needs more explanations).
  * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
  * add https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018 to our database. If we only have expected limits, put an empty Dict dictionary in the sms.py file.
 
 
 '''Done:'''
+ * write an slhaChecker tool. Before you start, check back with Uschi, she might have started this already. 
+   For the time being lets only check that the LSP is what we think it is.
+ * use git-python in smsHelpers.databaseVersion() to obtain the git tag name for the database used
  * mark all analyses listed in ListOfAnalyses as "checked" (checked by: VM)
  * in smodels-database/.gitignore dont ignore per default (first line: *). Be more explicit in your ignores.
  * all your summaryplots code that has to do with getting access to the smodels-database,
   . migrate to smodels-tools. Also, scripts like "copy-database.py", "list_analyses.py", etc, move from smodels to smodels-tools.
  * Introduce filtering in copy-database.py: not all lines of the info.txt files are to be copied. We discussed
   . in emails which lines should remain, and which shouldnt.
+ * checkout latest develop branch of smodels, checkout master branch of smodels-tools
+ * can you please create a clean copy of the current database, and tag it, or put it in a separate branch?
+   (pls ask Wolfi about whats the best solution, tagging or branching)
