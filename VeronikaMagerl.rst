@@ -15,8 +15,7 @@
   . to work.
  * In smodels-tools/bin create a simple example that uses your code to access the database in an extended fashion.
  * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
- * add https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018 to our database. If we only have expected limits, put an empty Dict dictionary in the sms.py file.
-
+ 
 
 '''Done:'''
  * write an slhaChecker tool. Before you start, check back with Uschi, she might have started this already. 
@@ -31,3 +30,4 @@
  * checkout latest develop branch of smodels, checkout master branch of smodels-tools
  * can you please create a clean copy of the current database, and tag it, or put it in a separate branch?
    (pls ask Wolfi about whats the best solution, tagging or branching)
+ * add https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018 to our database. If we only have expected limits, put an  empty Dict dictionary in the sms.py file.
