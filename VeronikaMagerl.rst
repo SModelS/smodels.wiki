@@ -5,7 +5,7 @@
  * in smodels-tools/moretools/dictionaries.py: the file name tells me how you solve a problem, but not what problem the code solves.
    Please name your modules according to what they do, not how they do it. In the case of dictionaries.py,
    split up the code: the part that has to do with sparticle names, move it to sparticleNames.py.
-   The part that has to do with analysis names, move merge it with txNames. We may want to rename the module, though.
+   The part that has to do with analysis names, move to analysisNames.py.
  * xsecComputer.addXSecToFile: add a overwrite flag, defaulting to True. Implement the overwrite mode
    and the non-overwrite (=ignore if already exists). Before you code this, reconnect with Andre to see
    if he hasnt already started on this.
