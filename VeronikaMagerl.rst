@@ -1,4 +1,9 @@
 = Veronika Magerl =
+
+Concerning the refactoring:
+
+{{https://lh3.googleusercontent.com/-gZFU46CfaJk/U19teis7ErI/AAAAAAAACM8/E4sV-tr--wI/w1510-h903-no/IMAG0166.jpg}}
+
 '''TODO List:'''
  * in smsResults: getURL, getPAS, getExperiment, getJournal, getLumi,  getComment are deprecated. Show 
    me how I can have the same functionality with your Analysis and Topology objects.
