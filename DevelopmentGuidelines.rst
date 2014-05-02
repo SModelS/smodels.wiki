@@ -41,9 +41,9 @@ Here's an overview of the most important rules.
 === Naming conventions ===
 
 || ''Entity'' || ''Rule'' || ''Example'' ||
-|| '''Packages and modules''' || Modules should have short, all-lowercase names. --(Underscores)-- Lower camelCase can be used in the module name if it improves readability. Python packages should also have short, all-lowercase names, although the use of --(underscores)-- lower camelCase is discouraged. || `smsDataObjects` ||
+|| '''Packages and modules''' || Modules should have short, all-lowercase names. Lower camelCase can be used in the module name if it improves readability. Python packages should also have short, all-lowercase names, although the use of lower camelCase is discouraged. || `smsDataObjects` ||
 || '''Classes''' || Almost without exception, class names use the ''upper `CamelCase`'' convention. Classes for internal use have a leading underscore in addition. || `ClusterOutput` ||
-|| '''Functions''' || Function names should be lowercase, with --(words separated by underscores)-- lower camelCase as necessary to improve readability. || `someFunction(self)` ||
+|| '''Functions''' || Function names should be lowercase, with lower camelCase as necessary to improve readability. || `someFunction(self)` ||
 || '''Methods''' || Same as functions. Use one leading underscore for pseudo private methods and instance variables. || `_privateMethod(self)` ||
 || '''Global variables''' || Same as functions. || `someVariable = 0` ||
 || '''Constants''' || Constants are usually defined on a module level and written in all capital letters with underscores separating words. || `SPEED_OF_LIGHT = 299792458` ||
