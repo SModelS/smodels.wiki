@@ -1,9 +1,5 @@
 = Development guidelines =
 
-||<#000000>||
-||<#00FF00> ''Some parts need further discussion. They are marked with a box like this one.''||
-||<#000000>||
-
 <<TableOfContents()>>
 
 
@@ -23,11 +19,6 @@ If your local username is different to the remote one on models:
  * Write your commit message in the past tense: ` "Fixed bug" ` and not ` "Fix bug" ` or ` "Fixes bug" `.
  * Messages should be capitalized, short (50 chars or less) summaries.
  * The first word should be a verb (e.g. ` "Added" `, ` "Fixed" `, ` "Removed" `, ` "Implemented" `).
-
-||<#000000>||
-||<#AAFFAA> Git favors messages in imperative over past tense, as it matches the style of Git's internal log. I think it's more ''natural'' to write in past tense as it states what the person who wrote the commit message ''has'' done and not ''is'' doing right now (or what should be done). (WM)||
-||<#FFCCFF> Past tense seems to me more natural than imperative (WW).||
-||<#000000>||
 
 
 == Code documentation ==
@@ -60,13 +51,6 @@ Here's an overview of the most important rules.
 ==== Summary ====
 
 `packagename, moduleName, ClassName, functionName, methodName, _privateMethodName, variableName, _privateVariableName, CONSTANT_NAME`
-
-||<#000000>||
-||<#AAFFAA> [[http://www.python.org/dev/peps/pep-0008/|PEP 8]] favors underscores over camel case. As I ''grew up'' with Java, I'm more used to camel case and still think it's more appealing. (WM)||
-||<#FFCCFF> We've used camel case throughout, so I propose we stick with it (WW). ||
-||<#AAFFAA> I've changed the conventions. They all use camelCase now. Packages and modules should still be all lowercase. (WM) ||
-||<#000000>||
-
 
 
 === Code layout ===
