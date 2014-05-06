@@ -3,7 +3,7 @@
 
 = Current =
  * [[SkypeMeeting10042014|Skype Meeting 10.04.2014]]
- * SModelSManual lets start writing a manual
+ * [[ SModelSManual ]] lets start writing a manual
  
 = Developers' area =
  * The [[ SModelS ]] group introduces itself
