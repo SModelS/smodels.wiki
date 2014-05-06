@@ -3,7 +3,8 @@
 
 = Current =
  * [[SkypeMeeting10042014|Skype Meeting 10.04.2014]]
-
+ * SModelSManual lets start writing a manual
+ 
 = Developers' area =
  * The [[ SModelS ]] group introduces itself
  * a SmsDictionary for a mapping between the Tx(CMS) names and the SModelS language
