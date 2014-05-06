@@ -19,6 +19,7 @@ Concerning the refactoring:
   . to work.
  * In smodels-tools/bin create a simple example that uses your code to access the database in an extended fashion.
  * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
+ * Write unit tests for the slhaDecomposer, lheDecomposer, lheReader, smsResults, clusterTools, particleNames, theoryPrediction.
 
 '''Done:'''
 
