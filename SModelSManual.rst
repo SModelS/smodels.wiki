@@ -3,5 +3,6 @@
 Lets start writing a manual, as wiki pages. Later we think about converting this into a pdf document, ok?
 
  * [[ ManualIntroduction | Introduction ]]
+ * [[ ManualDeployment | Installation and Deployment ]]
  * [[ ManualConfiguration | Configuration ]]
  * [[ ManualSimpleExamples | SimpleExamples ]]
