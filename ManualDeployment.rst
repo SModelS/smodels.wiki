@@ -3,9 +3,9 @@
 == Introduction ==
 mahogany and rosewood.
 
-== rc file ==
+== User-specific configuration file ==
 
-SModelS supports an rc file mechanism, enabled via
+SModelS supports a user-specific 'rc' file mechanism, enabled via
 {{{#!highlight python
 from smodels.tools import rcFile
 }}}
