@@ -1,3 +1,5 @@
+<<ManualPage()>>
+
 = SModelS Manual =
 
 Lets start writing a manual, as wiki pages. Later we think about converting this into a pdf document, ok?
