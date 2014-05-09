@@ -4,6 +4,8 @@
 == SModelS Manual: simple examples ==
 
 === Read an SLHA file, compute NLL cross sections, write them back into the SLHA file ===
+Consider you have an SLHA file, and all you want is add some XSECTION blocks to the SLHA file.
+In case XSECTION blocks exist already in the SLHA file, nothing is done!
 
 {{{#!highlight python
 from smodels.tools import xsecComputer
