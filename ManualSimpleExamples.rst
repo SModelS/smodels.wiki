@@ -3,7 +3,7 @@
 
 == SModelS Manual: simple examples ==
 
-=== Read an SLHA file, compute NLL cross sections, write them back into the SLHA file ===
+=== NLL cross sections -> SLHA file ===
 Consider you have an SLHA file, and all you want is add some XSECTION blocks to the SLHA file.
 In case XSECTION blocks exist already in the SLHA file, nothing is done!
 
@@ -16,6 +16,7 @@ xsecs=xsecComputer.computeXSec(8*TeV,NLL,1000, slhafile )
 xsecComputer.addXSecToFile ( xsecs, slhafile )
 }}}
 
-=== Read an SLHA file, simulate 1000 events, compute LO cross section with the 1000 events.
+=== LO and NLL cross sections -> SLHA file  ===
+Read an SLHA file, simulate 1000 events, compute LO cross section with the 1000 events.
 Compute NLL cross sections without the need to rerun pythia. Write both LO and NLL cross sections
-back into file. ===
+back into file.
