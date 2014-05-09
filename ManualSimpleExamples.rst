@@ -1,6 +1,10 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default 
-<<ManualPage()>>
+{{http://smodels.hephy.at/images/lock.jpg}}
 
-The simple examples are to be found here:
+== SModelS Manual: simple examples ==
 
-http://smodels.hephy.at/online/recipes.py
+* Read an SLHA file, compute NLL cross sections, write them back into the SLHA file:
+
+{{{#!highlight python
+from smodels.tools import xsecComputer
+}}}
