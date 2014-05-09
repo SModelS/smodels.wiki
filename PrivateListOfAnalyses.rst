@@ -1,4 +1,5 @@
 ## page was renamed from ListOfAnalyses
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
 <<LockedPage()>>
 
 = List of Analyses (private) =
