@@ -1,4 +1,5 @@
-#acl +Known:read,write,revert -All:write,read Default 
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+<<LockedPage()>>
 
 = List of papers that we should be aware of =
 
