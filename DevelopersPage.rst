@@ -1,5 +1,5 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default 
-{{attachment:lock.jpg}}
+{{http://smodels.hephy.at/images/lock.jpg}}
 
 = Current =
  * [[SkypeMeeting10042014|Skype Meeting 10.04.2014]]
