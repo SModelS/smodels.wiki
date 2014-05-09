@@ -1,0 +1,3 @@
+<<ManualPage()>>
+
+= Introduction to SModelS =
