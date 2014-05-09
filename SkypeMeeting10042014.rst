@@ -1,3 +1,6 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+<<LockedPage()>>
+
 == Skype meeting april 10th 2014 ==
 
 People involved: Suchi, Wolfgang W, Andre, Ursula, Wolfgang M.
