@@ -21,6 +21,7 @@ Concerning the refactoring:
  * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
  * Write unit tests for the slhaDecomposer, lheDecomposer, lheReader, smsResults, clusterTools, particleNames, theoryPrediction.
  * start using properties in databaseBrowser, Analysis, et al:http://stackoverflow.com/questions/17330160/python-how-does-the-property-decorator-work 
+ * databaseBrowser.py 4 spaces indentation, not 2. log -> logger, ...
 
 '''Done:'''
 
