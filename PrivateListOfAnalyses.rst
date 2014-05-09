@@ -1,6 +1,5 @@
 ## page was renamed from ListOfAnalyses
-#acl +DeveloperGroup:read,write,revert -All:write,read Default
-{{http://smodels.hephy.at/images/lock.jpg}}
+<<LockedPage()>>
 
 = List of Analyses (private) =
 To list the analyses already "analyzed" and included and the ones to be included next.  SmsDictionary shows our translation Tx <-> SModelS language.
