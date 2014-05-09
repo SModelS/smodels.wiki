@@ -1,5 +1,5 @@
-#acl +DeveloperGroup:read,write,revert -All:write,read Default
-{{http://smodels.hephy.at/images/lock.jpg}}
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+<<LockedPage()>>
 
 = SMS dictionary =
 This page intends to collect information about how we map the SModelS description of events onto the Tx nomenclature. ListOfAnalyses is here.
