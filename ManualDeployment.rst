@@ -1,3 +1,5 @@
+<<ManualPage()>>
+
 = SModelS deployment =
 
 == Introduction ==
