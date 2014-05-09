@@ -7,6 +7,7 @@
 Consider you have an SLHA file, and all you want is add some XSECTION blocks to the SLHA file.
 In case XSECTION blocks exist already in the SLHA file, nothing is done!
 
+Compute NLL cross sections for 8 TeV, simulating a 1000 events:
 {{{#!highlight python
 from smodels.tools import xsecComputer
 from smodels.tools.physicsUnits import TeV                                            
