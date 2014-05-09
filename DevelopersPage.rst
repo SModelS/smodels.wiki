@@ -1,5 +1,5 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default 
-{{http://smodels.hephy.at/images/lock.jpg}}
+<<LockedPage()>>
 
 = Current =
  * [[SkypeMeeting10042014|Skype Meeting 10.04.2014]]
