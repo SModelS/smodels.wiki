@@ -9,4 +9,5 @@ Lets start writing a manual, as wiki pages. Later we think about converting this
  * [[ ManualDeployment | Installation and Deployment ]]
  * [[ ManualConfiguration | Configuration ]]
  * [[ ManualCompression | Compression ]]
- * [[ ManualSimpleExamples | SimpleExamples ]]
+ * [[ ManualSimpleExamples | Simple examples ]]
+ * [[ ManualToolsOnTopOfSModelS | public tools that are built around SModelS ]] 
