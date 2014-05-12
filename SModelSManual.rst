@@ -8,4 +8,5 @@ Lets start writing a manual, as wiki pages. Later we think about converting this
  * [[ ManualIntroduction | Introduction ]]
  * [[ ManualDeployment | Installation and Deployment ]]
  * [[ ManualConfiguration | Configuration ]]
+ * [[ ManualCompression | Compression ]]
  * [[ ManualSimpleExamples | SimpleExamples ]]
