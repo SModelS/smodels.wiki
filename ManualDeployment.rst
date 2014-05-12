@@ -6,6 +6,17 @@
 == Introduction ==
 mahogany and rosewood.
 
+== Dependencies ==
+The following is a list of tools used by SModelS:
+
+ * pyslha
+ * nllfast 1.2, 2.1, 3.0, 4.0, 5.0
+ * pythia 6.4.27
+ * FIXME ....
+
+talk about the fact that they all ship with smodels, etc etc
+
+
 == User-specific configuration file ==
 
 SModelS supports a user-specific 'rc' file mechanism, enabled via
