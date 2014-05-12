@@ -12,9 +12,15 @@ The following is a list of tools used by SModelS:
  * pyslha
  * nllfast 1.2, 2.1, 3.0, 4.0, 5.0
  * pythia 6.4.27
+ * unum
  * FIXME ....
 
 talk about the fact that they all ship with smodels, etc etc
+
+Optional stuff:
+
+ * python-tables, if you want to use IO, ....
+
 
 
 == User-specific configuration file ==
