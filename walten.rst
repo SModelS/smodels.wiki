@@ -3,9 +3,10 @@
 = Wolfgang's page =
 
 == My Macros ==
- * <<ManualPage()>>
- * <<LockedPage()>>
- * <<SmodelStats()>>
+ * ManualPage: <<ManualPage()>>
+ * LockedPage: <<LockedPage()>>
+ * SmodelStats: <<SmodelStats()>>
+ * DatabaseStats: <<DatabaseStats()>>
 
 == Questions ==
 
