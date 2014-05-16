@@ -1,4 +1,4 @@
-#acl -All:write,read +DeveloperGroup:read,write Default 
+#acl +DeveloperGroup:read,write -All:write,read Default 
 <<LockedPage()>>
 
 = Wolfgang's page =
