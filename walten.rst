@@ -3,7 +3,7 @@
 = Wolfgang's page =
 
 == My Macros ==
- * bla: <<SModelStats()>>
+ * bla: <<ManualPage()>>
 
 == Questions ==
 
