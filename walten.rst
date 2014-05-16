@@ -2,6 +2,9 @@
 
 = Wolfgang's page =
 
+== My Macros ==
+ * bla:
+
 == Questions ==
 
  * currently no open questions
