@@ -1,4 +1,4 @@
-#acl -All:write,read +DeveloperGroup:read Default 
+#acl -All:write,read +DeveloperGroup:read,write Default 
 
 = Wolfgang's page =
 
