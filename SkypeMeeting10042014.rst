@@ -43,7 +43,7 @@ Decisions taken:
  * ensuring quality of docstring and log messages (WM)  -> '''DONE'''
  * experiment: only needed: limitGetter.getLimit(), smsAnalysis.load(), remove everything else (WM)  -> '''DONE'''
  * testing: run pioneer scan (fix something in the code before) (AL)
- * regression (integration) tests -> automated validation (WW)
+ * regression (integration) tests -> automated validation (WW) -> '''DONE'''
  * compare exclusion curve with experimental values
  * IO implementation (SuK, UL)
  * SLHA checker (SuK, UL)
