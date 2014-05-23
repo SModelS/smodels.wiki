@@ -11,5 +11,6 @@ The developer group
  * MichaelKraemer
  * WolfgangMagerl
  * VeronikaMagerl
+ * MichaelTraub
  * [[ lisa ]]
  * [[ jory ]]
