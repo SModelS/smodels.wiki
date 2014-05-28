@@ -8,7 +8,10 @@ Concerning the refactoring:
  * rename checkoutDatabase to checkDatabase.
  * In SUS13019: why is the M in prettyname 'escaped': "prettyname: \M_{T2}"? Shouldnt it be "prettyname: M_{T2}"?
  * in smsResults: getURL, getPAS, getExperiment, getJournal, getLumi,  getComment are deprecated. Show
-  . me how I can have the same functionality with your Analysis and Topology objects. => At the moment it's databaseBrowser.Analysis('ana', 'run').getPAS (.getLumi / .getURL / getRun /...) where 'run' can be specified or not. Per default for each analysis the "newest" run will be taken (but I think with the renaming in the database this has become obsolet cause there are no ambiguities any more). You'll get None if the requested is not in the info.txt.
+ me how I can have the same functionality with your Analysis and Topology objects.
+  .
+  . => At the moment it's databaseBrowser.Analysis('ana', 'run').getPAS (.getLumi / .getURL / getRun /...) where 'run' can be specified or not. Per default for each analysis the "newest" run will be taken (but I think with the renaming in the database this has become obsolet cause there are no ambiguities any more). You'll get None if the requested is not in the info.txt.
+  .
  * in smodels-tools/moretools/dictionaries.py: the file name tells me how you solve a problem, but not what problem the code solves.
   . Please name your modules according to what they do, not how they do it. In the case of dictionaries.py, split up the code: the part that has to do with sparticle names, move it to sparticleNames.py. The part that has to do with analysis names, move to analysisNames.py.
  * xsecComputer.addXSecToFile: add an overwrite flag, defaulting to False. Implement the overwrite mode
@@ -20,7 +23,7 @@ Concerning the refactoring:
  * In smodels-tools/bin create a simple example that uses your code to access the database in an extended fashion.
  * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
  * Write unit tests for the slhaDecomposer, lheDecomposer, lheReader, smsResults, clusterTools, particleNames, theoryPrediction.
- * start using properties in databaseBrowser, Analysis, et al:http://stackoverflow.com/questions/17330160/python-how-does-the-property-decorator-work 
+ * start using properties in databaseBrowser, Analysis, et al:http://stackoverflow.com/questions/17330160/python-how-does-the-property-decorator-work
  * databaseBrowser.py 4 spaces indentation, not 2. log -> logger, ...
 
 '''Done:'''
