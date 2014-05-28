@@ -5,8 +5,6 @@ Concerning the refactoring:
 
 '''TODO List:'''
 
- * rename checkoutDatabase to checkDatabase.
- * In SUS13019: why is the M in prettyname 'escaped': "prettyname: \M_{T2}"? Shouldnt it be "prettyname: M_{T2}"?
  * in smsResults: getURL, getPAS, getExperiment, getJournal, getLumi,  getComment are deprecated. Show
  me how I can have the same functionality with your Analysis and Topology objects.
   .
@@ -24,7 +22,6 @@ Concerning the refactoring:
  * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
  * Write unit tests for the slhaDecomposer, lheDecomposer, lheReader, smsResults, clusterTools, particleNames, theoryPrediction.
  * start using properties in databaseBrowser, Analysis, et al:http://stackoverflow.com/questions/17330160/python-how-does-the-property-decorator-work
- * databaseBrowser.py 4 spaces indentation, not 2. log -> logger, ...
 
 '''Done:'''
 
@@ -41,3 +38,6 @@ Concerning the refactoring:
  * can you please create a clean copy of the current database, and tag it, or put it in a separate branch?
   . (pls ask Wolfi about whats the best solution, tagging or branching)
  * add https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018 to our database. If we only have expected limits, put an  empty Dict dictionary in the sms.py file.
+ * databaseBrowser.py 4 spaces indentation, not 2. log -> logger, ...
+ * rename checkoutDatabase to checkDatabase.
+ * In SUS13019: why is the M in prettyname 'escaped': "prettyname: \M_{T2}"? Shouldnt it be "prettyname: M_{T2}"?
