@@ -5,8 +5,7 @@ Concerning the refactoring:
 
 '''TODO List:'''
 
- * in smsResults: getURL, getPAS, getExperiment, getJournal, getLumi,  getComment are deprecated. Show
- me how I can have the same functionality with your Analysis and Topology objects.
+ * in smsResults: getURL, getPAS, getExperiment, getJournal, getLumi,  getComment are deprecated. Show me how I can have the same functionality with your Analysis and Topology objects.
   .
   . => At the moment it's databaseBrowser.Analysis('ana', 'run').getPAS (.getLumi / .getURL / getRun /...) where 'run' can be specified or not. Per default for each analysis the "newest" run will be taken (but I think with the renaming in the database this has become obsolet cause there are no ambiguities any more). You'll get None if the requested is not in the info.txt.
   .
@@ -39,5 +38,4 @@ Concerning the refactoring:
  * databaseBrowser.py 4 spaces indentation, not 2. log -> logger, ...
  * rename checkoutDatabase to checkDatabase.
  * In SUS13019: why is the M in prettyname 'escaped': "prettyname: \M_{T2}"? Shouldnt it be "prettyname: M_{T2}"?
- * Now base your remaining summaryplots code on smodels-tools. I.e. summaryplots should need smodels-tools in order
-  . to work.
+ * Now base your remaining summaryplots code on smodels-tools. I.e. summaryplots should need smodels-tools in order to work.
