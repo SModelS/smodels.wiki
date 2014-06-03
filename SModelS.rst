@@ -12,7 +12,7 @@ Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang M
 
 <<TableOfContents>>
 
-=== PhD position ===
+=== Open PhD position ===
 '''June 2014: We are hiring!''' We are looking for an enthusiastic PhD student who wishes to join the SModelS group:
 See the [[ http://inspirehep.net/record/1297961 | inspire job record ]].
 
