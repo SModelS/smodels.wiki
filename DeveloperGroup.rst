@@ -12,5 +12,6 @@ The developer group
  * WolfgangMagerl
  * VeronikaMagerl
  * MichaelTraub
+ * AlexanderLeopold
  * [[ lisa ]]
  * [[ jory ]]
