@@ -1,3 +1,6 @@
+#acl Known:read,write,revert All:read
+<<LockedPage()>>
+
 = Git =
 
 I've started with a summary of git commands to provide you with everything you need for a common workflow. The branching workflow itself follows a workflow proposal by Vincent Driessen ([[http://nvie.com/posts/a-successful-git-branching-model/]]). I will summarize this as well on Mon 30 September 2013.
