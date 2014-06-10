@@ -1,4 +1,4 @@
-#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+#acl +Known:read,write,revert -All:write,read Default 
 <<LockedPage()>>
 
 = Development guidelines =
