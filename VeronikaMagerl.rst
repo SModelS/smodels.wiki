@@ -15,7 +15,6 @@ Concerning the refactoring:
   . and the non-overwrite (=ignore if already exists). Before you code this, reconnect with Andre to see if he hasnt already started on this.
  * all the summaryplots functionality that is already covered by "smodels/experiment", remove from summaryplots.
   . Summaryplots code should be based on smodels/experiment wherever it makes sense.
- * In smodels-tools/bin create a simple example that uses your code to access the database in an extended fashion.
  * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
  * Write unit tests for the slhaDecomposer, lheDecomposer, lheReader, smsResults, clusterTools, particleNames, theoryPrediction.
  * start using properties in databaseBrowser, Analysis, et al:http://stackoverflow.com/questions/17330160/python-how-does-the-property-decorator-work
@@ -39,3 +38,4 @@ Concerning the refactoring:
  * rename checkoutDatabase to checkDatabase.
  * In SUS13019: why is the M in prettyname 'escaped': "prettyname: \M_{T2}"? Shouldnt it be "prettyname: M_{T2}"?
  * Now base your remaining summaryplots code on smodels-tools. I.e. summaryplots should need smodels-tools in order to work.
+ * In smodels-tools/bin create a simple example that uses your code to access the database in an extended fashion.
