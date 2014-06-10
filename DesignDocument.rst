@@ -1,3 +1,6 @@
+#acl Known:read,write,revert All:read
+<<LockedPage()>>
+
 = Design document =
 
 <<TableOfContents()>>
