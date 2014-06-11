@@ -8,6 +8,7 @@ Concerning the refactoring:
  * rename 8TeV -> CMS8TeV, 2012 -> CMS2012, etc. Make sure smodels also knows of the new runs.
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
    when creating a clean copy of the database.
+ * implement the isPublished() feature, asking if arxiv and publication are empty strings.
  * in smsResults: getURL, getPAS, getExperiment, getJournal, getLumi,  getComment are deprecated. Show me how I can have the same functionality with your Analysis and Topology objects.
   .
   . => At the moment it's databaseBrowser.Analysis('ana', 'run').getPAS (.getLumi / .getURL / getRun /...) where 'run' can be specified or not. Per default for each analysis the "newest" run will be taken (but I think with the renaming in the database this has become obsolet cause there are no ambiguities any more). You'll get None if the requested is not in the info.txt.
