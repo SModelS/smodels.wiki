@@ -6,15 +6,11 @@
 <<TableOfContents()>>
 
 
-== SVN ==
+== GIT ==
 
 Get the repository:
 
-  `svn checkout svn+ssh://models.hephy.at/home/svnuser/SMSDecomposition`
-
-If your local username is different to the remote one on models:
-
-  `svn checkout svn+ssh://username@models.hephy.at/home/svnuser/SMSDecomposition`
+  `git clone git@smodels.hephy.at:smodels`
 
 === Committing ===
 
@@ -26,7 +22,7 @@ If your local username is different to the remote one on models:
 
 == Code documentation ==
 
-If the name of a method or function alone does not clearly state its meaning, add a docstring. More information on docstrings: [[http://smodels.hephy.at/SMSDecomposition/HowTo.html]]
+If the name of a method or function alone does not clearly state its meaning, add a docstring. More information on docstrings: [[http://smodels.hephy.at/documentation/HowTo.html]]
 
 
 == Python coding conventions ==
