@@ -3,9 +3,9 @@
 
 = Git =
 
-I've started with a summary of git commands to provide you with everything you need for a common workflow. The branching workflow itself follows a workflow proposal by Vincent Driessen ([[http://nvie.com/posts/a-successful-git-branching-model/]]). I will summarize this as well on Mon 30 September 2013.
+This is a summary of git commands to provide you with everything you need for a common workflow. The branching workflow itself follows a workflow proposal by Vincent Driessen ([[http://nvie.com/posts/a-successful-git-branching-model/]]).
 
-If you need an in-depth tutorial, I can provide you with resources. I will also gladly answer all your questions regarding git via e-mail or Skype.
+There are countless free tutorials available. One notable interactive example: [[http://pcottle.github.io/learnGitBranching/]]
 
 <<TableOfContents()>>
 
