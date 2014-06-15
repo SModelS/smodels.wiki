@@ -40,5 +40,5 @@ from smodels.experiment import smsHelpers
 import os                                                                             
                                                                                       
 ## this defines where the database resides                                                          
-smsHelpers.base=os.environ["HOME"]+"/SMS_database/"   
+smsHelpers.base = os.environ["HOME"] + "/SMS_database/"   
 }}}
