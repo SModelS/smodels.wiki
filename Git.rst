@@ -3,13 +3,67 @@
 
 = Git =
 
+<<TableOfContents()>>
+
+== Access ==
+
+SModelS uses Gitolite, which adds access control to Git. Only authorized machines can download and/or edit the code. We have set different permissions for the users/developers, so the code can be protected from unwanted changes.
+
+
+=== Machine Authorization ===
+
+To authorize your machine(s) and gain access to the repository, please proceed with the following steps:
+
+1. Check if you already have an ssh key on your current user account:
+
+` $ ls ~/.ssh/ `
+
+If there are the two files "id_rsa" and "id_rsa.pub", continue with (3). Else continue with (2).
+
+1. Create a new ssh key:
+
+` $ ssh-keygen `
+
+This program will prompt you for several options. Just hit enter to stay with the default values. You should now have the two files in the directory mentioned in 2).
+
+1. Send me your public key ("id_rsa.pub") via email (wolfgang.magerl@gmail.com). I will add it to a list of authorized keys.
+
+Repeat the above steps for each machine you want to authorize. When sending me the key, describe the origin of the key, since I need to be able to identify individual keys in case you want me to remove or update a key later. Also, we recommend to do it for the smodels machine.
+
+As soon as I have authorized your key, I will send you a confirmation email.
+
+
+=== Downloading the repository ===
+
+After your machine has been authorized you can download the repository using:
+
+` $ git clone git@smodels.hephy.at:smodels <local folder name> `
+
+and you should receive the master branch. To check which branches are
+available in the repository:
+
+` $ git branch -a `
+
+and to download a specific branch:
+
+` $ git checkout -b origin/<branch name> <branch name> `
+
+Note that we switched the repository name from SMSDecomposition to smodels. I have also updated the guidelines in the wiki according to the workflow using Gitolite. If you are actively developing please read the branching model carefully. If you have doubts, please refer to Vincent Driessen's branching model, which serves as an ideal for our branching model.
+
+
+=== Permissions ===
+
+Please note that SModelS users are only allowed to read the master branch. It is checked out automatically upon cloning the repository. SModelS developers have reading access for every branch but writing access only for develop and their own, newly created branches. As soon as you are authorized, you can check your permissions using the following command:
+
+` $ ssh git@smodels.hephy.at `
+
+I you have any further questions regarding ssh keys or Git in general, please feel free to contact me.
+
+== Command Summary ==
+
 This is a summary of git commands to provide you with everything you need for a common workflow. The branching workflow itself follows a workflow proposal by Vincent Driessen ([[http://nvie.com/posts/a-successful-git-branching-model/]]).
 
 There are countless free tutorials available. One notable interactive example: [[http://pcottle.github.io/learnGitBranching/]]
-
-<<TableOfContents()>>
-
-== Command Summary ==
 
 === Get the repository ===
 {{{
