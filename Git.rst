@@ -14,19 +14,19 @@ SModelS uses Gitolite, which adds access control to Git. Only authorized machine
 
 To authorize your machine(s) and gain access to the repository, please proceed with the following steps:
 
-1. Check if you already have an ssh key on your current user account:
+  1. Check if you already have an ssh key on your current user account:
 
 ` $ ls ~/.ssh/ `
 
 If there are the two files "id_rsa" and "id_rsa.pub", continue with (3). Else continue with (2).
 
-1. Create a new ssh key:
+  1. Create a new ssh key:
 
 ` $ ssh-keygen `
 
 This program will prompt you for several options. Just hit enter to stay with the default values. You should now have the two files in the directory mentioned in 2).
 
-1. Send me your public key ("id_rsa.pub") via email (wolfgang.magerl@gmail.com). I will add it to a list of authorized keys.
+  1. Send me your public key ("id_rsa.pub") via email (wolfgang.magerl@gmail.com). I will add it to a list of authorized keys.
 
 Repeat the above steps for each machine you want to authorize. When sending me the key, describe the origin of the key, since I need to be able to identify individual keys in case you want me to remove or update a key later. Also, we recommend to do it for the smodels machine.
 
