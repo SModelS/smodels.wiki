@@ -14,14 +14,16 @@ SModelS uses Gitolite, which adds access control to Git. Only authorized machine
 
 To authorize your machine(s) and gain access to the repository, please proceed with the following steps:
 
-  1. Check if you already have an ssh key on your current user account:{{{
+  1. Check if you already have an ssh key on your current user account:
+  {{{
   $ ls ~/.ssh/
   }}}
   If there are the two files "id_rsa" and "id_rsa.pub", continue with (3). Else continue with (2).
 
   1. Create a new ssh key:
-
-  ` $ ssh-keygen `<<BR>>
+  {{{
+  $ ssh-keygen
+  }}}
   This program will prompt you for several options. Just hit enter to stay with the default values. You should now have the two files in the directory mentioned in 2).
 
   1. Send me your public key ("id_rsa.pub") via email (wolfgang.magerl@gmail.com). I will add it to a list of authorized keys.
@@ -34,17 +36,21 @@ As soon as I have authorized your key, I will send you a confirmation email.
 === Downloading the repository ===
 
 After your machine has been authorized you can download the repository using:
-
-` $ git clone git@smodels.hephy.at:smodels <local folder name> `
-
+{{{
+$ git clone git@smodels.hephy.at:smodels <local folder name>
+}}}
 and you should receive the master branch. To check which branches are
 available in the repository:
 
-` $ git branch -a `
+{{{
+$ git branch -a
+}}}
 
 and to download a specific branch:
 
-` $ git checkout -b origin/<branch name> <branch name> `
+{{{
+$ git checkout -b <branch name> origin/<branch name>
+}}}
 
 Note that we switched the repository name from SMSDecomposition to smodels. I have also updated the guidelines in the wiki according to the workflow using Gitolite. If you are actively developing please read the branching model carefully. If you have doubts, please refer to Vincent Driessen's branching model, which serves as an ideal for our branching model.
 
@@ -53,7 +59,9 @@ Note that we switched the repository name from SMSDecomposition to smodels. I ha
 
 Please note that SModelS users are only allowed to read the master branch. It is checked out automatically upon cloning the repository. SModelS developers have reading access for every branch but writing access only for develop and their own, newly created branches. As soon as you are authorized, you can check your permissions using the following command:
 
-` $ ssh git@smodels.hephy.at `
+{{{
+$ ssh git@smodels.hephy.at
+}}}
 
 I you have any further questions regarding ssh keys or Git in general, please feel free to contact me.
 
@@ -70,14 +78,12 @@ git clone git@smodels.hephy.at:smodels <optional: folder name>
 
 === Get a remote branch ===
 
-The `clone` command only fetches you the `master` branch. To get another branch from the remote repository, you need to `fetch` all the remote branches first:
-{{{
-git fetch origin
-}}}
-`origin` stands for the remote repository. You can now checkout the desired branch, e.g. `develop`:
+The `clone` command only fetches you the `master` branch. To get another branch from the remote repository, you need to `checkout` desired branch, e.g. `develop`:
 {{{
 git checkout -b develop origin/develop
 }}}
+`origin` stands for the remote repository.
+
 The `checkout` command switches your current branch. The `-b` flag creates a local branch, if it does not already exist. The first parameter (`develop`) is the name of the local branch. You can set whatever name you like, but it's easier to remember if it's the same or a similar name to the remote branch. The second parameter ('origin/develop') is the name of the remote branch, that your local branch derives from. Git should tell you:
 {{{
 Branch refactoring set up to track remote branch refactoring from origin.
