@@ -16,7 +16,9 @@ To authorize your machine(s) and gain access to the repository, please proceed w
 
   1. Check if you already have an ssh key on your current user account:
 
-  {{{$ ls ~/.ssh/}}}
+  {{{
+  $ ls ~/.ssh/
+  }}}
   If there are the two files "id_rsa" and "id_rsa.pub", continue with (3). Else continue with (2).
 
   1. Create a new ssh key:
