@@ -14,7 +14,7 @@ Get the repository:
 
 === Committing ===
 
- * Always write commit messages: ` svn commit -m "Added class Test" `
+ * Always write commit messages: ` git commit -m "Added class Test" `
  * Write your commit message in the past tense: ` "Fixed bug" ` and not ` "Fix bug" ` or ` "Fixes bug" `.
  * Messages should be capitalized, short (50 chars or less) summaries.
  * The first word should be a verb (e.g. ` "Added" `, ` "Fixed" `, ` "Removed" `, ` "Implemented" `).
