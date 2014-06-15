@@ -15,7 +15,6 @@ SModelS uses Gitolite, which adds access control to Git. Only authorized machine
 To authorize your machine(s) and gain access to the repository, please proceed with the following steps:
 
   1. Check if you already have an ssh key on your current user account:
-
   {{{
   $ ls ~/.ssh/
   }}}
