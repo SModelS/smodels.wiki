@@ -1,9 +1,9 @@
 #acl Known:read,write,revert All:read
 <<LockedPage()>>
+<<TableOfContents()>>
 
 = Git =
 
-<<TableOfContents()>>
 
 == Access ==
 
