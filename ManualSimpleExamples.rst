@@ -12,8 +12,8 @@ Compute NLL cross sections for 8 TeV, simulating a 1000 events:
 from smodels.tools import xsecComputer
 from smodels.tools.physicsUnits import TeV                                            
 from smodels.tools.xsecComputer import NLL
-xsecs=xsecComputer.computeXSec(8*TeV,NLL,1000, slhafile )
-xsecComputer.addXSecToFile ( xsecs, slhafile )
+xsecs = xsecComputer.computeXSec(8*TeV,NLL,1000, slhafile)
+xsecComputer.addXSecToFile(xsecs, slhafile)
 }}}
 
 === write LO and NLL cross sections to SLHA file  ===
