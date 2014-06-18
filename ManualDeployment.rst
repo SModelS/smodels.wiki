@@ -39,6 +39,6 @@ A sample smodelsrc file can be found under smodels/etc/.
 from smodels.experiment import smsHelpers                                             
 import os                                                                             
                                                                                       
-## this defines where the database resides                                                          
+## this defines where the database resides
 smsHelpers.base = os.environ["HOME"] + "/SMS_database/"   
 }}}
