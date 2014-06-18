@@ -15,7 +15,7 @@
 
 == Validation to be done for 1.0 ==
  * add and check new results [VM, UL, SuK]
- * validate new results [SuK, AL, UL]
+ * validate new results [VM] AL will give VM the current implementation.
  * validate refactored version [SuK, AL, UL]
 
 == Presentation issues to be done for 1.0 ==
