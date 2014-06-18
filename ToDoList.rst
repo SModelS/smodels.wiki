@@ -1,8 +1,7 @@
 #acl +Known:read,write,revert -All:write,read Default
 == People: ==
-||SuK - [[SuchitaKulkarni|Suchita]] ||UL - [[UrsulaLaa|Ursula]] ||WM [[WolfgangMagerl|Wolfi M]] ||
-||AL - [[Andre Lessa|Andre]] ||WW - [[walten|Wolfgang W]] ||SK - [[SabineKraml|Sabine]] ||
-||VM - [[VeronikaMagerl|Vron, Michi, Alex]] ||
+||SuK - [[SuchitaKulkarni|Suchita]] ||UL - [[UrsulaLaa|Ursula]] ||WM [[WolfgangMagerl|Wolfi M]] || AL - [[Andre Lessa|Andre]] ||
+||WW - [[walten|Wolfgang W]] ||SK - [[SabineKraml|Sabine]] ||VM - [[VeronikaMagerl|Vron, Michi, Alex]] || ||
 
 
 == Fixes to be done for 1.0 ==
