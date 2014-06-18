@@ -9,7 +9,7 @@
  * migrate IO and SLHA checker to develop branch [UL,SuK]
  * make it possible to compute LO xsecs with !MicroMegas, but compute the higher order cross sections
    with SModelS [UL]
- * introduce an upper bound to the computation ..
+ * introduce an upper bound to the computation time of pythia6 [WM, WW]
 
 == Validation to be done for 1.0 ==
  * add and check new results [VM, UL, SuK]
@@ -20,6 +20,17 @@
  * FAQ and examples [AL, SuK, UL]
  * Write the manual [WM starts]
  * Installation / deployment [WW, WM]
- 
+ * List known issues with pythia6 [WW]
+ * Update wiki pages [WW]
+ * Turn SmsDictionary into a script [WW]
 
 == Tasks for later ==
+ * Introduce pythia8 [VM]
+ * Introduce !MicroMegas as an external tool [VM, WW]
+ * turn xsecComputer into a class [WW]
+ * Make the experiments folder object oriented [VM, WW, WM]
+ * rethink mass compression
+
+== Tasks for much later ==
+ * Introduce efficiency maps [AL, UL, VM]
+ * Define an SLHA standard for simplified models results [Les Houches]
