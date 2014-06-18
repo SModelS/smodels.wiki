@@ -9,7 +9,7 @@
  * make it possible to compute LO xsecs with !MicroMegas, but compute the higher order cross sections
    with SModelS [UL, AL]
  * introduce an upper bound to the computation time of pythia6 [WM, WW]
- * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [AL] 
+ * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK] 
    http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
  * make sure the smodels directory can be renamed [WW]
  * Remove dependency on pretty tables [WM,WW]
