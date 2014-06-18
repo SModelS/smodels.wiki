@@ -11,6 +11,7 @@
  * introduce an upper bound to the computation time of pythia6 [WM, WW]
  * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [AL] 
    http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
+ * make sure the smodels directory can be renamed [WW]
 
 == Validation to be done for 1.0 ==
  * add and check new results [VM, UL, SuK]
