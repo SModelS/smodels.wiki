@@ -2,7 +2,7 @@
 == People: ==
 ||SuK - [[SuchitaKulkarni|Suchita]] ||UL - [[UrsulaLaa|Ursula]] ||
 ||AL - [[Andre Lessa|Andre]] ||WW - [[walten|Wolfgang]] ||
-||SK - [[SabineKraml|Sabine]] ||VM - [[VeronikaMagerl|Vron]] ||
+||SK - [[SabineKraml|Sabine]] ||VM - [[VeronikaMagerl|Vron, Michi, Alex]] ||
 
 
 == Fixes to be done for 1.0 ==
