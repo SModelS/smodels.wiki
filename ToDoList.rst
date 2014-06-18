@@ -12,6 +12,7 @@
  * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [AL] 
    http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
  * make sure the smodels directory can be renamed [WW]
+ * Remove dependency on pretty tables [WM,WW]
 
 == Validation to be done for 1.0 ==
  * add and check new results [VM, UL, SuK]
@@ -36,3 +37,7 @@
 == Tasks for much later ==
  * Introduce efficiency maps [AL, UL, VM]
  * Define an SLHA standard for simplified models results [Les Houches]
+
+
+== Done ==
+ * Had a skype meeting on all this
