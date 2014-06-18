@@ -2,7 +2,7 @@
 <<LockedPage()>>
 
 = Current =
- * [[ ToBeDoneFor1.0 ]] 
+ * [[ ToDoList]]  things to do for SModelS 1.0 and later
  * [[ SModelSManual ]] lets start writing a manual
  
 = Developers' area =
