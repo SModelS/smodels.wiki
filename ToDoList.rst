@@ -26,6 +26,7 @@
  * List known issues with pythia6 [WW]
  * Update wiki pages [WW]
  * Turn SmsDictionary into a script [WW]
+ * Port IO to 'develop' and check the code [UL,WW,AL]
 
 == Tasks for later ==
  * Introduce pythia8 [VM]
@@ -33,10 +34,12 @@
  * turn xsecComputer into a class [WW]
  * Make the experiments folder object oriented [VM, WW, WM]
  * rethink mass compression
+ 
 
 == Tasks for much later ==
  * Introduce efficiency maps [AL, UL, VM]
  * Define an SLHA standard for simplified models results [Les Houches]
+ * implement HCSP and educate the rest of the smodels group about it [AL]
 
 
 == Done ==
