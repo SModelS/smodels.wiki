@@ -7,7 +7,7 @@
 == Fixes to be done for 1.0 ==
  * migrate IO and SLHA checker to develop branch [UL,SuK]
  * make it possible to compute LO xsecs with !MicroMegas, but compute the higher order cross sections
-   with SModelS [UL]
+   with SModelS [UL, AL]
  * introduce an upper bound to the computation time of pythia6 [WM, WW]
  * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [AL] 
    http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
