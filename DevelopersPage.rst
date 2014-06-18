@@ -2,7 +2,7 @@
 <<LockedPage()>>
 
 = Current =
- * [[SkypeMeeting10042014|Skype Meeting 10.04.2014]]
+ * [[ ToBeDoneFor1.0 ]] 
  * [[ SModelSManual ]] lets start writing a manual
  
 = Developers' area =
@@ -35,6 +35,7 @@
  * a LogPage to keep track of the main code modifications
  * our ToDoList for the random scan
  * PrePrint progress on our document
+ * [[SkypeMeeting10042014|Skype Meeting 10.04.2014]]
 
 <<MonthCalendar(SModelSCalendar)>>
 
