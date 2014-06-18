@@ -43,4 +43,4 @@
 
 
 == Done ==
- * Had a skype meeting on all this
+ * Have a skype meeting on all this [AL,WW,SuK,SK,UL]
