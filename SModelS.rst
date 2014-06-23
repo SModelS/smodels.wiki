@@ -52,6 +52,7 @@ An overview of which SMS results are currently available in the database is give
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
 
 === Talks on SModelS ===
+ * ''Making the most the SMS results''<<BR>>Suchita Kulkarni, at [[http://indico.fuw.edu.pl/contributionDisplay.py?sessionId=53&contribId=235&confId=0|PASCOS]] in Warsaw, 26 June 2014.
  * ''From experimental LHC data to the Next Standard Model -- the simplified models approach''<<BR>>Wolfgang Waltenberger at the TU Wien theory seminar 12 june 2014 [[http://www.hephy.at/user/walten/grumi_seminar.pdf|slides]]
  * ''SModelS - Interpreting Simplified Models Results''<<BR>>Ursula Laa at GDR terascale 03 June 2014 [[https://indico.in2p3.fr/getFile.py/access?contribId=10&sessionId=4&resId=0&materialId=slides&confId=8565|slides]]
  * ''Introducing SModelS - a tool for testing LHC results using simplified  models''<<BR>>Suchita Kulkarni at PASCOS-2013, Taipei 20 Nov 2013 [[attachment:Kulkarni_PASCOS.pdf]]
