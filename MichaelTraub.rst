@@ -11,8 +11,7 @@
  * Is it already possible to have comments in the info.txt file? E.g.
   * exclusions: T6ttHHD175 300 511 535 # exclusion limits, in GeV ....
   * If not, please implement. Within the framework, comments should simply be ignored.
- * Add a flag in convert.py: If set to True, then add a comment to every line in info.txt, explaining what this field is all about. In case a field is supplied more than once,
-add the comment only in the first appearance of this field.
+ * Add a flag in convert.py: If set to True, then add a comment to every line in info.txt, explaining what this field is all about. In case a field is supplied more than once, add the comment only in the first appearance of this field.
 
 
 
