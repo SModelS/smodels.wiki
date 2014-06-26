@@ -9,6 +9,8 @@ Concerning the refactoring:
  * go through database: change empty constraint-lines to unconstraint.
  * rename SUSY_xx_yyyy -> ATLAS_SUSY_xx_yyyy, SUSxxyyy -> CMS_SUS_xx_yyy
  * rename 8TeV -> CMS8TeV, 2012 -> CMS2012, etc. Make sure smodels also knows of the new runs.
+ * add the "category" information in experimentalObjects.
+ * make exampleDatabaseBrowser.py work again.
  * Please restrict the maximum line length in the source code to 80 characters. Please adapt e.g. databaseBrowser.py
    and experimentalObjects.py
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
