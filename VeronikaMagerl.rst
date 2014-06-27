@@ -1,7 +1,7 @@
 = Veronika Magerl =
 Concerning the refactoring:
 
-{{https://lh3.googleusercontent.com/-gZFU46CfaJk/U19teis7ErI/AAAAAAAACM8/E4sV-tr--wI/w1510-h903-no/IMAG0166.jpg||height="619",width="1036"}}
+{{https://lh3.googleusercontent.com/-gZFU46CfaJk/U19teis7ErI/AAAAAAAACM8/E4sV-tr--wI/w1510-h903-no/IMAG0166.jpg||height="530",width="768"}}
 
 '''TODO List:'''
 
