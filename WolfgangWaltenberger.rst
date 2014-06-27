@@ -4,6 +4,7 @@
 
 == TODO ==
  * smodels.XSectionList turn .getDictionary() into a property
+ * fix the walkding to use LO xsecs for weakinos
 
 == Done ==
  * start a todo list
