@@ -1,7 +1,7 @@
 = Veronika Magerl =
 Concerning the refactoring:
 
-{{https://lh3.googleusercontent.com/-gZFU46CfaJk/U19teis7ErI/AAAAAAAACM8/E4sV-tr--wI/w1510-h903-no/IMAG0166.jpg}}
+{{https://lh3.googleusercontent.com/-gZFU46CfaJk/U19teis7ErI/AAAAAAAACM8/E4sV-tr--wI/w1510-h903-no/IMAG0166.jpg||height="619",width="1036"}}
 
 '''TODO List:'''
 
@@ -12,7 +12,7 @@ Concerning the refactoring:
  * add the "category" information in experimentalObjects.
  * make exampleDatabaseBrowser.py work again.
  * Please restrict the maximum line length in the source code to 80 characters. Please adapt e.g. databaseBrowser.py
-   and experimentalObjects.py
+  . and experimentalObjects.py
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
   . when creating a clean copy of the database.
  * in smodels-tools/moretools/dictionaries.py: the file name tells me how you solve a problem, but not what problem the code solves.
