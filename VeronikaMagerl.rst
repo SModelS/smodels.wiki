@@ -1,3 +1,6 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+<<LockedPage()>>
+
 = Veronika Magerl =
 Concerning the refactoring:
 
