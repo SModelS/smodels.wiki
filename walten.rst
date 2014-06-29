@@ -1,6 +1,19 @@
 #acl +DeveloperGroup:read,write -All:write,read Default
 <<LockedPage()>>
 
+{{{#!html
+<b>html baby!</b>
+<a href=http://smodels.hephy.at/examples/example1.html>example1</a>
+<iframe seamless src=http://smodels.hephy.at/examples/example1.html>
+no iframes
+</iframe>
+end html
+}}}
+
+
+
+
+
 = Wolfgang Waltenberger =
 == TODO ==
  * smodels.XSectionList turn .getDictionary() into a property
