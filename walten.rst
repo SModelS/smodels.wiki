@@ -1,8 +1,7 @@
-#acl +DeveloperGroup:read,write -All:write,read Default 
+#acl +DeveloperGroup:read,write -All:write,read Default
 <<LockedPage()>>
 
 = Wolfgang Waltenberger =
-
 == TODO ==
  * smodels.XSectionList turn .getDictionary() into a property
  * fix the walkding to use LO xsecs for weakinos
@@ -11,7 +10,6 @@
 == Done ==
  * start a todo list
 
-
 == My Macros ==
  * !ManualPage: <<ManualPage()>>
  * !LockedPage: <<LockedPage()>>
@@ -19,11 +17,9 @@
  * !DatabaseStats: <<DatabaseStats()>>
 
 == Questions ==
-
  * currently no open questions
 
 == MoinMoin tools ==
-
  * SystemInfo
  * SystemAdmin
  * WikiTipOfTheDay
@@ -35,4 +31,4 @@
  * https://www.google.com/analytics/web/?pli=1#report/visitors-overview/a40239761w69374154p71479730/
  * http://smodels.hephy.at/walkding/pmssm/
 
-||<style="color: #FF0000;">I need to try this out.||
+||<style="&quot; &amp; quot;color:#FF0000;  &amp; quot; &quot;">I need to try this out. ||
