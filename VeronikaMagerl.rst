@@ -1,5 +1,4 @@
-#acl +DeveloperGroup:read,write,revert -All:write,read Default 
-
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
 = Veronika Magerl =
 Concerning the refactoring:
 
@@ -11,7 +10,6 @@ Concerning the refactoring:
  * go through database: change empty constraint-lines to unconstraint.
  * rename SUSY_xx_yyyy -> ATLAS_SUSY_xx_yyyy, SUSxxyyy -> CMS_SUS_xx_yyy
  * rename 8TeV -> CMS8TeV, 2012 -> CMS2012, etc. Make sure smodels also knows of the new runs.
- * add the "category" information in experimentalObjects.
  * make exampleDatabaseBrowser.py work again.
  * Please restrict the maximum line length in the source code to 80 characters. Please adapt e.g. databaseBrowser.py
   . and experimentalObjects.py
@@ -55,3 +53,5 @@ Concerning the refactoring:
   . =>  At the moment it's databaseBrowser.Analysis('ana', 'run').getPAS  (.getLumi / .getURL / getRun /...) where 'run' can be specified or not.  Per default for each analysis the "newest" run will be taken (but I  think with the renaming in the database this has become obsolet cause  there are no ambiguities any more). You'll get None if the requested is  not in the info.txt.
 
  * start using properties in databaseBrowser, Analysis, et al:http://stackoverflow.com/questions/17330160/python-how-does-the-property-decorator-work
+
+ * add the "category" information in experimentalObjects.
