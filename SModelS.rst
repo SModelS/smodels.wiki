@@ -12,10 +12,6 @@ Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang M
 
 <<TableOfContents>>
 
-=== Open PhD position ===
-'''June 2014: We are hiring!''' We are looking for an enthusiastic PhD student who wishes to join the SModelS group:
-See the [[ http://inspirehep.net/record/1297961 | inspire job record ]].
-
 === Introduction ===
 SModelS is based on a general procedure to decompose Beyond the Standard Model (BSM) collider signatures presenting a Z,,2,, symmetry into Simplified Model Spectrum (SMS) topologies. Our method provides a way to cast BSM predictions for the LHC in a model independent framework,  which can be directly confronted with the relevant experimental constraints.  Our concrete implementation currently focusses on supersymmetry searches with missing energy, for which a large variety of SMS results from ATLAS and CMS are available. The main ingredients are
 
@@ -44,6 +40,9 @@ Finally, let us know about any comments or suggestions.  Have fun!
 
 === Mailing List ===
 To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
+
+=== Python examples ===
+A list of python scripts making use of SModelS is developing [[http://smodels.hephy.at/online/examples.py|here]]
 
 === Currently implemented SMS results ===
 An overview of which SMS results are currently available in the database is given on the ListOfAnalyses page.
