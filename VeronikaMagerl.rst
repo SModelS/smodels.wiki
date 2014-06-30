@@ -19,7 +19,7 @@ Concerning the refactoring:
   . when creating a clean copy of the database.
  * in smodels-tools/moretools/dictionaries.py: the file name tells me how you solve a problem, but not what problem the code solves.
   . Please name your modules according to what they do, not how they do it. In the case of dictionaries.py, split up the code: the part that has to do with sparticle names, move it to sparticleNames.py. The part that has to do with analysis names, move to analysisNames.py.
- * in smodels-tools.ExpTopolgy also add a .constraint property to the object.
+ * in smodels-tools.!ExpTopolgy also add a .constraint property to the object.
  * xsecComputer.addXSecToFile: add an overwrite flag, defaulting to False. Implement the overwrite mode
   . and the non-overwrite (=ignore if already exists). Before you code this, reconnect with Andre to see if he hasnt already started on this.
  * all the summaryplots functionality that is already covered by "smodels/experiment", remove from summaryplots.
