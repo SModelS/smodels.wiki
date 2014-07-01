@@ -10,6 +10,9 @@ Concerning the refactoring:
  * databaseBrowser.verbosity="blah" check that something sensible is supplied
  * port the old validation code (see Andre's email) to the new framework. Produce the validation plots.
  * go through database: change empty constraint-lines to unconstraint.
+ * The "full" afs database comes with a version file. Make sure this version file gets copied;
+   implement a databaseBrowser.version property that returns the content of the version file. 
+   The property should be defined and written whenever .base changes (and nowhere else)
  * rename SUSY_xx_yyyy -> ATLAS_SUSY_xx_yyyy, SUSxxyyy -> CMS_SUS_xx_yyy
  * rename 8TeV -> CMS8TeV, 2012 -> CMS2012, etc. Make sure smodels also knows of the new runs.
  * make exampleDatabaseBrowser.py work again.
