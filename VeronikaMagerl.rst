@@ -6,6 +6,8 @@ Concerning the refactoring:
 
 '''TODO List:'''
 
+ * rename "run" to "analysisGroup"
+ * .verbosity= check that something sensible is supplied
  * port the old validation code (see Andre's email) to the new framework. Produce the validation plots.
  * go through database: change empty constraint-lines to unconstraint.
  * rename SUSY_xx_yyyy -> ATLAS_SUSY_xx_yyyy, SUSxxyyy -> CMS_SUS_xx_yyy
