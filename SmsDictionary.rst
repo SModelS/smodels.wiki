@@ -1,59 +1,43 @@
-#acl +DeveloperGroup:read,write,revert -All:write +All:read Default
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+<<LockedPage()>>
 
 = SMS dictionary =
-This page intends to collect information about how we map the SModelS description of
-events onto the Tx nomenclature. The list has been created from the database version 1.1.1, considering also superseded results.
+This page intends to collect information about how we map the SModelS description of 
+events onto the Tx nomenclature. ListOfAnalyses is here.
 
-There is also a ListOfAnalysesv111, and a ListOfAnalysesv111WithSuperseded.
-||<#EEEEEE:> '''#''' ||<#EEEEEE:> '''Tx''' ||<#EEEEEE:> '''Topology''' ||<#EEEEEE:> '''Graph''' ||<#EEEEEE:> '''Appears in''' ||
-||1||<:>'''T1'''<<Anchor(T1)>>||`[[[jet,jet]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/T1.png||width="150"}}||[[ListOfAnalysesv111|many (23)]]||
-||2||<:>'''T1bbbb'''<<Anchor(T1bbbb)>>||`[[[b,b]],[[b,b]]]`||{{http://smodels.hephy.at/feyn/straight/T1bbbb.png||width="150"}}||[[ListOfAnalysesv111|many (26)]]||
-||3||<:>'''T1bbbt'''<<Anchor(T1bbbt)>>||`[[[b,b]],[[b,t]]]`||{{http://smodels.hephy.at/feyn/straight/T1bbbt.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||4||<:>'''T1bbqq'''<<Anchor(T1bbqq)>>||`[[[b,b]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/T1bbqq.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||5||<:>'''T1bbtt'''<<Anchor(T1bbtt)>>||`[[[b,b]],[[t+,t-]]]`||{{http://smodels.hephy.at/feyn/straight/T1bbtt.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||6||<:>'''T1btbt'''<<Anchor(T1btbt)>>||`[[[b,t]],[[b,t]]]`||{{http://smodels.hephy.at/feyn/straight/T1btbt.png||width="150"}}||[[ListOfAnalysesv111|many (15)]]||
-||7||<:>'''T1btqq'''<<Anchor(T1btqq)>>||`[[[b,t]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/T1btqq.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||8||<:>'''T1bttt'''<<Anchor(T1bttt)>>||`[[[b,t]],[[t+,t-]]]`||{{http://smodels.hephy.at/feyn/straight/T1bttt.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||9||<:>'''T1qqtt'''<<Anchor(T1qqtt)>>||`[[[jet,jet]],[[t+,t-]]]`||{{http://smodels.hephy.at/feyn/straight/T1qqtt.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||10||<:>'''T1tttt'''<<Anchor(T1tttt)>>||`[[[t,t]],[[t,t]]]`||{{http://smodels.hephy.at/feyn/straight/T1tttt.png||width="150"}}||[[ListOfAnalysesv111|many (44)]]||
-||11||<:>'''T1ttttoff'''<<Anchor(T1ttttoff)>>||`[[[b,W,b,W]],[[b,W,b,W]]]`||{{http://smodels.hephy.at/feyn/straight/T1ttttoff.png||width="150"}}||[[ListOfAnalysesv111|many (21)]]||
-||12||<:>'''T2'''<<Anchor(T2)>>||`[[[jet]],[[jet]]]`||{{http://smodels.hephy.at/feyn/straight/T2.png||width="150"}}||[[ListOfAnalysesv111|many (19)]]||
-||13||<:>'''T2bb'''<<Anchor(T2bb)>>||`[[[b]],[[b]]]`||{{http://smodels.hephy.at/feyn/straight/T2bb.png||width="150"}}||[[ListOfAnalysesv111|many (23)]]||
-||14||<:>'''T2bbWW'''<<Anchor(T2bbWW)>><<BR>>'''T2ttoff'''<<Anchor(T2ttoff)>>||`[[[b,W]],[[b,W]]]`||{{http://smodels.hephy.at/feyn/straight/T2ttoff.png||width="150"}}||[[ListOfAnalysesv111|many (16)]]||
-||15||<:>'''T2bbWWoff'''<<Anchor(T2bbWWoff)>>||`[[[b,l,nu]],[[b,jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/T2bbWWoff.png||width="150"}}||[[ListOfAnalysesv111#ATLAS-SUSY-2013-21|ATLAS-SUSY-2013-21]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-14-021|CMS-SUS-14-021]]||
-||16||<:>'''T2bt'''<<Anchor(T2bt)>>||`[[[b]],[[t]]]`||{{http://smodels.hephy.at/feyn/straight/T2bt.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||17||<:>'''T2cc'''<<Anchor(T2cc)>><<BR>>'''TScharm'''<<Anchor(TScharm)>>||`[[[c]],[[c]]]`||{{http://smodels.hephy.at/feyn/straight/TScharm.png||width="150"}}||[[ListOfAnalysesv111#ATLAS-SUSY-2013-21|ATLAS-SUSY-2013-21]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2014-03|ATLAS-SUSY-2014-03]]||
-||18||<:>'''T2tt'''<<Anchor(T2tt)>>||`[[[t]],[[t]]]`||{{http://smodels.hephy.at/feyn/straight/T2tt.png||width="150"}}||[[ListOfAnalysesv111|many (34)]]||
-||20||<:>'''T5'''<<Anchor(T5)>>||`[[[jet],[jet]],[[jet],[jet]]]`||{{http://smodels.hephy.at/feyn/straight/T5.png||width="150"}}||[[ListOfAnalysesv111#ATLAS-SUSY-2013-04|ATLAS-SUSY-2013-04]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-012|CMS-SUS-13-012]]||
-||21||<:>'''T5WW'''<<Anchor(T5WW)>>||`[[[jet,jet],[W]],[[jet,jet],[W]]]`||{{http://smodels.hephy.at/feyn/straight/T5WW.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-047|ATLAS-CONF-2013-047]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-02|ATLAS-SUSY-2013-02]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-04|ATLAS-SUSY-2013-04]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-012|CMS-SUS-13-012]]||
-||22||<:>'''T5WWoff'''<<Anchor(T5WWoff)>>||`[[[jet,jet],[jet,jet]],[[jet,jet],[jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/T5WWoff.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-047|ATLAS-CONF-2013-047]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-02|ATLAS-SUSY-2013-02]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-04|ATLAS-SUSY-2013-04]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-012|CMS-SUS-13-012]]||
-||23||<:>'''T5ZZ'''<<Anchor(T5ZZ)>>||`[[[jet,jet],[Z]],[[jet,jet],[Z]]]`||{{http://smodels.hephy.at/feyn/straight/T5ZZ.png||width="150"}}||[[ListOfAnalysesv111#ATLAS-SUSY-2013-04|ATLAS-SUSY-2013-04]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-012|CMS-SUS-13-012]]||
-||24||<:>'''T5bbbb'''<<Anchor(T5bbbb)>>||`[[[b],[b]],[[b],[b]]]`||{{http://smodels.hephy.at/feyn/straight/T5bbbb.png||width="150"}}||[[ListOfAnalysesv111|many (12)]]||
-||25||<:>'''T5bbbt'''<<Anchor(T5bbbt)>>||`[[[b],[b]],[[b],[t]]]`||{{http://smodels.hephy.at/feyn/straight/T5bbbt.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||26||<:>'''T5btbt'''<<Anchor(T5btbt)>>||`[[[b],[t]],[[b],[t]]]`||{{http://smodels.hephy.at/feyn/straight/T5btbt.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||27||<:>'''T5tbtb'''<<Anchor(T5tbtb)>>||`[[[t],[b]],[[t],[b]]]`||{{http://smodels.hephy.at/feyn/straight/T5tbtb.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||28||<:>'''T5tbtt'''<<Anchor(T5tbtt)>>||`[[[t],[b]],[[t+],[t-]]]+`<<BR>>`[[[t],[b]],[[t-],[t+]]]`||{{http://smodels.hephy.at/feyn/straight/T5tbtt.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||29||<:>'''T5tctc'''<<Anchor(T5tctc)>>||`[[[t],[jet]],[[t],[jet]]]`||{{http://smodels.hephy.at/feyn/straight/T5tctc.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-047|ATLAS-CONF-2013-047]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-02|ATLAS-SUSY-2013-02]]||
-||30||<:>'''T5tttt'''<<Anchor(T5tttt)>>||`[[[t],[t]],[[t],[t]]]`||{{http://smodels.hephy.at/feyn/straight/T5tttt.png||width="150"}}||[[ListOfAnalysesv111|many (14)]]||
-||31||<:>'''T6WW'''<<Anchor(T6WW)>>||`[[[jet],[W]],[[jet],[W]]]`||{{http://smodels.hephy.at/feyn/straight/T6WW.png||width="150"}}||[[ListOfAnalysesv111#ATLAS-CONF-2013-089|ATLAS-CONF-2013-089]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-02|ATLAS-SUSY-2013-02]]||
-||32||<:>'''T6ZZtt'''<<Anchor(T6ZZtt)>>||`[[[Z],[t]],[[Z],[t]]]`||{{http://smodels.hephy.at/feyn/straight/T6ZZtt.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-025|ATLAS-CONF-2013-025]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-08|ATLAS-SUSY-2013-08]]||
-||33||<:>'''T6bbWW'''<<Anchor(T6bbWW)>>||`[[[b],[W]],[[b],[W]]]`||{{http://smodels.hephy.at/feyn/straight/T6bbWW.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-048|ATLAS-CONF-2013-048]]<<BR>>[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-065|ATLAS-CONF-2013-065]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-04|ATLAS-SUSY-2013-04]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-05|ATLAS-SUSY-2013-05]]<<BR>>[[ListOfAnalysesv111#CMS-PAS-SUS-13-023|CMS-PAS-SUS-13-023]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-011|CMS-SUS-13-011]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-012|CMS-SUS-13-012]]||
-||34||<:>'''T6bbWWoff'''<<Anchor(T6bbWWoff)>>||`[[[b],[jet,jet]],[[b],[jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/T6bbWWoff.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]]<<BR>>[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-048|ATLAS-CONF-2013-048]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-05|ATLAS-SUSY-2013-05]]<<BR>>[[ListOfAnalysesv111#CMS-PAS-SUS-13-023|CMS-PAS-SUS-13-023]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-011|CMS-SUS-13-011]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-012|CMS-SUS-13-012]]||
-||35||<:>'''T6ttWW'''<<Anchor(T6ttWW)>>||`[[[t],[W]],[[t],[W]]]`||{{http://smodels.hephy.at/feyn/straight/T6ttWW.png||width="150"}}||[[ListOfAnalysesv111#ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-013|CMS-SUS-13-013]]||
-||36||<:>'''T6ttWWoff'''<<Anchor(T6ttWWoff)>>||`[[[t],[L,nu]],[[t],[jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/T6ttWWoff.png||width="150"}}||[[ListOfAnalysesv111#ATLAS-CONF-2013-007|ATLAS-CONF-2013-007]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-013|CMS-SUS-13-013]]||
-||37||<:>'''TChiChipmSlepL'''<<Anchor(TChiChipmSlepL)>>||`[[[L],[L]],[[L],[nu]]]+`<<BR>>`[[[L],[L]],[[nu],[L]]]`||{{http://smodels.hephy.at/feyn/straight/TChiChipmSlepL.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-035|ATLAS-CONF-2013-035]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-12|ATLAS-SUSY-2013-12]]<<BR>>[[ListOfAnalysesv111WithSuperseded#CMS-PAS-SUS-12-022|CMS-PAS-SUS-12-022]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-006|CMS-SUS-13-006]]||
-||38||<:>'''TChiChipmSlepStau'''<<Anchor(TChiChipmSlepStau)>>||`[[[L],[L]],[[nu],[ta]]]`||{{http://smodels.hephy.at/feyn/straight/TChiChipmSlepStau.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#CMS-PAS-SUS-12-022|CMS-PAS-SUS-12-022]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-006|CMS-SUS-13-006]]||
-||39||<:>'''TChiChipmStauL'''<<Anchor(TChiChipmStauL)>>||`[[[nu],[ta]],[[ta+],[ta-]]]+`<<BR>>`[[[ta],[nu]],[[ta+],[ta-]]]+`<<BR>>`[[[nu],[ta]],[[ta-],[ta+]]]+`<<BR>>`[[[ta],[nu]],[[ta-],[ta+]]]`||{{http://smodels.hephy.at/feyn/straight/TChiChipmStauL.png||width="150"}}||[[ListOfAnalysesv111#ATLAS-SUSY-2013-12|ATLAS-SUSY-2013-12]]||
-||40||<:>'''TChiChipmStauStau'''<<Anchor(TChiChipmStauStau)>>||`[[[ta],[ta]],[[nu],[ta]]]`||{{http://smodels.hephy.at/feyn/straight/TChiChipmStauStau.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#CMS-PAS-SUS-12-022|CMS-PAS-SUS-12-022]]||
-||41||<:>'''TChiWH'''<<Anchor(TChiWH)>>||`[[[W]],[[higgs]]]`||{{http://smodels.hephy.at/feyn/straight/TChiWH.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-093|ATLAS-CONF-2013-093]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-12|ATLAS-SUSY-2013-12]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-23|ATLAS-SUSY-2013-23]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-006|CMS-SUS-13-006]]||
-||42||<:>'''TChiWW'''<<Anchor(TChiWW)>>||`[[[W]],[[W]]]`||{{http://smodels.hephy.at/feyn/straight/TChiWW.png||width="150"}}||[[ListOfAnalysesv111#ATLAS-SUSY-2013-11|ATLAS-SUSY-2013-11]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-11|ATLAS-SUSY-2013-11]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-012|CMS-SUS-13-012]]||
-||43||<:>'''TChiWWoff'''<<Anchor(TChiWWoff)>>||`[[[l+,nu]],[[l-,nu]]]`||{{http://smodels.hephy.at/feyn/straight/TChiWWoff.png||width="150"}}||[[ListOfAnalysesv111#ATLAS-SUSY-2013-11|ATLAS-SUSY-2013-11]]||
-||44||<:>'''TChiWZ'''<<Anchor(TChiWZ)>>||`[[[W]],[[Z]]]`||{{http://smodels.hephy.at/feyn/straight/TChiWZ.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-035|ATLAS-CONF-2013-035]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-11|ATLAS-SUSY-2013-11]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-12|ATLAS-SUSY-2013-12]]<<BR>>[[ListOfAnalysesv111WithSuperseded#CMS-PAS-SUS-12-022|CMS-PAS-SUS-12-022]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-006|CMS-SUS-13-006]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-012|CMS-SUS-13-012]]||
-||45||<:>'''TChiWZoff'''<<Anchor(TChiWZoff)>>||`[[[mu+,mu-]],[[l,nu]]]+`<<BR>>`[[[e+,e-]],[[l,nu]]]`||{{http://smodels.hephy.at/feyn/straight/TChiWZoff.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-035|ATLAS-CONF-2013-035]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-12|ATLAS-SUSY-2013-12]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-006|CMS-SUS-13-006]]||
-||46||<:>'''TChiZZ'''<<Anchor(TChiZZ)>>||`[[[Z]],[[Z]]]`||{{http://smodels.hephy.at/feyn/straight/TChiZZ.png||width="150"}}||[[ListOfAnalysesv111#CMS-SUS-13-012|CMS-SUS-13-012]]||
-||47||<:>'''TChipChimSlepSnu'''<<Anchor(TChipChimSlepSnu)>>||`[[[L-],[nu]],[[nu],[L+]]]+`<<BR>>`[[[L+],[nu]],[[nu],[L-]]]+`<<BR>>`[[[L+],[nu]],[[L-],[nu]]]+`<<BR>>`[[[nu],[L+]],[[nu],[L-]]]`||{{http://smodels.hephy.at/feyn/straight/TChipChimSlepSnu.png||width="150"}}||[[ListOfAnalysesv111#ATLAS-SUSY-2013-11|ATLAS-SUSY-2013-11]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-11|ATLAS-SUSY-2013-11]]<<BR>>[[ListOfAnalysesv111WithSuperseded#CMS-PAS-SUS-12-022|CMS-PAS-SUS-12-022]]||
-||48||<:>'''TGQ'''<<Anchor(TGQ)>>||`[[[jet]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/TGQ.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||49||<:>'''TGQbbq'''<<Anchor(TGQbbq)>>||`[[[b,b]],[[jet]]]`||{{http://smodels.hephy.at/feyn/straight/TGQbbq.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||50||<:>'''TGQbtq'''<<Anchor(TGQbtq)>>||`[[[b,t]],[[jet]]]`||{{http://smodels.hephy.at/feyn/straight/TGQbtq.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||51||<:>'''TGQqtt'''<<Anchor(TGQqtt)>>||`[[[jet]],[[t+,t-]]]`||{{http://smodels.hephy.at/feyn/straight/TGQqtt.png||width="150"}}||[[ListOfAnalysesv111|many (11)]]||
-||53||<:>'''TSlepSlep'''<<Anchor(TSlepSlep)>>||`[[[e+]],[[e-]]]+`<<BR>>`[[[mu+]],[[mu-]]]`||{{http://smodels.hephy.at/feyn/straight/TSlepSlep.png||width="150"}}||[[ListOfAnalysesv111WithSuperseded#ATLAS-CONF-2013-049|ATLAS-CONF-2013-049]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-11|ATLAS-SUSY-2013-11]]<<BR>>[[ListOfAnalysesv111#ATLAS-SUSY-2013-11|ATLAS-SUSY-2013-11]]<<BR>>[[ListOfAnalysesv111WithSuperseded#CMS-PAS-SUS-12-022|CMS-PAS-SUS-12-022]]<<BR>>[[ListOfAnalysesv111#CMS-SUS-13-006|CMS-SUS-13-006]]||
+The dictionary is split up by production:
+
+[[#colored|colored production]], [[#third|third generation]], 
+[[#weakinos|weakinos and sleptons]]
+
+
+== weakinos and sleptons ==
+<<Anchor(weakinos)>>
+||<tableclass="&quot;sortable&quot;">Tx name ||Topology ||graph ||Results ||
+||TChiChipmHW<<Anchor(TChiChipmHW)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TChiChipmHW_feyn.png||width="150"}}||   ||
+||TChiWZ<<Anchor(TChiWZ)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TChiWZ_feyn.png||width="150"}}||   ||
+||TChiChipmStauStau<<Anchor(TChiChipmStauStau)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TChiChipmStauStau_feyn.png||width="150"}}||   ||
+||TSlepSlep<<Anchor(TSlepSlep)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TSlepSlep_feyn.png||width="150"}}||   ||
+||TChiChipmSlepStau<<Anchor(TChiChipmSlepStau)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TChiChipmSlepStau_feyn.png||width="150"}}||   ||
+||TChiChipmSlepL<<Anchor(TChiChipmSlepL)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TChiChipmSlepL_feyn.png||width="150"}}||   ||
+||TChipChimSlepSnu<<Anchor(TChipChimSlepSnu)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TChipChimSlepSnu_feyn.png||width="150"}}||   ||
+||TChiWZoff<<Anchor(TChiWZoff)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TChiWZoff_feyn.png||width="150"}}||   ||
+||TChiWZon<<Anchor(TChiWZon)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TChiWZon_feyn.png||width="150"}}||   ||
+||TChiChiSlepSlep<<Anchor(TChiChiSlepSlep)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TChiChiSlepSlep_feyn.png||width="150"}}||   ||
+||TChiChipmStauL<<Anchor(TChiChipmStauL)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TChiChipmStauL_feyn.png||width="150"}}||   ||
+||TChipChimStauSnu<<Anchor(TChipChimStauSnu)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:TChipChimStauSnu_feyn.png||width="150"}}||   ||
+
+== colored production ==
+<<Anchor(colored)>>
+||<tableclass="&quot;sortable&quot;">Tx name ||Topology ||graph ||Results ||
+||T1tttt<<Anchor(T1tttt)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:T1tttt_feyn.png||width="150"}}||   ||
+||T7btbtWW<<Anchor(T7btbtWW)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:T7btbtWW_feyn.png||width="150"}}||   ||
+||T5tttt<<Anchor(T5tttt)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:T5tttt_feyn.png||width="150"}}||   ||
+||T5WH<<Anchor(T5WH)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:T5WH_feyn.png||width="150"}}||   ||
+||T1bbbb<<Anchor(T1bbbb)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:T1bbbb_feyn.png||width="150"}}||   ||
+||T2<<Anchor(T2)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:T2_feyn.png||width="150"}}||   ||
+||T1<<Anchor(T1)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:T1_feyn.png||width="150"}}||   ||
+||T5WW<<Anchor(T5WW)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:T5WW_feyn.png||width="150"}}||   ||
+||T6WW<<Anchor(T6WW)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:T6WW_feyn.png||width="150"}}||   ||
+||T1tbtb<<Anchor(T1tbtb)>>||Vertices: (2)(2) <<BR>>  insertions: (1,0)(1,0) <<BR>> (jet)(jet)||{{attachment:T1tbtb_feyn.png||width="150"}}||   ||
+||TGQ<<Anchor(TGQ)>>||Vertices: (2)(2) <<B
