@@ -3,7 +3,7 @@
 
 = SMS dictionary =
 This page intends to collect information about how we map the SModelS description of 
-events onto the Tx nomenclature. It has been created with the smsDicationary.py tool. 
+events onto the Tx nomenclature. It has been created with the smsDictionary.py tool. 
 ListOfAnalyses is here.
 
 The dictionary is split up by production:
