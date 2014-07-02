@@ -5,7 +5,7 @@
 
 
 == Fixes to be done for 1.0 ==
- * migrate IO and SLHA checker to develop branch [UL,SuK]
+ * migrate IO and SLHA checker to develop branch. Check the code. [UL,SuK,WW,LA]
  * make it possible to compute LO xsecs with !MicroMegas, but compute the higher order cross sections
    with SModelS [UL, AL]
  * introduce an upper bound to the computation time of pythia6 [WM, WW]
@@ -26,7 +26,6 @@
  * List known issues with pythia6 [WW]
  * Update wiki pages [WW]
  * Turn ListOfAnalyses into a script [WW, VM]
- * Port IO to 'develop' and check the code [UL,WW,AL]
 
 == Tasks for later ==
  * Introduce pythia8 [VM]
@@ -43,6 +42,5 @@
 
 
 == Done ==
- * Have a skype meeting on all this [AL,WW,SuK,SK,UL]
  * Turn SmsDictionary into a script [WW]
  * make sure the smodels directory can be renamed [WW]
