@@ -11,7 +11,6 @@
  * introduce an upper bound to the computation time of pythia6 [WM, WW]
  * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK] 
    http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
- * make sure the smodels directory can be renamed [WW]
  * Remove dependency on pretty tables [WM,WW]
 
 == Validation to be done for 1.0 ==
@@ -45,3 +44,4 @@
 == Done ==
  * Have a skype meeting on all this [AL,WW,SuK,SK,UL]
  * Turn SmsDictionary into a script [WW]
+ * make sure the smodels directory can be renamed [WW]
