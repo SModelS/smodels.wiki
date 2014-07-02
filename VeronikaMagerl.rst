@@ -16,6 +16,8 @@ Concerning the refactoring:
  * rename 8TeV -> CMS8TeV, 2012 -> CMS2012, etc. Make sure smodels also knows of the new runs.
  * make exampleDatabaseBrowser.py work again.
  * add the category information to the official databases.
+ * write a script (in full analogy to the script smodels-tools/bin/smsDictionary.py) that produces
+   the wiki page ListOfAnalyses automatically.
  * Please restrict the maximum line length in the source code to 80 characters. Please adapt e.g. databaseBrowser.py
   . and experimentalObjects.py
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
