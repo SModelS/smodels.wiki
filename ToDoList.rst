@@ -20,7 +20,7 @@
  * validate refactored version [SuK, AL, UL]
 
 == Presentation issues to be done for 1.0 ==
- * FAQ and examples [AL, SuK, UL, WW]: please write ipython notebooks, see smodels/examples. I (WW) will transform them to html pages.
+ * FAQ and recipes [AL, SuK, UL, WW]: please write ipython notebooks, see smodels/recipes. I (WW) will transform them to html pages.
  * Write the manual [WM starts]
  * Installation / deployment [WW, WM]
  * List known issues with pythia6 [WW]
