@@ -12,6 +12,7 @@
  * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK] 
    http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
  * Remove dependency on pretty tables [WM,WW]
+ * Fix testSlhaChecks.py [UL]
 
 == Validation to be done for 1.0 ==
  * add and check new results [VM, UL, SuK]
@@ -19,7 +20,7 @@
  * validate refactored version [SuK, AL, UL]
 
 == Presentation issues to be done for 1.0 ==
- * FAQ and examples [AL, SuK, UL]
+ * FAQ and examples [AL, SuK, UL, WW]: please write ipython notebooks, see smodels/examples. I (WW) will transform them to html pages.
  * Write the manual [WM starts]
  * Installation / deployment [WW, WM]
  * List known issues with pythia6 [WW]
