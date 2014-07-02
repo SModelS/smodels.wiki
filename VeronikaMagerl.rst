@@ -9,7 +9,7 @@ Concerning the refactoring:
  * rename "run" to "analysisGroup"
  * databaseBrowser.verbosity="blah" check that something sensible is supplied
  * port the old validation code (see Andre's email) to the new framework. Produce the validation plots.
- * go through database: change empty constraint-lines to unconstraint.
+ * go through database: change empty constraint-lines to unconstrained.
  * The "full" afs database comes with a version file. Make sure this version file gets copied
    also for releases, and set to the name of the release.
  * rename SUSY_xx_yyyy -> ATLAS_SUSY_xx_yyyy, SUSxxyyy -> CMS_SUS_xx_yyy
