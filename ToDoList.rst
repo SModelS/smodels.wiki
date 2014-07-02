@@ -25,7 +25,7 @@
  * Installation / deployment [WW, WM]
  * List known issues with pythia6 [WW]
  * Update wiki pages [WW]
- * Turn SmsDictionary into a script [WW]
+ * Turn ListOfAnalyses into a script [WW, VM]
  * Port IO to 'develop' and check the code [UL,WW,AL]
 
 == Tasks for later ==
@@ -44,3 +44,4 @@
 
 == Done ==
  * Have a skype meeting on all this [AL,WW,SuK,SK,UL]
+ * Turn SmsDictionary into a script [WW]
