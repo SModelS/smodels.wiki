@@ -6,14 +6,11 @@ Concerning the refactoring:
 
 '''TODO List:'''
 
- * rename "run" to "analysisGroup"
  * databaseBrowser.verbosity="blah" check that something sensible is supplied
  * port the old validation code (see Andre's email) to the new framework. Produce the validation plots.
  * go through database: change empty constraint-lines to unconstrained.
  * The "full" afs database comes with a version file. Make sure this version file gets copied
    also for releases, and set to the name of the release.
- * rename SUSY_xx_yyyy -> ATLAS_SUSY_xx_yyyy, SUSxxyyy -> CMS_SUS_xx_yyy
- * rename 8TeV -> CMS8TeV, 2012 -> CMS2012, etc. Make sure smodels also knows of the new runs.
  * make exampleDatabaseBrowser.py work again.
  * add the category information to the official databases.
  * write a script (in full analogy to the script smodels-tools/bin/smsDictionary.py) that produces
@@ -27,9 +24,6 @@ Concerning the refactoring:
  * xsecComputer.addXSecToFile: add an overwrite flag, defaulting to False. Implement the overwrite mode
   . and the non-overwrite (=ignore if already exists). Before you code this, reconnect with Andre to see if he hasnt already started on this.
  * all the summaryplots functionality that is already covered by "smodels/experiment", remove from summaryplots.
-  . Summaryplots code should be based on smodels/experiment wherever it makes sense.
- * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
- * Write unit tests for the slhaDecomposer, lheDecomposer, lheReader, smsResults, clusterTools, particleNames, theoryPrediction.
  * Migrate http://smodels.hephy.at/online/diagram.py to use your interface, i.e. the database browser.
 
 '''Done:'''
