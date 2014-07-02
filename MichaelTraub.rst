@@ -14,8 +14,12 @@
   * exclusions: T6ttHHD175 300 511 535 # exclusion limits, in GeV ....
   * If not, please implement. Within the framework, comments should simply be ignored.
  * Add a flag in convert.py: If set to True, then add a comment to every line in info.txt, explaining what this field is all about. In case a field is supplied more than once, add the comment only in the first appearance of this field.
-
-
+  . Summaryplots code should be based on smodels/experiment wherever it makes sense.
+ * Look through the 2011 analyses, and describe the results in terms of constraints and conditions. Add the info to the database.
+ * Write unit tests for the slhaDecomposer, lheDecomposer, lheReader, smsResults, clusterTools, particleNames, theoryPrediction.
+ * rename "run" to "analysisGroup"
+ * rename SUSY_xx_yyyy -> ATLAS_SUSY_xx_yyyy, SUSxxyyy -> CMS_SUS_xx_yyy
+ * rename 8TeV -> CMS8TeV, 2012 -> CMS2012, etc. Make sure smodels also knows of the new runs.
 
 == Done ==
  * dummy entry
