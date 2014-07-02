@@ -12,7 +12,7 @@
  * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK] 
    http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
  * Remove dependency on pretty tables [WM,WW]
- * Fix testSlhaChecks.py [UL]
+ * Fix testSlhaChecks.py, currently the bad file test reports an error. [UL]
 
 == Validation to be done for 1.0 ==
  * add and check new results [VM, UL, SuK]
