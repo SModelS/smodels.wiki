@@ -15,7 +15,6 @@
 == Validation to be done for 1.0 ==
  * add and check new results [VM, UL, SuK]
  * validate new results [VM] AL will give VM the current implementation.
- * validate refactored version [SuK, AL, UL]
 
 == Presentation issues to be done for 1.0 ==
  * FAQ and recipes [AL, SuK, UL, WW]: please write ipython notebooks, see smodels/recipes. I (WW) will transform them to html pages.
@@ -45,3 +44,4 @@
  * make it possible to compute LO xsecs with !MicroMegas, but compute the higher order cross sections
    with SModelS [UL, AL]
  * Fix testSlhaChecks.py, currently the bad file test reports an error. [UL]
+ * validate refactored version [SuK, AL, UL]
