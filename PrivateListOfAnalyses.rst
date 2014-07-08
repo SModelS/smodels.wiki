@@ -46,7 +46,7 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 == ATLAS ==
 <<Anchor(ATLAS)>>
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11|SUSY-2013-11]] <<BR>> (2 l's, 8TeV, 20.3/fb ) ||TChiWW || yes || || ||﻿ || other topologies not yet in database, no digitized data available||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11|SUSY-2013-11]] <<BR>> (2 l's, 8TeV, 20.3/fb ) ||TChiWW, TChiWZ, TSlepSlep, TChipChimSlepSnu || yes || || ||﻿ || digitized exclusion lines also on hepdata||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12|SUSY-2013-12]] <<BR>> (3 l's, 8TeV, 20.3/fb ) ||TChiChipmSlepL, TChiChipmStauStau, TChiWZ, TChiChipmHW || || || ||﻿ || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04|SUSY-2013-04]] <<BR>> (>=7 jets, 8TeV, 20.1/fb ) ||T1tttt ||yes ||UND ||09-10-2013 ||﻿ ||additional T7 not in database (Only exclusion curves for qqW and qqWZ models)(+T5tttt?) ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05|SUSY-2013-05]] <<BR>> (8TeV, 20.1/fb ) ||T2bb, T6bbWWoff ||yes ||UND ||09-10-2013 ||﻿ ||(One of the plots for T6bbWWoff only has exclusion curve) ||
