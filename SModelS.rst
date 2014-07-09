@@ -41,9 +41,6 @@ Finally, let us know about any comments or suggestions.  Have fun!
 === Mailing List ===
 To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
 
-=== Python reipces ===
-||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">A list of python scripts making use of SModelS is developing [[http://smodels.hephy.at/online/recipes.py|here]] ||
-
 === Currently implemented SMS results ===
 An overview of which SMS results are currently available in the database is given on the ListOfAnalyses page.
 
