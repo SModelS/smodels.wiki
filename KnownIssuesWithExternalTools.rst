@@ -7,4 +7,4 @@
 
 == susyhit ==
 
- * '''Issue:''' susyhit assumes free quarks, it does not take hadronization into account. As a result, the widths and thus lifetimes of sparticles can be quite off, in case of near-degenerate sparticles (i.e. when delta_m starts to becomes smaller than 1 GeV).
+ * '''Issue:''' susyhit assumes free quarks, it does not take hadronization into account. As a result, the widths and thus lifetimes of sparticles can be quite off, in case of near-degenerate sparticles (i.e. when &Delta;m starts to become smaller than ~ 1 GeV).
