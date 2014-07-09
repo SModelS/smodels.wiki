@@ -20,7 +20,6 @@
  * FAQ and recipes [AL, SuK, UL, WW]: please write ipython notebooks, see smodels/recipes. I (WW) will transform them to html pages.
  * Write the manual [WM starts]
  * Installation / deployment [WW, WM]
- * List known issues with pythia6 [WW]
  * Update wiki pages [WW]
  * Turn ListOfAnalyses into a script [WW, VM]
 
@@ -45,3 +44,4 @@
    with SModelS [UL, AL]
  * Fix testSlhaChecks.py, currently the bad file test reports an error. [UL]
  * validate refactored version [SuK, AL, UL]
+ * List known issues with pythia6 [WW] See [[ KnownIssuesWithExternalTools ]]
