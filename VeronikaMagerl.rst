@@ -6,7 +6,7 @@ Concerning the refactoring:
 
 '''TODO List:'''
  * database validation, together with Suchi et al
- * port the old validation code (see Andre's email) to the new framework. Produce the validation plots.
+ * port the old validation code (see Andre's email) to the new framework. Produce the validation plots FIXME do we still need this?
  * go through database: change empty constraint-lines to unconstrained.
  * The "full" afs database comes with a version file. Make sure this version file gets copied
   . also for releases, and set to the name of the release.
@@ -18,7 +18,7 @@ Concerning the refactoring:
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
   . when creating a clean copy of the database.
  * xsecComputer.addXSecToFile: add an overwrite flag, defaulting to False. Implement the overwrite mode
-  . and the non-overwrite (=ignore if already exists). Before you code this, reconnect with Andre to see if he hasnt already started on this.
+  . and the non-overwrite (=ignore if already exists). FIXME do we still need this?
  * all the summaryplots functionality that is already covered by "smodels/experiment", remove from summaryplots.
  * Migrate http://smodels.hephy.at/online/diagram.py to use your interface, i.e. the database browser.
 
