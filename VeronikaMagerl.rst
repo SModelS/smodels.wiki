@@ -6,8 +6,7 @@ Concerning the refactoring:
 
 '''TODO List:'''
 
- * database validation, together with Suchi et al
- * port the old validation code (see Andre's email) to the new framework. Produce the validation plots FIXME do we still need this?
+ * port the old validation code (see Andre's email) to the new framework. Produce the validation plots. Start validating the database, connect with Suchi for this.
  * go through database: change empty constraint-lines to unconstrained FIXME why is this needed?
  * The "full" afs database comes with a version file. Make sure this version file gets copied
   . also for releases, and set to the name of the release.
