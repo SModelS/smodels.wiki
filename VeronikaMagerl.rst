@@ -5,6 +5,7 @@ Concerning the refactoring:
 {{https://lh3.googleusercontent.com/-gZFU46CfaJk/U19teis7ErI/AAAAAAAACM8/E4sV-tr--wI/w1510-h903-no/IMAG0166.jpg||height="530",width="768"}}
 
 '''TODO List:'''
+
  * database validation, together with Suchi et al
  * port the old validation code (see Andre's email) to the new framework. Produce the validation plots FIXME do we still need this?
  * go through database: change empty constraint-lines to unconstrained FIXME why is this needed?
@@ -13,8 +14,6 @@ Concerning the refactoring:
  * add the category information to the official databases.
  * write a script (in full analogy to the script smodels-tools/bin/smsDictionary.py) that produces
   . the wiki page ListOfAnalyses automatically.
- * Please restrict the maximum line length in the source code to 80 characters. Please adapt e.g. databaseBrowser.py
-  . and experimentalObjects.py
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
   . when creating a clean copy of the database.
  * xsecComputer.addXSecToFile: add an overwrite flag, defaulting to False. Implement the overwrite mode
@@ -57,5 +56,8 @@ Concerning the refactoring:
  * databaseBrowser.verbosity="blah" check that something sensible is supplied
 
  * make exampleDatabaseBrowser.py work again.
+
+ * Please restrict the maximum line length in the source code to 80 characters. Please adapt e.g. databaseBrowser.py and experimentalObjects.py
+
  * in smodels-tools/moretools/dictionaries.py: the file name tells me  how you solve a problem, but not what problem the code solves.
-  . Please  name your modules according to what they do, not how they do it. In the  case of dictionaries.py, split up the code: the part that has to do  with sparticle names, move it to sparticleNames.py. The part that has to  do with analysis names, move to analysisNames.py.
+ . Please  name your modules according to what they do, not how they do it. In the  case of dictionaries.py, split up the code: the part that has to do  with sparticle names, move it to sparticleNames.py. The part that has to  do with analysis names, move to analysisNames.py
