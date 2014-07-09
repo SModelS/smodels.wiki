@@ -1,3 +1,6 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+<<LockedPage()>>
+
 = Known issues with external tools =
 
 == pythia6 ==
