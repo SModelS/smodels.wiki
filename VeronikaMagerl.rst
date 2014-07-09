@@ -6,15 +6,13 @@ Concerning the refactoring:
 
 '''TODO List:'''
 
- * databaseBrowser.verbosity="blah" check that something sensible is supplied
  * port the old validation code (see Andre's email) to the new framework. Produce the validation plots.
  * go through database: change empty constraint-lines to unconstrained.
  * The "full" afs database comes with a version file. Make sure this version file gets copied
-   also for releases, and set to the name of the release.
- * make exampleDatabaseBrowser.py work again.
+  . also for releases, and set to the name of the release.
  * add the category information to the official databases.
  * write a script (in full analogy to the script smodels-tools/bin/smsDictionary.py) that produces
-   the wiki page ListOfAnalyses automatically.
+  . the wiki page ListOfAnalyses automatically.
  * Please restrict the maximum line length in the source code to 80 characters. Please adapt e.g. databaseBrowser.py
   . and experimentalObjects.py
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
@@ -57,3 +55,7 @@ Concerning the refactoring:
  * add the "category" information in experimentalObjects.
 
  * in smodels-tools.!ExpTopolgy also add a .constraint property to the object.
+
+ * databaseBrowser.verbosity="blah" check that something sensible is supplied
+
+ * make exampleDatabaseBrowser.py work again.
