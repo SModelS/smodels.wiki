@@ -11,6 +11,7 @@ Concerning the refactoring:
  * The "full" afs database comes with a version file. Make sure this version file gets copied
   . also for releases, and set to the name of the release.
  * add the category information to the official databases.
+ * add the condition information to !ExpResult
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
   . when creating a clean copy of the database.
  * xsecComputer.addXSecToFile: add an overwrite flag, defaulting to False. Implement the overwrite mode
