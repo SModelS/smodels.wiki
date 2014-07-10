@@ -9,7 +9,6 @@
  * introduce an upper bound to the computation time of pythia6 [WM, WW]
  * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK] 
    http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
- * Remove dependency on pretty tables [WM,WW]
  * clean up database, check it all [VM]
 
 == Validation to be done for 1.0 ==
@@ -45,3 +44,4 @@
  * Fix testSlhaChecks.py, currently the bad file test reports an error. [UL]
  * validate refactored version [SuK, AL, UL]
  * List known issues with pythia6 [WW] See [[ KnownIssuesWithExternalTools ]]
+ * Remove dependency on pretty tables [WM,WW]
