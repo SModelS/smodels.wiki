@@ -20,7 +20,6 @@
  * Write the manual [WM starts]
  * Installation / deployment [WW, WM]
  * Update wiki pages [WW]
- * Turn ListOfAnalyses into a script [WW, VM]
 
 == Tasks for later ==
  * Introduce pythia8 [VM]
@@ -38,6 +37,7 @@
 
 == Done ==
  * Turn SmsDictionary into a script [WW]
+ * Turn ListOfAnalyses into a script [WW, VM]
  * make sure the smodels directory can be renamed [WW]
  * make it possible to compute LO xsecs with !MicroMegas, but compute the higher order cross sections
    with SModelS [UL, AL]
