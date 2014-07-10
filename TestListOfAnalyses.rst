@@ -21,47 +21,47 @@ Section: [[#CMShadronic|hadronic production]], [[#CMSthirdgen|third generation]]
 <<Anchor(CMShadronic)>>
 
 ||'''Analysis''' ||'''Topology''' ||'''Constraint''' ||'''Has Condition?''' ||'''Data published in digital form?''' ||
-||<|3> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS11022]]|| {{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||height="150"}} || ~+[+~`[[b,b]],[[b,b]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T2_feyn.png||height="150"}} || ~+[+~`[[jet]],[[jet]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || ~+[+~`[[jet,jet]],[[jet,jet]]`~+]+~ || ? || Yes ||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|SUS12024]]|| {{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||height="150"}} || ~+[+~`[[b,b]],[[b,b]]`~+]+~ || ? || Yes ||
-||<|3> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS12028]]|| {{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||height="150"}} || ~+[+~`[[b,b]],[[b,b]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T2_feyn.png||height="150"}} || ~+[+~`[[jet]],[[jet]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || ~+[+~`[[jet,jet]],[[jet,jet]]`~+]+~ || ? || Yes ||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|SUS13004]]|| {{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||height="150"}} || ~+[+~`[[b,b]],[[b,b]]`~+]+~ || ? || Yes ||
-||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|SUS13012]]|| {{http://smodels.hephy.at/feyn/T2_feyn.png||height="150"}} || ~+[+~`[[jet]],[[jet]]`~+]+~ || ? || ? ||
-|| {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || ~+[+~`[[jet,jet]],[[jet,jet]]`~+]+~ || ? || ? ||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]]|| {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || ~+[+~`[[jet,jet],[W]],[[jet,jet],[W]]`~+]+~ || ? || No ||
+||<|3> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS11022]]|| {{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||height="150"}} || ~+[+~`[[b,b]],[[b,b]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T2_feyn.png||height="150"}} || ~+[+~`[[jet]],[[jet]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || ~+[+~`[[jet,jet]],[[jet,jet]]`~+]+~ || No || Yes ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|SUS12024]]|| {{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||height="150"}} || ~+[+~`[[b,b]],[[b,b]]`~+]+~ || No || Yes ||
+||<|3> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS12028]]|| {{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||height="150"}} || ~+[+~`[[b,b]],[[b,b]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T2_feyn.png||height="150"}} || ~+[+~`[[jet]],[[jet]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || ~+[+~`[[jet,jet]],[[jet,jet]]`~+]+~ || No || Yes ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|SUS13004]]|| {{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||height="150"}} || ~+[+~`[[b,b]],[[b,b]]`~+]+~ || No || Yes ||
+||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|SUS13012]]|| {{http://smodels.hephy.at/feyn/T2_feyn.png||height="150"}} || ~+[+~`[[jet]],[[jet]]`~+]+~ || No || ? ||
+|| {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || ~+[+~`[[jet,jet]],[[jet,jet]]`~+]+~ || No || ? ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]]|| {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || ~+[+~`[[jet,jet],[W]],[[jet,jet],[W]]`~+]+~ || No || No ||
 === third generation ===
 <<Anchor(CMSthirdgen)>>
 
 ||'''Analysis''' ||'''Topology''' ||'''Constraint''' ||'''Has Condition?''' ||'''Data published in digital form?''' ||
-||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS11022]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T2bb_feyn.png||height="150"}} || ~+[+~`[[b]],[[b]]`~+]+~ || ? || Yes ||
-||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS12028]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T2bb_feyn.png||height="150"}} || ~+[+~`[[b]],[[b]]`~+]+~ || ? || Yes ||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS13002]]|| {{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||height="150"}} || ~+[+~`[[t+],[W-]],[[t+],[W-]]]+[[[t-],[W+]],[[t-],[W+]]]+[[[t+],[W-]],[[t-],[W+]]`~+]+~, ~+[+~`[[t],[W]],[[t],[W]]`~+]+~, ~+[+~`[[t+],[W-]],[[t-],[W+]]`~+]+~ || ? || Yes ||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|SUS13004]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || ? || Yes ||
-||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS13008]]|| {{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||height="150"}} || ~+[+~`[[t+],[W-]],[[t+],[W-]]]+[[[t-],[W+]],[[t-],[W+]]]+[[[t+],[W-]],[[t-],[W+]]`~+]+~, ~+[+~`[[t],[W]],[[t],[W]]`~+]+~, ~+[+~`[[t+],[W-]],[[t-],[W+]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T6bbZZ_feyn.png||height="150"}} || ~+[+~`[[b],[Z]],[[b],[Z]]`~+]+~ || ? || Yes ||
-||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|SUS13011]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || ~+[+~`[[b],[W]],[[b],[W]]`~+]+~, ~+[+~`[[b],[W+]],[[b],[W-]]`~+]+~ || ? || Yes ||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]]|| {{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||height="150"}} || ~+[+~`[[t+],[W-]],[[t+],[W-]]]+[[[t-],[W+]],[[t-],[W+]]]+[[[t+],[W-]],[[t-],[W+]]`~+]+~, ~+[+~`[[t],[W]],[[t],[W]]`~+]+~, ~+[+~`[[t+],[W-]],[[t-],[W+]]`~+]+~ || ? || No ||
+||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS11022]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T2bb_feyn.png||height="150"}} || ~+[+~`[[b]],[[b]]`~+]+~ || No || Yes ||
+||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS12028]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T2bb_feyn.png||height="150"}} || ~+[+~`[[b]],[[b]]`~+]+~ || No || Yes ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS13002]]|| {{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||height="150"}} || ~+[+~`[[t+],[W-]],[[t+],[W-]]]+[[[t-],[W+]],[[t-],[W+]]]+[[[t+],[W-]],[[t-],[W+]]`~+]+~, ~+[+~`[[t],[W]],[[t],[W]]`~+]+~, ~+[+~`[[t+],[W-]],[[t-],[W+]]`~+]+~ || No || Yes ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|SUS13004]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || No || Yes ||
+||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS13008]]|| {{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||height="150"}} || ~+[+~`[[t+],[W-]],[[t+],[W-]]]+[[[t-],[W+]],[[t-],[W+]]]+[[[t+],[W-]],[[t-],[W+]]`~+]+~, ~+[+~`[[t],[W]],[[t],[W]]`~+]+~, ~+[+~`[[t+],[W-]],[[t-],[W+]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T6bbZZ_feyn.png||height="150"}} || ~+[+~`[[b],[Z]],[[b],[Z]]`~+]+~ || No || Yes ||
+||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|SUS13011]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || ~+[+~`[[b],[W]],[[b],[W]]`~+]+~, ~+[+~`[[b],[W+]],[[b],[W-]]`~+]+~ || No || Yes ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS13013]]|| {{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||height="150"}} || ~+[+~`[[t+],[W-]],[[t+],[W-]]]+[[[t-],[W+]],[[t-],[W+]]]+[[[t+],[W-]],[[t-],[W+]]`~+]+~, ~+[+~`[[t],[W]],[[t],[W]]`~+]+~, ~+[+~`[[t+],[W-]],[[t-],[W+]]`~+]+~ || No || No ||
 === direct slepton production ===
 <<Anchor(CMSdirectslep)>>
 
 ||'''Analysis''' ||'''Topology''' ||'''Constraint''' ||'''Has Condition?''' ||'''Data published in digital form?''' ||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|SUS12022]]|| {{http://smodels.hephy.at/feyn/TSlepSlep_feyn.png||height="150"}} || ~+[+~`[[l+]],[[l-]]`~+]+~, ~+[+~`[[e+]],[[e-]]]+[[[mu+]],[[mu-]]`~+]+~ || ? || Yes ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|SUS12022]]|| {{http://smodels.hephy.at/feyn/TSlepSlep_feyn.png||height="150"}} || ~+[+~`[[l+]],[[l-]]`~+]+~, ~+[+~`[[e+]],[[e-]]]+[[[mu+]],[[mu-]]`~+]+~ || Yes || Yes ||
 === weakino production ===
 <<Anchor(CMSeweakino)>>
 
 ||'''Analysis''' ||'''Topology''' ||'''Constraint''' ||'''Has Condition?''' ||'''Data published in digital form?''' ||
-||<|5> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|SUS12022]]|| {{http://smodels.hephy.at/feyn/TChiWZ_feyn.png||height="150"}} || ~+[+~`[[W]],[[Z]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/TChiChipmStauStau_feyn.png||height="150"}} || ~+[+~`[[ta],[ta]],[[nu],[ta]]`~+]+~, ~+[+~`*([[[ta],[ta]],[[nu],[ta]]]+[[[ta],[ta]],[[ta],[nu]]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/TChiChipmSlepStau_feyn.png||height="150"}} || ~+[+~`[[L],[L]],[[nu],[ta]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/TChiChipmSlepL_feyn.png||height="150"}} || ~+[+~`.*([[[L],[L]],[[L],[nu]]]+[[[L],[L]],[[nu],[L]]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/TChipChimSlepSnu_feyn.png||height="150"}} || ~+[+~`[[L-],[nu]],[[nu],[L+]]]+[[[L+],[nu]],[[nu],[L-]]]+[[[L+],[nu]],[[L-],[nu]]]+[[[nu],[L+]],[[nu],[L-]]`~+]+~ || ? || Yes ||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS13017]]|| {{http://smodels.hephy.at/feyn/TChiChipmHW_feyn.png||height="150"}} || ~+[+~`[[higgs]],[[W]]`~+]+~ || ? || Yes ||
+||<|5> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|SUS12022]]|| {{http://smodels.hephy.at/feyn/TChiWZ_feyn.png||height="150"}} || ~+[+~`[[W]],[[Z]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/TChiChipmStauStau_feyn.png||height="150"}} || ~+[+~`[[ta],[ta]],[[nu],[ta]]`~+]+~, ~+[+~`*([[[ta],[ta]],[[nu],[ta]]]+[[[ta],[ta]],[[ta],[nu]]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/TChiChipmSlepStau_feyn.png||height="150"}} || ~+[+~`[[L],[L]],[[nu],[ta]]`~+]+~ || Yes || Yes ||
+|| {{http://smodels.hephy.at/feyn/TChiChipmSlepL_feyn.png||height="150"}} || ~+[+~`.*([[[L],[L]],[[L],[nu]]]+[[[L],[L]],[[nu],[L]]]`~+]+~ || Yes || Yes ||
+|| {{http://smodels.hephy.at/feyn/TChipChimSlepSnu_feyn.png||height="150"}} || ~+[+~`[[L-],[nu]],[[nu],[L+]]]+[[[L+],[nu]],[[nu],[L-]]]+[[[L+],[nu]],[[L-],[nu]]]+[[[nu],[L+]],[[nu],[L-]]`~+]+~ || Yes || Yes ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS13017]]|| {{http://smodels.hephy.at/feyn/TChiChipmHW_feyn.png||height="150"}} || ~+[+~`[[higgs]],[[W]]`~+]+~ || No || Yes ||
 
 == ATLAS ==
 <<Anchor(ATLAS)>>
@@ -71,31 +71,53 @@ Section: [[#ATLAShadronic|hadronic production]], [[#ATLASthirdgen|third generati
 <<Anchor(ATLAShadronic)>>
 
 ||'''Analysis''' ||'''Topology''' ||'''Constraint''' ||'''Has Condition?''' ||'''Data published in digital form?''' ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS_CONF_2013_007]]|| {{http://smodels.hephy.at/feyn/T1tbtb_feyn.png||height="150"}} || ~+[+~`[[t,b]],[[t,b]]`~+]+~ || ? || ? ||
-|| {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || ~+[+~`[[jet,jet],[W]],[[jet,jet],[W]]`~+]+~ || ? || ? ||
-||<|5> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS_CONF_2013_047]]|| {{http://smodels.hephy.at/feyn/TGQ_feyn.png||height="150"}} || ~+[+~`[[jet,jet]],[[jet]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T6WW_feyn.png||height="150"}} || ~+[+~`[[jet],[W+]],[[jet],[W-]]`~+]+~, ~+[+~`[[jet],[W]],[[jet],[W]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T2_feyn.png||height="150"}} || ~+[+~`[[jet]],[[jet]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || ~+[+~`[[jet,jet]],[[jet,jet]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || ~+[+~`[[jet,jet],[W]],[[jet,jet],[W]]`~+]+~ || ? || Yes ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS_CONF_2013_061]]|| {{http://smodels.hephy.at/feyn/T1tbtb_feyn.png||height="150"}} || ~+[+~`[[t,b]],[[t,b]]`~+]+~ || ? || ? ||
-|| {{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||height="150"}} || ~+[+~`[[b,b]],[[b,b]]`~+]+~ || ? || ? ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS_CONF_2013_062]]|| {{http://smodels.hephy.at/feyn/T6WW_feyn.png||height="150"}} || ~+[+~`[[jet],[W+]],[[jet],[W-]]`~+]+~, ~+[+~`[[jet],[W]],[[jet],[W]]`~+]+~ || ? || ? ||
-|| {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || ~+[+~`[[jet,jet],[W]],[[jet,jet],[W]]`~+]+~ || ? || ? ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-089/|ATLAS_CONF_2013_089]]|| {{http://smodels.hephy.at/feyn/T6WW_feyn.png||height="150"}} || ~+[+~`[[jet],[W+]],[[jet],[W-]]`~+]+~, ~+[+~`[[jet],[W]],[[jet],[W]]`~+]+~ || ? || ? ||
-|| {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || ~+[+~`[[jet,jet],[W]],[[jet,jet],[W]]`~+]+~ || ? || ? ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS_CONF_2013_007]]|| {{http://smodels.hephy.at/feyn/T1tbtb_feyn.png||height="150"}} || ~+[+~`[[t,b]],[[t,b]]`~+]+~ || No || ? ||
+|| {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || ~+[+~`[[jet,jet],[W]],[[jet,jet],[W]]`~+]+~ || No || ? ||
+||<|5> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS_CONF_2013_047]]|| {{http://smodels.hephy.at/feyn/TGQ_feyn.png||height="150"}} || ~+[+~`[[jet,jet]],[[jet]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T6WW_feyn.png||height="150"}} || ~+[+~`[[jet],[W+]],[[jet],[W-]]`~+]+~, ~+[+~`[[jet],[W]],[[jet],[W]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T2_feyn.png||height="150"}} || ~+[+~`[[jet]],[[jet]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T1_feyn.png||height="150"}} || ~+[+~`[[jet,jet]],[[jet,jet]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || ~+[+~`[[jet,jet],[W]],[[jet,jet],[W]]`~+]+~ || No || Yes ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS_CONF_2013_061]]|| {{http://smodels.hephy.at/feyn/T1tbtb_feyn.png||height="150"}} || ~+[+~`[[t,b]],[[t,b]]`~+]+~ || No || ? ||
+|| {{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||height="150"}} || ~+[+~`[[b,b]],[[b,b]]`~+]+~ || No || ? ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS_CONF_2013_062]]|| {{http://smodels.hephy.at/feyn/T6WW_feyn.png||height="150"}} || ~+[+~`[[jet],[W+]],[[jet],[W-]]`~+]+~, ~+[+~`[[jet],[W]],[[jet],[W]]`~+]+~ || No || ? ||
+|| {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || ~+[+~`[[jet,jet],[W]],[[jet,jet],[W]]`~+]+~ || No || ? ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-089/|ATLAS_CONF_2013_089]]|| {{http://smodels.hephy.at/feyn/T6WW_feyn.png||height="150"}} || ~+[+~`[[jet],[W+]],[[jet],[W-]]`~+]+~, ~+[+~`[[jet],[W]],[[jet],[W]]`~+]+~ || No || ? ||
+|| {{http://smodels.hephy.at/feyn/T5WW_feyn.png||height="150"}} || ~+[+~`[[jet,jet],[W]],[[jet,jet],[W]]`~+]+~ || No || ? ||
 === third generation ===
 <<Anchor(ATLASthirdgen)>>
 
 ||'''Analysis''' ||'''Topology''' ||'''Constraint''' ||'''Has Condition?''' ||'''Data published in digital form?''' ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166/|ATLAS_CONF_2012_166]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || ? || ? ||
-|| {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || ~+[+~`[[b],[W]],[[b],[W]]`~+]+~, ~+[+~`[[b],[W+]],[[b],[W-]]`~+]+~ || ? || ? ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/|ATLAS_CONF_2013_001]]|| {{http://smodels.hephy.at/feyn/T6bbWWoff_feyn.png||height="150"}} || ~+[+~`[[b],[L,nu]],[[b],[L,nu]]]+[[[b],[L,nu]],[[b],[jet,jet]]]+[[[b],[jet,jet]],[[b],[jet,jet]]`~+]+~, ~+[+~`.3*([[[b],[L,nu]],[[b],[jet,jet]]]`~+]+~ || ? || ? ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS_CONF_2013_007]]|| {{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||height="150"}} || ~+[+~`[[t+],[W-]],[[t+],[W-]]]+[[[t-],[W+]],[[t-],[W+]]]+[[[t+],[W-]],[[t-],[W+]]`~+]+~, ~+[+~`[[t],[W]],[[t],[W]]`~+]+~, ~+[+~`[[t+],[W-]],[[t-],[W+]]`~+]+~ || ? || ? ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/|ATLAS_CONF_2013_024]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || ? || ? ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025/|ATLAS_CONF_2013_025]]|| {{http://smodels.hephy.at/feyn/T6ttZZ_feyn.png||height="150"}} || ~+[+~`[[Z],[t]],[[Z],[t]]`~+]+~ || ? || ? ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS_CONF_2013_037]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || ? || ? ||
-|| {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || ~+[+~`[[b],[W]],[[b],[W]]`~+]+~, ~+[+~`[[b],[W+]],[[b],[W-]]`~+]+~ || ? || ? ||
-||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS_CONF_2013_048]]|| {{http://smodels.hephy.at/feyn/T2bbWW_feyn.png||height="150"}} || ~+[+~`[[b,W]],[[b,W]]`~+]+~, ~+[+~`[[b,W+]],[[b,W-]]`~+]+~ || ? || Yes ||
-|| {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || ~+[+~`[[b],[W]],[[b],[W]]`~+]+~, ~+[+~`[[b],[W+]],[[b],[W-]]`~+]+~ || ? || Yes ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHY
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166/|ATLAS_CONF_2012_166]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || No || ? ||
+|| {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || ~+[+~`[[b],[W]],[[b],[W]]`~+]+~, ~+[+~`[[b],[W+]],[[b],[W-]]`~+]+~ || No || ? ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/|ATLAS_CONF_2013_001]]|| {{http://smodels.hephy.at/feyn/T6bbWWoff_feyn.png||height="150"}} || ~+[+~`[[b],[L,nu]],[[b],[L,nu]]]+[[[b],[L,nu]],[[b],[jet,jet]]]+[[[b],[jet,jet]],[[b],[jet,jet]]`~+]+~, ~+[+~`.3*([[[b],[L,nu]],[[b],[jet,jet]]]`~+]+~ || No || ? ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS_CONF_2013_007]]|| {{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||height="150"}} || ~+[+~`[[t+],[W-]],[[t+],[W-]]]+[[[t-],[W+]],[[t-],[W+]]]+[[[t+],[W-]],[[t-],[W+]]`~+]+~, ~+[+~`[[t],[W]],[[t],[W]]`~+]+~, ~+[+~`[[t+],[W-]],[[t-],[W+]]`~+]+~ || No || ? ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/|ATLAS_CONF_2013_024]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || No || ? ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025/|ATLAS_CONF_2013_025]]|| {{http://smodels.hephy.at/feyn/T6ttZZ_feyn.png||height="150"}} || ~+[+~`[[Z],[t]],[[Z],[t]]`~+]+~ || No || ? ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS_CONF_2013_037]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || No || ? ||
+|| {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || ~+[+~`[[b],[W]],[[b],[W]]`~+]+~, ~+[+~`[[b],[W+]],[[b],[W-]]`~+]+~ || No || ? ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS_CONF_2013_048]]|| {{http://smodels.hephy.at/feyn/T2bbWW_feyn.png||height="150"}} || ~+[+~`[[b,W]],[[b,W]]`~+]+~, ~+[+~`[[b,W+]],[[b,W-]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || ~+[+~`[[b],[W]],[[b],[W]]`~+]+~, ~+[+~`[[b],[W+]],[[b],[W-]]`~+]+~ || No || Yes ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS_CONF_2013_053]]|| {{http://smodels.hephy.at/feyn/T2bb_feyn.png||height="150"}} || ~+[+~`[[b]],[[b]]`~+]+~ || No || ? ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS_CONF_2013_062]]|| {{http://smodels.hephy.at/feyn/T6bbWWoff_feyn.png||height="150"}} || ~+[+~`[[b],[L,nu]],[[b],[L,nu]]]+[[[b],[L,nu]],[[b],[jet,jet]]]+[[[b],[jet,jet]],[[b],[jet,jet]]`~+]+~, ~+[+~`.3*([[[b],[L,nu]],[[b],[jet,jet]]]`~+]+~ || No || ? ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-065/|ATLAS_CONF_2013_065]]|| {{http://smodels.hephy.at/feyn/T2tt_feyn.png||height="150"}} || ~+[+~`[[t]],[[t]]`~+]+~, ~+[+~`[[t+]],[[t-]]`~+]+~ || No || Yes ||
+|| {{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||height="150"}} || ~+[+~`[[b],[W]],[[b],[W]]`~+]+~, ~+[+~`[[b],[W+]],[[b],[W-]]`~+]+~ || No || Yes ||
+||<|3> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY_2013_05]]|| {{http://smodels.hephy.at/feyn/T6bbWWon_feyn.png||height="150"}} || ~+[+~`[[b],[W]],[[b],[W]]`~+]+~ || No || ? ||
+|| {{http://smodels.hephy.at/feyn/T6bbWWoff_feyn.png||height="150"}} || ~+[+~`[[b],[L,nu]],[[b],[L,nu]]]+[[[b],[L,nu]],[[b],[jet,jet]]]+[[[b],[jet,jet]],[[b],[jet,jet]]`~+]+~, ~+[+~`.3*([[[b],[L,nu]],[[b],[jet,jet]]]`~+]+~ || No || ? ||
+|| {{http://smodels.hephy.at/feyn/T2bb_feyn.png||height="150"}} || ~+[+~`[[b]],[[b]]`~+]+~ || No || ? ||
+=== direct slepton production ===
+<<Anchor(ATLASdirectslep)>>
+
+||'''Analysis''' ||'''Topology''' ||'''Constraint''' ||'''Has Condition?''' ||'''Data published in digital form?''' ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS_CONF_2013_049]]|| {{http://smodels.hephy.at/feyn/TSlepSlep_feyn.png||height="150"}} || ~+[+~`[[l+]],[[l-]]`~+]+~, ~+[+~`[[e+]],[[e-]]]+[[[mu+]],[[mu-]]`~+]+~ || Yes || Yes ||
+=== weakino production ===
+<<Anchor(ATLASeweakino)>>
+
+||'''Analysis''' ||'''Topology''' ||'''Constraint''' ||'''Has Condition?''' ||'''Data published in digital form?''' ||
+||<|2> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/|ATLAS_CONF_2013_028]]|| {{http://smodels.hephy.at/feyn/TChiChipmStauL_feyn.png||height="150"}} || ~+[+~`.*([[[nu],[ta]],[[ta+],[ta-]]]+[[[ta],[nu]],[[ta+],[ta-]]]+[[[nu],[ta]],[[ta-],[ta+]]]+[[[ta],[nu]],[[ta-],[ta+]]]`~+]+~ || Yes || ? ||
+|| {{http://smodels.hephy.at/feyn/TChipChimStauSnu_feyn.png||height="150"}} || ~+[+~`[[ta-],[nu]],[[nu],[ta+]]]+[[[ta+],[nu]],[[nu],[ta-]]]+[[[ta+],[nu]],[[ta-],[nu]]]+[[[nu],[ta+]],[[nu],[ta-]]`~+]+~ || Yes || ? ||
+||<|3> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS_CONF_2013_035]]|| {{http://smodels.hephy.at/feyn/TChiWZoff_feyn.png||height="150"}} || ~+[+~`1.*([[[mu+,mu-]],[[l,nu]]]+[[[e+,e-]],[[l,nu]]]`~+]+~ || Yes || ? ||
+|| {{http://smodels.hephy.at/feyn/TChiWZon_feyn.png||height="150"}} || ~+[+~`[[W]],[[Z]]`~+]+~ || No || ? ||
+|| {{http://smodels.hephy.at/feyn/TChiChipmSlepL_feyn.png||height="150"}} || ~+[+~`.*([[[L],[L]],[[L],[nu]]]+[[[L],[L]],[[nu],[L]]]`~+]+~ || Yes || ? ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036/|ATLAS_CONF_2013_036]]|| {{http://smodels.hephy.at/feyn/TChiChiSlepSlep_feyn.png||height="150"}} || ~+[+~`[[l+],[l-]],[[l+],[l-]]]+[[[l-],[l+]],[[l-],[l+]]]+[[[l+],[l-]],[[l-],[l+]]`~+]+~ || Yes || ? ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/|ATLAS_CONF_2013_093]]|| {{http://smodels.hephy.at/feyn/TChiChipmHW_feyn.png||height="150"}} || ~+[+~`[[higgs]],[[W]]`~+]+~ || No || Yes ||
