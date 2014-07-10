@@ -11,8 +11,6 @@ Concerning the refactoring:
  * The "full" afs database comes with a version file. Make sure this version file gets copied
   . also for releases, and set to the name of the release.
  * add the category information to the official databases.
- * write a script (in full analogy to the script smodels-tools/bin/smsDictionary.py) that produces
-  . the wiki page ListOfAnalyses automatically.
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
   . when creating a clean copy of the database.
  * xsecComputer.addXSecToFile: add an overwrite flag, defaulting to False. Implement the overwrite mode
@@ -21,7 +19,8 @@ Concerning the refactoring:
  * Migrate http://smodels.hephy.at/online/diagram.py to use your interface, i.e. the database browser.
 
 '''Done:'''
-
+ * write a script (in full analogy to the script smodels-tools/bin/smsDictionary.py) that produces
+  . the wiki page ListOfAnalyses automatically.
  * write an slhaChecker tool. Before you start, check back with Uschi, she might have started this already.
   . For the time being lets only check that the LSP is what we think it is.
  * use git-python in smsHelpers.databaseVersion() to obtain the git tag name for the database used
