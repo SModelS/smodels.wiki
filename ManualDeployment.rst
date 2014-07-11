@@ -17,11 +17,6 @@ The following is a list of tools used by SModelS:
 
 talk about the fact that they all ship with smodels, etc etc
 
-Optional stuff:
-
- * python-tables, if you want to use IO, ....
-
-
 
 == User-specific configuration file ==
 
