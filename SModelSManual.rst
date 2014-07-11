@@ -7,8 +7,8 @@ Lets start writing a manual, as wiki pages. Later we think about converting this
 
  * [[ ManualIntroduction | Introduction ]]
  * [[ ManualDeployment | Installation and Deployment ]]
- * [[ ManualAlgorithm | Algorithm ]] (the algorithm in all its glory)
- * [[ ManualConfiguration | Configuration ]]
- * [[ ManualCompression | Compression ]]
- * [[ ManualSimpleExamples | Simple examples ]]
+ * [[ ManualAlgorithm | Algorithm ]] (a description the algorithm in all its glory)
+ * [[ ManualConfiguration | Configuration ]] (what can be configured and how)
+ * [[ ManualCompression | Compression ]] (this should go into the algorithm section)
+ * [[ ManualSimpleExamples | Simple examples ]] (will list the recipes)
  * [[ ManualSModelSTools | more tools for SModelS ]] 
