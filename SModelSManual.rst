@@ -7,6 +7,7 @@ Lets start writing a manual, as wiki pages. Later we think about converting this
 
  * [[ ManualIntroduction | Introduction ]]
  * [[ ManualDeployment | Installation and Deployment ]]
+ * [[ ManualAlgorithm | Algorithm ]] (the algorithm in all its glory)
  * [[ ManualConfiguration | Configuration ]]
  * [[ ManualCompression | Compression ]]
  * [[ ManualSimpleExamples | Simple examples ]]
