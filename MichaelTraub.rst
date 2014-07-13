@@ -3,6 +3,7 @@
 = Michael Traub =
 
 == TODO ==
+ * impliment decay, productionmode, etc for ExpTopogy-object
  * In the database, is TChiWZon (ATLAS_CONF_2013_035) exactly as TChiWZ? If yes, please harmonize naming
    to TChiWZ. In ATLAS_CONF_2013_035: whats the factor 71 in TChiWZoff?
  * in info.txt: add units to sqrts and lumi:
