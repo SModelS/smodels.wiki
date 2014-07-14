@@ -12,3 +12,4 @@ Lets start writing a manual, as wiki pages. Later we think about converting this
  * [[ ManualCompression | Compression ]] (this should go into the algorithm section)
  * [[ ManualSimpleExamples | Simple examples ]] (will list the recipes)
  * [[ ManualSModelSTools | more tools for SModelS ]] 
+ * [[ DevImprovenents | Improvements in the Develop branch that one would like to see ]] 
