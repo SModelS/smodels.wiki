@@ -1,5 +1,5 @@
 ## page was renamed from ListOfAnalyses
-#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
 <<LockedPage()>>
 
 = List of Analyses (private) =
@@ -19,7 +19,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2tt|T2tt]], <<BR>> [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1bbbb|T1bbbb]] ||yes ||AL, UND, SuK ||04-16-2013 ||﻿﻿05-15-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] ||[[SmsDictionary#T1tttt|T1tttt]],[[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]],[[SmsDictionary#T7btbtWW|T7btbtWW]],[[SmsDictionary#T6bbZZ|T6bbZZ]] ||yes ||AL, UND ||06-07-2013 ||﻿05-17-2013 || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|SUS-13-012]] ||[[SmsDictionary#T1|T1]],[[SmsDictionary#T2|T2]] ||yes ||UND ||07-23-2013 || || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]],<<BR>>[[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TChiWZ|TChiWZ]], <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]] ||yes ||UND ||07-26-2013 || ||some additional observed lines are still missing ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]],<<BR>>[[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TChiWZ|TChiWZ]], <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]][[SmsDictionary#TChiWZ|, TChiWH]], ||yes ||UND ||07-26-2013 || ||some additional observed lines are still missing ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS-13-013]] ||[[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T7btWbtW|T7btbtWW]],  [[SmsDictionary#T5tttt|T5tttt]] ||yes ||UND ||07-25-2013 || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS-13-002]] <<BR>> (>=3 leptons, 8 TeV, 19.5/fb) ||[[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T6ttWW|T6ttWW]] ||yes ||UND ||09-12-2013 ||﻿ || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS-13-017]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmHW|TChiChipmHW]] ||yes ||UND ||09-06-2013 ||﻿ || ||
@@ -28,7 +28,7 @@ To list the analyses already "analyzed" and included and the ones to be included
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T5WH|T5WH]] ||yes ||VM ||12-02-2014 ||﻿ || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13021|SUS-13-021]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#T6ttHH|T6ttHH]] ||yes ||VM ||17-02-2014 ||﻿ || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13024|SUS-13-024]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#T6ttHH|T6ttHH]],[[SmsDictionary#T6ttZZ|T6ttZZ]] ||yes ||VM ||7-03-2014 ||﻿ || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018|SUS-13-018]] <<BR>> (8 TeV, 19.4/fb) ||[[SmsDictionary#T2bb|T2bb]]||yes ||VM ||4-04-2014 ||﻿ ||||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018|SUS-13-018]] <<BR>> (8 TeV, 19.4/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||VM ||4-04-2014 ||﻿ || ||
 
 
 
@@ -46,9 +46,9 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 == ATLAS ==
 <<Anchor(ATLAS)>>
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Histogram available? <<BR>> (yes/no)''' ||'''Read by''' ||'''Date included in database <<BR>> (UND, WW)''' ||'''Date included in code <<BR>> (SuK,AL)''' ||'''comment''' ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19|SUSY-2013-19]] <<BR>> (2 l, 8TeV, 20.3/fb ) ||T2tt, T2bbWW, T6bbWW || yes || || ||﻿ || use only DF UL for T2tt (no digitized combined result?), off-shell W not yet included||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15|SUSY-2013-15]] <<BR>> (1 l + jets, 8TeV, 20.3/fb ) ||T2tt, T2bbWW, T2bbWWoff, T6bbWW, T6bbWWoff || no || || ||﻿ || no digitized data available (yet), potentially asymmetric results||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11|SUSY-2013-11]] <<BR>> (2 l's, 8TeV, 20.3/fb ) ||TChiWW, TChiWZ, TSlepSlep, TChipChimSlepSnu || yes || || ||﻿ || digitized exclusion lines also on hepdata||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19|SUSY-2013-19]] <<BR>> (2 l, 8TeV, 20.3/fb ) ||T2tt, T2bbWW, T6bbWW ||yes || || ||﻿ ||use only DF UL for T2tt (no digitized combined result?), off-shell W not yet included ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15|SUSY-2013-15]] <<BR>> (1 l + jets, 8TeV, 20.3/fb ) ||T2tt, T2bbWW, T2bbWWoff, T6bbWW, T6bbWWoff ||no || || ||﻿ ||no digitized data available (yet), potentially asymmetric results ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11|SUSY-2013-11]] <<BR>> (2 l's, 8TeV, 20.3/fb ) ||TChiWW, TChiWZ, TSlepSlep, TChipChimSlepSnu ||yes || || ||﻿ ||digitized exclusion lines also on hepdata ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12|SUSY-2013-12]] <<BR>> (3 l's, 8TeV, 20.3/fb ) ||TChiChipmSlepL, TChiChipmStauStau, TChiWZ, TChiChipmHW || || || ||﻿ || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04|SUSY-2013-04]] <<BR>> (>=7 jets, 8TeV, 20.1/fb ) ||T1tttt ||yes ||UND ||09-10-2013 ||﻿ ||additional T7 not in database (Only exclusion curves for qqW and qqWZ models)(+T5tttt?) ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05|SUSY-2013-05]] <<BR>> (8TeV, 20.1/fb ) ||T2bb, T6bbWWoff ||yes ||UND ||09-10-2013 ||﻿ ||(One of the plots for T6bbWWoff only has exclusion curve) ||
@@ -72,3 +72,5 @@ http://cms.cern.ch/iCMS/analysisadmin/analysismanagement?awg=SUS&awgyear=2013&da
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001|ATLAS-CONF-2013-001]] <<BR>> (direct stop: 2b's+MET, 8 TeV, 12.8/fb) ||[[SmsDictionary#T6bbWWoff|T6bbWWoff]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105|ATLAS-CONF-2012-105]] <<BR>> (SS+jets+MET, 8 TeV, 5.8/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166|ATLAS-CONF-2012-166]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 13/fb) ||[[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||yes ||AL, UND ||04-23-2013 ||﻿05-15-2013 || ||
+
+
