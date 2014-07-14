@@ -1,3 +1,6 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+<<ManualPage()>>
+
 This page contains suggestions/brain storming section for the develop version. 
 * Make the branch ordering in Elements proper. I get Element is: [[[ta+],[ta-]],[[ta+],[nu]]] and Element is: [[[ta+],[ta-]],[[nu],[ta+]]] as two distinct elements. They are the same thing. 
 * Add units to cross-sections in the SLHA XSEC block. 
