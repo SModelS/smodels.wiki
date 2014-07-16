@@ -23,5 +23,6 @@ Traceback (most recent call last):
   File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/lheReader.py", line 42, in __init__
     self.file.seek(0)
 AttributeError: 'bool' object has no attribute 'seek'
+ * There are too many pythia cards. Please cleanup.
 == Done ==
  * Format XSEC block output to %16.8E from %f. (IO_ref branch modified)
