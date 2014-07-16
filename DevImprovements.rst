@@ -12,7 +12,7 @@ This page contains suggestions/brain storming section for the develop version.
  * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level.
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
  * We need more safety switches for pythia run. Code crashes if LHE file is not produced or pythia can not read the param card 
-{{{11:18:26.691 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
+  11:18:26.691 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
 Traceback (most recent call last):
   File "./run.py", line 74, in <module>
     xsecs = xsecComputer.computeXSec(sqrts, 0, int(ioPar.nevts), slhafile)
@@ -22,6 +22,6 @@ Traceback (most recent call last):
     reader = lheReader.LheReader(lhefile)
   File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/lheReader.py", line 42, in __init__
     self.file.seek(0)
-AttributeError: 'bool' object has no attribute 'seek'}}}
+AttributeError: 'bool' object has no attribute 'seek'
 == Done ==
  * Format XSEC block output to %16.8E from %f. (IO_ref branch modified)
