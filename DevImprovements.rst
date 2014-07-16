@@ -37,6 +37,7 @@ Traceback (most recent call last):
     output += "Sigmacut: " + str(addunit(self.sigmacut, "fb")) + "\n"
 AttributeError: 'SlhaStatus' object has no attribute 'sigmacut'
 Suchitas-MacBook-Pro:smodels kulkarni$ 
+ * In many files Synopsis are missing in the doxygen strings.
 
 == Done ==
  * Format XSEC block output to %16.8E from %f. (IO_ref branch modified)
