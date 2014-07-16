@@ -24,5 +24,19 @@ Traceback (most recent call last):
     self.file.seek(0)
 AttributeError: 'bool' object has no attribute 'seek'
  * There are too many pythia cards. Please cleanup.
+ * Put a safety switch for no slha file: 
+
+Traceback (most recent call last):
+  File "./run.py", line 50, in <module>
+    slhaStatus.printout("file",args.outputfile)
+  File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/printer.py", line 41, in printout
+    self.output = self.formatData()
+  File "/Users/kulkarni/smodels_io_develop/smodels/smodels/tools/slhaChecks.py", line 52, in formatData
+    return self.formatSLHAData()
+  File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/printer.py", line 174, in formatSLHAData
+    output += "Sigmacut: " + str(addunit(self.sigmacut, "fb")) + "\n"
+AttributeError: 'SlhaStatus' object has no attribute 'sigmacut'
+Suchitas-MacBook-Pro:smodels kulkarni$ 
+
 == Done ==
  * Format XSEC block output to %16.8E from %f. (IO_ref branch modified)
