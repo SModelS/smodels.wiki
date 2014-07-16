@@ -9,3 +9,4 @@ This page contains suggestions/brain storming section for the develop version.
  * Format the onscreen output to Exp format. 
  * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. 
  * {{{smodels.experiment.smsInterpolation:}}} error messages should be removed. They appear only for no extrapolation type of error, which is a bit misleading. What happens to other types of errors? e.g. masses out of range?
+ * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level.
