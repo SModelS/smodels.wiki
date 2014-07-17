@@ -7,11 +7,10 @@ Concerning the refactoring:
 '''TODO List:'''
 
  * port the old validation code (see Andre's email) to the new framework. Produce the validation plots. Start validating the database, connect with Suchi for this.
- * go through database: change empty constraint-lines to unconstrained FIXME why is this needed?
+ * check if there is a problem with empty constraint-lines e.g. T6bbWW ->
  * The "full" afs database comes with a version file. Make sure this version file gets copied
   . also for releases, and set to the name of the release.
  * add the category information to the official databases.
- * add the condition information to !ExpResult
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
   . when creating a clean copy of the database.
  * xsecComputer.addXSecToFile: add an overwrite flag, defaulting to False. Implement the overwrite mode
@@ -20,6 +19,7 @@ Concerning the refactoring:
  * Migrate http://smodels.hephy.at/online/diagram.py to use your interface, i.e. the database browser.
 
 '''Done:'''
+
  * write a script (in full analogy to the script smodels-tools/bin/smsDictionary.py) that produces
   . the wiki page ListOfAnalyses automatically.
  * write an slhaChecker tool. Before you start, check back with Uschi, she might have started this already.
@@ -60,3 +60,6 @@ Concerning the refactoring:
 
  * in smodels-tools/moretools/dictionaries.py: the file name tells me  how you solve a problem, but not what problem the code solves.
  . Please  name your modules according to what they do, not how they do it. In the  case of dictionaries.py, split up the code: the part that has to do  with sparticle names, move it to sparticleNames.py. The part that has to  do with analysis names, move to analysisNames.py
+
+ * add the condition information to !ExpResult
+
