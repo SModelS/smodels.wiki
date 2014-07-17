@@ -38,6 +38,7 @@ Traceback (most recent call last):
 AttributeError: 'SlhaStatus' object has no attribute 'sigmacut'
 Suchitas-MacBook-Pro:smodels kulkarni$ 
  * In many files Synopsis are missing in the doxygen strings.
+ * In the database public version, do not give away the contact persons names from CMS?
 
 == Done ==
  * Format XSEC block output to %16.8E from %f. (IO_ref branch modified)
