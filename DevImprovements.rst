@@ -40,6 +40,7 @@ Suchitas-MacBook-Pro:smodels kulkarni$
  * In many files Synopsis are missing in the doxygen strings.
  * In the database public version, do not give away the contact persons names from CMS?
  * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in. 
+ * Always write info.txt in the same order of metadata.
 
 == Done ==
  * Format XSEC block output to %16.8E from %f. (IO_ref branch modified)
