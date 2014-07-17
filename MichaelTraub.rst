@@ -24,4 +24,5 @@
  * rename 8TeV -> CMS8TeV, 2012 -> CMS2012, etc. Make sure smodels also knows of the new runs.
 
 == Done ==
- * dummy entry
+ * implimented ATLAS SUSY-2013-08
+ * implimented ATLAS SUSY-2013-09
