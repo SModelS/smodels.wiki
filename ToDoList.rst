@@ -10,23 +10,6 @@
  * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK] 
    http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
  * clean up database, check it all [VM]
-
-== Validation to be done for 1.0 ==
- * add and check new results [VM, UL, SuK]
- * validate new results [VM] AL will give VM the current implementation.
-
-== Presentation issues to be done for 1.0 ==
- * FAQ and recipes [AL, SuK, UL, WW]: please write ipython notebooks, see smodels/recipes. I (WW) will transform them to html pages.
- * Write the manual [WM starts]
- * Installation / deployment [WW, WM]
- * Update wiki pages [WW]
-
-== Tasks for later ==
- * Introduce pythia8 [VM]
- * Introduce !MicroMegas as an external tool [VM, WW]
- * turn xsecComputer into a class [WW]
- * Make the experiments folder object oriented [VM, WW, WM]
- * rethink mass compression
  * Make the branch ordering in Elements proper. I get Element is: {{{[[[ta+],[ta-]],[[ta+],[nu]]]}}} and Element is: {{{[[[ta+],[ta-]],[[nu],[ta+]]]}}} as two distinct elements. They are the same thing. 
  * Add units to cross-sections in the SLHA XSEC block. 
  * Format the onscreen output to Exp format. 
@@ -64,6 +47,24 @@ Suchitas-MacBook-Pro:smodels kulkarni$
  * In the database public version, do not give away the contact persons names from CMS?
  * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in. 
  * Always write info.txt in the same order of metadata.
+
+
+== Validation to be done for 1.0 ==
+ * add and check new results [VM, UL, SuK]
+ * validate new results [VM] AL will give VM the current implementation.
+
+== Presentation issues to be done for 1.0 ==
+ * FAQ and recipes [AL, SuK, UL, WW]: please write ipython notebooks, see smodels/recipes. I (WW) will transform them to html pages.
+ * Write the manual [WM starts]
+ * Installation / deployment [WW, WM]
+ * Update wiki pages [WW]
+
+== Tasks for later ==
+ * Introduce pythia8 [VM]
+ * Introduce !MicroMegas as an external tool [VM, WW]
+ * turn xsecComputer into a class [WW]
+ * Make the experiments folder object oriented [VM, WW, WM]
+ * rethink mass compression
 
  
 
