@@ -6,6 +6,8 @@ Concerning the refactoring:
 
 '''TODO List:'''
 
+ * In the database public version, do not give away the contact persons names from CMS
+ * remove copyDatabase.py, rename cleanCopyDatabase.py to copyDatabase.py.
  * port the old validation code (see Andre's email) to the new framework. Produce the validation plots. Start validating the database, connect with Suchi for this.
  * check if there is a problem with empty constraint-lines e.g. T6bbWW ->
  * The "full" afs database comes with a version file. Make sure this version file gets copied
@@ -62,4 +64,3 @@ Concerning the refactoring:
  . Please  name your modules according to what they do, not how they do it. In the  case of dictionaries.py, split up the code: the part that has to do  with sparticle names, move it to sparticleNames.py. The part that has to  do with analysis names, move to analysisNames.py
 
  * add the condition information to !ExpResult
-
