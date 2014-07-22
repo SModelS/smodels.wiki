@@ -1,4 +1,7 @@
-#acl +Known:read,write,revert -All:write,read Default
+#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+<<ManualPage()>>
+
+
 == People: ==
 ||SuK - [[SuchitaKulkarni|Suchita]] ||UL - [[UrsulaLaa|Ursula]] ||WM [[WolfgangMagerl|Wolfi M]] || AL - [[Andre Lessa|Andre]] ||
 ||WW - [[walten|Wolfgang W]] ||SK - [[SabineKraml|Sabine]] ||VM - [[VeronikaMagerl|Vron, Michi, Alex]] || ||
@@ -72,10 +75,6 @@ Suchitas-MacBook-Pro:smodels kulkarni$
  * Introduce efficiency maps [AL, UL, VM]
  * Define an SLHA standard for simplified models results [Les Houches]
  * implement HCSP and educate the rest of the smodels group about it [AL]
-
-## page was renamed from DevImprovenents
-#acl +DeveloperGroup:read,write,revert -All:write,read Default 
-<<ManualPage()>>
 
 == Done ==
  * Turn SmsDictionary into a script [WW]
