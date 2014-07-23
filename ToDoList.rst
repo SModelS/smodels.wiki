@@ -50,6 +50,10 @@ Suchitas-MacBook-Pro:smodels kulkarni$
  * In the database public version, do not give away the contact persons names from CMS?
  * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in. 
  * Always write info.txt in the same order of metadata.
+ * fix this:
+
+{{{ lpsc4034m:smodels kulkarni$ ./tools/xsecComputer.py ./inputFiles/slha/squarks_charm.slha -k
+17:21:09.982 ERROR    __main__:287 Compute SLHA cross section, print out, but do not add to file. TODO: not yet implemented. }}}
 
 
 == Validation to be done for 1.0 ==
