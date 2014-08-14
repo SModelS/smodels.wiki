@@ -1,7 +1,8 @@
+#acl +DeveloperGroup:read,write -All:write,read Default
+
 = Jory Sonneveld =
 
 http://phys.onmybike.nl
-
 
 == TODO list for the likelihoods effort ==
  * document our mathematical procedure with latex
