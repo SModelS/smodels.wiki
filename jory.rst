@@ -5,7 +5,7 @@ http://phys.onmybike.nl
 
 == TODO list for the likelihoods effort ==
  * document our mathematical procedure with latex
- * use python-scipy to solve numerically for \mu_{max}
+ * use python-scipy to solve numerically for &mu;,,max,,
  * compute the chi2 variable 
  * compute the likelihood (Eq 3.21)
  * closure test: start from a 95% CL upper limit on the xsec, compute chi2, compute L, compute the 95% CL upper limit again. Compare. Assume that observed == expected.
