@@ -16,7 +16,6 @@ compute the chi-2, compute the chi-2 probability.
  * create likelihood objects for the "Bayesian priors" given in the fittino paper (Table 2 in arXiv:1204.4199) 
  * apply SModelS with likelihoods to the cMSSM, discuss the result in great detail (maybe together with the Vienna PhD student?)
  * apply SModelS to a model other than the cMSSM (maybe the LFT model?)
- * ideally, if the experiments also published the "+-1 sigma_experiment" upper limits, we could also take 
-into account the nuisances. Unfortunately they dont.
+ * ideally, if the experiments also published the "+-1 sigma_experiment" upper limits, we could also take into account the nuisances. Unfortunately they dont.
 
 == Done ==
