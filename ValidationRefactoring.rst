@@ -12,7 +12,14 @@
 
 === CMS ===
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||'''Status''' ||
+
+---- /!\ '''Edit conflict - other version:''' ----
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||[[SmsDictionary#T2tt|T2tt]] ||yes ||  [[attachment:T2tt-SUS13011-NLL]] || || ||
+
+---- /!\ '''Edit conflict - your version:''' ----
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||[[SmsDictionary#T2tt|T2tt]] ||yes ||  [[attachment:T2tt-SUS13011-NLL]] || || ||
+
+---- /!\ '''End of edit conflict''' ----
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||[[SmsDictionary#T6bbWW|T6bbWW]] ||yes || || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|RA28TeV]] ||[[SmsDictionary#T2|T2]] ||yes || || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|RA48TeV]] <<BR>> (l+jets+b's, 8 TeV, 19.4/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes || || || ||
