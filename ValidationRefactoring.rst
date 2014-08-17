@@ -21,6 +21,6 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] ||[[SmsDictionary#T1tttt|T1tttt]] ||yes || || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] ||[[SmsDictionary#T6ttWW|T6ttWW]] ||yes || || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|Weakinos8TeV]] <<BR>> (8 TeV, 9.2/fb) ||[[SmsDictionary#TChiWZ|TChiWZ]] ||yes || || || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1|T1]] ||yes ||[[attachment:T1SUS12028NLL.png|NLL]], <<BR>> [[attachment:T1SUS12028LO.png|LO]] || || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1|T1]] ||yes ||[[attachment:T1SUS12028NLL.png|NLL]], <<BR>> [[attachment:T1SUS12028LO.png|LO]] ||[[attachment:T1ComparisonLONLL.png|compair NLL and LO]], <<BR>>  || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes || || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|alphaT8TeV]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||[[attachment:T2ttSUS13011NLL.png|NLL]] ||looks good|| ||
