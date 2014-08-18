@@ -6,11 +6,8 @@ Concerning the refactoring:
 
 '''TODO List:'''
 
- * In the database public version, do not give away the contact persons names from CMS
  * port the old validation code (see Andre's email) to the new framework. Produce the validation plots. Start validating the database, connect with Suchi for this.
  * check if there is a problem with empty constraint-lines e.g. T6bbWW ->
- * The "full" afs database comes with a version file. Make sure this version file gets copied
-  . also for releases, and set to the name of the release.
  * add the category information to the official databases.
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
   . when creating a clean copy of the database.
@@ -67,3 +64,8 @@ Concerning the refactoring:
  * remove copyDatabase.py, rename cleanCopyDatabase.py to copyDatabase.py.
 
  * adapt database for usage of units (sqrts, lumi), make sure smodels knows this
+
+ * In the database public version, do not give away the contact persons names from CMS
+
+ * The "full" afs database comes with a version file. Make sure this version file gets copied
+ . also for releases, and set to the name of the release.
