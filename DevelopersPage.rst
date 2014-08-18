@@ -1,29 +1,30 @@
-#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
 <<LockedPage()>>
 
 = Current =
- * [[ http://smodels.hephy.at/online/recipes.py ]] a developing list of python recipes on who to use SModelS.
- * [[ KnownIssuesWithExternalTools ]] issues in the tools we use that we know about (and that affect smodels)
- * [[ ToDoList]]  things to do for SModelS 1.0 and later
- * [[ SModelSManual ]] lets start writing a manual
- 
+ * http://smodels.hephy.at/online/recipes.py a developing list of python recipes on who to use SModelS.
+ * KnownIssuesWithExternalTools issues in the tools we use that we know about (and that affect smodels)
+ * ToDoList  things to do for SModelS 1.0 and later
+ * [[SModelSManual]] lets start writing a manual
+
 = Developers' area =
- * The [[ SModelS ]] group introduces itself
+ * The [[SModelS]] group introduces itself
  * a SmsDictionary for a mapping between the Tx(CMS) names and the SModelS language
  * a PrivateListOfAnalyses included in the database/code
  * a CodeDiagram to map the overall code structure
  * HscpDiscussion -- discussion on heavy stable charged particles
  * ImportantLiterature -- papers we should be aware of
  * [[http://smodels.hephy.at/documentation/|Documentation Page]]
- * List of various checks being performed is [[InternalCodDoc|here]], 
+ * List of various checks being performed is [[InternalCodDoc|here]],
  * [[TalkMaterial|Talk material]]
- *   http://smodels.hephy.at/gallery/photos/
+ * http://smodels.hephy.at/gallery/photos/
  * [[Validation]]
+* [[ValidationRefactoring]]
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
  * ListOfAnalyses
 
 == Software development ==
- * [[RefactoringToDoList| Refactoring To Do List]]
+ * [[RefactoringToDoList|Refactoring To Do List]]
  * [[Git]]
  * [[DevelopmentGuidelines|Development guidelines]]
  * [[UMLDiagrams|UML diagrams]] for the current code
