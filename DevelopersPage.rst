@@ -19,7 +19,8 @@
  * [[TalkMaterial|Talk material]]
  * http://smodels.hephy.at/gallery/photos/
  * [[Validation]]
-* [[ValidationRefactoring]]
+ * ValidationRefactoring
+
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
  * ListOfAnalyses
 
