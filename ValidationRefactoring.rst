@@ -12,8 +12,8 @@
 
 === CMS ===
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||'''Status''' ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||[[SmsDictionary#T2tt|T2tt]] ||yes ||done with 10000 events <<BR>> [[attachment:T2ttSUS13011NLL.png|NLL]] ||looks good || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|LeptonicStop8TeV]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||[[SmsDictionary#T6bbWW|T6bbWW]] ||yes || || || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|SUS13011]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||[[SmsDictionary#T2tt|T2tt]] ||yes ||done with 10000 events <<BR>> [[attachment:T2ttSUS13011NLL.png|NLL]] ||looks good || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|SUS13011]] <<BR>> (direct stop: l+jets+MET, 8 TeV, 9.7/fb) ||[[SmsDictionary#T6bbWW|T6bbWW]] ||yes || || || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|SUS13012]] ||[[SmsDictionary#T2|T2]] ||yes ||done with 10000 events <<BR>> [[attachment:T2SUS13012NLL.png|NLL]], <<BR>> [[attachment:T2SUS13012LO.png|LO]] ||[[attachment:T2ComparisonLONLL.png|compair NLL-LO]], <<BR>> [[attachment:T2ComparisonNLLref.png|compair NLL-CMS reference]], <<BR>> NLL tremendously outruns official data. Is there a problem with NLLfast? || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|SUS13007]] <<BR>>(l+jets+b's, 8 TeV, 19.4/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||done with 10000 events <<BR>> [[attachment:T1ttttSUS13007NLL.png|NLL]], <<BR>> [[attachment:T1ttttSUS13007LO.png|LO]] ||[[attachment:T1tttt13007ComparisonLONLL.png|compair NLL-LO]], <<BR>> [[attachment:T1tttt13007ComparisonNLLref.png|compair NLL-CMS reference]], <<BR>> Not so bad, but problems with high gluino masses? || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]] ||yes || || || ||
