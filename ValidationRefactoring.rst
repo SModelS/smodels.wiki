@@ -6,7 +6,7 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047|ATLAS-CONF-2013-047]] <<BR>> (jets, 8TeV, 20.3/fb) ||[[SmsDictionary#T2|T2]] ||yes ||done with 10000 events <<BR>> [[attachment:T2AtlasNLL.png|NLL]], <<BR>> [[attachment:T2AtlasLO.png|LO]] ||[[attachment:T2AtlasComparisonLONLL.png|compare NLL-LO]], <<BR>> [[attachment:T2AtlasComparisonNLLref.png|compare NLL-CMS reference]], <<BR>> Comparison looks really good. Plots ok. || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047|ATLAS-CONF-2013-047]] <<BR>> (jets, 8TeV, 20.3/fb) ||[[SmsDictionary#T5WW|T5WW]] ||yes || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047|ATLAS-CONF-2013-047]] <<BR>> (jets, 8TeV, 20.3/fb) ||[[SmsDictionary#TGQ|TGQ]] ||yes || || || ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049|ATLAS-CONF-2013-049]] <<BR>> (OS leptons, 8TeV, 20.3/fb) ||[[SmsDictionary#TSlepSlep|TSlepSlep]] ||yes ||done with 10000 events <<BR>> [[attachment:TSlepSlepAtlasLO.png|LO]] ||looks quite good, maybe add a factor 1.2? || ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049|ATLAS-CONF-2013-049]] <<BR>> (OS leptons, 8TeV, 20.3/fb) ||[[SmsDictionary#TSlepSlep|TSlepSlep]] ||yes ||done with 10000 events <<BR>> [[attachment:TSlepSlepAtlasNLO.png|LO * 1.2]] ||looks good || ||
 ||[[http://arxiv.org/abs/1308.2631|SUSY-2013-05]] <<BR>> (8TeV, 20.1/fb ) ||[[SmsDictionary#T6bbWWoff|T6bbWWoff]] ||no || || || ||
 
 
