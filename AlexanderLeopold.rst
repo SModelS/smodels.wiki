@@ -3,11 +3,12 @@
 = Alexander Leopold =
 
 == TODO ==
- * use databaseBrowser to find out how many analyses are in the database
- * use databaseBrowser to find out how many analyses have expected upper limits
+
 
 == Done ==
  * get key from Nathalie
  * learn python
  * learn python ROOT
  * learn how our smodels results database is structured
+ * use databaseBrowser to find out how many analyses are in the database
+ * use databaseBrowser to find out how many analyses have expected upper limits
