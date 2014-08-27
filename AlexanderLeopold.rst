@@ -3,7 +3,7 @@
 = Alexander Leopold =
 
 == TODO ==
-
+ * update and clean the database (check back with VM)
 
 == Done ==
  * get key from Nathalie
