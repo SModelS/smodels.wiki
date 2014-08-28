@@ -31,7 +31,6 @@ Traceback (most recent call last):
   File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/lheReader.py", line 42, in __init__
     self.file.seek(0)
 AttributeError: 'bool' object has no attribute 'seek'
- * There are too many pythia cards. Please cleanup.
  * Put a safety switch for no slha file: 
 
 Traceback (most recent call last):
@@ -93,3 +92,4 @@ Suchitas-MacBook-Pro:smodels kulkarni$
  * Remove dependency on pretty tables [WM,WW]
  * Format XSEC block output to %16.8E from %f. (IO_ref branch modified)
  * {{{smodels.experiment.smsInterpolation:}}} error messages should be removed. They appear only for no extrapolation type of error, which is a bit misleading. What happens to other types of errors? e.g. masses out of range?
+ * There are too many pythia cards. Please cleanup.
