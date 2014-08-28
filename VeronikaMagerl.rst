@@ -1,6 +1,6 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
 = Veronika Magerl =
-(donig my masterthesis since October 2013, FemTech since July 2014)
+(donig my masterthesis since October 2013, [[FemTech|Fem-Tech]] since July 2014)
 
 Concerning the refactoring:
 
