@@ -17,7 +17,6 @@
  * Add units to cross-sections in the SLHA XSEC block. 
  * Format the onscreen output to Exp format. 
  * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. 
- * {{{smodels.experiment.smsInterpolation:}}} error messages should be removed. They appear only for no extrapolation type of error, which is a bit misleading. What happens to other types of errors? e.g. masses out of range?
  * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level.
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
  * We need more safety switches for pythia run. Code crashes if LHE file is not produced or pythia can not read the param card 
@@ -93,3 +92,4 @@ Suchitas-MacBook-Pro:smodels kulkarni$
  * List known issues with pythia6 [WW] See [[ KnownIssuesWithExternalTools ]]
  * Remove dependency on pretty tables [WM,WW]
  * Format XSEC block output to %16.8E from %f. (IO_ref branch modified)
+ * {{{smodels.experiment.smsInterpolation:}}} error messages should be removed. They appear only for no extrapolation type of error, which is a bit misleading. What happens to other types of errors? e.g. masses out of range?
