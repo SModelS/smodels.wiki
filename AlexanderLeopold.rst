@@ -2,6 +2,9 @@
 
 = Alexander Leopold =
 
+beginn Projektarbeit: 21.05.2014
+
+
 == TODO ==
  * update and clean the database (check back with VM)
 
