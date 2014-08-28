@@ -8,7 +8,6 @@ Concerning the refactoring:
 
 '''TODO List:'''
 
- * add the category information to the official databases.
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
   . when creating a clean copy of the database.
  * xsecComputer.addXSecToFile: add an overwrite flag, defaulting to False. Implement the overwrite mode
@@ -70,4 +69,4 @@ Concerning the refactoring:
  * The "full" afs database comes with a version file. Make sure this version file gets copied
  . also for releases, and set to the name of the release.
  * port the old validation code (see Andre's email) to the new  framework. Produce the validation plots. Start validating the database,  connect with Suchi for this
- *
+ * add the category information to the official databases.
