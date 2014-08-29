@@ -48,10 +48,6 @@ Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
  * In the database public version, do not give away the contact persons names from CMS? (WW: Is this fixed already?) [VM]
  * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in [SuK: we dont have exclusion lines in the public version. The public gets only upper limits in sms.py. No exclusion lines, no ROOT. WW] 
  * Always write info.txt in the same order of metadata [AlL].
- * fix this:
-
-{{{ lpsc4034m:smodels kulkarni$ ./tools/xsecComputer.py ./inputFiles/slha/squarks_charm.slha -k
-17:21:09.982 ERROR    __main__:287 Compute SLHA cross section, print out, but do not add to file. TODO: not yet implemented. }}}
  * The format of "checked" field is different in different info.txt files, VM seems to write checked for each topology in an analysis, in the older info.txt, the field stands for all the topology in that analysis. [SuK: this is on purpose, we allow for a checking all topologies at once, and for topology-specific checks. Are you ok with this? WW]
  * Some of the old info.txt files (e.g. folder 2012 contains entries like figures, bibtex, do we need them? Are they cleaned up in the git version?) [VM (they are, arent they? WW) ]
 
@@ -93,3 +89,5 @@ Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
  * {{{smodels.experiment.smsInterpolation:}}} error messages should be removed. They appear only for no extrapolation type of error, which is a bit misleading. What happens to other types of errors? e.g. masses out of range?
  * There are too many pythia cards. Please cleanup.
  * smsdictionary page has no entry for T1tttt
+ * fix this: {{{ lpsc4034m:smodels kulkarni$ ./tools/xsecComputer.py ./inputFiles/slha/squarks_charm.slha -k
+17:21:09.982 ERROR    __main__:287 Compute SLHA cross section, print out, but do not add to file. TODO: not yet implemented. }}}
