@@ -52,7 +52,7 @@ Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
 {{{ lpsc4034m:smodels kulkarni$ ./tools/xsecComputer.py ./inputFiles/slha/squarks_charm.slha -k
 17:21:09.982 ERROR    __main__:287 Compute SLHA cross section, print out, but do not add to file. TODO: not yet implemented. }}}
  * The format of "checked" field is different in different info.txt files, VM seems to write checked for each topology in an analysis, in the older info.txt, the field stands for all the topology in that analysis. [SuK: this is on purpose, we allow for a checking all topologies at once, and for topology-specific checks. Are you ok with this? WW]
- * Some of the old info.txt files (e.g. folder 2012 contains entries like figures, bibtex, do we need them? Are they cleaned up in the git version?) 
+ * Some of the old info.txt files (e.g. folder 2012 contains entries like figures, bibtex, do we need them? Are they cleaned up in the git version?) [VM (they are, arent they? WW) ]
 
 == Validation to be done for 1.0 ==
  * add and check new results [VM, UL, SuK]
