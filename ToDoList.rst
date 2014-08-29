@@ -29,8 +29,8 @@ Traceback (most recent call last):
   File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/crossSection.py", line 555, in getXsecFromLHEFile
     reader = lheReader.LheReader(lhefile)
   File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/lheReader.py", line 42, in __init__
-    self.file.seek(0)
-AttributeError: 'bool' object has no attribute 'seek'
+    self.file.seek(0) 
+AttributeError: 'bool' object has no attribute 'seek' [WW: SuK, can you please add the slha file to reproduce the error?]
  * [UL] In branch IO_ref: Put a safety switch for no slha file: 
 Traceback (most recent call last):
   File "./run.py", line 50, in <module>
