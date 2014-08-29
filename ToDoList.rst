@@ -3,9 +3,9 @@
 
 
 == People: ==
-||SuK - [[SuchitaKulkarni|Suchita]] ||UL - [[UrsulaLaa|Ursula]] ||WM [[WolfgangMagerl|Wolfi M]] || AL - [[Andre Lessa|Andre]] ||
-||WW - [[walten|Wolfgang W]] ||SK - [[SabineKraml|Sabine]] ||VM - [[VeronikaMagerl|Vron, Michi, Alex]] || ||
-
+||SuK - [[SuchitaKulkarni|Suchita]] ||UL - [[UrsulaLaa|Ursula]] ||WM [[WolfgangMagerl|Wolfi M]] || AL - [[Andre |Andre Lessa]] ||
+||WW - [[walten|Wolfgang W]] ||SK - [[SabineKraml|Sabine]] ||VM - [[VeronikaMagerl]] || MT - [[ MichaelTraub]] ||
+||AlL - [[ AlexanderLeopold]] || || || ||
 
 == Fixes to be done for 1.0 ==
  * migrate IO and SLHA checker to develop branch. Check the code. [UL,SuK,WW,LA]
@@ -46,7 +46,7 @@ Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
  * In many files Synopsis are missing in the doxygen strings.
  * In the database public version, do not give away the contact persons names from CMS?
  * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in. 
- * Always write info.txt in the same order of metadata.
+ * Always write info.txt in the same order of metadata [AlL].
  * fix this:
 
 {{{ lpsc4034m:smodels kulkarni$ ./tools/xsecComputer.py ./inputFiles/slha/squarks_charm.slha -k
