@@ -31,8 +31,7 @@ Traceback (most recent call last):
   File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/lheReader.py", line 42, in __init__
     self.file.seek(0)
 AttributeError: 'bool' object has no attribute 'seek'
- * Put a safety switch for no slha file: 
-
+ * [UL] In branch IO_ref: Put a safety switch for no slha file: 
 Traceback (most recent call last):
   File "./run.py", line 50, in <module>
     slhaStatus.printout("file",args.outputfile)
@@ -43,7 +42,7 @@ Traceback (most recent call last):
   File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/printer.py", line 174, in formatSLHAData
     output += "Sigmacut: " + str(addunit(self.sigmacut, "fb")) + "\n"
 AttributeError: 'SlhaStatus' object has no attribute 'sigmacut'
-Suchitas-MacBook-Pro:smodels kulkarni$ 
+Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
  * In many files Synopsis are missing in the doxygen strings.
  * In the database public version, do not give away the contact persons names from CMS?
  * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in. 
