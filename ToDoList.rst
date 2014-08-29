@@ -3,7 +3,7 @@
 
 
 == People: ==
-||SuK - [[SuchitaKulkarni|Suchita]] ||UL - [[UrsulaLaa|Ursula]] ||WM [[WolfgangMagerl|Wolfi M]] || AL - [[Andre |Andre Lessa]] ||
+||SuK - [[SuchitaKulkarni|Suchita]] ||UL - [[UrsulaLaa|Ursula]] ||WM [[WolfgangMagerl|Wolfi M]] || AL - [[Andre Lessa]] ||
 ||WW - [[walten|Wolfgang W]] ||SK - [[SabineKraml|Sabine]] ||VM - [[VeronikaMagerl]] || MT - [[ MichaelTraub]] ||
 ||AlL - [[ AlexanderLeopold]] || || || ||
 
