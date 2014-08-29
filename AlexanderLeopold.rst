@@ -8,7 +8,6 @@ beginn Projektarbeit: 21.05.2014
 == TODO ==
  * update and clean the database (check back with VM)
   * Always write info.txt in the same order of metadata.
-  * ...
  
 == Done ==
  * get key from Nathalie
