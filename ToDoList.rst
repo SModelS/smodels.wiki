@@ -44,7 +44,7 @@ Traceback (most recent call last):
     output += "Sigmacut: " + str(addunit(self.sigmacut, "fb")) + "\n"
 AttributeError: 'SlhaStatus' object has no attribute 'sigmacut'
 Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
- * In many files Synopsis are missing in the doxygen strings.
+ * In many files Synopsis are missing in the doxygen strings [SuK, I just checked in develop. All python files seem to have synopses?! WW]
  * In the database public version, do not give away the contact persons names from CMS? (WW: Is this fixed already?) [VM]
  * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in [SuK: we dont have exclusion lines in the public version. The public gets only upper limits in sms.py. No exclusion lines, no ROOT. WW] 
  * Always write info.txt in the same order of metadata [AlL].
