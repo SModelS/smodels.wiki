@@ -15,7 +15,7 @@
  * clean up database, check it all [VM]
  * Make the branch ordering in Elements proper. I get Element is: {{{[[[ta+],[ta-]],[[ta+],[nu]]]}}} and Element is: {{{[[[ta+],[ta-]],[[nu],[ta+]]]}}} as two distinct elements. They are the same thing. 
  * Add units to cross-sections in the SLHA XSEC block. 
- * Format the onscreen output to Exp format. 
+ * Format the onscreen output to Exp format [UL].
  * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. 
  * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level.
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
