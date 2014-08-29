@@ -13,12 +13,13 @@
  * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK] 
    http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
  * clean up database, check it all [VM]
- * Make the branch ordering in Elements proper. I get Element is: {{{[[[ta+],[ta-]],[[ta+],[nu]]]}}} and Element is: {{{[[[ta+],[ta-]],[[nu],[ta+]]]}}} as two distinct elements. They are the same thing. 
- * Add units to cross-sections in the SLHA XSEC block. 
+ * Make the branch ordering in Elements proper. I get Element is: {{{[[[ta+],[ta-]],[[ta+],[nu]]]}}} and Element is: {{{[[[ta+],[ta-]],[[nu],[ta+]]]}}} as two distinct elements. They are the same thing. [AL?]
+ * Add units to cross-sections in the SLHA XSEC block [UL?]
  * Format the onscreen output to Exp format [UL].
- * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. 
- * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level.
- * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
+ * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. [AL?]
+ * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level. [AL?]
+ * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results? 
+   [SuK can you explain in more detail what the issue is, exactly?]
  * We need more safety switches for pythia run. Code crashes if LHE file is not produced or pythia can not read the param card 
   11:18:26.691 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
 Traceback (most recent call last):
