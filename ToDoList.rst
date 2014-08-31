@@ -1,55 +1,61 @@
-#acl +DeveloperGroup:read,write,revert -All:write,read Default 
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
 <<ManualPage()>>
 
-
 == People: ==
-||SuK - [[SuchitaKulkarni|Suchita]] ||UL - [[UrsulaLaa|Ursula]] ||WM [[WolfgangMagerl|Wolfi M]] || AL - [[Andre Lessa]] ||
-||WW - [[walten|Wolfgang W]] ||SK - [[SabineKraml|Sabine]] ||VM - [[VeronikaMagerl]] || MT - [[ MichaelTraub]] ||
-||AlL - [[ AlexanderLeopold]] || || || ||
+||SuK - [[SuchitaKulkarni|Suchita]] ||UL - [[UrsulaLaa|Ursula]] ||WM [[WolfgangMagerl|Wolfi M]] ||AL - [[Andre Lessa]] ||
+||WW - [[walten|Wolfgang W]] ||SK - [[SabineKraml|Sabine]] ||VM - VeronikaMagerl ||MT - MichaelTraub ||
+||AlL - AlexanderLeopold || || || ||
+
 
 == Fixes to be done for 1.0 ==
  * migrate IO and SLHA checker to develop branch. Check the code. [UL,SuK,WW,LA]
  * introduce an upper bound to the computation time of pythia6 [WW]
- * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK] 
-   http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
+ * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK]
+  . http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
  * clean up database, check it all [VM]
  * Make the branch ordering in Elements proper. I get Element is: {{{[[[ta+],[ta-]],[[ta+],[nu]]]}}} and Element is: {{{[[[ta+],[ta-]],[[nu],[ta+]]]}}} as two distinct elements. They are the same thing. [AL?]
  * Add units to cross-sections in the SLHA XSEC block [UL?]
  * Format the onscreen output to Exp format [UL].
  * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. [AL?]
  * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level. [AL?]
- * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results? 
-   [SuK can you explain in more detail what the issue is, exactly?]
- * We need more safety switches for pythia run. Code crashes if LHE file is not produced or pythia can not read the param card 
-  11:18:26.691 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
+ * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
+  . [SuK can you explain in more detail what the issue is, exactly?]
+ * We need more safety switches for pythia run. Code crashes if LHE file is not produced or pythia can not read the param card
+  . 11:18:26.691 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
+
 Traceback (most recent call last):
-  File "./run.py", line 74, in <module>
-    xsecs = xsecComputer.computeXSec(sqrts, 0, int(ioPar.nevts), slhafile)
-  File "/Users/kulkarni/smodels_io_develop/smodels/smodels/tools/xsecComputer.py", line 73, in computeXSec
-    loXsecs = crossSection.getXsecFromLHEFile(lheFile)
-  File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/crossSection.py", line 555, in getXsecFromLHEFile
-    reader = lheReader.LheReader(lhefile)
-  File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/lheReader.py", line 42, in __init__
-    self.file.seek(0) 
+
+ . File "./run.py", line 74, in <module>
+  . xsecs = xsecComputer.computeXSec(sqrts, 0, int(ioPar.nevts), slhafile)
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/tools/xsecComputer.py", line 73, in computeXSec
+  . loXsecs = crossSection.getXsecFromLHEFile(lheFile)
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/crossSection.py", line 555, in getXsecFromLHEFile
+  . reader = lheReader.LheReader(lhefile)
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/lheReader.py", line 42, in __init__
+  . self.file.seek(0)
+
 AttributeError: 'bool' object has no attribute 'seek' [WW: SuK, can you please add the slha file to reproduce the error?]
- * [UL] In branch IO_ref: Put a safety switch for no slha file: 
+
+ * [UL] In branch IO_ref: Put a safety switch for no slha file:
+
 Traceback (most recent call last):
-  File "./run.py", line 50, in <module>
-    slhaStatus.printout("file",args.outputfile)
-  File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/printer.py", line 41, in printout
-    self.output = self.formatData()
-  File "/Users/kulkarni/smodels_io_develop/smodels/smodels/tools/slhaChecks.py", line 52, in formatData
-    return self.formatSLHAData()
-  File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/printer.py", line 174, in formatSLHAData
-    output += "Sigmacut: " + str(addunit(self.sigmacut, "fb")) + "\n"
-AttributeError: 'SlhaStatus' object has no attribute 'sigmacut'
-Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
+
+ . File "./run.py", line 50, in <module>
+  . slhaStatus.printout("file",args.outputfile)
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/printer.py", line 41, in printout
+  . self.output = self.formatData()
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/tools/slhaChecks.py", line 52, in formatData
+  . return self.formatSLHAData()
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/printer.py", line 174, in formatSLHAData
+  . output += "Sigmacut: " + str(addunit(self.sigmacut, "fb")) + "\n"
+
+AttributeError: 'SlhaStatus' object has no attribute 'sigmacut' Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
+
  * In many files Synopsis are missing in the doxygen strings [SuK, I just checked in develop. All python files seem to have synopses?! WW]
- * In the database public version, do not give away the contact persons names from CMS? (WW: Is this fixed already?) [VM]
- * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in [SuK: we dont have exclusion lines in the public version. The public gets only upper limits in sms.py. No exclusion lines, no ROOT. WW] 
+ * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in [SuK: we dont have exclusion lines in the public version. The public gets only upper limits in sms.py. No exclusion lines, no ROOT. WW]
  * Always write info.txt in the same order of metadata [AlL].
  * The format of "checked" field is different in different info.txt files, VM seems to write checked for each topology in an analysis, in the older info.txt, the field stands for all the topology in that analysis. [SuK: this is on purpose, we allow for a checking all topologies at once, and for topology-specific checks. Are you ok with this? WW]
- * Some of the old info.txt files (e.g. folder 2012 contains entries like figures, bibtex, do we need them? Are they cleaned up in the git version?) [VM (they are, arent they? WW) ]
+ *
 
 == Validation to be done for 1.0 ==
  * add and check new results [VM, UL, SuK]
@@ -68,8 +74,6 @@ Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
  * Make the experiments folder object oriented [VM, WW, WM]
  * rethink mass compression
 
- 
-
 == Tasks for much later ==
  * Introduce efficiency maps [AL, UL, VM]
  * Define an SLHA standard for simplified models results [Les Houches]
@@ -80,14 +84,18 @@ Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
  * Turn ListOfAnalyses into a script [WW, VM]
  * make sure the smodels directory can be renamed [WW]
  * make it possible to compute LO xsecs with !MicroMegas, but compute the higher order cross sections
-   with SModelS [UL, AL]
+  . with SModelS [UL, AL]
  * Fix testSlhaChecks.py, currently the bad file test reports an error. [UL]
  * validate refactored version [SuK, AL, UL]
- * List known issues with pythia6 [WW] See [[ KnownIssuesWithExternalTools ]]
+ * List known issues with pythia6 [WW] See KnownIssuesWithExternalTools
  * Remove dependency on pretty tables [WM,WW]
  * Format XSEC block output to %16.8E from %f. (IO_ref branch modified)
  * {{{smodels.experiment.smsInterpolation:}}} error messages should be removed. They appear only for no extrapolation type of error, which is a bit misleading. What happens to other types of errors? e.g. masses out of range?
  * There are too many pythia cards. Please cleanup.
  * smsdictionary page has no entry for T1tttt
  * fix this: {{{ lpsc4034m:smodels kulkarni$ ./tools/xsecComputer.py ./inputFiles/slha/squarks_charm.slha -k
+
 17:21:09.982 ERROR    __main__:287 Compute SLHA cross section, print out, but do not add to file. TODO: not yet implemented. }}}
+
+ * In the database public version, do not give away the contact persons names from CMS? (WW: Is this fixed already?) [VM]
+ * Some of the old info.txt files (e.g. folder 2012 contains entries like  figures, bibtex, do we need them? Are they cleaned up in the git  version?) [VM (they are, arent they? WW) On release branch they are. (VM)]
