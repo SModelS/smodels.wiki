@@ -7,8 +7,9 @@ Concerning the refactoring:
 {{https://lh3.googleusercontent.com/-gZFU46CfaJk/U19teis7ErI/AAAAAAAACM8/E4sV-tr--wI/w1510-h903-no/IMAG0166.jpg||height="530",width="768"}}
 
 '''TODO List:'''
- * In experimentalResults.expectedUpperLimitDicts: Make sure a result is about one result. Referring to one 
-histogram. No dictionaries of x values. This also applies to .selectExclusionLine(). There should be no x value,
+ * In experimentalResults.expectedUpperLimitDicts: Make sure a result is about one single result, 
+i.e. referring to one histogram. No dictionaries of x values. 
+This also applies to .selectExclusionLine(). There should be no x value,
 because an ExpResult is one result. Then the expResult can have "siblings", And the results or the browser
 should know about the siblings, i.e. which results belong together.
  * Write unit tests for the database browser
