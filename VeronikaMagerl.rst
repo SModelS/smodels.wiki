@@ -7,7 +7,8 @@ Concerning the refactoring:
 {{https://lh3.googleusercontent.com/-gZFU46CfaJk/U19teis7ErI/AAAAAAAACM8/E4sV-tr--wI/w1510-h903-no/IMAG0166.jpg||height="530",width="768"}}
 
 '''TODO List:'''
- * In experimentalResults.expectedUpperLimitDicts: why do I find a dictionary with the Tx topology names as keys?? Isnt an experimentalResult supposed to encapsulate one topo-ana pair?
+ * In experimentalResults.expectedUpperLimitDicts: Make sure a result is about one result.
+ * Write unit tests for the database browser
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
   . when creating a clean copy of the database.
  * xsecComputer.addXSecToFile: add an overwrite flag, defaulting to False. Implement the overwrite mode
