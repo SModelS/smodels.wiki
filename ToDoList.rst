@@ -48,7 +48,6 @@ AttributeError: 'SlhaStatus' object has no attribute 'sigmacut' Suchitas-MacBook
  * Introduce pythia8 [VM]
  * Introduce !MicroMegas as an external tool [VM, WW]
  * turn xsecComputer into a class [WW]
- * Make the experiments folder object oriented [VM, WW, WM]
  * rethink mass compression
  * Make the branch ordering in Elements proper. I get Element is: {{{[[[ta+],[ta-]],[[ta+],[nu]]]}}} and Element is: {{{[[[ta+],[ta-]],[[nu],[ta+]]]}}} as two distinct elements. They are the same thing. [AL?]
 
