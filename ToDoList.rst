@@ -10,8 +10,6 @@
 == Fixes to be done for 1.0 ==
  * migrate IO and SLHA checker to develop branch. Check the code. [UL,SuK,WW,LA]
  * introduce an upper bound to the computation time of pythia6 [WW] (Or: move to pythia8)
- * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK]
-  . http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
  * clean up database, check it all [VM]
  * Make the branch ordering in Elements proper. I get Element is: {{{[[[ta+],[ta-]],[[ta+],[nu]]]}}} and Element is: {{{[[[ta+],[ta-]],[[nu],[ta+]]]}}} as two distinct elements. They are the same thing. [AL?]
  * Add units to cross-sections in the SLHA XSEC block [UL?]
@@ -101,3 +99,5 @@ AttributeError: 'SlhaStatus' object has no attribute 'sigmacut' Suchitas-MacBook
 
  * In the database public version, do not give away the contact persons names from CMS? (WW: Is this fixed already?) [VM]
  * Some of the old info.txt files (e.g. folder 2012 contains entries like  figures, bibtex, do we need them? Are they cleaned up in the git  version?) [VM (they are, arent they? WW) On release branch they are. (VM)]
+ * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK]
+  . http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
