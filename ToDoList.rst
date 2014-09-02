@@ -12,7 +12,7 @@
  * introduce an upper bound to the computation time of pythia6 [WW] (Or: move to pythia8)
  * clean up database, check it all. Make sure that all the data are public [VM,AlL] 
  * Dont ship expected upper limits in the official database version [VM]
- * Add units to cross-sections in the SLHA XSEC block [UL?]
+ * Check if units are added to cross-sections in the SLHA XSEC block [SuK?]
  * Format the onscreen output to Exp format [UL].
  * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. [AL?]
  * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level. [AL?]
