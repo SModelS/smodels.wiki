@@ -34,8 +34,8 @@ Traceback (most recent call last):
 AttributeError: 'SlhaStatus' object has no attribute 'sigmacut' Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
 
 == Validation to be done for 1.0 ==
- * add and check new results [VM, UL, SuK]
- * validate new results [VM] AL will give VM the current implementation.
+ * finish the validation [VM, MT, AlL, UL, SuK]
+ * validate new results [VM]
 
 == Presentation issues to be done for 1.0 ==
  * FAQ and recipes [AL, SuK, UL, WW]: please write ipython notebooks, see smodels/recipes. I (WW) will transform them to html pages.
