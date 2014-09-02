@@ -18,6 +18,7 @@
  * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level. [AL?]
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
   . [SuK will add the code to smodels-tools]
+ * move the databaseBrowser to experiment [VM,MT]
  * [UL] In branch IO_ref: Put a safety switch for no slha file:
 
 Traceback (most recent call last):
