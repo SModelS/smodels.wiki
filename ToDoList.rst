@@ -11,7 +11,6 @@
  * migrate IO and SLHA checker to develop branch. Check the code. [UL,SuK,WW,LA]
  * introduce an upper bound to the computation time of pythia6 [WW] (Or: move to pythia8)
  * clean up database, check it all [VM,AlL]
- * Make the branch ordering in Elements proper. I get Element is: {{{[[[ta+],[ta-]],[[ta+],[nu]]]}}} and Element is: {{{[[[ta+],[ta-]],[[nu],[ta+]]]}}} as two distinct elements. They are the same thing. [AL?]
  * Add units to cross-sections in the SLHA XSEC block [UL?]
  * Format the onscreen output to Exp format [UL].
  * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. [AL?]
@@ -65,6 +64,7 @@ AttributeError: 'SlhaStatus' object has no attribute 'sigmacut' Suchitas-MacBook
  * turn xsecComputer into a class [WW]
  * Make the experiments folder object oriented [VM, WW, WM]
  * rethink mass compression
+ * Make the branch ordering in Elements proper. I get Element is: {{{[[[ta+],[ta-]],[[ta+],[nu]]]}}} and Element is: {{{[[[ta+],[ta-]],[[nu],[ta+]]]}}} as two distinct elements. They are the same thing. [AL?]
 
 == Tasks for much later ==
  * Introduce efficiency maps [AL, UL, VM]
