@@ -13,7 +13,7 @@
  * clean up database, check it all. Make sure that all the data are public [VM,AlL] 
  * Dont ship expected upper limits in the official database version [VM]
  * Check if units are added to cross-sections in the SLHA XSEC block [SuK?]
- * Format the onscreen output to Exp format [UL].
+ * Format the onscreen output to Exp format [UL, WW].
  * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. [AL?]
  * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level. [AL?]
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
