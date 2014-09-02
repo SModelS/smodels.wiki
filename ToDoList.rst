@@ -10,7 +10,7 @@
 == Fixes to be done for 1.0 ==
  * migrate IO and SLHA checker to develop branch. Check the code. [UL,SuK,WW,LA]
  * introduce an upper bound to the computation time of pythia6 [WW] (Or: move to pythia8)
- * clean up database, check it all [VM,AlL]
+ * clean up database, check it all. Make sure that all the data are public [VM,AlL] 
  * Add units to cross-sections in the SLHA XSEC block [UL?]
  * Format the onscreen output to Exp format [UL].
  * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. [AL?]
