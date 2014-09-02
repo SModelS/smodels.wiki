@@ -18,22 +18,6 @@
  * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level. [AL?]
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
   . [SuK will add the code to smodels-tools]
- * We need more safety switches for pythia run. Code crashes if LHE file is not produced or pythia can not read the param card
-  . 11:18:26.691 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
-
-Traceback (most recent call last):
-
- . File "./run.py", line 74, in <module>
-  . xsecs = xsecComputer.computeXSec(sqrts, 0, int(ioPar.nevts), slhafile)
- File "/Users/kulkarni/smodels_io_develop/smodels/smodels/tools/xsecComputer.py", line 73, in computeXSec
-  . loXsecs = crossSection.getXsecFromLHEFile(lheFile)
- File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/crossSection.py", line 555, in getXsecFromLHEFile
-  . reader = lheReader.LheReader(lhefile)
- File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/lheReader.py", line 42, in __init__
-  . self.file.seek(0)
-
-AttributeError: 'bool' object has no attribute 'seek' [WW: SuK, can you please add the slha file to reproduce the error?]
-
  * [UL] In branch IO_ref: Put a safety switch for no slha file:
 
 Traceback (most recent call last):
@@ -102,3 +86,18 @@ AttributeError: 'SlhaStatus' object has no attribute 'sigmacut' Suchitas-MacBook
  * Some of the old info.txt files (e.g. folder 2012 contains entries like  figures, bibtex, do we need them? Are they cleaned up in the git  version?) [VM (they are, arent they? WW) On release branch they are. (VM)]
  * Check back with the experimentalists about ATLAS-SUSY-2013-11 hepdata data [UL,SuK,SK]
   . http://hepdata.cedar.ac.uk/view/ins1286761/all;jsessionid=1jrs59e11cjse
+ * We need more safety switches for pythia run. Code crashes if LHE file is not produced or pythia can not read the param card
+  . 11:18:26.691 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
+
+Traceback (most recent call last):
+
+ . File "./run.py", line 74, in <module>
+  . xsecs = xsecComputer.computeXSec(sqrts, 0, int(ioPar.nevts), slhafile)
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/tools/xsecComputer.py", line 73, in computeXSec
+  . loXsecs = crossSection.getXsecFromLHEFile(lheFile)
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/crossSection.py", line 555, in getXsecFromLHEFile
+  . reader = lheReader.LheReader(lhefile)
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/lheReader.py", line 42, in __init__
+  . self.file.seek(0)
+
+AttributeError: 'bool' object has no attribute 'seek' [WW: SuK, can you please add the slha file to reproduce the error?]
