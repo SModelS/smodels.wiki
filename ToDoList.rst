@@ -56,14 +56,6 @@ AttributeError: 'SlhaStatus' object has no attribute 'sigmacut' Suchitas-MacBook
  * Define an SLHA standard for simplified models results [Les Houches]
  * implement HCSP and educate the rest of the smodels group about it [AL]
 
-== Probably done (SuK, please check) ==
- * Always write info.txt in the same order of metadata [Suchi, this should be the case, no?].
- * In many files Synopsis are missing in the doxygen strings [SuK, I just checked in develop. All python files seem to have synopses?! WW]
-[SuK: we dont have exclusion lines in the public version. The public gets only upper limits in sms.py. No exclusion lines, no ROOT. WW]
- * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in
- * The format of "checked" field is different in different info.txt files, VM seems to write checked for each topology in an analysis, in the older info.txt, the field stands for all the topology in that analysis. [SuK: this is on purpose, we allow for a checking all topologies at once, and for topology-specific checks. Are you ok with this? WW]
-
-
 == Done ==
  * Turn SmsDictionary into a script [WW]
  * Turn ListOfAnalyses into a script [WW, VM]
@@ -101,3 +93,8 @@ Traceback (most recent call last):
   . self.file.seek(0)
 
 AttributeError: 'bool' object has no attribute 'seek' [WW: SuK, can you please add the slha file to reproduce the error?]
+ * Always write info.txt in the same order of metadata [Suchi, this should be the case, no?].
+ * In many files Synopsis are missing in the doxygen strings [SuK, I just checked in develop. All python files seem to have synopses?! WW]
+[SuK: we dont have exclusion lines in the public version. The public gets only upper limits in sms.py. No exclusion lines, no ROOT. WW]
+ * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in
+ * The format of "checked" field is different in different info.txt files, VM seems to write checked for each topology in an analysis, in the older info.txt, the field stands for all the topology in that analysis. [SuK: this is on purpose, we allow for a checking all topologies at once, and for topology-specific checks. Are you ok with this? WW]
