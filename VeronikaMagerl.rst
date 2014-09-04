@@ -13,7 +13,7 @@ Concerning the refactoring:
 
 i.e. referring to one histogram. No dictionaries of x values.  This also applies to .selectExclusionLine(). There should be no x value, because an ExpResult is one result. Then the expResult can have "siblings", And the results or the browser should know about the siblings, i.e. which results belong together.
 
- * Write unit tests for the database browser
+ * Write unit tests for the database browser, based on the small database in smodels/validation/database
  * Check if SUS12006COMB really has the best results. Anyhow, copy only the best results of SUS12006xxx,
   . when creating a clean copy of the database.
  * xsecComputer.addXSecToFile: add an overwrite flag, defaulting to False. Implement the overwrite mode
