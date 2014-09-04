@@ -10,7 +10,7 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047|ATLAS-CONF-2013-047]] <<BR>> (jets, 8TeV, 20.3/fb) ||[[SmsDictionary#T5WW|T5WW]] ||yes || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047|ATLAS-CONF-2013-047]] <<BR>> (jets, 8TeV, 20.3/fb) ||[[SmsDictionary#TGQ|TGQ]] ||yes || || || ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049|ATLAS-CONF-2013-049]] <<BR>> (OS leptons, 8TeV, 20.3/fb) ||[[SmsDictionary#TSlepSlep|TSlepSlep]] ||yes ||done with 10000 events <<BR>> [[attachment:TSlepSlepAtlasNLO.png|LO * 1.2]] ||looks good || ||
-||[[http://arxiv.org/abs/1308.2631|SUSY-2013-05]] <<BR>> (8TeV, 20.1/fb ) ||[[SmsDictionary#T6bbWWoff|T6bbWWoff]] ||no ||done with 10000 events <<BR>> [[attachment:T6bbWWoffD005AtlasNLL.png|NLL with D=005]][[attachment:T6bbWWoffD017AtlasNLL.png|NLL with D=017]]||looks good (very similar to old version) || ||
+||[[http://arxiv.org/abs/1308.2631|SUSY-2013-05]] <<BR>> (8TeV, 20.1/fb ) ||[[SmsDictionary#T6bbWWoff|T6bbWWoff]] ||no ||done with 10000 events <<BR>> [[attachment:T6bbWWoffD005AtlasNLL.png|NLL with D=005]]<<BR>>[[attachment:T6bbWWoffD017AtlasNLL.png|NLL with D=017]]||looks good (very similar to old version) || ||
 
 
 === CMS ===
