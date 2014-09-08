@@ -19,20 +19,6 @@
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
   . [SuK will add the code to smodels-tools]
  * move the databaseBrowser to experiment [VM,MT]
- * [UL] In branch IO_ref: Put a safety switch for no slha file:
-
-Traceback (most recent call last):
-
- . File "./run.py", line 50, in <module>
-  . slhaStatus.printout("file",args.outputfile)
- File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/printer.py", line 41, in printout
-  . self.output = self.formatData()
- File "/Users/kulkarni/smodels_io_develop/smodels/smodels/tools/slhaChecks.py", line 52, in formatData
-  . return self.formatSLHAData()
- File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/printer.py", line 174, in formatSLHAData
-  . output += "Sigmacut: " + str(addunit(self.sigmacut, "fb")) + "\n"
-
-AttributeError: 'SlhaStatus' object has no attribute 'sigmacut' Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
 
 == Validation to be done for 1.0 ==
  * finish the validation [VM, MT, AlL, UL, SuK]
@@ -57,6 +43,20 @@ AttributeError: 'SlhaStatus' object has no attribute 'sigmacut' Suchitas-MacBook
  * implement HCSP and educate the rest of the smodels group about it [AL]
 
 == Done ==
+ * [UL] In branch IO_ref: Put a safety switch for no slha file:
+
+Traceback (most recent call last):
+
+ . File "./run.py", line 50, in <module>
+  . slhaStatus.printout("file",args.outputfile)
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/printer.py", line 41, in printout
+  . self.output = self.formatData()
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/tools/slhaChecks.py", line 52, in formatData
+  . return self.formatSLHAData()
+ File "/Users/kulkarni/smodels_io_develop/smodels/smodels/theory/printer.py", line 174, in formatSLHAData
+  . output += "Sigmacut: " + str(addunit(self.sigmacut, "fb")) + "\n"
+
+AttributeError: 'SlhaStatus' object has no attribute 'sigmacut' Suchitas-MacBook-Pro:smodels kulkarni$ [UL]
  * Turn SmsDictionary into a script [WW]
  * Turn ListOfAnalyses into a script [WW, VM]
  * make sure the smodels directory can be renamed [WW]
