@@ -210,164 +210,177 @@ SUS13011:
    . limit_t6bbww050 > fig10c limit_t6... has line which is not available on twiki
 
 SUS13012:
-	ss: 8 OK
-	lumi: 19.5 OK
-	pas: SUS-13-012 OK
-	arxiv: OK
-	publication: OK
-	URL: OK
-	publishedData: NA
-	axes: OK
-	orig:	-expectedlimit_t1tttt > fig_7c EL changed
-		-expectedlimit_t2 > fig_7a EL changed (cut off)
-		-expectedlimit_t1 > fig_7b empty area in hist ? 
-		-additional SUS13012_XsecLimits_T5VV.root available on twiki
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-012 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: NA
+ * axes: OK
+ * orig:
+   . expectedlimit_t1tttt > fig_7c EL changed
+   . expectedlimit_t2 > fig_7a EL changed (cut off)
+   . expectedlimit_t1 > fig_7b empty area in hist ? 
+   . additional SUS13012_XsecLimits_T5VV.root available on twiki
 
 
 SUS13013:
-	ss: 8 OK
-	lumi: 19.5 OK
-	pas: SUS-13-013 OK
-	arxiv: OK
-	publication: OK
-	URL: OK
-	publishedData: False OK
-	axes: two entries ... which ordering? 
-	orig:	-expectedlimit_t7btbtwwm3150 unable to compare
-		-expectedlimit_t6ttwwx125 unable to compare
-		-expectedlimit_t5ww020 > figure7_c1a OK, smoothened on twiki
-		-expectedlimit_t7btbtwwm3300 unable to compare
-		-expectedlimit_T1tttt > Figure5_A1 OK
-		-expectedlimit_t5ww050 > Figure7_C1b OK
-		-unable to compare remaining 3 plots
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-013 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: False OK
+ * axes: two entries ... which ordering? 
+ * orig:
+   . expectedlimit_t7btbtwwm3150 unable to compare
+   . expectedlimit_t6ttwwx125 unable to compare
+   . expectedlimit_t5ww020 > figure7_c1a OK, smoothened on twiki
+   . expectedlimit_t7btbtwwm3300 unable to compare
+   . expectedlimit_T1tttt > Figure5_A1 OK
+   . expectedlimit_t5ww050 > Figure7_C1b OK
+   . unable to compare remaining 3 plots
 
 SUS13014:
-	ss: 8 OK
-	lumi: 19.5 FALSE (19.7 -> changed in convert.py)
-	pas: SUS-13-014 OK
-	arxiv: OK
-	publication: OK
-	URL: OK
-	publishedData: True
-	axes: no entries
-	orig:	-limit_??? (sic) > Excl_bin3_met-cs OK, but name should be changed
+ * ss: 8 OK
+ * lumi: 19.5 FALSE (19.7 -> changed in convert.py)
+ * pas: SUS-13-014 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: True
+ * axes: no entries
+ * orig:
+   . limit_??? (sic) > Excl_bin3_met-cs OK, but name should be changed
 
 SUS13015:
-	ss: 8 OK
-	lumi: 19.4 OK
-	pas: SUS-13-015 OK
-	arxiv: no entry OK
-	publication: no entry / OK
-	URL: OK
-	publishedData: NA
-	axes: OK
-	orig:	-limit_t2tt > t2tt_alt_combined_all_fulltoysxsec EL is cut off
+ * ss: 8 OK
+ * lumi: 19.4 OK
+ * pas: SUS-13-015 OK
+ * arxiv: no entry OK
+ * publication: no entry / OK
+ * URL: OK
+ * publishedData: NA
+ * axes: OK
+ * orig:
+   . limit_t2tt > t2tt_alt_combined_all_fulltoysxsec EL is cut off
 
 SUS13016:
-	ss: 8 OK
-	lumi: 19.7 Ok
-	pas: SUS-13-016 OK
-	arxiv: NA OK
-	publication: NA OK
-	URL: OK
-	publishedData: True OK
-	axes: OK
-	orig:	-limit_t1tttt > xsex_contann_n4b2y1_exp-obs-madb_smoothnew_mad3fg OK
+ * ss: 8 OK
+ * lumi: 19.7 Ok
+ * pas: SUS-13-016 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:
+   . limit_t1tttt > xsex_contann_n4b2y1_exp-obs-madb_smoothnew_mad3fg OK
 
 SUS13017:
-	ss: 8 OK
-	lumi: 19.5 OK
-	pas: SUS-13-017 OK
-	arxiv: NA OK
-	publication: NA OK
-	URL: OK
-	publishedData: True OK
-	axes: OK
-	orig:	-limit_tchichipmhw > exclusion_wino2d_dow-jg-rg OK
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-017 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:
+   . limit_tchichipmhw > exclusion_wino2d_dow-jg-rg OK
 
 SUS13018:
-	ss: 8 OK
-	lumi: 19.4 OK
-	pas: SUS-13-018 OK
-	arxiv: NA OK
-	publication: NA OK
-	URL: OK
-	publishedData: True OK
-	axes: OK
-	orig:	-expectedlimit_t2bb > t2bbxsec OK
+ * ss: 8 OK
+ * lumi: 19.4 OK
+ * pas: SUS-13-018 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:
+   . expectedlimit_t2bb > t2bbxsec OK
 
 SUS13019:
-	ss: 8 OK
-	lumi: 19.5 OK
-	pas: SUS-13-019 OK
-	arxiv: NA OK
-	publication: NA OK
-	URL: OK
-	publishedData: True ??
-	axes: OK
-	orig:	-limit_t1bbbb > t1bbbb_mt2_xsec OK
-		-limit_t1 > t1qqqq_mt2_interpolated_xsec hole in histogram?
-		-limit_t2 + limit_t2_onesq > t2qq_mt2_xsec OK
-		-limit_t5whd200 > t5wh_ultimate_xsec OK, has additional 2sigma line
-		-limit_t2bb > t2bb_mt2_xsec OK, 2sigma 
-		-limit_t1tttt > t1tttt_mt2_xsec OK
-		-limit_t2tt > t2tt_mt2_smooth_xsec OK
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-019 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True ??
+ * axes: OK
+ * orig:
+   . limit_t1bbbb > t1bbbb_mt2_xsec OK
+   . limit_t1 > t1qqqq_mt2_interpolated_xsec hole in histogram?
+   . limit_t2 + limit_t2_onesq > t2qq_mt2_xsec OK
+   . limit_t5whd200 > t5wh_ultimate_xsec OK, has additional 2sigma line
+   . limit_t2bb > t2bb_mt2_xsec OK, 2sigma 
+   . limit_t1tttt > t1tttt_mt2_xsec OK
+   . limit_t2tt > t2tt_mt2_smooth_xsec OK
 
 SUS13021:
-	ss: 8 OK
-	lumi: 19.5 OK 
-	pas: SUS-13-021 OK
-	arxiv: NA / nicht angelegt
-	publication: NA / nicht angelegt
-	URL: OK
-	publishedData: True -> ??
-	axes: OK
-	orig:	-hist looks OK, but no EL although one is available on twiki
+ * ss: 8 OK
+ * lumi: 19.5 OK 
+ * pas: SUS-13-021 OK
+ * arxiv: NA / nicht angelegt
+ * publication: NA / nicht angelegt
+ * URL: OK
+ * publishedData: True -> ??
+ * axes: OK
+ * orig:
+   . hist looks OK, but no EL although one is available on twiki
 
 SUS13022:
-	ss: 8 OK
-	lumi: 19.5 OK
-	pas: SUS-13-022 OK
-	arxiv: NA OK
-	publication: NA OK
-	URL: wrong -> changed in convert.py
-	publishedData: False OK
-	axes: NA
-	orig:	-/orig is empty, no data available on twiki
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-022 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: wrong -> changed in convert.py
+ * publishedData: False OK
+ * axes: NA
+ * orig:
+   . /orig is empty, no data available on twiki
 
 SUS13024:
-	ss: 8 OK
-	lumi: 19.5 OK
-	pas: SUS-13-024
-	arxiv: OK
-	publication: OK
-	URL: wrong -> changed in convert.py
-	publishedData: True OK
-	axes: OK
-	orig:	-expectedlimit_t6tthhd175 > fig5a_sub1 OK
-		-expectedlimit_t6ttzzd175 > fig5brangeleft Ok
-		-both plots from "alternative version of plots with limits on susy 
-		 parameters", new plots available under "interpretation
-		 for individual channels" on twiki
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-024
+ * arxiv: OK
+ * publication: OK
+ * URL: wrong -> changed in convert.py
+ * publishedData: True OK
+ * axes: OK
+ * orig:
+   . expectedlimit_t6tthhd175 > fig5a_sub1 OK
+   . expectedlimit_t6ttzzd175 > fig5brangeleft Ok
+   . both plots from "alternative version of plots with limits on susy 
+   . parameters", new plots available under "interpretation
+   . for individual channels" on twiki
 
 SUS14002:
-	ss: 8 OK
-	lumi: 19.5 OK
-	pas: SUS-14-002 OK
-	arxiv: NA OK
-	publication: NA OK
-	URL: wrong -> changed in convert.py
-	publishedData: False OK
-	axes: OK
-	orig:	-no hist in sms.py, although one is available with ELs on twiki!! 		 	 (exclusion_wino2d_ab-dme-dmm-dow-jg-rg-overlay_observed)
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-14-002 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: wrong -> changed in convert.py
+ * publishedData: False OK
+ * axes: OK
+ * orig:
+   . no hist in sms.py, although one is available with ELs on twiki!! ("exclusion_wino2d_ab-dme-dmm-dow-jg-rg-overlay_observed")
 
 SUS14011:
-	ss: 8 OK
-	lumi: 19.3 FALSE -> changed in convert.py 
-	pas: SUS-14-011 Ok
-	arxiv: NA OK
-	publication: NA OK
-	URL: wrong ->  changed in convert.py
-	publishedData: False
-	axes: -> changed order in convert.py
-	orig:	-no histograms in sms.root, just EL although full plots available on twiki
+ * ss: 8 OK
+ * lumi: 19.3 FALSE -> changed in convert.py 
+ * pas: SUS-14-011 Ok
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: wrong ->  changed in convert.py
+ * publishedData: False
+ * axes: -> changed order in convert.py
+ * orig:
+   . no histograms in sms.root, just EL although full plots available on twiki
