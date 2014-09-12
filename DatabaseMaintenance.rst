@@ -11,10 +11,10 @@ SUS12017:
  * publishedData: NA
  * axes: OK
  * orig:	
-   . two histograms in in sms.root, more available on twiki
+   . two histograms in in sms.root, more available on PhysicsResultsSUS
    . same for exclusion lines (although model A1/ model B! etc...)
-   . in /orig T1ttt_lipstick.C has no match on twiki
-   . in /orig T1ttt_!LimitsOnCarpet.C has no match on twiki
+   . in /orig T1ttt_lipstick.C has no match on PhysicsResultsSUS
+   . in /orig T1ttt_!LimitsOnCarpet.C has no match on PhysicsResultsSUS
    . T1tt_!AcceptanceCarpet.root > fig10a
    . no .C or .root files on twiki!, just .pdf and .png
 
@@ -42,7 +42,7 @@ SUS12022:
  * publishedData: True (?)
  * axes: -> ordering changed
  * orig:
-   . limit_tchiwz > exclusion_tchiwz OK, but additional line available called "observed 2l2j only" in twiki
+   . limit_tchiwz > exclusion_tchiwz OK, but additional line available called "observed 2l2j only" in PhysicsResultsSUS
    . limit_tchipchimslepsnu050 > exclusion_tchipmslepnu changed
    . limit_tchichipmslepstau005 > exclusion_tchislepsnu_2a_0_05 small changes in error line + additional line
    . limit_tchichipmslepl005 > exclusion_tchislepsnu_2i_0_05 OK, but additional line "observed SS only"
@@ -53,7 +53,7 @@ SUS12022:
    . limit_tchichipmslepstau095 > exclusion_tchislepsnu_2a_0_95 changed
    . limit_tchichipmslepstau050 > exclusion_tchislepsnu_2a_0_5 OK
 
-
+----
 SUS12024:
  * ss:8 OK
  * lumi:19.4 OK
@@ -68,9 +68,9 @@ SUS12024:
    . limit_t1bbbb > t1bbbb_exclusions_corrected OK
    . limit_t1tttt > t1tttt_exclusions_corrected OK
    . limit_t5ttttm11000 > t1r1rra2vxsec OK
-   . two additional plots available on twiki
+   . two additional plots available on PhysicsResultsSUS
 
-
+----
 SUS12026: ?updated with more data above?
  * ss:8 OK
  * lumi: 9.2 OK
@@ -82,9 +82,10 @@ SUS12026: ?updated with more data above?
  * axes: OK
  * orig:
    . expectedlimit_t1tttt > curve_t1tttt_overlay_expected OK
-   . approved_contours_T1tttt.root from /orig is not available on twiki
+   . approved_contours_T1tttt.root from /orig is not available on PhysicsResultsSUS
    . Limit_T1tttt.root OK (available on twiki and in /orig)
 
+----
 SUS12028:
  * ss: 8 OK
  * lumi: 11.7 OK
@@ -95,15 +96,15 @@ SUS12028:
  * publishedData: True OK
  * axes:
  * orig:
-   . all plots are smoothened on twiki
+   . all plots are smoothened on PhysicsResultsSUS
    . limit_t2bb > t2bb OK
    . limit_t1bbbb > t1bbbb OK
-   . limit_t1tttt > t1tttt OK (edge in theory line is corrected on twiki)
+   . limit_t1tttt > t1tttt OK (edge in theory line is corrected on PhysicsResultsSUS)
    . limit_t1 > t1 OK
    . limit_t2tt > t2tt OK
    . expectedlimitp1_t2 > t2 OK
 
-
+----
 SUS13002:
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -117,7 +118,7 @@ SUS13002:
    . expectedlimit_t1tttt > curve_t1tttt_overlay_observed OK
    . expectedlimit_t6ttwwlsp050 > curve_t6ttww_overlay_observed OK
 
-
+----
 SUS13004: !!!update above in SUS-14-011
  * ss: 8 OK
  * lumi: 19.3 OK
@@ -132,7 +133,7 @@ SUS13004: !!!update above in SUS-14-011
    . expectedlimitp1_t1tttt > t1ttttrazorxsec OK
    . expectedlimitp1_t2tt > t2ttrazorxsec OK
  
-
+----
 SUS13006:
  * ss: 8 OK 
  * lumi: 19.5 OK
@@ -145,6 +146,7 @@ SUS13006:
  * orig:
    . plots ok
 
+----
 SUS13007:
  * ss: 8 ok
  * lumi: 19.3 OK
@@ -155,12 +157,14 @@ SUS13007:
  * publishedData: True ??
  * axes: OK
  * orig:
-   . efficiency_T1tttt > combLimit_T1tttt_b.pdf EL Ok, but different histo
-   . new plots and EL on twiki available
+   . efficiency_T1tttt > combLimit_T1tttt_b.pdf EL Ok, but different histo on PhysicsResultsSUS
+   . new plots and EL on PhysicsResultsSUS available
 
+----
 SUS13007LS:
  * no twiki entry
 
+----
 SUS13008:
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -179,8 +183,9 @@ SUS13008:
    . expectedlimit_t5ttttlsp050 > T53lbXSEC
    . expectedlimit_t1tttt > T13lbXSEC
    . expectedlimit_t6ttwwx200 > T6x053lbXSEC
-   . expectedlimit_t1ttttpieter not available on twiki, but in /orig
-		
+   . expectedlimit_t1ttttpieter not available on PhysicsResultsSUS, but in /orig
+
+----		
 SUS13009:
  * ss: 8 OK
  * lumi: 19.7 OK
@@ -194,7 +199,7 @@ SUS13009:
    . expectedlimit_t2fvttcc > limits_stopDM
    . looks different, but OK according to VM
 
-
+----
 SUS13011:
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -208,8 +213,9 @@ SUS13011:
    . limit_t6bbww075 > fig10d error lines missing
    . limit_t2tt > fig10a changed  (+ additional right handed top)
    . limit_t6bbww025 > fig10b error lines
-   . limit_t6bbww050 > fig10c limit_t6... has line which is not available on twiki
+   . limit_t6bbww050 > fig10c limit_t6... has line which is not available on PhysicsResultsSUS
 
+----
 SUS13012:
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -223,9 +229,9 @@ SUS13012:
    . expectedlimit_t1tttt > fig_7c EL changed
    . expectedlimit_t2 > fig_7a EL changed (cut off)
    . expectedlimit_t1 > fig_7b empty area in hist ? 
-   . additional SUS13012_XsecLimits_T5VV.root available on twiki
+   . additional SUS13012_XsecLimits_T5VV.root available on PhysicsResultsSUS
 
-
+----
 SUS13013:
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -238,12 +244,13 @@ SUS13013:
  * orig:
    . expectedlimit_t7btbtwwm3150 unable to compare
    . expectedlimit_t6ttwwx125 unable to compare
-   . expectedlimit_t5ww020 > figure7_c1a OK, smoothened on twiki
+   . expectedlimit_t5ww020 > figure7_c1a OK, smoothened on PhysicsResultsSUS
    . expectedlimit_t7btbtwwm3300 unable to compare
    . expectedlimit_T1tttt > Figure5_A1 OK
    . expectedlimit_t5ww050 > Figure7_C1b OK
    . unable to compare remaining 3 plots
 
+----
 SUS13014:
  * ss: 8 OK
  * lumi: 19.5 FALSE (19.7 -> changed in convert.py)
@@ -256,6 +263,7 @@ SUS13014:
  * orig:
    . limit_??? (sic) > Excl_bin3_met-cs OK, but name should be changed
 
+----
 SUS13015:
  * ss: 8 OK
  * lumi: 19.4 OK
@@ -268,6 +276,7 @@ SUS13015:
  * orig:
    . limit_t2tt > t2tt_alt_combined_all_fulltoysxsec EL is cut off
 
+----
 SUS13016:
  * ss: 8 OK
  * lumi: 19.7 Ok
@@ -280,6 +289,7 @@ SUS13016:
  * orig:
    . limit_t1tttt > xsex_contann_n4b2y1_exp-obs-madb_smoothnew_mad3fg OK
 
+----
 SUS13017:
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -292,6 +302,7 @@ SUS13017:
  * orig:
    . limit_tchichipmhw > exclusion_wino2d_dow-jg-rg OK
 
+----
 SUS13018:
  * ss: 8 OK
  * lumi: 19.4 OK
@@ -304,6 +315,7 @@ SUS13018:
  * orig:
    . expectedlimit_t2bb > t2bbxsec OK
 
+----
 SUS13019:
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -317,11 +329,12 @@ SUS13019:
    . limit_t1bbbb > t1bbbb_mt2_xsec OK
    . limit_t1 > t1qqqq_mt2_interpolated_xsec hole in histogram?
    . limit_t2 + limit_t2_onesq > t2qq_mt2_xsec OK
-   . limit_t5whd200 > t5wh_ultimate_xsec OK, has additional 2sigma line
+   . limit_t5whd200 > t5wh_ultimate_xsec OK, but has additional 2sigma line
    . limit_t2bb > t2bb_mt2_xsec OK, 2sigma 
    . limit_t1tttt > t1tttt_mt2_xsec OK
    . limit_t2tt > t2tt_mt2_smooth_xsec OK
 
+----
 SUS13021:
  * ss: 8 OK
  * lumi: 19.5 OK 
@@ -332,8 +345,9 @@ SUS13021:
  * publishedData: True -> ??
  * axes: OK
  * orig:
-   . hist looks OK, but no EL although one is available on twiki
+   . hist looks OK, but no EL although one is available on PhysicsResultsSUS
 
+----
 SUS13022:
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -344,8 +358,9 @@ SUS13022:
  * publishedData: False OK
  * axes: NA
  * orig:
-   . /orig is empty, no data available on twiki
+   . /orig is empty, no data available on PhysicsResultsSUS
 
+----
 SUS13024:
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -358,10 +373,9 @@ SUS13024:
  * orig:
    . expectedlimit_t6tthhd175 > fig5a_sub1 OK
    . expectedlimit_t6ttzzd175 > fig5brangeleft Ok
-   . both plots from "alternative version of plots with limits on susy 
-   . parameters", new plots available under "interpretation
-   . for individual channels" on twiki
+   . both plots from "alternative version of plots with limits on susy parameters", new plots available under "interpretation for individual channels" on PhysicsResultsSUS
 
+----
 SUS14002:
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -372,8 +386,9 @@ SUS14002:
  * publishedData: False OK
  * axes: OK
  * orig:
-   . no hist in sms.py, although one is available with ELs on twiki!! ("exclusion_wino2d_ab-dme-dmm-dow-jg-rg-overlay_observed")
+   . no hist in sms.py, although one is available with ELs on PhysicsResultsSUS!! ("exclusion_wino2d_ab-dme-dmm-dow-jg-rg-overlay_observed")
 
+----
 SUS14011:
  * ss: 8 OK
  * lumi: 19.3 FALSE -> changed in convert.py 
@@ -384,4 +399,4 @@ SUS14011:
  * publishedData: False
  * axes: -> changed order in convert.py
  * orig:
-   . no histograms in sms.root, just EL although full plots available on twiki
+   . no histograms in sms.root, just EL although full plots with histogram available on PhysicsResultsSUS
