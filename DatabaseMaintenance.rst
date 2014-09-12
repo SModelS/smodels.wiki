@@ -1,6 +1,6 @@
 == 8TEV ==
 
- how to read this:
+=== how to read this: ===
  . "OK" means the value or plot in the database is up to date and can be found on PhysicsResultsSUS
  . "NA" means that there is no line for this information available in the info.txt, followed by "OK" the data is also not available on PhysicsResultsSUS
  . "no entry" means that there is a line reserved for example "publishedData", but it contains no value (just blanks)
