@@ -229,7 +229,7 @@ SUS13012:
    . expectedlimit_t1tttt > fig_7c EL changed
    . expectedlimit_t2 > fig_7a EL changed (cut off)
    . expectedlimit_t1 > fig_7b empty area in hist ? 
-   . additional SUS13012_XsecLimits_T5VV.root available on PhysicsResultsSUS
+   . additional SUS13012_!XsecLimits_T5VV.root available on PhysicsResultsSUS
 
 ----
 SUS13013:
