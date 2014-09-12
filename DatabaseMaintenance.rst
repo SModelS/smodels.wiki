@@ -6,7 +6,7 @@
  . "no entry" means that there is a line reserved for, for example "publishedData", but it contains no value (just blanks)
  . ">" means that the left hand side is the name of the plot/topology in the database while the right hand side is the name for the same plot on PhysicsResultsSUS
  . i hope the remaining notes are self-explanatory
- . notes like "-> corrected in convert.py" are not yet available on the server, but should be by next week (written on 12. Sept 2014)
+ . changes in database indicated by "-> corrected in convert.py" are not yet available on the server, but should be by next week (written on 12. Sept 2014)
 -------------------------------------------------------------------
 
 SUS12017:
