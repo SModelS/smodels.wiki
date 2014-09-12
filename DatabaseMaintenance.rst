@@ -1,0 +1,379 @@
+== 8TEV ==
+-------------------------------------------------------------------
+
+SUS12017:
+	ss : 8 OK
+	lumi: 10.5 OK
+	pas: SUS-12-017 OK
+	arxiv: 1212.6194 OK
+	publication: OK
+	URL: WRONG -> corrected in convert.py
+	publishedData: NA
+	axes: OK
+	orig:	-two histograms in in sms.root, more available on twiki
+		-same for exclusion lines (although model A1/ model B! etc...)
+		-in /orig T1ttt_lipstick.C has no match on twiki
+		-in /orig T1ttt_LimitsOnCarpet.C has no match on twiki
+		-T1tt_AcceptanceCarpet.root > fig10a
+		-no .C or .root files on twiki!, just .pdf and .png
+
+
+SUS12018:
+	ss:8 OK
+	lumi: 4.04 OK
+	pas: OK
+	arxiv: NA OK 	
+	publication: NA OK
+	URL: OK
+	publishedData: NA
+	axes: NA
+	orig:	-no data in /orig, no sms.root 
+
+SUS12022:
+	ss:8 OK
+	lumi: 9.2 OK
+	pas: SUS-12-022 OK
+	arxiv: NA OK
+	publication: NA OK
+	URL: OK
+	publishedData: True (?)
+	axes: -> ordering changed
+	orig:	-limit_tchiwz > exclusion_tchiwz OK, but additional line available called
+		 "observed 2l2j only" in twiki
+		-limit_tchipchimslepsnu050 > exclusion_tchipmslepnu changed
+		-limit_tchichipmslepstau005 > exclusion_tchislepsnu_2a_0_05 small
+		 changes in error line + additional line
+		-limit_tchichipmslepl005 > exclusion_tchislepsnu_2i_0_05 OK, but additional
+		 line "observed SS only"
+		-limit_tchichipmstaustau050 > exclusion_tchistausnu_0_5 changed
+		-limit_tslepslep > exclusion_tslepslep changed
+		-limit_tchichipmslepl095 > exclusion_tchislepsnu_2i_0_95 OK
+		-limit_tchichipmslepl050 > exclusion_tchislepsnu_2i_0_5 OK
+		-limit_tchichipmslepstau095 > exclusion_tchislepsnu_2a_0_95 changed
+		-limit_tchichipmslepstau050 > exclusion_tchislepsnu_2a_0_5 OK
+
+
+SUS12024:
+	ss:8 OK
+	lumi:19.4 OK
+	pas:SUS-12-024 OK
+	arxiv: OK
+	publication: OK
+	URL: OK
+	publishedData: True OK
+	axes: OK 
+	orig:	-limit_t5ttttlsp050 > t5ttttra2bxsec OK
+		-limit_t1bbbb > t1bbbb_exclusions_corrected OK
+		-limit_t1tttt > t1tttt_exclusions_corrected OK
+		-limit_t5ttttm11000 > t1r1rra2vxsec OK
+		-two additional plots available on twiki
+
+
+SUS12026: ?updated with more data above?
+	ss:8 OK
+	lumi: 9.2 OK
+	pas: SUS-12-026 OK
+	arxiv: NA OK
+	publication: NA
+	URL: OK
+	publishedData: True OK
+	axes: OK
+	orig:	-expectedlimit_t1tttt > curve_t1tttt_overlay_expected OK
+		-approved_contours_T1tttt.root from /orig is not available on twiki
+		-Limit_T1tttt.root OK (available on twiki)
+
+SUS12028:
+	ss: 8 OK
+	lumi: 11.7 OK
+	pas: SUS-12-028 OK
+	arxiv: OK
+	publication: OK
+	URL: OK
+	publishedData: True OK
+	axes:
+	orig:	-all plots are smoothened on twiki
+		-limit_t2bb > t2bb OK
+		-limit_t1bbbb > t1bbbb OK
+		-limit_t1tttt > t1tttt OK (edge in theory line is corrected on twiki)
+		-limit_t1 > t1 OK
+		-limit_t2tt > t2tt OK
+		-expectedlimitp1_t2 > t2 OK
+
+
+SUS13002:
+	ss: 8 OK
+	lumi: 19.5 OK
+	pas: SUS-13-002 OK
+	arxiv: NA ->http://arxiv.org/abs/1404.5801 added to convert.py
+	publication: NA / accepted by PRD 
+	URL: OK
+	publishedData: True OK
+	axes: OK
+	orig:	-expectedlimit_t1tttt > curve_t1tttt_overlay_observed OK
+		-expectedlimit_t6ttwwlsp050 > curve_t6ttww_overlay_observed OK
+
+		-Limit_T1tttt.root existiert
+		-Limit_T6ttWW.root existiert
+		-beide contours_T1tttt.root & contours_T6ttWW.root nicht in results
+		 (in convert.py aber auch nicht verwendet)
+
+SUS13004: !!!update above in SUS-14-011
+	ss: 8 OK
+	lumi: 19.3 OK
+	pas: SUS-13-004 OK
+	arxiv: NA OK
+	publication: NA OK
+	URL: OK
+	publishedData: True OK
+	axes: OK
+	orig:	-expectedlimitp1_t1bbbb > t1bbbbrazorxsec OK
+		-expectedlimitp1_t1tttt > t1ttttrazorxsec OK
+		-expectedlimitp1_t2tt > t2ttrazorxsec OK
+ 
+
+SUS13006:
+	ss: 8 OK 
+	lumi: 19.5 OK
+	pas: SUS-13-006 OK
+	arxiv: NA -> http://arxiv.org/abs/1405.7570 added to convert.py
+	publication: NA / accepted by EPJC
+	URL: OK
+	publishedData: True OK
+	axes: wrong order -> changed in convert.py 
+	orig:	-plots ok
+
+SUS13007:
+	ss: 8 ok
+	lumi: 19.3 OK
+	pas: SUS-13-007 OK
+	arxiv: OK
+	publication: OK
+	URL: OK
+	publishedData: True ??
+	axes: OK
+	orig:	-efficiency_T1tttt > combLimit_T1tttt_b.pdf EL Ok, but different histo
+		-new plots and EL on twiki available
+
+SUS13007LS:
+	no twiki entry
+
+SUS13008:
+	ss: 8 OK
+	lumi: 19.5 OK
+	pas: SUS-13-008
+	arxiv: no entry OK
+	publication: no entry OK
+	URL: OK
+	publishedData: True ??
+	axes: OK (?) LSP050 ?
+	orig:	-expectedlimit_t7btbtwwm3150 > T71503lbXSEC
+		-expectedlimit_t6ttwwx125 > T6x083lbXSEC
+		-expectedlimit_t6bbzzd110 > T6bbZZXSEC
+		-expectedlimit_t7btbtwwm3300 > T73003lbXSEC
+		-expectedlimit_t6ttwwlsp050 > T63lbXSEC changed
+		-expectedlimit_t5ttttlsp050 > T53lbXSEC
+		-expectedlimit_t1tttt > T13lbXSEC
+		-expectedlimit_t6ttwwx200 > T6x053lbXSEC
+		-expectedlimit_t1ttttpieter not available on twiki, but in /orig
+		
+SUS13009:
+	ss: 8 OK
+	lumi: 19.7 OK
+	pas: SUS-13-009 OK
+	arxiv: NA OK
+	publication: NA OK
+	URL: OK
+	publishedData: NA ??
+	axes: OK
+	orig:	-expectedlimit_t2fvttcc > limits_stopDM
+		 looks different, but OK according to VM
+
+
+SUS13011:
+	ss: 8 OK
+	lumi: 19.5 OK
+	pas: SUS-13-011
+	arxiv: OK
+	publication: OK
+ 	URL: OK
+	publishedData: True ??
+	axes: changed order in convert.py
+	orig:	-limit_t6bbww075 > fig10d error lines missing
+		-limit_t2tt > fig10a changed  (+ additional right handed top)
+		-limit_t6bbww025 > fig10b error lines
+		-limit_t6bbww050 > fig10c limit_t6... has line which is not available on 		 	 twiki
+
+SUS13012:
+	ss: 8 OK
+	lumi: 19.5 OK
+	pas: SUS-13-012 OK
+	arxiv: OK
+	publication: OK
+	URL: OK
+	publishedData: NA
+	axes: OK
+	orig:	-expectedlimit_t1tttt > fig_7c EL changed
+		-expectedlimit_t2 > fig_7a EL changed (cut off)
+		-expectedlimit_t1 > fig_7b empty area in hist ? 
+		-additional SUS13012_XsecLimits_T5VV.root available on twiki
+
+
+SUS13013:
+	ss: 8 OK
+	lumi: 19.5 OK
+	pas: SUS-13-013 OK
+	arxiv: OK
+	publication: OK
+	URL: OK
+	publishedData: False OK
+	axes: two entries ... which ordering? 
+	orig:	-expectedlimit_t7btbtwwm3150 unable to compare
+		-expectedlimit_t6ttwwx125 unable to compare
+		-expectedlimit_t5ww020 > figure7_c1a OK, smoothened on twiki
+		-expectedlimit_t7btbtwwm3300 unable to compare
+		-expectedlimit_T1tttt > Figure5_A1 OK
+		-expectedlimit_t5ww050 > Figure7_C1b OK
+		-unable to compare remaining 3 plots
+
+SUS13014:
+	ss: 8 OK
+	lumi: 19.5 FALSE (19.7 -> changed in convert.py)
+	pas: SUS-13-014 OK
+	arxiv: OK
+	publication: OK
+	URL: OK
+	publishedData: True
+	axes: no entries
+	orig:	-limit_??? (sic) > Excl_bin3_met-cs OK, but name should be changed
+
+SUS13015:
+	ss: 8 OK
+	lumi: 19.4 OK
+	pas: SUS-13-015 OK
+	arxiv: no entry OK
+	publication: no entry / OK
+	URL: OK
+	publishedData: NA
+	axes: OK
+	orig:	-limit_t2tt > t2tt_alt_combined_all_fulltoysxsec EL is cut off
+
+SUS13016:
+	ss: 8 OK
+	lumi: 19.7 Ok
+	pas: SUS-13-016 OK
+	arxiv: NA OK
+	publication: NA OK
+	URL: OK
+	publishedData: True OK
+	axes: OK
+	orig:	-limit_t1tttt > xsex_contann_n4b2y1_exp-obs-madb_smoothnew_mad3fg OK
+
+SUS13017:
+	ss: 8 OK
+	lumi: 19.5 OK
+	pas: SUS-13-017 OK
+	arxiv: NA OK
+	publication: NA OK
+	URL: OK
+	publishedData: True OK
+	axes: OK
+	orig:	-limit_tchichipmhw > exclusion_wino2d_dow-jg-rg OK
+
+SUS13018:
+	ss: 8 OK
+	lumi: 19.4 OK
+	pas: SUS-13-018 OK
+	arxiv: NA OK
+	publication: NA OK
+	URL: OK
+	publishedData: True OK
+	axes: OK
+	orig:	-expectedlimit_t2bb > t2bbxsec OK
+
+SUS13019:
+	ss: 8 OK
+	lumi: 19.5 OK
+	pas: SUS-13-019 OK
+	arxiv: NA OK
+	publication: NA OK
+	URL: OK
+	publishedData: True ??
+	axes: OK
+	orig:	-limit_t1bbbb > t1bbbb_mt2_xsec OK
+		-limit_t1 > t1qqqq_mt2_interpolated_xsec hole in histogram?
+		-limit_t2 + limit_t2_onesq > t2qq_mt2_xsec OK
+		-limit_t5whd200 > t5wh_ultimate_xsec OK, has additional 2sigma line
+		-limit_t2bb > t2bb_mt2_xsec OK, 2sigma 
+		-limit_t1tttt > t1tttt_mt2_xsec OK
+		-limit_t2tt > t2tt_mt2_smooth_xsec OK
+
+SUS13021:
+	ss: 8 OK
+	lumi: 19.5 OK 
+	pas: SUS-13-021 OK
+	arxiv: NA / nicht angelegt
+	publication: NA / nicht angelegt
+	URL: OK
+	publishedData: True -> ??
+	axes: OK
+	orig:	-hist looks OK, but no EL although one is available on twiki
+
+SUS13022:
+	ss: 8 OK
+	lumi: 19.5 OK
+	pas: SUS-13-022 OK
+	arxiv: NA OK
+	publication: NA OK
+	URL: wrong -> changed in convert.py
+	publishedData: False OK
+	axes: NA
+	orig:	-/orig is empty, no data available on twiki
+
+SUS13024:
+	ss: 8 OK
+	lumi: 19.5 OK
+	pas: SUS-13-024
+	arxiv: OK
+	publication: OK
+	URL: wrong -> changed in convert.py
+	publishedData: True OK
+	axes: OK
+	orig:	-expectedlimit_t6tthhd175 > fig5a_sub1 OK
+		-expectedlimit_t6ttzzd175 > fig5brangeleft Ok
+		-both plots from "alternative version of plots with limits on susy 
+		 parameters", new plots available under "interpretation
+		 for individual channels" on twiki
+
+SUS14002:
+	ss: 8 OK
+	lumi: 19.5 OK
+	pas: SUS-14-002 OK
+	arxiv: NA OK
+	publication: NA OK
+	URL: wrong -> changed in convert.py
+	publishedData: False OK
+	axes: OK
+	orig:	-no hist in sms.py, although one is available with ELs on twiki!! 		 	 (exclusion_wino2d_ab-dme-dmm-dow-jg-rg-overlay_observed)
+
+SUS14011:
+	ss: 8 OK
+	lumi: 19.3 FALSE -> changed in convert.py 
+	pas: SUS-14-011 Ok
+	arxiv: NA OK
+	publication: NA OK
+	URL: wrong ->  changed in convert.py
+	publishedData: False
+	axes: -> changed order in convert.py
+	orig:	-no histograms in sms.root, just EL although full plots available on twiki
+
+
+
+
+
+
+
+
+
+
+
+
