@@ -176,7 +176,7 @@ SUS13007LS:
 SUS13008:
  * ss: 8 OK
  * lumi: 19.5 OK
- * pas: SUS-13-008
+ * pas: SUS-13-008 OK
  * arxiv: no entry OK
  * publication: no entry OK
  * URL: OK
@@ -211,7 +211,7 @@ SUS13009:
 SUS13011:
  * ss: 8 OK
  * lumi: 19.5 OK
- * pas: SUS-13-011
+ * pas: SUS-13-011 OK
  * arxiv: OK
  * publication: OK
  * URL: OK
@@ -372,7 +372,7 @@ SUS13022:
 SUS13024:
  * ss: 8 OK
  * lumi: 19.5 OK
- * pas: SUS-13-024
+ * pas: SUS-13-024 OK
  * arxiv: OK
  * publication: OK
  * URL: wrong -> changed in convert.py
@@ -400,7 +400,7 @@ SUS14002:
 SUS14011:
  * ss: 8 OK
  * lumi: 19.3 FALSE -> changed in convert.py 
- * pas: SUS-14-011 Ok
+ * pas: SUS-14-011 OK
  * arxiv: NA OK
  * publication: NA OK
  * URL: wrong ->  changed in convert.py
