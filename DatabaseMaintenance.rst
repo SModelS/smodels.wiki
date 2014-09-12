@@ -11,12 +11,12 @@ SUS12017:
  * publishedData: NA
  * axes: OK
  * orig:	
-  -two histograms in in sms.root, more available on twiki
-  -same for exclusion lines (although model A1/ model B! etc...)
-  -in /orig T1ttt_lipstick.C has no match on twiki
-  -in /orig T1ttt_LimitsOnCarpet.C has no match on twiki
-  -T1tt_AcceptanceCarpet.root > fig10a
-  -no .C or .root files on twiki!, just .pdf and .png
+   -two histograms in in sms.root, more available on twiki
+   -same for exclusion lines (although model A1/ model B! etc...)
+   -in /orig T1ttt_lipstick.C has no match on twiki
+   -in /orig T1ttt_LimitsOnCarpet.C has no match on twiki
+   -T1tt_AcceptanceCarpet.root > fig10a
+   -no .C or .root files on twiki!, just .pdf and .png
 
 
 SUS12018:
@@ -366,8 +366,6 @@ SUS14011:
 	publishedData: False
 	axes: -> changed order in convert.py
 	orig:	-no histograms in sms.root, just EL although full plots available on twiki
-
-
 
 
 
