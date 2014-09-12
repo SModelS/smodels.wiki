@@ -3,7 +3,7 @@
 === how to read this: ===
  . "OK" means the value or plot in the database is up to date and can be found on PhysicsResultsSUS
  . "NA" means that there is no line for this information available in the info.txt, followed by "OK" the data is also not available on PhysicsResultsSUS
- . "no entry" means that there is a line reserved for example "publishedData", but it contains no value (just blanks)
+ . "no entry" means that there is a line reserved for, for example "publishedData", but it contains no value (just blanks)
  . ">" means that the left hand side is the name of the plot/topology in the database while the right hand side is the name for the same plot on PhysicsResultsSUS
  . i hope the remaining notes are self-explanatory
  . notes like "-> corrected in convert.py" are not yet available on the server, but should be by next week (written on 12. Sept 2014)
