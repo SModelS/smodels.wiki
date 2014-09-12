@@ -339,8 +339,8 @@ SUS13021:
  * ss: 8 OK
  * lumi: 19.5 OK 
  * pas: SUS-13-021 OK
- * arxiv: NA / nicht angelegt
- * publication: NA / nicht angelegt
+ * arxiv: NA OK
+ * publication: NA OK
  * URL: OK
  * publishedData: True -> ??
  * axes: OK
