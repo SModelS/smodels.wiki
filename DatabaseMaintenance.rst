@@ -16,7 +16,7 @@ SUS12017:
    . in /orig T1ttt_lipstick.C has no match on PhysicsResultsSUS
    . in /orig T1ttt_!LimitsOnCarpet.C has no match on PhysicsResultsSUS
    . T1tt_!AcceptanceCarpet.root > fig10a
-   . no .C or .root files on twiki!, just .pdf and .png
+   . no .C or .root files on PhysicsResultsSUS!, just .pdf and .png
 
 ----
 SUS12018:
@@ -83,7 +83,7 @@ SUS12026: ?updated with more data above?
  * orig:
    . expectedlimit_t1tttt > curve_t1tttt_overlay_expected OK
    . approved_contours_T1tttt.root from /orig is not available on PhysicsResultsSUS
-   . Limit_T1tttt.root OK (available on twiki and in /orig)
+   . Limit_T1tttt.root OK (available on PhysicsResultsSUS and in /orig)
 
 ----
 SUS12028:
@@ -162,7 +162,7 @@ SUS13007:
 
 ----
 SUS13007LS:
- * no twiki entry
+ * no PhysicsResultsSUS entry
 
 ----
 SUS13008:
