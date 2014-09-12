@@ -2,21 +2,21 @@
 -------------------------------------------------------------------
 
 SUS12017:
-* ss : 8 OK
-* lumi: 10.5 OK
-* pas: SUS-12-017 OK
-* arxiv: 1212.6194 OK
-* publication: OK
-* URL: WRONG -> corrected in convert.py
-* publishedData: NA
-* axes: OK
-* orig:	
- -two histograms in in sms.root, more available on twiki
- -same for exclusion lines (although model A1/ model B! etc...)
- -in /orig T1ttt_lipstick.C has no match on twiki
- -in /orig T1ttt_LimitsOnCarpet.C has no match on twiki
- -T1tt_AcceptanceCarpet.root > fig10a
- -no .C or .root files on twiki!, just .pdf and .png
+ * ss : 8 OK
+ * lumi: 10.5 OK
+ * pas: SUS-12-017 OK
+ * arxiv: 1212.6194 OK
+ * publication: OK
+ * URL: WRONG -> corrected in convert.py
+ * publishedData: NA
+ * axes: OK
+ * orig:	
+  -two histograms in in sms.root, more available on twiki
+  -same for exclusion lines (although model A1/ model B! etc...)
+  -in /orig T1ttt_lipstick.C has no match on twiki
+  -in /orig T1ttt_LimitsOnCarpet.C has no match on twiki
+  -T1tt_AcceptanceCarpet.root > fig10a
+  -no .C or .root files on twiki!, just .pdf and .png
 
 
 SUS12018:
@@ -366,8 +366,6 @@ SUS14011:
 	publishedData: False
 	axes: -> changed order in convert.py
 	orig:	-no histograms in sms.root, just EL although full plots available on twiki
-
-
 
 
 
