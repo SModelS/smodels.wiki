@@ -20,38 +20,37 @@ SUS12017:
 
 
 SUS12018:
-	ss:8 OK
-	lumi: 4.04 OK
-	pas: OK
-	arxiv: NA OK 	
-	publication: NA OK
-	URL: OK
-	publishedData: NA
-	axes: NA
-	orig:	-no data in /orig, no sms.root 
+ * ss:8 OK
+ * lumi: 4.04 OK
+ * pas: OK
+ * arxiv: NA OK 	
+ * publication: NA OK
+ * URL: OK
+ * publishedData: NA
+ * axes: NA
+ * orig:
+   . no data in /orig, no sms.root 
 
 SUS12022:
-	ss:8 OK
-	lumi: 9.2 OK
-	pas: SUS-12-022 OK
-	arxiv: NA OK
-	publication: NA OK
-	URL: OK
-	publishedData: True (?)
-	axes: -> ordering changed
-	orig:	-limit_tchiwz > exclusion_tchiwz OK, but additional line available called
-		 "observed 2l2j only" in twiki
-		-limit_tchipchimslepsnu050 > exclusion_tchipmslepnu changed
-		-limit_tchichipmslepstau005 > exclusion_tchislepsnu_2a_0_05 small
-		 changes in error line + additional line
-		-limit_tchichipmslepl005 > exclusion_tchislepsnu_2i_0_05 OK, but additional
-		 line "observed SS only"
-		-limit_tchichipmstaustau050 > exclusion_tchistausnu_0_5 changed
-		-limit_tslepslep > exclusion_tslepslep changed
-		-limit_tchichipmslepl095 > exclusion_tchislepsnu_2i_0_95 OK
-		-limit_tchichipmslepl050 > exclusion_tchislepsnu_2i_0_5 OK
-		-limit_tchichipmslepstau095 > exclusion_tchislepsnu_2a_0_95 changed
-		-limit_tchichipmslepstau050 > exclusion_tchislepsnu_2a_0_5 OK
+ * ss:8 OK
+ * lumi: 9.2 OK
+ * pas: SUS-12-022 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True (?)
+ * axes: -> ordering changed
+ * orig:
+   . limit_tchiwz > exclusion_tchiwz OK, but additional line available called "observed 2l2j only" in twiki
+   . limit_tchipchimslepsnu050 > exclusion_tchipmslepnu changed
+   . limit_tchichipmslepstau005 > exclusion_tchislepsnu_2a_0_05 small changes in error line + additional line
+   . limit_tchichipmslepl005 > exclusion_tchislepsnu_2i_0_05 OK, but additional line "observed SS only"
+   . limit_tchichipmstaustau050 > exclusion_tchistausnu_0_5 changed
+   . limit_tslepslep > exclusion_tslepslep changed
+   . limit_tchichipmslepl095 > exclusion_tchislepsnu_2i_0_95 OK
+   . limit_tchichipmslepl050 > exclusion_tchislepsnu_2i_0_5 OK
+   . limit_tchichipmslepstau095 > exclusion_tchislepsnu_2a_0_95 changed
+   . limit_tchichipmslepstau050 > exclusion_tchislepsnu_2a_0_5 OK
 
 
 SUS12024:
