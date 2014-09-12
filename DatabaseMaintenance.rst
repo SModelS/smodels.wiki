@@ -14,8 +14,8 @@ SUS12017:
    . two histograms in in sms.root, more available on twiki
    . same for exclusion lines (although model A1/ model B! etc...)
    . in /orig T1ttt_lipstick.C has no match on twiki
-   . in /orig T1ttt_LimitsOnCarpet.C has no match on twiki
-   . T1tt_AcceptanceCarpet.root > fig10a
+   . in /orig T1ttt_!LimitsOnCarpet.C has no match on twiki
+   . T1tt_!AcceptanceCarpet.root > fig10a
    . no .C or .root files on twiki!, just .pdf and .png
 
 
