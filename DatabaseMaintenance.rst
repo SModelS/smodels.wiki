@@ -54,154 +54,160 @@ SUS12022:
 
 
 SUS12024:
-	ss:8 OK
-	lumi:19.4 OK
-	pas:SUS-12-024 OK
-	arxiv: OK
-	publication: OK
-	URL: OK
-	publishedData: True OK
-	axes: OK 
-	orig:	-limit_t5ttttlsp050 > t5ttttra2bxsec OK
-		-limit_t1bbbb > t1bbbb_exclusions_corrected OK
-		-limit_t1tttt > t1tttt_exclusions_corrected OK
-		-limit_t5ttttm11000 > t1r1rra2vxsec OK
-		-two additional plots available on twiki
+ * ss:8 OK
+ * lumi:19.4 OK
+ * pas:SUS-12-024 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK 
+ * orig:
+   . limit_t5ttttlsp050 > t5ttttra2bxsec OK
+   . limit_t1bbbb > t1bbbb_exclusions_corrected OK
+   . limit_t1tttt > t1tttt_exclusions_corrected OK
+   . limit_t5ttttm11000 > t1r1rra2vxsec OK
+   . two additional plots available on twiki
 
 
 SUS12026: ?updated with more data above?
-	ss:8 OK
-	lumi: 9.2 OK
-	pas: SUS-12-026 OK
-	arxiv: NA OK
-	publication: NA
-	URL: OK
-	publishedData: True OK
-	axes: OK
-	orig:	-expectedlimit_t1tttt > curve_t1tttt_overlay_expected OK
-		-approved_contours_T1tttt.root from /orig is not available on twiki
-		-Limit_T1tttt.root OK (available on twiki)
+ * ss:8 OK
+ * lumi: 9.2 OK
+ * pas: SUS-12-026 OK
+ * arxiv: NA OK
+ * publication: NA
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:
+   . expectedlimit_t1tttt > curve_t1tttt_overlay_expected OK
+   . approved_contours_T1tttt.root from /orig is not available on twiki
+   . Limit_T1tttt.root OK (available on twiki and in /orig)
 
 SUS12028:
-	ss: 8 OK
-	lumi: 11.7 OK
-	pas: SUS-12-028 OK
-	arxiv: OK
-	publication: OK
-	URL: OK
-	publishedData: True OK
-	axes:
-	orig:	-all plots are smoothened on twiki
-		-limit_t2bb > t2bb OK
-		-limit_t1bbbb > t1bbbb OK
-		-limit_t1tttt > t1tttt OK (edge in theory line is corrected on twiki)
-		-limit_t1 > t1 OK
-		-limit_t2tt > t2tt OK
-		-expectedlimitp1_t2 > t2 OK
+ * ss: 8 OK
+ * lumi: 11.7 OK
+ * pas: SUS-12-028 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: True OK
+ * axes:
+ * orig:
+   . all plots are smoothened on twiki
+   . limit_t2bb > t2bb OK
+   . limit_t1bbbb > t1bbbb OK
+   . limit_t1tttt > t1tttt OK (edge in theory line is corrected on twiki)
+   . limit_t1 > t1 OK
+   . limit_t2tt > t2tt OK
+   . expectedlimitp1_t2 > t2 OK
 
 
 SUS13002:
-	ss: 8 OK
-	lumi: 19.5 OK
-	pas: SUS-13-002 OK
-	arxiv: NA ->http://arxiv.org/abs/1404.5801 added to convert.py
-	publication: NA / accepted by PRD 
-	URL: OK
-	publishedData: True OK
-	axes: OK
-	orig:	-expectedlimit_t1tttt > curve_t1tttt_overlay_observed OK
-		-expectedlimit_t6ttwwlsp050 > curve_t6ttww_overlay_observed OK
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-002 OK
+ * arxiv: NA ->http://arxiv.org/abs/1404.5801 added to convert.py
+ * publication: NA / accepted by PRD 
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:
+   . expectedlimit_t1tttt > curve_t1tttt_overlay_observed OK
+   . expectedlimit_t6ttwwlsp050 > curve_t6ttww_overlay_observed OK
 
-		-Limit_T1tttt.root existiert
-		-Limit_T6ttWW.root existiert
-		-beide contours_T1tttt.root & contours_T6ttWW.root nicht in results
-		 (in convert.py aber auch nicht verwendet)
 
 SUS13004: !!!update above in SUS-14-011
-	ss: 8 OK
-	lumi: 19.3 OK
-	pas: SUS-13-004 OK
-	arxiv: NA OK
-	publication: NA OK
-	URL: OK
-	publishedData: True OK
-	axes: OK
-	orig:	-expectedlimitp1_t1bbbb > t1bbbbrazorxsec OK
-		-expectedlimitp1_t1tttt > t1ttttrazorxsec OK
-		-expectedlimitp1_t2tt > t2ttrazorxsec OK
+ * ss: 8 OK
+ * lumi: 19.3 OK
+ * pas: SUS-13-004 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:
+   . expectedlimitp1_t1bbbb > t1bbbbrazorxsec OK
+   . expectedlimitp1_t1tttt > t1ttttrazorxsec OK
+   . expectedlimitp1_t2tt > t2ttrazorxsec OK
  
 
 SUS13006:
-	ss: 8 OK 
-	lumi: 19.5 OK
-	pas: SUS-13-006 OK
-	arxiv: NA -> http://arxiv.org/abs/1405.7570 added to convert.py
-	publication: NA / accepted by EPJC
-	URL: OK
-	publishedData: True OK
-	axes: wrong order -> changed in convert.py 
-	orig:	-plots ok
+ * ss: 8 OK 
+ * lumi: 19.5 OK
+ * pas: SUS-13-006 OK
+ * arxiv: NA -> http://arxiv.org/abs/1405.7570 added to convert.py
+ * publication: NA / accepted by EPJC
+ * URL: OK
+ * publishedData: True OK
+ * axes: wrong order -> changed in convert.py 
+ * orig:
+   . plots ok
 
 SUS13007:
-	ss: 8 ok
-	lumi: 19.3 OK
-	pas: SUS-13-007 OK
-	arxiv: OK
-	publication: OK
-	URL: OK
-	publishedData: True ??
-	axes: OK
-	orig:	-efficiency_T1tttt > combLimit_T1tttt_b.pdf EL Ok, but different histo
-		-new plots and EL on twiki available
+ * ss: 8 ok
+ * lumi: 19.3 OK
+ * pas: SUS-13-007 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: True ??
+ * axes: OK
+ * orig:
+   . efficiency_T1tttt > combLimit_T1tttt_b.pdf EL Ok, but different histo
+   . new plots and EL on twiki available
 
 SUS13007LS:
-	no twiki entry
+ * no twiki entry
 
 SUS13008:
-	ss: 8 OK
-	lumi: 19.5 OK
-	pas: SUS-13-008
-	arxiv: no entry OK
-	publication: no entry OK
-	URL: OK
-	publishedData: True ??
-	axes: OK (?) LSP050 ?
-	orig:	-expectedlimit_t7btbtwwm3150 > T71503lbXSEC
-		-expectedlimit_t6ttwwx125 > T6x083lbXSEC
-		-expectedlimit_t6bbzzd110 > T6bbZZXSEC
-		-expectedlimit_t7btbtwwm3300 > T73003lbXSEC
-		-expectedlimit_t6ttwwlsp050 > T63lbXSEC changed
-		-expectedlimit_t5ttttlsp050 > T53lbXSEC
-		-expectedlimit_t1tttt > T13lbXSEC
-		-expectedlimit_t6ttwwx200 > T6x053lbXSEC
-		-expectedlimit_t1ttttpieter not available on twiki, but in /orig
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-008
+ * arxiv: no entry OK
+ * publication: no entry OK
+ * URL: OK
+ * publishedData: True ??
+ * axes: OK (?) LSP050 ?
+ * orig:
+   . expectedlimit_t7btbtwwm3150 > T71503lbXSEC
+   . expectedlimit_t6ttwwx125 > T6x083lbXSEC
+   . expectedlimit_t6bbzzd110 > T6bbZZXSEC
+   . expectedlimit_t7btbtwwm3300 > T73003lbXSEC
+   . expectedlimit_t6ttwwlsp050 > T63lbXSEC changed
+   . expectedlimit_t5ttttlsp050 > T53lbXSEC
+   . expectedlimit_t1tttt > T13lbXSEC
+   . expectedlimit_t6ttwwx200 > T6x053lbXSEC
+   . expectedlimit_t1ttttpieter not available on twiki, but in /orig
 		
 SUS13009:
-	ss: 8 OK
-	lumi: 19.7 OK
-	pas: SUS-13-009 OK
-	arxiv: NA OK
-	publication: NA OK
-	URL: OK
-	publishedData: NA ??
-	axes: OK
-	orig:	-expectedlimit_t2fvttcc > limits_stopDM
-		 looks different, but OK according to VM
+ * ss: 8 OK
+ * lumi: 19.7 OK
+ * pas: SUS-13-009 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: NA ??
+ * axes: OK
+ * orig:
+   . expectedlimit_t2fvttcc > limits_stopDM
+   . looks different, but OK according to VM
 
 
 SUS13011:
-	ss: 8 OK
-	lumi: 19.5 OK
-	pas: SUS-13-011
-	arxiv: OK
-	publication: OK
- 	URL: OK
-	publishedData: True ??
-	axes: changed order in convert.py
-	orig:	-limit_t6bbww075 > fig10d error lines missing
-		-limit_t2tt > fig10a changed  (+ additional right handed top)
-		-limit_t6bbww025 > fig10b error lines
-		-limit_t6bbww050 > fig10c limit_t6... has line which is not available on 		 	 twiki
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-011
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: True ??
+ * axes: changed order in convert.py
+ * orig:
+   . limit_t6bbww075 > fig10d error lines missing
+   . limit_t2tt > fig10a changed  (+ additional right handed top)
+   . limit_t6bbww025 > fig10b error lines
+   . limit_t6bbww050 > fig10c limit_t6... has line which is not available on twiki
 
 SUS13012:
 	ss: 8 OK
