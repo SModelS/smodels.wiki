@@ -30,6 +30,23 @@
  * Installation / deployment [WW, WM]
  * Update wiki pages [WW]
 
+== Safety switches to be put ==
+ * When pythia and nllfast is not compiled, the SModelS error message should include this possibility as a hint. Right now I get 
+{{{ 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
+Traceback (most recent call last):
+  File "./run.py", line 96, in <module>
+    xsecs = xsecComputer.computeXSec(sqrts, 0, int(ioPar.nevts), slhafile)
+  File "/Users/kulkarni/smodels_io_ref_fixed/smodels/smodels/tools/xsecComputer.py", line 73, in computeXSec
+    loXsecs = crossSection.getXsecFromLHEFile(lheFile)
+  File "/Users/kulkarni/smodels_io_ref_fixed/smodels/smodels/theory/crossSection.py", line 555, in getXsecFromLHEFile
+    reader = lheReader.LheReader(lhefile)
+  File "/Users/kulkarni/smodels_io_ref_fixed/smodels/smodels/theory/lheReader.py", line 42, in __init__
+    self.file.seek(0)
+AttributeError: 'bool' object has no attribute 'seek'
+Suchitas-MacBook-Pro:smodels kulkarni$ 
+}}}
+I would like 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output to say 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output, presumably you forgot to compile pythia. 
+Also, run.py should handle this error properly and not give a traceback on screen. Put traceback in logfile. 
 == Tasks for later ==
  * Introduce pythia8 [VM]
  * Introduce !MicroMegas as an external tool [VM, WW]
