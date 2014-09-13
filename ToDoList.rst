@@ -32,7 +32,8 @@
 
 == Safety switches to be put ==
  * When pythia and nllfast is not compiled, the SModelS error message should include this possibility as a hint. Right now I get 
-{{{ 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
+{{{ 
+20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
 Traceback (most recent call last):
   File "./run.py", line 96, in <module>
     xsecs = xsecComputer.computeXSec(sqrts, 0, int(ioPar.nevts), slhafile)
