@@ -9,30 +9,37 @@
 
 ----------
 ATLAS_CONF_2013_047:
-----
 
+ * ss : 8 OK
+ * lumi: 20.3 OK
+ * pas: ATLAS-CONF-2013-047 OK
+ * arxiv: not available -> use CDS entry instead?
+ * URL: OK
+
+----
 ATLAS_CONF_2013_048:
-----
 
+----
 ATLAS_CONF_2013_049:
-----
 
+----
 ATLAS_CONF_2013_053:
-----
 
+----
 ATLAS_CONF_2013_061:
-----
 
+----
 ATLAS_CONF_2013_062:
-----
 
+----
 ATLAS_CONF_2013_065:
-----
 
+----
 ATLAS_CONF_2013_068:
-----
 
+----
 ATLAS_CONF_2013_089:
+
 ----
 ----------
 SUS12017:
