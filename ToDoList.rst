@@ -48,6 +48,7 @@ Suchitas-MacBook-Pro:smodels kulkarni$
 }}}
 I would like 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output to say 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output, presumably you forgot to compile pythia. [WW]
 Also, run.py should handle this error properly and not give a traceback on screen. Put traceback in logfile. 
+ * ./tools/xsecComputer.py, addXSecToFile does not check if the input file is and SLHA file. cross-sections can be written to the file only if the input file is an SLHA file. There should be an error message given in the file is not SLHA file. The current check only ensures existence of some input file and assumes it is SLHA format. 
 == Tasks for later ==
  * Introduce pythia8 [VM]
  * Introduce !MicroMegas as an external tool [VM, WW]
