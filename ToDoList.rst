@@ -46,7 +46,7 @@ Traceback (most recent call last):
 AttributeError: 'bool' object has no attribute 'seek'
 Suchitas-MacBook-Pro:smodels kulkarni$ 
 }}}
-I would like 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output to say 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output, presumably you forgot to compile pythia. 
+I would like 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output to say 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output, presumably you forgot to compile pythia. [WW]
 Also, run.py should handle this error properly and not give a traceback on screen. Put traceback in logfile. 
 == Tasks for later ==
  * Introduce pythia8 [VM]
