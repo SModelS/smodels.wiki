@@ -43,6 +43,9 @@ ATLAS_CONF_2013_047:
  * pas: ATLAS-CONF-2013-047 OK
  * arxiv: not available -> use CDS entry instead?
  * URL: OK
+ * axes: T1 OK, T2 OK, T5tctc OK, TGQ OK, T5WW 050 OK LSP060 ERROR(?), T6WW 050 OK LSP060 ERROR(?)
+ * orig:<<BR>>no exclusionlines available (but in database for TGQ, T2, T5WW -> where from?)<<BR>>all upper limit maps online and in database (but again, can we use the ones with LSP060, where the x-value is on the y-axes?)
+ * constraints: T5tctc is constraint to t plus jet but jet includes more then just c, right?
 
 ----
 ATLAS_CONF_2013_048:
