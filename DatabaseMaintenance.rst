@@ -8,6 +8,34 @@
  . changes in database indicated by "-> corrected in convert.py" are not yet available on the server, but should be by next week (written on 12. Sept 2014)
 
 ----------
+ATLAS_CONF_2012_105:
+
+----
+ATLAS_CONF_2012_166:
+
+----
+ATLAS_CONF_2013_001:
+
+----
+ATLAS_CONF_2013_007:
+
+----
+ATLAS_CONF_2013_024:
+
+----
+ATLAS_CONF_2013_025:
+
+----
+ATLAS_CONF_2013_028:
+
+----
+ATLAS_CONF_2013_035:
+
+----
+ATLAS_CONF_2013_036:
+
+----
+----------
 ATLAS_CONF_2013_047:
 
  * ss : 8 OK
