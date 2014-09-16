@@ -73,7 +73,7 @@ ATLAS_CONF_2013_048:
 
  * ss : 8 OK
  * lumi: 20.3 OK
- * pas: ATLAS-CONF-2013-087 OK
+ * pas: ATLAS-CONF-2013-048 OK
  * arxiv: not available -> use CDS entry instead?
  * URL: OK
  * axes: OK
@@ -81,11 +81,22 @@ ATLAS_CONF_2013_048:
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: -> added to info.txt
  * supersedes: -> added to info.txt
- * orig:<<BR>>no exclusionlines available
-limit histos are online
+ * orig:<<BR>>no exclusionlines available <<BR>> limit histos are online
 
 ----
 ATLAS_CONF_2013_049:
+
+ * ss : 8 OK
+ * lumi: 20.3 OK
+ * pas: ATLAS-CONF-2013-049 OK
+ * arxiv: not available -> use CDS entry instead?
+ * URL: OK
+ * axes: entries for TSlepSlepR and TSlepSlepL but no dictionaries although data is available
+ * checked: OK
+ * lastUpdate: 2014/09/16 -> added to info.txt
+ * superseded_by: -> added to info.txt
+ * supersedes: -> added to info.txt
+ * orig:<<BR>> no exclusionline for TChipChimSlepSnu <<BR>> exclusionline for TSlepSlep but not online (where from?)  <<BR>> limit histos are online (TChipChimSlepSnu was set to fb though it's pb -> fixed this)
 
 ----
 ATLAS_CONF_2013_053:
@@ -536,10 +547,10 @@ SUS14011:
  * orig:
   . no histograms in sms.root, just EL although full plots with histogram available on PhysicsResultsSUS
 
-
 == 2011 ==
--------------------
+----------
 SUS11003:
+
  * ss: 7 OK
  * lumi: 1.1 OK
  * pas: SUS-11-003 OK
@@ -549,14 +560,15 @@ SUS11003:
  * publishedData: NA
  * axes: NA
  * orig:
-   . limit_T1 > h_limit_T1_alphaT OK
-   . limit_T1 > h_limit_T2_alphaT OK
-   . limit_T5ZZ > h_limit_T5zz_alphaT_limit OK
-   . efficiency_T5ZZ > h_eff_T5zz_alphaT_efficiency OK
-   . two more efficiency maps available on !PhysicsResults (not in sms.root)
+  . limit_T1 > h_limit_T1_alphaT OK
+  . limit_T1 > h_limit_T2_alphaT OK
+  . limit_T5ZZ > h_limit_T5zz_alphaT_limit OK
+  . efficiency_T5ZZ > h_eff_T5zz_alphaT_efficiency OK
+  . two more efficiency maps available on !PhysicsResults (not in sms.root)
 
 ----
 SUS11004: Updated with full 2011 data and published (see above)
+
  * ss: 7 OK
  * lumi: 1.1 OK
  * pas: SUS-11-004 OK
@@ -566,13 +578,14 @@ SUS11004: Updated with full 2011 data and published (see above)
  * publishedData: NA
  * axes: NA
  * orig:
-   . limit_T1 > h_limitRA2_T1_best OK
-   . limit_T2 > h_limitRA2_T2_best OK
-   . limit_T5zz > h_limitR2_T5zz_best OK
-   . efficiency maps from sms.root cannot be found on !PhysicsResults
+  . limit_T1 > h_limitRA2_T1_best OK
+  . limit_T2 > h_limitRA2_T2_best OK
+  . limit_T5zz > h_limitR2_T5zz_best OK
+  . efficiency maps from sms.root cannot be found on !PhysicsResults
 
 ----
 SUS11005: Updated with full 2011 data and published (see above)
+
  * ss: 7 OK
  * lumi: 1.1 OK
  * pas: SUS-11-005 OK
@@ -582,11 +595,12 @@ SUS11005: Updated with full 2011 data and published (see above)
  * publishedData: NA
  * axes: NA
  * orig:
-   . limit_T1bbbb > h_limit_MT2b_T1bbbb OK
-   . efficiency_T1bbbb > h_eff_MT2b_T1bbbb OK
+  . limit_T1bbbb > h_limit_MT2b_T1bbbb OK
+  . efficiency_T1bbbb > h_eff_MT2b_T1bbbb OK
 
 ----
 SUS11006:
+
  * ss: 7 OK
  * lumi: 1.1 OK
  * pas: SUS-11-006
@@ -596,17 +610,18 @@ SUS11006:
  * publishedData: NA
  * axes: NA
  * orig:
-   . limit_T1bbbb > bestUL_T1bbbb_officialCLsCustom OK
-   . limit_T1tttt > h_limit_T1tttt EL changed!
-   . efficiency_T1bbbb > effAtBestUL_T1bbbb_officialCLsCustom OK
-   . efficiency_T1tttt > h_eff_RA2b_best_T1tttt OK
-   . bestsel_T1bbbb > bestSelection_T1bbbb_officialCLsCustom OK
-   . bestsel_T1tttt > h_eff_RA2b_best_T1tttt_sel OK
+  . limit_T1bbbb > bestUL_T1bbbb_officialCLsCustom OK
+  . limit_T1tttt > h_limit_T1tttt EL changed!
+  . efficiency_T1bbbb > effAtBestUL_T1bbbb_officialCLsCustom OK
+  . efficiency_T1tttt > h_eff_RA2b_best_T1tttt OK
+  . bestsel_T1bbbb > bestSelection_T1bbbb_officialCLsCustom OK
+  . bestsel_T1tttt > h_eff_RA2b_best_T1tttt_sel OK
 
 ----
 SUS11010: Updated with full 2011 data and published (see above) -> PhysicsResultsSUS110105fb
+
  * ss: 7 OK
- * lumi: 1.1 Wrong 
+ * lumi: 1.1 Wrong
  * pas: SUS-11-010
  * arxiv: NA Wrong
  * publication: NA Wrong
@@ -614,5 +629,5 @@ SUS11010: Updated with full 2011 data and published (see above) -> PhysicsResult
  * publishedData: NA
  * axes: NA
  * orig:
-   . limit_T1tttt > xSec_T1tttt_SS OK
-   . new plots available on PhysicsResultsSUS11010 and PhysicsResultsSUS110105fb
+  . limit_T1tttt > xSec_T1tttt_SS OK
+  . new plots available on PhysicsResultsSUS11010 and PhysicsResultsSUS110105fb
