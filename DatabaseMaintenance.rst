@@ -26,6 +26,20 @@ ATLAS_CONF_2012_105:
 ----
 ATLAS_CONF_2012_166:
 
+ * ss : 8 OK
+ * lumi: 13 OK
+ * pas: ATLAS-CONF-2012-166 OK
+ * arxiv: not available -> use CDS entry instead?
+ * contact: entry: ?
+ * URL: OK
+ * axes: OK
+ * checked: OK
+ * lastUpdate: 2014/09/16 -> added to info.txt
+ * superseded_by: ok
+ * supersedes: -> added to info.txt
+ * publisheddata: False --> added to info.txt
+ * orig:<<BR>>no digital data for limitHisto or ExclusionLines available (Data for limitHisto in orig, where are they from?)
+
 ----
 ATLAS_CONF_2013_001:
 
