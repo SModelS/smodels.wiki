@@ -1,4 +1,3 @@
-
 === how to read this: ===
  . "OK" means the value or plot in the database is up to date and can be found on PhysicsResultsSUS
  . "NA" means that there is no line for this information available in the info.txt, followed by "OK" the data is also not available on PhysicsResultsSUS
@@ -554,7 +553,7 @@ SUS11003:
    . limit_T1 > h_limit_T2_alphaT OK
    . limit_T5ZZ > h_limit_T5zz_alphaT_limit OK
    . efficiency_T5ZZ > h_eff_T5zz_alphaT_efficiency OK
-   . two more efficiency maps available on PhysicsResults (not in sms.root)
+   . two more efficiency maps available on !PhysicsResults (not in sms.root)
 
 ----
 SUS11004: Updated with full 2011 data and published (see above)
@@ -570,7 +569,7 @@ SUS11004: Updated with full 2011 data and published (see above)
    . limit_T1 > h_limitRA2_T1_best OK
    . limit_T2 > h_limitRA2_T2_best OK
    . limit_T5zz > h_limitR2_T5zz_best OK
-   . efficiency maps from sms.root cannot be found on PhysicsResults
+   . efficiency maps from sms.root cannot be found on !PhysicsResults
 
 ----
 SUS11005: Updated with full 2011 data and published (see above)
@@ -611,7 +610,7 @@ SUS11010: Updated with full 2011 data and published (see above) -> PhysicsResult
  * pas: SUS-11-010
  * arxiv: NA Wrong
  * publication: NA Wrong
- * URL: OK, but updated version exists on PhysicsResults
+ * URL: OK, but updated version exists on !PhysicsResults
  * publishedData: NA
  * axes: NA
  * orig:
