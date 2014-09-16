@@ -45,6 +45,7 @@ ATLAS_CONF_2013_047:
  * URL: OK
  * axes: OK
  * checked: OK
+ * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: -> added to info.txt
  * supersedes: -> added to info.txt
  * orig:<<BR>>no exclusionlines available (but in database for TGQ, T2, T5WW -> where from?)<<BR>>all upper limit maps online and in database (but for T6WWLSP060 and T5WWLSP060 we changed the y-axes from x-value to M2) -> added comment to info.txt
