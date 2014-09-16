@@ -21,8 +21,10 @@ ATLAS_CONF_2012_105:
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: -> added to info.txt
  * supersedes: -> added to info.txt
- * orig:<<BR>>no digital data for limitHisto available, but there is a T1ttt.txt file with limitHisto infos in the orig. Where the are from?
+ * orig:<<BR>>no digital data for limitHisto available, but there is a T1ttt.txt file with limitHisto infos in the orig. Where they are from?
+
 no digital data for Exclusionline available (exclusionline in sms.root pruduced by our one, not reproducible
+
 ----
 ATLAS_CONF_2012_166:
 
@@ -56,16 +58,31 @@ ATLAS_CONF_2013_047:
  * pas: ATLAS-CONF-2013-047 OK
  * arxiv: not available -> use CDS entry instead?
  * URL: OK
+ * checked: OK
+ * lastUpdate: 2014/09/16 -> added to info.txt
+ * superseded_by: -> added to info.txt
+ * supersedes: -> added to info.txt
+ * published data: True (is this OK when we derived the masses on the y-axis?)
+
+ * axes: OK
+ * orig:<<BR>>no exclusionlines available (but in database for TGQ, T2, T5WW -> where from?)<<BR>>all upper limit maps online and in database (but for T6WWLSP060 and T5WWLSP060 we changed the y-axis from x-value to M2) -> added comment to info.txt
+ * constraints: T5tctc is constraint to t plus jet but jet includes more then just c, right?
+
+----
+ATLAS_CONF_2013_048:
+
+ * ss : 8 OK
+ * lumi: 20.3 OK
+ * pas: ATLAS-CONF-2013-087 OK
+ * arxiv: not available -> use CDS entry instead?
+ * URL: OK
  * axes: OK
  * checked: OK
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: -> added to info.txt
  * supersedes: -> added to info.txt
- * orig:<<BR>>no exclusionlines available (but in database for TGQ, T2, T5WW -> where from?)<<BR>>all upper limit maps online and in database (but for T6WWLSP060 and T5WWLSP060 we changed the y-axes from x-value to M2) -> added comment to info.txt
- * constraints: T5tctc is constraint to t plus jet but jet includes more then just c, right?
-
-----
-ATLAS_CONF_2013_048:
+ * orig:<<BR>>no exclusionlines available
+limit histos are online
 
 ----
 ATLAS_CONF_2013_049:
