@@ -44,6 +44,9 @@ ATLAS_CONF_2013_047:
  * arxiv: not available -> use CDS entry instead?
  * URL: OK
  * axes: OK
+ * checked: OK
+ * superseded_by: -> added to info.txt
+ * supersedes: -> added to info.txt
  * orig:<<BR>>no exclusionlines available (but in database for TGQ, T2, T5WW -> where from?)<<BR>>all upper limit maps online and in database (but for T6WWLSP060 and T5WWLSP060 we changed the y-axes from x-value to M2) -> added comment to info.txt
  * constraints: T5tctc is constraint to t plus jet but jet includes more then just c, right?
 
