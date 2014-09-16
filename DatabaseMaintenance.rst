@@ -1,4 +1,4 @@
-== 8TEV ==
+
 === how to read this: ===
  . "OK" means the value or plot in the database is up to date and can be found on PhysicsResultsSUS
  . "NA" means that there is no line for this information available in the info.txt, followed by "OK" the data is also not available on PhysicsResultsSUS
@@ -8,6 +8,7 @@
  . changes in database indicated by "-> corrected in convert.py" are not yet available on the server, but should be by next week (written on 12. Sept 2014)
 
 ----------
+== ATLAS8TeV ==
 ATLAS_CONF_2012_105:
 
  * ss : 8 OK
@@ -106,6 +107,8 @@ ATLAS_CONF_2013_068:
 ATLAS_CONF_2013_089:
 
 ----
+
+== 8TEV ==
 ----------
 SUS12017:
 
@@ -533,3 +536,84 @@ SUS14011:
  * axes: -> changed order in convert.py
  * orig:
   . no histograms in sms.root, just EL although full plots with histogram available on PhysicsResultsSUS
+
+
+== 2011 ==
+-------------------
+SUS11003:
+ * ss: 7 OK
+ * lumi: 1.1 OK
+ * pas: SUS-11-003 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: NA
+ * axes: NA
+ * orig:
+   . limit_T1 > h_limit_T1_alphaT OK
+   . limit_T1 > h_limit_T2_alphaT OK
+   . limit_T5ZZ > h_limit_T5zz_alphaT_limit OK
+   . efficiency_T5ZZ > h_eff_T5zz_alphaT_efficiency OK
+   . two more efficiency maps available on PhysicsResults (not in sms.root)
+
+----
+SUS11004: Updated with full 2011 data and published (see above)
+ * ss: 7 OK
+ * lumi: 1.1 OK
+ * pas: SUS-11-004 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: NA
+ * axes: NA
+ * orig:
+   . limit_T1 > h_limitRA2_T1_best OK
+   . limit_T2 > h_limitRA2_T2_best OK
+   . limit_T5zz > h_limitR2_T5zz_best OK
+   . efficiency maps from sms.root cannot be found on PhysicsResults
+
+----
+SUS11005: Updated with full 2011 data and published (see above)
+ * ss: 7 OK
+ * lumi: 1.1 OK
+ * pas: SUS-11-005 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: NA
+ * axes: NA
+ * orig:
+   . limit_T1bbbb > h_limit_MT2b_T1bbbb OK
+   . efficiency_T1bbbb > h_eff_MT2b_T1bbbb OK
+
+----
+SUS11006:
+ * ss: 7 OK
+ * lumi: 1.1 OK
+ * pas: SUS-11-006
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: NA
+ * axes: NA
+ * orig:
+   . limit_T1bbbb > bestUL_T1bbbb_officialCLsCustom OK
+   . limit_T1tttt > h_limit_T1tttt EL changed!
+   . efficiency_T1bbbb > effAtBestUL_T1bbbb_officialCLsCustom OK
+   . efficiency_T1tttt > h_eff_RA2b_best_T1tttt OK
+   . bestsel_T1bbbb > bestSelection_T1bbbb_officialCLsCustom OK
+   . bestsel_T1tttt > h_eff_RA2b_best_T1tttt_sel OK
+
+----
+SUS11010: Updated with full 2011 data and published (see above) -> PhysicsResultsSUS110105fb
+ * ss: 7 OK
+ * lumi: 1.1 Wrong 
+ * pas: SUS-11-010
+ * arxiv: NA Wrong
+ * publication: NA Wrong
+ * URL: OK, but updated version exists on PhysicsResults
+ * publishedData: NA
+ * axes: NA
+ * orig:
+   . limit_T1tttt > xSec_T1tttt_SS OK
+   . new plots available on PhysicsResultsSUS11010 and PhysicsResultsSUS110105fb
