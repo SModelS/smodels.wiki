@@ -92,7 +92,7 @@ ATLAS_CONF_2013_049:
  * arxiv: not available -> use CDS entry instead?
  * URL: OK
  * axes: entries for TSlepSlepR and TSlepSlepL but no dictionaries although data is available
- * checked: OK
+ * checked: only TSlepSlep is checked
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: -> added to info.txt
  * supersedes: -> added to info.txt
