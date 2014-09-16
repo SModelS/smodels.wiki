@@ -97,6 +97,7 @@ ATLAS_CONF_2013_049:
  * superseded_by: -> added to info.txt
  * supersedes: -> added to info.txt
  * orig:<<BR>> no exclusionline for TChipChimSlepSnu <<BR>> exclusionline for TSlepSlep but not online (where from?)  <<BR>> limit histos are online (TChipChimSlepSnu was set to fb though it's pb -> fixed this)
+ * what's with the Chi to W model? There are upper limit maps in the paper.
 
 ----
 ATLAS_CONF_2013_053:
