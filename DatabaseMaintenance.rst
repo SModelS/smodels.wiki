@@ -21,9 +21,7 @@ ATLAS_CONF_2012_105:
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: -> added to info.txt
  * supersedes: -> added to info.txt
- * orig:<<BR>>no digital data for limitHisto available, but there is a T1ttt.txt file with limitHisto infos in the orig. Where they are from?
-
-no digital data for Exclusionline available (exclusionline in sms.root pruduced by our one, not reproducible
+ * orig:<<BR>>no digital data for limitHisto available, but there is a T1ttt.txt file with limitHisto infos in the orig. Where they are from? <<BR>> no digital data for Exclusionline available (exclusionline in sms.root pruduced by our one, not reproducible
 
 ----
 ATLAS_CONF_2012_166:
