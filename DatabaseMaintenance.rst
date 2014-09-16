@@ -21,8 +21,8 @@ ATLAS_CONF_2012_105:
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: -> added to info.txt
  * supersedes: -> added to info.txt
- * orig:<<BR>>no exclusionlines available (but in database for TGQ, T2, T5WW -> where from?)<<BR>>all upper limit maps online and in database (but for T6WWLSP060 and T5WWLSP060 we changed the y-axes from x-value to M2) -> added comment to info.txt
- * constraints: T5tctc is constraint to t plus jet but jet includes more then just c, right?
+ * orig:<<BR>>no digital data for limitHisto available, but there is a T1ttt.txt file with limitHisto infos in the orig. Where the are from?
+no digital data for Exclusionline available (exclusionline in sms.root pruduced by our one, not reproducible
 ----
 ATLAS_CONF_2012_166:
 
