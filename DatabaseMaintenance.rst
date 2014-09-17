@@ -80,6 +80,7 @@ ATLAS_CONF_2013_037:
  * publisheddata: False --> added to info.txt
  * comment: "" added to info.txt
  * orig:<<BR>>no digital data for limitHisto or ExclusionLines available (Data for limitHisto and exclusionLine in orig, where are they from?)
+
 ----
 ----------
 ATLAS_CONF_2013_047:
@@ -87,9 +88,9 @@ ATLAS_CONF_2013_047:
  * ss : 8 OK
  * lumi: 20.3 OK
  * pas: ATLAS-CONF-2013-047 OK
- * arxiv: not available -> use CDS entry instead?
+ * arxiv: not available
  * publication:  -> added to info.txt
- * URL: OK
+ * URL: OK added CDS entry
  * published data: True (is this OK when we derived the masses on the y-axis?)
  * axes: OK
  * orig:<<BR>>no exclusionlines available (but in database for TGQ, T2, T5WW -> where from?)<<BR>>all upper limit maps online and in database (but for T6WWLSP060 and T5WWLSP060 we changed the y-axis from x-value to M2) -> added comment to info.txt
@@ -98,15 +99,16 @@ ATLAS_CONF_2013_047:
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: -> added to info.txt
  * supersedes: -> added to info.txt
+
 ----
 ATLAS_CONF_2013_048:
 
  * ss : 8 OK
  * lumi: 20.3 OK
  * pas: ATLAS-CONF-2013-048 OK
- * arxiv: not available -> use CDS entry instead?
+ * arxiv: not available
  * publication:  -> added to info.txt
- * URL: OK
+ * URL: OK added CDS entry
  * published data: True
  * axes: OK
  * orig:<<BR>>no exclusionlines available <<BR>> limit histos are online
@@ -115,19 +117,18 @@ ATLAS_CONF_2013_048:
  * superseded_by: -> added to info.txt
  * supersedes: -> added to info.txt
 
-
 ----
 ATLAS_CONF_2013_049:
 
  * ss : 8 OK
  * lumi: 20.3 OK
  * pas: ATLAS-CONF-2013-049 OK
- * arxiv: not available -> use CDS entry instead?
+ * arxiv: not available
  * publication:  -> added to info.txt
- * URL: OK
+ * URL: OK added CDS entry
  * published data: True
  * axes: entries for TSlepSlepR and TSlepSlepL but no dictionaries although data is available
- * orig:<<BR>> no exclusionline for TChipChimSlepSnu <<BR>> exclusionline for TSlepSlep but not online (where from?)  <<BR>> limit histos are online (TChipChimSlepSnu was set to fb though it's pb -> fixed this) 
+ * orig:<<BR>> no exclusionline for TChipChimSlepSnu <<BR>> exclusionline for TSlepSlep but not online (where from?)  <<BR>> limit histos are online (TChipChimSlepSnu was set to fb though it's pb -> fixed this)
  * checked: only TSlepSlep is checked
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: -> added to info.txt
@@ -140,9 +141,9 @@ ATLAS_CONF_2013_053:
  * ss : 8 OK
  * lumi: 20.3 OK
  * pas: ATLAS-CONF-2013-049 OK
- * arxiv: not available -> use CDS entry instead?
+ * arxiv: not available
  * publication:  -> added to info.txt
- * URL: OK
+ * URL: OK added CDS entry
  * published data: True -> set to False
  * axes: OK
  * orig:<<BR>> nothing online, where are the limits for T2bb from?
@@ -151,10 +152,25 @@ ATLAS_CONF_2013_053:
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: SUSY-2013-05-> added to info.txt
  * supersedes: -> added to info.txt
- 
 
 ----
 ATLAS_CONF_2013_061:
+
+* ss: OK -> added units
+* lumi: OK -> added units
+* pas: ATLAS-CONF-2013-061 OK
+* arxiv: not available
+* publication: -> added to info.txt
+* URL: OK added CDS entry
+* published data: True -> set to False
+* axes: OK
+* orig:
+<<BRANCH>> histos online
+* comment: -> added to info.txt
+* checked: OK
+* lastUpdate: 2014/09/17 -> added to info.txt
+* superseded_by: -> added to info.txt
+* supersedes: -> added to info.txt
 
 ----
 ATLAS_CONF_2013_062:
