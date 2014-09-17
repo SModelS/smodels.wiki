@@ -36,7 +36,7 @@ ATLAS_CONF_2012_166:
  * axes: OK
  * checked: OK
  * lastUpdate: 2014/09/16 -> added to info.txt
- * superseded_by: ok
+ * superseded_by: ATLAS_2013_037 ok
  * supersedes: -> added to info.txt
  * publisheddata: False --> added to info.txt
  * orig:<<BR>>no digital data for limitHisto or ExclusionLines available (Data for limitHisto in orig, where are they from?)
@@ -65,6 +65,20 @@ ATLAS_CONF_2013_036:
 ----
 ATLAS_CONF_2013_037:
 
+ * ss : 8 TeV OK
+ * lumi: 20.7 fb-1 OK
+ * pas: ATLAS-CONF-2013-037 OK
+ * arxiv: not available -> use CDS entry instead?
+ * contact: OK
+ * URL: OK
+ * axes: OK
+ * checked: OK
+ * lastUpdate: 2014/09/16 -> added to info.txt
+ * superseded_by: SUSY_2013_15 added to info.txt
+ * supersedes: -> ATLAS_CONF_2013_037 added to info.txt
+ * publisheddata: False --> added to info.txt
+ * comment: "" added to info.txt
+ * orig:<<BR>>no digital data for limitHisto or ExclusionLines available (Data for limitHisto and exclusionLine in orig, where are they from?)
 ----
 ----------
 ATLAS_CONF_2013_047:
