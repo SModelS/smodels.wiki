@@ -27,8 +27,8 @@ ATLAS_CONF_2012_105:
 ----
 ATLAS_CONF_2012_166:
 
- * ss : 8 OK
- * lumi: 13 OK
+ * ss : 8.00 TeV OK
+ * lumi: 13.00 fb-1 OK
  * pas: ATLAS-CONF-2012-166 OK
  * arxiv: not available -> use CDS entry instead?
  * contact: entry: ?
@@ -39,6 +39,7 @@ ATLAS_CONF_2012_166:
  * superseded_by: ATLAS_2013_037 ok
  * supersedes: -> added to info.txt
  * publisheddata: False --> added to info.txt
+ * comment: "" added to info.txt
  * orig:<<BR>>no digital data for limitHisto or ExclusionLines available (Data for limitHisto in orig, where are they from?)
 
 ----
