@@ -8,37 +8,14 @@
 
 === what to do: ===
  . if lines are missing, please add them, so that every info.txt has the following content:
-    - ss: turn into string and add unit?    <<BR>>
-    - lumi: turn into string and add unit?    <<BR>>
-    - pas:    <<BR>>
-    - arxiv:  (not available?)   <<BR>>
-    - publication:  (not available?)   <<BR>>
-    - URL:  (empty string?)  <<BR>>
-    - published data: True/False    <<BR>>
-    - axes:    <<BR>>
-    - constraint:    <<BR>>
-    - comment: (empty string?)   <<BR>>
-    - checked:  (not yet assigned?)  <<BR>>
-    - contact:  (use ? or unknown or something else?)  <<BR>>
-    - lastUpdate: JJJJ/MM/DD    <<BR>>
-    - superseded_by:    <<BR>>
-    - supersedes:    <<BR>>
-    - private: True/False or yes/no or 1/0    <<BR>>
-    - prettyname: (not yet assigned?)   <<BR>>
-    - limit_unit:  (do we want this?)  <<BR>>
+  . - sqrts: turn into string and add unit?    <<BR>> - lumi: turn into string and add unit?    <<BR>> - pas:    <<BR>> - arxiv:  (not available?)   <<BR>> - publication:  (not available?)   <<BR>> - URL:  (empty string?)  <<BR>> - published data: True/False    <<BR>> - axes:    <<BR>> - constraint:    <<BR>> - comment: (empty string?)   <<BR>> - checked:  (not yet assigned?)  <<BR>> - contact:  (use ? or unknown or something else?)  <<BR>> - lastUpdate: JJJJ/MM/DD    <<BR>> - superseded_by:    <<BR>> - supersedes:    <<BR>> - private: True/False or yes/no or 1/0    <<BR>> - prettyname: (not yet assigned?)   <<BR>> - limit_unit:  (do we want this?)  <<BR>>
 
  . if you find the following:
-    - journal -> change to publication    <<BR>>
-    - private_topologies -> for the moment let's ignore this    <<BR>>
-    - x: -> can be removed, old stuff    <<BR>>
+  . - journal -> change to publication    <<BR>> - private_topologies -> for the moment let's ignore this    <<BR>> - x: -> can be removed, old stuff    <<BR>>
 
  . what about these guys:
-    - figures    <<BR>>
-    - order    <<BR>>
-    - dictionary    <<BR>>
-    - requires    <<BR>>
-    - missing    <<BR>>
-    - bibtex    <<BR>>
+  . - figures    <<BR>> - order    <<BR>> - dictionary    <<BR>> - requires    <<BR>> - missing    <<BR>> - bibtex    <<BR>>
+
 ----------
 == ATLAS8TeV ==
 ATLAS_CONF_2012_105:
