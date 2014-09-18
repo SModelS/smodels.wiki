@@ -233,6 +233,94 @@ ATLAS_CONF_2013_089:
  * comment: T5WWLSP060 and T6WWLSP060 originally have xvalue on y-axes, changed by us to M2 - there are more topologies (with more then three masses)
  * lastUpdate: 2014/09/18 -> added to info.txt
  * prettyname: OK
+
+----
+ATLAS_CONF_2013_093:
+ * ss: 8 OK
+ * lumi: 20.3 OK
+ * pas: ATLAS-CONF-2013-093 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:
+   . exclusion_TChiChipmHW > fig_08 slight changes in EL ?
+   . TChiChipmHW.data from /orig is up to date
+
+---
+SUSY_2013_04:
+ * ss: 8 OK
+ * lumi: 20.3 OK
+ * pas: SUSY-2013-04 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: Ok
+ * publishedData: NA -> changed to False in info.txt
+ * axes: OK
+ * orig:
+   . orig: T1tttt.txt was digitized by Suchi. the plot is on twiki, but cannot find official data
+   . several .root files available for exclusion lines on twiki
+ * checked: OK
+ * lastUpdate: 2014/09/18 -> added to info.txt
+
+---
+SUSY_2013_05:
+ * ss: 8 OK
+ * lumi: 20.1 OK
+ * pas: SUSY-2013-05 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: NA -> added False in info.txt
+ * axes: ? unsure if order has to be changed
+ * orig:
+   . T2bb.dat > Table 32 (Auxiliary Figure 4.) official data changed
+   . T6bbWWM1300.dat > Table 39 (Auxiliary Figure 9.) official data changed
+   . T6bbWWoffD005.dat > Table 37 (Auxiliary Figure 8A.) official data changed
+   . T6bbWWD005_exc.dat > is probably Figure 6, but not sure which table since data has changed
+   . T6bbWWD020_exc.dat > this graph looks very weird, cannot find match, but pobably one of Figures 6
+   . T6bbWWoffD020.dat > Table 38 (Auxiliary Figure 8B.) official data changed
+ * checked: OK
+ * lastUpdate: 2014/09/18 ->added to info.txt
+
+---
+SUSY_2013_08:
+ * ss: 8 
+ * lumi: 20.3 OK
+ * pas: SUSY-2013-08
+ * arxiv: NA -> added http://arxiv.org/abs/1403.5222 to info.txt
+ * publication: NA -> added http://link.springer.com/article/10.1140/epjc/s10052-014-2883-6 to info.txt
+ * URL: OK
+ * publishedData: NA -> added True in info.txt
+ * axes: OK
+ * orig:
+   . T6ttZZ:  plot looks changed, but data is the same
+   . exclusion_T6ttZZ.txt > Table 11 (Figure 4.) data OK
+   . exclusionm1_T6ttZZ.txt > Table 13 (Figure 4.) data OK
+   . exclusionp1_T6ttZZ.txt > Table 12 (Figure 4.) data OK
+   . expectedexclusionm1_T6ttZZ.txt > Table 10 (Figure 4.) data OK
+   . expectedexclusionp1_T6ttZZ.txt > Table 9 (Figure 4.) data OK
+   . expectedexclusion_T6ttZZ.txt > Table 8 (Figure 4.) data OK
+
+----
+SUSY_2013_09:
+
+----
+SUSY_2013_11:
+
+----
+SUSY_2013_12:
+
+----
+SUSY_2013_14:
+
+----
+SUSY_2013_15: 
+
+---
+SUSY_2013_19:
+
  __ __
 
 ----
