@@ -172,7 +172,18 @@ ATLAS_CONF_2013_061:
 
 ----
 ATLAS_CONF_2013_062:
-
+ * ss: OK
+ * lumi: OK
+ * pas: ATLAS-CONF-2013-062 OK
+ * URL: OK added CDS entry
+ * published data: True
+ * axes: OK
+ * orig: <<BRANCH>> histos online
+ * comment: "T5WWLSP060 and T6WWLSP060 originally have xvalue on y-axes, changed by us to M2" -> added to info.txt
+ * checked: OK
+ * lastUpdate: 2014/09/18 -> added to info.txt
+ * prettyname: OK
+ * why is T6bbWW offshell? Because CONF-note says: "mass difference between the lighter chargino and the LSP is 5 GeV (top) or 20 GeV (bottom)" means: M(Chargino)-M(LSP) < M(W)?
 ----
 ATLAS_CONF_2013_065:
 
