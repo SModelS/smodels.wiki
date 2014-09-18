@@ -166,7 +166,7 @@ ATLAS_CONF_2013_061:
  * URL: OK added CDS entry
  * published data: True -> set to False
  * axes: OK
- * orig: <<BR>> histos online
+ * orig: <<BR>> upper limits online <<BR>> no exclusionlines available
  * checked: OK
  * lastUpdate: 2014/09/17 -> added to info.txt
  * prettyname: OK
@@ -180,7 +180,7 @@ ATLAS_CONF_2013_062:
  * URL: OK added CDS entry
  * published data: True
  * axes: OK
- * orig: <<BR>> histos online
+ * orig: <<BR>> upper limits online <<BR>> no exclusionlines available
  * comment: "T5WWLSP060 and T6WWLSP060 originally have xvalue on y-axes, changed by us to M2" -> added to info.txt
  * checked: OK
  * lastUpdate: 2014/09/18 -> added to info.txt
@@ -196,7 +196,7 @@ ATLAS_CONF_2013_065:
  * URL: OK added CDS entry
  * published data: True
  * axes: OK
- * orig: <<BR>> histos online
+ * orig: <<BR>> upper limits online <<BR>> no exclusionlines available
  * comment: "T6bbWWM1300 combines the T6bbWW result from ATLAS-CONF-2013-065 and from ATLAS-CONF-2013-048" -> added to info.txt
  * checked: OK
  * lastUpdate: 2014/09/18 -> added to info.txt
@@ -228,7 +228,7 @@ ATLAS_CONF_2013_089:
  * URL: OK added CDS entry
  * published data: True
  * axes: OK
- * orig: histos online
+ * orig: <<BR>> upper limits online <<BR>> no exclusionlines available
  * checked: OK
  * comment: T5WWLSP060 and T6WWLSP060 originally have xvalue on y-axes, changed by us to M2 - there are more topologies (with more then three masses)
  * lastUpdate: 2014/09/18 -> added to info.txt
