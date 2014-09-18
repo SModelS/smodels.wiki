@@ -12,9 +12,7 @@
 
 . optional fields:
 
- . - arxiv:  ("not available" ?)   <<BR>> - publication:  ("not available" ?)   <<BR>> - URL:  (empty string?)   <<BR>>
-
-- comment: (empty string ?)   <<BR>> - contact:  (use "?" or "unknown" or something else?)  <<BR>> - superseded_by:  ("not yet" or something else?)  <<BR>> - supersedes: ("no" or "nothing" or something else?)   <<BR>>
+ . - arxiv:  ("not available" ?)   <<BR>> - publication:  ("not available" ?)   <<BR>> - URL:  (empty string?)   <<BR>> - comment: (empty string ?)   <<BR>> - contact:  (use "?" or "unknown" or something else?)  <<BR>> - superseded_by:  ("not yet" or something else?)  <<BR>> - supersedes: ("no" or "nothing" or something else?)   <<BR>>
 
  . if you find the following:
   . - journal -> change to publication    <<BR>> - private_topologies -> for the moment let's ignore this    <<BR>> - x: -> can be removed, old stuff    <<BR>>
