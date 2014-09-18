@@ -189,6 +189,18 @@ ATLAS_CONF_2013_062:
 
 ----
 ATLAS_CONF_2013_065:
+ * ss: OK
+ * lumi: OK
+ * pas: ATLAS-CONF-2013-065 OK
+ * URL: OK added CDS entry
+ * published data: True
+ * axes: OK
+ * orig: <<BR>> histos online
+ * comment: "T6bbWWM1300 combines the T6bbWW result from ATLAS-CONF-2013-065 and from ATLAS-CONF-2013-048" -> added to info.txt
+ * checked: OK
+ * lastUpdate: 2014/09/18 -> added to info.txt
+ * prettyname: OK
+ * what's with the T2tt same flavor resp. why do we use the opposite flavor as T2tt? in the CONF-note the present only the combination of OF and SF 
 
 ----
 ATLAS_CONF_2013_068:
