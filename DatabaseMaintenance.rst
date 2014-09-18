@@ -145,7 +145,7 @@ ATLAS_CONF_2013_053:
 
  * ss : 8 OK
  * lumi: 20.3 OK
- * pas: ATLAS-CONF-2013-049 OK
+ * pas: ATLAS-CONF-2013-053 OK
  * URL: OK added CDS entry
  * published data: True -> set to False
  * axes: OK
@@ -159,8 +159,8 @@ ATLAS_CONF_2013_053:
 ----
 ATLAS_CONF_2013_061:
 
- * ss: OK -> added units
- * lumi: OK -> added units
+ * ss: 8 OK -> added units
+ * lumi: 20.1 OK -> added units
  * pas: ATLAS-CONF-2013-061 OK
  * URL: OK added CDS entry
  * published data: True -> set to False
