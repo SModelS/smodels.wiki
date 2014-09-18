@@ -98,18 +98,20 @@ ATLAS_CONF_2013_047:
  * ss : 8 OK
  * lumi: 20.3 OK
  * pas: ATLAS-CONF-2013-047 OK
- * arxiv: not available
+ * arxiv:  -> added to info.txt
  * publication:  -> added to info.txt
  * URL: OK added CDS entry
  * published data: True (is this OK when we derived the masses on the y-axis?)
  * axes: OK
  * orig:<<BR>>no exclusionlines available (but in database for TGQ, T2, T5WW -> where from?)<<BR>>all upper limit maps online and in database (but for T6WWLSP060 and T5WWLSP060 we changed the y-axis from x-value to M2) -> added comment to info.txt
  * constraints: T5tctc is constraint to t plus jet but jet includes more then just c, right?
+ * comment: T5WWLSP060 and T6WWLSP060 originally have xvalue on y-axes, changed by us to M2 -> added to info.txt
  * checked: OK
+ * contact:  -> added to info.txt
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: -> added to info.txt
  * supersedes: -> added to info.txt
- * comment: T5WWLSP060 and T6WWLSP060 originally have xvalue on y-axes, changed by us to M2 -> added to info.txt
+ *
 
 ----
 ATLAS_CONF_2013_048:
