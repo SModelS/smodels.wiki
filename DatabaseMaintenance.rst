@@ -101,8 +101,6 @@ ATLAS_CONF_2013_047:
  * ss : 8 OK
  * lumi: 20.3 OK
  * pas: ATLAS-CONF-2013-047 OK
- * arxiv:  -> added to info.txt
- * publication:  -> added to info.txt
  * URL: OK added CDS entry
  * published data: True (is this OK when we derived the masses on the y-axis?)
  * axes: OK
@@ -110,11 +108,8 @@ ATLAS_CONF_2013_047:
  * constraints: T5tctc is constraint to t plus jet but jet includes more then just c, right?
  * comment: T5WWLSP060 and T6WWLSP060 originally have xvalue on y-axes, changed by us to M2 -> added to info.txt
  * checked: OK
- * contact:  -> added to info.txt
  * lastUpdate: 2014/09/16 -> added to info.txt
- * superseded_by: -> added to info.txt
- * supersedes: -> added to info.txt
- *
+ * prettyname: OK
 
 ----
 ATLAS_CONF_2013_048:
@@ -122,16 +117,13 @@ ATLAS_CONF_2013_048:
  * ss : 8 OK
  * lumi: 20.3 OK
  * pas: ATLAS-CONF-2013-048 OK
- * arxiv: not available
- * publication:  -> added to info.txt
  * URL: OK added CDS entry
  * published data: True
  * axes: OK
  * orig:<<BR>>no exclusionlines available <<BR>> limit histos are online
  * checked: OK
  * lastUpdate: 2014/09/16 -> added to info.txt
- * superseded_by: -> added to info.txt
- * supersedes: -> added to info.txt
+ * prettyname: OK
 
 ----
 ATLAS_CONF_2013_049:
@@ -139,16 +131,13 @@ ATLAS_CONF_2013_049:
  * ss : 8 OK
  * lumi: 20.3 OK
  * pas: ATLAS-CONF-2013-049 OK
- * arxiv: not available
- * publication:  -> added to info.txt
  * URL: OK added CDS entry
  * published data: True
  * axes: entries for TSlepSlepR and TSlepSlepL but no dictionaries although data is available
  * orig:<<BR>> no exclusionline for TChipChimSlepSnu <<BR>> exclusionline for TSlepSlep but not online (where from?)  <<BR>> limit histos are online (TChipChimSlepSnu was set to fb though it's pb -> fixed this)
  * checked: only TSlepSlep is checked
  * lastUpdate: 2014/09/16 -> added to info.txt
- * superseded_by: -> added to info.txt
- * supersedes: -> added to info.txt
+ * prettyname: OK
  * what's with the Chi to W model? There are upper limit maps in the paper.
 
 ----
@@ -157,8 +146,6 @@ ATLAS_CONF_2013_053:
  * ss : 8 OK
  * lumi: 20.3 OK
  * pas: ATLAS-CONF-2013-049 OK
- * arxiv: not available
- * publication:  -> added to info.txt
  * URL: OK added CDS entry
  * published data: True -> set to False
  * axes: OK
@@ -167,7 +154,6 @@ ATLAS_CONF_2013_053:
  * checked: only TSlepSlep is checked
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: SUSY-2013-05-> added to info.txt
- * supersedes: -> added to info.txt
 
 ----
 ATLAS_CONF_2013_061:
