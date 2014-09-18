@@ -6,6 +6,25 @@
  . i hope the remaining notes are self-explanatory
  . changes in database indicated by "-> corrected in convert.py" are not yet available on the server, but should be by next week (written on 12. Sept 2014)
 
+=== what to do: ===
+ . if lines are missing, please add them, so that every info.txt has the following content:
+    - ss:    
+    - lumi:
+    - pas:
+    - arxiv: 
+    - publication: 
+    - URL:
+    - published data: True/False
+    - axes:
+    - constraint:
+    - comment:
+    - checked:
+    - contact:
+    - lastUpdate: JJJJ/MM/DD
+    - superseded_by:
+    - supersedes:
+
+ . "NA" means that there is no l
 ----------
 == ATLAS8TeV ==
 ATLAS_CONF_2012_105:
