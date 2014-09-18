@@ -248,7 +248,7 @@ ATLAS_CONF_2013_093:
    . exclusion_TChiChipmHW > fig_08 slight changes in EL ?
    . TChiChipmHW.data from /orig is up to date
 
----
+----
 SUSY_2013_04:
  * ss: 8 OK
  * lumi: 20.3 OK
@@ -264,7 +264,7 @@ SUSY_2013_04:
  * checked: OK
  * lastUpdate: 2014/09/18 -> added to info.txt
 
----
+----
 SUSY_2013_05:
  * ss: 8 OK
  * lumi: 20.1 OK
@@ -284,7 +284,7 @@ SUSY_2013_05:
  * checked: OK
  * lastUpdate: 2014/09/18 ->added to info.txt
 
----
+----
 SUSY_2013_08:
  * ss: 8 
  * lumi: 20.3 OK
@@ -318,7 +318,7 @@ SUSY_2013_14:
 ----
 SUSY_2013_15: 
 
----
+----
 SUSY_2013_19:
 
  __ __
