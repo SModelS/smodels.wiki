@@ -121,6 +121,7 @@ ATLAS_CONF_2013_048:
  * published data: True
  * axes: OK
  * orig:<<BR>>no exclusionlines available <<BR>> limit histos are online
+ * comment: T6bbWWM1300 can also be found in ATLAS-CONF-2013-065 as combination -> added to info.txt
  * checked: OK
  * lastUpdate: 2014/09/16 -> added to info.txt
  * prettyname: OK
