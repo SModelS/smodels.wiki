@@ -189,6 +189,7 @@ ATLAS_CONF_2013_062:
 
 ----
 ATLAS_CONF_2013_065:
+
  * ss: OK
  * lumi: OK
  * pas: ATLAS-CONF-2013-065 OK
@@ -200,10 +201,22 @@ ATLAS_CONF_2013_065:
  * checked: OK
  * lastUpdate: 2014/09/18 -> added to info.txt
  * prettyname: OK
- * what's with the T2tt same flavor resp. why do we use the opposite flavor as T2tt? in the CONF-note the present only the combination of OF and SF 
+ * what's with the T2tt same flavor resp. why do we use the opposite flavor as T2tt? in the CONF-note the present only the combination of OF and SF
 
 ----
 ATLAS_CONF_2013_068:
+ * ss: 8 OK
+ * lumi: 20.3 OK
+ * pas: ATLAS-CONF-2013-068 OK
+ * URL: OK added CDS entry
+ * published data: False
+ * axes: no
+ * orig: empty
+ * checked: not yet assigned
+ * lastUpdate: 2014/09/18 -> added to info.txt
+ * prettyname: OK
+ * not sure if this topology is really T2cc
+ * there are no upper limits available, we only have the info.txt to remind us?
 
 ----
 ATLAS_CONF_2013_089:
