@@ -221,6 +221,19 @@ ATLAS_CONF_2013_068:
 ----
 ATLAS_CONF_2013_089:
 
+ * ss: 8 OK
+ * lumi: 20.3 OK
+ * pas: ATLAS-CONF-2013-089 OK
+ * URL: OK added CDS entry
+ * published data: True
+ * axes: OK
+ * orig: histos online
+ * checked: OK
+ * comment: T5WWLSP060 and T6WWLSP060 originally have xvalue on y-axes, changed by us to M2
+ * lastUpdate: 2014/09/18 -> added to info.txt
+ * prettyname: OK
+ __________________
+
 ----
 
 == 8TEV ==
