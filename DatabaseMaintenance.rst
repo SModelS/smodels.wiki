@@ -154,6 +154,7 @@ ATLAS_CONF_2013_053:
  * checked: only TSlepSlep is checked
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: SUSY-2013-05-> added to info.txt
+ * prettyname: OK
 
 ----
 ATLAS_CONF_2013_061:
@@ -161,17 +162,13 @@ ATLAS_CONF_2013_061:
  * ss: OK -> added units
  * lumi: OK -> added units
  * pas: ATLAS-CONF-2013-061 OK
- * arxiv: not available
- * publication: -> added to info.txt
  * URL: OK added CDS entry
  * published data: True -> set to False
  * axes: OK
  * orig: <<BR>> histos online
- * comment: -> added to info.txt
  * checked: OK
  * lastUpdate: 2014/09/17 -> added to info.txt
- * superseded_by: -> added to info.txt
- * supersedes: -> added to info.txt
+ * prettyname: OK
 
 ----
 ATLAS_CONF_2013_062:
