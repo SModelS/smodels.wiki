@@ -342,7 +342,7 @@ SUSY_2013_11:
    . TChiWZ > Table 64 data OK
    . TSlepSlep > seperate tables for lL, lR, and lLR. if one of these tables has been used, data has changed on twiki
  * checked: no entry
- * lastUpdate: 2014/09/19
+ * lastUpdate: 2014/09/19 ->added to convert.py
 
 ----
 SUSY_2013_12:
