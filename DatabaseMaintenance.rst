@@ -305,9 +305,44 @@ SUSY_2013_08:
 
 ----
 SUSY_2013_09:
+ * ss: 8 OK 
+ * lumi: 20.3 OK
+ * pas: SUSY-2013-09 OK
+ * arxiv: NA -> added http://arxiv.org/abs/1404.2500 to convert.py
+ * publication: NA -> added http://link.springer.com/article/10.1007/JHEP06(2014)035 to convert.py
+ * URL: OK
+ * publishedData: NA -> added True to convert.py
+ * axes: OK
+ * orig:
+   . T1tttt > Table 39 OK
+   . T5tctc > Table 40  OK
+   . T5WW > Table 38 OK
+   . T6ttWW050 > Table 43 OK
+   . T6ttWWLSP060 > Table 41 OK
+   . T7btbtWWLSP060 > Table 46 OK
+   . T7WWZZ > Table 45 OK
+   . T8WWZZ > Table 36 OK
+   . some additional tables are available on twiki
+ * checked: not assigned
+ * lastUpdate: 2014/09/19 ->added to info.txt
 
 ----
 SUSY_2013_11:
+ * ss: 8 OK
+ * lumi: 20.3 OK
+ * pas: SUSY-2013-11 OK
+ * arxiv: NA -> added http://arxiv.org/abs/1403.5294 to convert.py
+ * publication: NA -> added http://link.springer.com/article/10.1007/JHEP05(2014)071 to convert.py
+ * URL: OK
+ * publishedData: NA -> added False to convert.py
+ * axes: OK
+ * orig:
+   . TChipChimSlepsnu > Table 63 additional datapoints on twiki
+   . TChiWW > Table 62 data OK
+   . TChiWZ > Table 64 data OK
+   . TSlepSlep > seperate tables for lL, lR, and lLR. if one of these tables has been used, data has changed on twiki
+ * checked: no entry
+ * lastUpdate: 2014/09/19
 
 ----
 SUSY_2013_12:
