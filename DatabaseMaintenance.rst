@@ -8,10 +8,10 @@
 
 === what to do: ===
  . if lines are missing, please add them, so that every info.txt has the following content:
-  . - sqrts: turn into string and add unit?    <<BR>> - lumi: turn into string and add unit?    <<BR>> - pas:    <<BR>> - published data: True/False    <<BR>> - axes:    <<BR>> - constraint:  one line for every topology  <<BR>> - condition:  one line for every topology  <<BR>>  - fuzzycondition:  one line for every topology  <<BR>>  - category:  one line for every topology  <<BR>> - checked:  ("not yet assigned" ?)  <<BR>> - lastUpdate: JJJJ/MM/DD    <<BR>> - private: True/False or yes/no or 1/0    <<BR>> - prettyname: (use the PAS )   <<BR>> - limit_unit:  (do we want this?)  <<BR>>
+  . - sqrts: turn into string and add unit?    <<BR>> - lumi: turn into string and add unit?    <<BR>> - pas:    <<BR>> - URL: <<BR>> - published data: True/False    <<BR>> - axes:    <<BR>> - constraint:  one line for every topology  <<BR>> - condition:  one line for every topology  <<BR>>  - fuzzycondition:  one line for every topology  <<BR>>  - category:  one line for every topology  <<BR>> - checked:  ("not yet assigned" ?)  <<BR>> - lastUpdate: JJJJ/MM/DD    <<BR>> - private: True/False or yes/no or 1/0    <<BR>> - prettyname: (use the PAS )   <<BR>> - limit_unit:  (do we want this?)  <<BR>>
 
  . optional fields:
-  . - arxiv:    <<BR>> - publication:  <<BR>> - URL:    <<BR>> - comment:    <<BR>> - contact:   <<BR>> - superseded_by:   <<BR>> - supersedes:    <<BR>>
+  . - arxiv:    <<BR>> - publication:     <<BR>> - comment:    <<BR>> - contact:   <<BR>> - superseded_by:   <<BR>> - supersedes:    <<BR>>
 
  . if you find the following:
   . - journal -> change to publication    <<BR>> - private_topologies -> for the moment let's ignore this    <<BR>> - x: -> can be removed, old stuff    <<BR>> - dictionary: -> can be removed, old stuff     <<BR>>
