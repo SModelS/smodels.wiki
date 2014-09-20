@@ -27,13 +27,10 @@ ATLAS_CONF_2012_105:
  * lumi: 5.8 OK
  * pas: ATLAS-CONF-2012-105 OK
  * arxiv: not available -> use CDS entry instead?
- * contact: entry: ?
  * URL: OK
  * axes: OK
  * checked: OK
  * lastUpdate: 2014/09/16 -> added to info.txt
- * superseded_by: -> added to info.txt
- * supersedes: -> added to info.txt
  * publisheddata: False --> added to info.txt
  * orig:<<BR>>no digital data for limitHisto available, but there is a T1ttt.txt file with limitHisto infos in the orig. Where they are from? <<BR>> no digital data for Exclusionline available (exclusionline in sms.root pruduced by our one, not reproducible
 
@@ -44,15 +41,12 @@ ATLAS_CONF_2012_166:
  * lumi: 13.00 fb-1 OK
  * pas: ATLAS-CONF-2012-166 OK
  * arxiv: not available -> use CDS entry instead?
- * contact: entry: ?
  * URL: OK
  * axes: OK
  * checked: OK
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: ATLAS_2013_037 ok
- * supersedes: -> added to info.txt
  * publisheddata: False --> added to info.txt
- * comment: "" added to info.txt
  * orig:<<BR>>no digital data for limitHisto or ExclusionLines available (Data for limitHisto in orig, where are they from?)
 
 ----
