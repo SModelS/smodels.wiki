@@ -82,10 +82,8 @@ ATLAS_CONF_2013_037:
  * axes: OK
  * checked: OK
  * lastUpdate: 2014/09/16 -> added to info.txt
- * superseded_by: SUSY_2013_15 added to info.txt
  * supersedes: -> ATLAS_CONF_2013_037 added to info.txt
  * publisheddata: False --> added to info.txt
- * comment: "" added to info.txt
  * orig:<<BR>>no digital data for limitHisto or ExclusionLines available (Data for limitHisto and exclusionLine in orig, where are they from?)
 
 ----
