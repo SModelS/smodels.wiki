@@ -287,9 +287,10 @@ SUSY_2013_04:
  * orig:
   . orig: T1tttt.txt was digitized by Suchi. the plot is on twiki, but cannot find official data
   . several .root files available for exclusion lines on twiki
-  . '' -> not on the twiki but on HepData, copied Multijet_Gtt_limits.root (T1tttt) and Multijet_GttOnShell_limits.root (T5tttt) to /orig but not implemented yet ''
+  . '' -> not on the twiki but on HepData, copied Multijet_Gtt_limits.root (T1tttt) and Multijet_GttOnShell_limits.root (T5tttt) to /orig but not implemented yet (VM)''
+  . ''-> on twiki there are upper limits for T5WW050 too, but one has to digitize them by hand'' ''(VM)''
   .
- '' * comment: there are exclusion lines for T5WWLSP060 and T5WW050, T5tttt (on shell) and T1tttt (off shell) -> added to info.txt ''
+ '' * comment: there are exclusion lines for T5WWLSP060 and T5WW050, T5tttt (on shell) and T1tttt (off shell) -> added to info.txt ''''(VM)''
  * checked: OK
  * lastUpdate: 2014/09/18 -> added to info.txt
 
