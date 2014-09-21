@@ -63,7 +63,7 @@ ATLAS_CONF_2012_166:
  * lastUpdate: 2014/09/16 -> added to info.txt
  * superseded_by: SUSY_2013_005 ok
  * publisheddata: False --> added to info.txt
- * orig:<<BR>>no digital data for limitHisto or ExclusionLines available (Data for limitHisto in orig, where are they from?)
+ * orig:<<BR>>no digital data for limitHisto or ExclusionLines available, There is something wirred with the datafiles in orig, official data needed for cross-checking 
 
 ----
 ATLAS_CONF_2013_007:
