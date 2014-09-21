@@ -52,6 +52,19 @@ ATLAS_CONF_2012_166:
 ----
 ATLAS_CONF_2013_001:
 
+ATLAS_CONF_2012_166:
+
+ * ss : 8.00 TeV OK
+ * lumi: 12.80 fb-1 OK
+ * pas: ATLAS-CONF-2013-001 OK
+ * URL: OK
+ * axes: OK
+ * checked: OK
+ * lastUpdate: 2014/09/16 -> added to info.txt
+ * superseded_by: SUSY_2013_005 ok
+ * publisheddata: False --> added to info.txt
+ * orig:<<BR>>no digital data for limitHisto or ExclusionLines available (Data for limitHisto in orig, where are they from?)
+
 ----
 ATLAS_CONF_2013_007:
 
