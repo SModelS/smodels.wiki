@@ -77,7 +77,6 @@ ATLAS_CONF_2013_007:
  * comment: ... added to info.txt (found on conf-note)
  * orig:<<BR>>no digital data for limitHisto or ExclusionLines available, (data in orig, where the are from?)
 
-
 ----
 ATLAS_CONF_2013_024:
 
@@ -288,6 +287,8 @@ SUSY_2013_04:
  * orig:
   . orig: T1tttt.txt was digitized by Suchi. the plot is on twiki, but cannot find official data
   . several .root files available for exclusion lines on twiki
+  . -> not on the twiki but on HepData, copied Multijet_Gtt_limits.root (T1tttt) and Multijet_GttOnShell_limits.root (T5tttt) to /orig but not implemented yet
+ * comment: there are exclusion lines for T5WWLSP060 and T5WW050, T5tttt (on shell) and T1tttt (off shell) (VM)
  * checked: OK
  * lastUpdate: 2014/09/18 -> added to info.txt
 
@@ -411,8 +412,6 @@ __ SUS12017: __
   . __T1tt_!AcceptanceCarpet.root > fig10a __
   . __no .C or .root files on PhysicsResultsSUS!, just .pdf and .png __
 
-
-
 ----
 __ SUS12018: __
 
@@ -425,8 +424,6 @@ __ SUS12018: __
  * __publishedData: NA __
  * __axes: NA __
  * __orig:   . no data in /orig, no sms.root __
-
-
 
 ----
 __ SUS12022: __
@@ -450,8 +447,6 @@ __ SUS12022: __
   . __limit_tchichipmslepstau095 > exclusion_tchislepsnu_2a_0_95 changed __
   . __limit_tchichipmslepstau050 > exclusion_tchislepsnu_2a_0_5 OK __
 
-
-
 ----
 __ SUS12024: __
 
@@ -469,8 +464,6 @@ __ SUS12024: __
   . __limit_t5ttttm11000 > t1r1rra2vxsec OK __
   . __two additional plots available on PhysicsResultsSUS __
 
-
-
 ----
 __ SUS12026: ?updated with more data above? __
 
@@ -485,8 +478,6 @@ __ SUS12026: ?updated with more data above? __
  * __orig:   . expectedlimit_t1tttt > curve_t1tttt_overlay_expected OK __
   . __approved_contours_T1tttt.root from /orig is not available on PhysicsResultsSUS __
   . __Limit_T1tttt.root OK (available on PhysicsResultsSUS and in /orig) __
-
-
 
 ----
 __ SUS12028: __
@@ -507,8 +498,6 @@ __ SUS12028: __
   . __limit_t2tt > t2tt OK __
   . __expectedlimitp1_t2 > t2 OK __
 
-
-
 ----
 __ SUS13002: __
 
@@ -522,8 +511,6 @@ __ SUS13002: __
  * __axes: OK __
  * __orig:   . expectedlimit_t1tttt > curve_t1tttt_overlay_observed OK __
   . __expectedlimit_t6ttwwlsp050 > curve_t6ttww_overlay_observed OK __
-
-
 
 ----
 __ SUS13004: !!!update above in SUS-14-011 __
@@ -540,8 +527,6 @@ __ SUS13004: !!!update above in SUS-14-011 __
   . __expectedlimitp1_t1tttt > t1ttttrazorxsec OK __
   . __expectedlimitp1_t2tt > t2ttrazorxsec OK __
 
-
-
 ----
 __ SUS13006: __
 
@@ -554,8 +539,6 @@ __ SUS13006: __
  * __publishedData: True OK __
  * __axes: wrong order -> changed in convert.py __
  * __orig:   . plots ok __
-
-
 
 ----
 __ SUS13007: __
@@ -570,8 +553,6 @@ __ SUS13007: __
  * __axes: OK __
  * __orig:   . efficiency_T1tttt > combLimit_T1tttt_b.pdf EL Ok, but different histo on PhysicsResultsSUS __
   . __new plots and EL on PhysicsResultsSUS available __
-
-
 
 ----
 __ SUS13007LS: __
@@ -599,8 +580,6 @@ __ SUS13008: __
   . __expectedlimit_t6ttwwx200 > T6x053lbXSEC __
   . __expectedlimit_t1ttttpieter not available on PhysicsResultsSUS, but in /orig __
 
-
-
 ----
 __ SUS13009: __
 
@@ -614,8 +593,6 @@ __ SUS13009: __
  * __axes: OK __
  * __orig:   . expectedlimit_t2fvttcc > limits_stopDM __
   . __looks different, but OK according to VM __
-
-
 
 ----
 __ SUS13011: __
@@ -633,8 +610,6 @@ __ SUS13011: __
   . __limit_t6bbww025 > fig10b error lines __
   . __limit_t6bbww050 > fig10c limit_t6... has line which is not available on PhysicsResultsSUS __
 
-
-
 ----
 __ SUS13012: __
 
@@ -650,8 +625,6 @@ __ SUS13012: __
   . __expectedlimit_t2 > fig_7a EL changed (cut off) __
   . __expectedlimit_t1 > fig_7b empty area in hist ? __
   . __additional SUS13012_!XsecLimits_T5VV.root available on PhysicsResultsSUS __
-
-
 
 ----
 __ SUS13013: __
@@ -672,8 +645,6 @@ __ SUS13013: __
   . __expectedlimit_t5ww050 > Figure7_C1b OK __
   . __unable to compare remaining 3 plots __
 
-
-
 ----
 __ SUS13014: __
 
@@ -686,8 +657,6 @@ __ SUS13014: __
  * __publishedData: True __
  * __axes: no entries __
  * __orig:   . limit_??? (sic) > Excl_bin3_met-cs OK, but name should be changed __
-
-
 
 ----
 __ SUS13015: __
@@ -702,8 +671,6 @@ __ SUS13015: __
  * __axes: OK __
  * __orig:   . limit_t2tt > t2tt_alt_combined_all_fulltoysxsec EL is cut off __
 
-
-
 ----
 __ SUS13016: __
 
@@ -716,8 +683,6 @@ __ SUS13016: __
  * __publishedData: True OK __
  * __axes: OK __
  * __orig:   . limit_t1tttt > xsex_contann_n4b2y1_exp-obs-madb_smoothnew_mad3fg OK __
-
-
 
 ----
 __ SUS13017: __
@@ -732,8 +697,6 @@ __ SUS13017: __
  * __axes: OK __
  * __orig:   . limit_tchichipmhw > exclusion_wino2d_dow-jg-rg OK __
 
-
-
 ----
 __ SUS13018: __
 
@@ -746,8 +709,6 @@ __ SUS13018: __
  * __publishedData: True OK __
  * __axes: OK __
  * __orig:   . expectedlimit_t2bb > t2bbxsec OK __
-
-
 
 ----
 __ SUS13019: __
@@ -768,8 +729,6 @@ __ SUS13019: __
   . __limit_t1tttt > t1tttt_mt2_xsec OK __
   . __limit_t2tt > t2tt_mt2_smooth_xsec OK __
 
-
-
 ----
 __ SUS13021: __
 
@@ -783,8 +742,6 @@ __ SUS13021: __
  * __axes: OK __
  * __orig:   . hist looks OK, but no EL although one is available on PhysicsResultsSUS __
 
-
-
 ----
 __ SUS13022: __
 
@@ -797,8 +754,6 @@ __ SUS13022: __
  * __publishedData: False OK __
  * __axes: NA __
  * __orig:   . /orig is empty, no data available on PhysicsResultsSUS __
-
-
 
 ----
 __ SUS13024: __
@@ -815,8 +770,6 @@ __ SUS13024: __
   . __expectedlimit_t6ttzzd175 > fig5brangeleft Ok __
   . __both plots from "alternative version of plots with limits on susy parameters", new plots available under "interpretation for individual channels" on PhysicsResultsSUS __
 
-
-
 ----
 __ SUS14002: __
 
@@ -830,8 +783,6 @@ __ SUS14002: __
  * __axes: OK __
  * __orig:   . no hist in sms.py, although one is available with ELs on PhysicsResultsSUS!! ("exclusion_wino2d_ab-dme-dmm-dow-jg-rg-overlay_observed") __
 
-
-
 ----
 __ SUS14011: __
 
@@ -844,8 +795,6 @@ __ SUS14011: __
  * __publishedData: False __
  * __axes: -> changed order in convert.py __
  * __orig:   . no histograms in sms.root, just EL although full plots with histogram available on PhysicsResultsSUS __
-
-
 
 == 2011 ==
 ----------
@@ -865,8 +814,6 @@ __ SUS11003: __
   . __efficiency_T5ZZ > h_eff_T5zz_alphaT_efficiency OK __
   . __two more efficiency maps available on !PhysicsResults (not in sms.root) __
 
-
-
 ----
 __ SUS11004: Updated with full 2011 data and published (see above) __
 
@@ -883,8 +830,6 @@ __ SUS11004: Updated with full 2011 data and published (see above) __
   . __limit_T5zz > h_limitR2_T5zz_best OK __
   . __efficiency maps from sms.root cannot be found on !PhysicsResults __
 
-
-
 ----
 __ SUS11005: Updated with full 2011 data and published (see above) __
 
@@ -898,8 +843,6 @@ __ SUS11005: Updated with full 2011 data and published (see above) __
  * __axes: NA __
  * __orig:   . limit_T1bbbb > h_limit_MT2b_T1bbbb OK __
   . __efficiency_T1bbbb > h_eff_MT2b_T1bbbb OK __
-
-
 
 ----
 __ SUS11006: __
@@ -918,8 +861,6 @@ __ SUS11006: __
   . __efficiency_T1tttt > h_eff_RA2b_best_T1tttt OK __
   . __bestsel_T1bbbb > bestSelection_T1bbbb_officialCLsCustom OK __
   . __bestsel_T1tttt > h_eff_RA2b_best_T1tttt_sel OK __
-
-
 
 ----
 __ SUS11010: Updated with full 2011 data and published (see above) -> PhysicsResultsSUS110105fb __
