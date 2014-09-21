@@ -81,6 +81,16 @@ ATLAS_CONF_2013_007:
 ----
 ATLAS_CONF_2013_024:
 
+ * ss : 8.00 TeV OK
+ * lumi: 21 fb-1 OK
+ * pas: ATLAS-CONF-2013-024 OK
+ * URL: OK
+ * axes: OK
+ * checked: OK
+ * lastUpdate: 2014/09/21 -> added to info.txt
+ * publisheddata: False --> added to info.txt
+ * orig:<<BR>>no digital data for limitHisto or ExclusionLines available, (data in orig, where the are from?)
+
 ----
 ATLAS_CONF_2013_025:
 
