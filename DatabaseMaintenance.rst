@@ -25,7 +25,7 @@
 === available data - overview ===
 
 ||'''Analysis''' || '''Topologies''' || '''limit Historgamm'''' <<BR>> Figure | public data (txt file) || '''ExclusionLine''' <<BR>> Figure | public data (txt file) ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/|ATLAS_CONF_2012_105]] || T1tttt||                          ||                     ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/|ATLAS_CONF_2012_105]] || T1tttt|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/fig_03.png | Fig. 3]] | NO   || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/fig_03.png | Fig. 3]] | NO ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//|ATLAS_CONF_2012_166]] || T2tt <<BR>> T6bbWW  ||                          ||                     ||
 
 
