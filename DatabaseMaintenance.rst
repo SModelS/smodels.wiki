@@ -75,7 +75,7 @@ ATLAS_CONF_2013_007:
  * lastUpdate: 2014/09/21 -> added to info.txt
  * publisheddata: False --> added to info.txt
  * comment: ... added to info.txt (found on conf-note)
- * orig:<<BR>>no digital data for limitHisto or ExclusionLines available, (data in orig, where the are from?)
+ * orig:<<BR>>no digital data for limitHisto or ExclusionLines available, (data in orig, where they are from?)
 
 ----
 ATLAS_CONF_2013_024:
