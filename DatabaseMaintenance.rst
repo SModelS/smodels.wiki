@@ -218,6 +218,9 @@ ATLAS_CONF_2013_049:
  * URL: OK added CDS entry
  * published data: True
  * axes: entries for TSlepSlepR and TSlepSlepL but no dictionaries although data is available
+ * condition: no contion for TChipChimSlepSnu
+ * fuzzycondition: no fuzzycondition for TChipChimSlepSnu
+ * constrains: no constrains for TChipChimSlepSnu
  * orig:<<BR>> no exclusionline for TChipChimSlepSnu <<BR>> exclusionline for TSlepSlep but not online (where from?)  <<BR>> limit histos are online (TChipChimSlepSnu was set to fb though it's pb -> fixed this)
  * checked: only TSlepSlep is checked
  * lastUpdate: 2014/09/16 -> added to info.txt
