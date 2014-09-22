@@ -35,7 +35,7 @@
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS_CONF_2013_035]] || TChiWZoff <<BR>> TChiWZon <<BR>> TChiChipmSleoL050 ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036/|ATLAS_CONF_2013_036]] || TChiChiSlepSlep050 <<BR>> TChiChiSlepSlepD80 ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS_CONF_2013_037]] || T2tt <<BR>> T6bbWWC150 <<BR>> T6bbWWx200 ||
-
+----
 ATLAS_CONF_2012_105:
 
  * ss : 8 OK
