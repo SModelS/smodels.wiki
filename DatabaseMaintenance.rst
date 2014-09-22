@@ -113,11 +113,21 @@ ATLAS_CONF_2013_028:
  * axes: OK
  * checked: OK
  * lastUpdate: 2014/09/22 -> added to info.txt
- * publisheddata: True --> added to info.txt
- * orig:<<BR>> digital data for limitHisto available, (no published data for exclusionLines)
+ * publisheddata: False --> added to info.txt
+ * orig:<<BR>>no digital data for limitHisto or ExclusionLines available, (data in orig, where they are from?)
 
 ----
 ATLAS_CONF_2013_035:
+
+ * ss : 8.00 TeV OK
+ * lumi: 20.7 fb-1 OK
+ * pas: ATLAS-CONF-2013-028 OK
+ * URL: OK
+ * axes: OK
+ * checked: OK
+ * lastUpdate: 2014/09/22 -> added to info.txt
+ * publisheddata: True --> added to info.txt
+ * orig:<<BR>> digital data for limitHisto available, (no published data for exclusionLines)
 
 ----
 ATLAS_CONF_2013_036:
