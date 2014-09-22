@@ -38,6 +38,8 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS_CONF_2013_047]] || T1<<BR>> TGQ <<BR>> T5WWLSP060 <<BR>> T5WW050 <<BR>> T6WWLSP060 <<BR>> T6WW050 <<BR>> T5tctcD020 ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS_CONF_2013_048]] || T2bbWW <<BR>> T6bbWWLSP001 <<BR>> T6bbWWD010 <<BR>> T6bbWWM1300 <<BR>> T6bbWWC150 ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS_CONF_2013_049]]|| TSlepSlep <<BR>> TSlepSlepL <<BR>> SlepSlepR <<BR>> TChipChimSlepSnu||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS_CONF_2013_053]]|| T2bb ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS_CONF_2013_061]]|| T1bbbb <<BR>> T1tttt <<BR>> T1tbtb ||
 ----
 ATLAS_CONF_2012_105:
 
