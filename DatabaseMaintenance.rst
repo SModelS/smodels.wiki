@@ -384,6 +384,14 @@ SUSY_2013_05:
  * checked: OK
  * lastUpdate: 2014/09/18 ->added to info.txt
 
+ * '' all exclusion lines and all upper limits (except T6bbWWC150) are online on hepData! See names.txt to find the related figures and tables on hepData and on ATLAS twiki -> updated orig, sms.root and sms.py (VM)''
+
+ * ''axes: OK (VM)''
+ * ''publisheddata: True -> changed in info.txt (VM)''
+ * ''comment: upper limits for T6bbWWC150 are not public -> added to info.txt (VM)''
+ * ''supersedes: ATLAS_CONF_2013_001 -> added to info.txt (VM)''
+ * '' lastUpdate: 2014/09/22 -> changed in info.txt (VM)''
+
 ----
 SUSY_2013_08:
 
