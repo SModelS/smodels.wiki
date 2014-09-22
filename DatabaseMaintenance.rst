@@ -37,7 +37,7 @@
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS_CONF_2013_037]] || T2tt <<BR>> T6bbWWC150 <<BR>> T6bbWWx200 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036/fig_07a.png|Fig. 4]] | NO <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/figaux_05.png|Fig. 5]] | NO <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/figaux_06.png |Fig. 6]] | NO || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036/fig_07a.png|Fig. 4]] | NO <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/figaux_05.png|Fig. 5]] | NO <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/figaux_06.png |Fig. 6]] | NO ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS_CONF_2013_047]] || T1<<BR>> TGQ <<BR>> T5WWLSP060 <<BR>> T5WW050 <<BR>> T6WWLSP060 <<BR>> T6WW050 <<BR>> T5tctcD020 ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS_CONF_2013_048]] || T2bbWW <<BR>> T6bbWWLSP001 <<BR>> T6bbWWD010 <<BR>> T6bbWWM1300 <<BR>> T6bbWWC150 ||
-||[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS_CONF_2013_049]|| TSlepSlep <<BR>> TSlepSlepL <<TBR>> SlepSlepR <<BR>> TChipChimSlepSnu||
+||[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS_CONF_2013_049]|| TSlepSlep <<BR>> TSlepSlepL <<BR>> SlepSlepR <<BR>> TChipChimSlepSnu||
 ----
 ATLAS_CONF_2012_105:
 
@@ -218,9 +218,9 @@ ATLAS_CONF_2013_049:
  * URL: OK added CDS entry
  * published data: True
  * axes: entries for TSlepSlepR and TSlepSlepL but no dictionaries although data is available
- * condition: no contion for TChipChimSlepSnu
- * fuzzycondition: no fuzzycondition for TChipChimSlepSnu
- * constrains: no constrains for TChipChimSlepSnu
+ * condition: no contion for TChipChimSlepSnu, TSlepSlepL, TSlepSlepR
+ * fuzzycondition: no fuzzycondition for TChipChimSlepSnu, TSlepSlepL, TSlepSlepR
+ * constrains: no constrains for TChipChimSlepSnu, TSlepSlepL, TSlepSlepR
  * orig:<<BR>> no exclusionline for TChipChimSlepSnu <<BR>> exclusionline for TSlepSlep but not online (where from?)  <<BR>> limit histos are online (TChipChimSlepSnu was set to fb though it's pb -> fixed this)
  * checked: only TSlepSlep is checked
  * lastUpdate: 2014/09/16 -> added to info.txt
