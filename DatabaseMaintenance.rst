@@ -24,8 +24,8 @@
 
 === available data - overview ===
 
-||'''Analysis''' || '''Topologies''' || '''limit Historgamm'''' || '''ExclusionLine''' ||
-||               ||                  ||               ||          ||                     ||
+||'''Analysis''' || '''Topologies''' || '''limit Historgamm'''' <<BR>> Figuere | public data (txt file) || '''ExclusionLine''' <<BR>> Figuere | public data (txt file) ||
+||               ||                  ||                          ||                     ||
 ATLAS_CONF_2012_105:
 
  * ss : 8 OK
