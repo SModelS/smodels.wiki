@@ -351,16 +351,16 @@ SUSY_2013_04:
  * publication: OK
  * URL: Ok
  * publishedData: NA -> changed to False in info.txt
- * axes: OK
+ * axes: OK ''-> added T5tttt and T5WW (and T5WWLSP060 remove the # when there are upper limits) also constraint, condition, fuzzycondition, category (VM) ''
  * orig:
   . orig: T1tttt.txt was digitized by Suchi. the plot is on twiki, but cannot find official data
   . several .root files available for exclusion lines on twiki
-  . '' -> not on the twiki but on HepData, copied Multijet_Gtt_limits.root (T1tttt) and Multijet_GttOnShell_limits.root (T5tttt) to /orig but not implemented yet (VM)''
+  . '' -> not on the twiki but on HepData, copied root files to /orig, linked the names via names.txt and added the lines to sms.root   (VM)''
   . ''-> on twiki there are upper limits for T5WW050 too, but one has to digitize them by hand'' ''(VM)''
   .
- * ''comment: there are exclusion lines for T5WWLSP060 and T5WW050, T5tttt (on shell) and T1tttt (off shell) -> added to info.txt (VM)''
+ * ''comment: there are exclusion lines for T5WWLSP060 and T7WZWZ050050 also -> added to info.txt (VM)''
  * checked: OK
- * lastUpdate: 2014/09/18 -> added to info.txt
+ * lastUpdate: 2014/09/23 -> added to info.txt
 
 ----
 SUSY_2013_05:
