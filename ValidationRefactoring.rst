@@ -33,7 +33,7 @@
 
 == New Validation Tests using refactored version of SmodelS ==
 
-=== T1 === 
+=== T1 ===
 [[SmsDictionary#T1|T1]]
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS-CONF-2013-047]]<<BR>> (ATLAS hadronic TGQ, 8 TeV, 20.3/fb) || no || yes ||done with 10000 events <<BR>> [[attachment:T1AtlasConf047new.png|NLL]] ||||
