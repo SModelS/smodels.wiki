@@ -38,7 +38,8 @@
 === T2 ===
 === T2bb ===
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||done with 10000 events <<BR>> [[attachment:T2bbSUS12028New.png|NLL]] ||looks quite good <<BR>> (see also above)||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||done with 10000 events <<BR>> [[attachment:T2bbSUS12028new.png|NLL]] ||looks quite good <<BR>> (see also above)||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS-CONF-2013-053]]<<BR>> ((ATLAS 2 b + \slash{E}_{T}, 8 TeV, 20.1/fb) ||[[SmsDictionary#T2bb|T2bb]] ||superseded by SUSY-2013-05 ||done with 10000 events <<BR>> [[attachment:T2bbAtlasConf053new.png|NLL]] ||||
 
 
 === T2tt ===
