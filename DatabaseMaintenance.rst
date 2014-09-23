@@ -185,7 +185,7 @@ ATLAS_CONF_2013_037:
  * orig:<<BR>>no digital data for limitHisto or ExclusionLines available (Data for limitHisto and exclusionLine in orig, where are they from?)
 
 ----
-----------
+
 ATLAS_CONF_2013_047:
 
  * ss : 8 OK
