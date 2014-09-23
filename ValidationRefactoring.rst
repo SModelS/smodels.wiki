@@ -40,7 +40,7 @@
 ([[SmsDictionary#T2bb|T2bb]]) 
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS-CONF-2013-053]]<<BR>> (ATLAS 2 b + \slash{E}_{T}, 8 TeV, 20.1/fb) || no ||superseded by SUSY-2013-05 ||done with 10000 events <<BR>> [[attachment:T2bbAtlasConf053new.png|NLL]] ||||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05//|SUSY-2013-05]]<<BR>> (ATLAS 2 b + \slash{E}_{T}, 8 TeV, 20.1/fb) || no ||supersedes ATLAS-CONF-2013-053 ||done with 10000 events <<BR>> [[attachment:T2bbSUSY05new.png|NLL]] ||||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05//|SUSY-2013-05]]<<BR>> (ATLAS 2 b, 8 TeV, 20.1/fb) || no ||supersedes ATLAS-CONF-2013-053 ||done with 10000 events <<BR>> [[attachment:T2bbSUSY05new.png|NLL]] ||||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) || no || yes ||done with 10000 events <<BR>> [[attachment:T2bbSUS12028new.png|NLL]] ||looks quite good <<BR>> (see also above)||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018|SUS-13-018]]<<BR>>  (8 TeV, 19.4/fb) || no ||yes||done with 10000 events <<BR>> [[attachment:T2bbSUS13018new.png|NLL]] ||||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]]<<BR>>  (M_{T2}, 8 TeV, 19.5/fb) || no ||yes||done with 10000 events <<BR>> [[attachment:T2bbSUS13019new.png|NLL]] ||||
