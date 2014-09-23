@@ -1,7 +1,7 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
 <<LockedPage()>>
 
-== Validation Tests using refactored version of SmodelS ==
+== Reproduced Validation Tests using refactored version of SmodelS ==
 === ATLAS ===
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||'''Status''' ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035|ATLAS-CONF-2013-035]] <<BR>> (trileptons, 8 TeV, 20.7/fb) ||[[SmsDictionary#TChiWZ|TChiWZoff]] ||yes ||done with 10000 events <<BR>> [[attachment:TChiWZoffAtlasNLO.png|LO * 1.2]] ||[[attachment:TChiWZoffAtlasComparisonLOref.png|compare LO-CMS reference]] <<BR>> Comparison looks really good. || ||
@@ -28,3 +28,24 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1|T1]] ||yes ||done with 10000 events <<BR>> [[attachment:T1SUS12028NLL.png|NLL]], <<BR>> [[attachment:T1SUS12028LO.png|LO]] ||[[attachment:T1ComparisonLONLL.png|compare NLL-LO]], <<BR>> [[attachment:T1ComparisonNLLref.png|compare NLL-CMS reference]], <<BR>> comparison really good || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||done with 10000 events <<BR>> [[attachment:T1ttttSUS12028NLL.png|NLL]], <<BR>> [[attachment:T1ttttSUS12028LO.png|LO]] ||[[attachment:T1tttt12028ComparisonLONLL.png|compare NLL-LO]], <<BR>> [[attachment:T1tttt12028ComparisonNLLref.png|compare NLL-CMS reference]] <<BR>> smodels slightly exceeds official exclusionline, can bee seen also in the comparison for high mother masses || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||done with 10000 events <<BR>> [[attachment:T2bbSUS12028NLL.png|NLL]], <<BR>> [[attachment:T2bbSUS12028LO.png|LO]] ||[[attachment:T2bbComparisonLONLL.png|compare NLL-LO]], <<BR>> [[attachment:T2bbComparisonNLLref.png|compare NLL-CMS reference]] <<BR>> looks quite good. What's with the comparison? || ||
+
+----------
+
+== New Validation Tests using refactored version of SmodelS ==
+
+=== T1 ===
+=== T1tttt ===
+=== T2 ===
+=== T2bb ===
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''Tx''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||done with 10000 events <<BR>> [[attachment:T2bbSUS12028New.png|NLL]] ||looks quite good <<BR>> (see also above)||
+
+
+=== T2tt ===
+=== T5WW ===
+=== T6bbWW ===
+=== T6ttWW ===
+=== TChiChipmSlepL ===
+=== TChiChipmSlepStau ===
+=== TChiWZ ===
+=== TSlepSlep ===
