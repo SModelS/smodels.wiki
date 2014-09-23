@@ -36,7 +36,8 @@
 === T1 ===
 === T1tttt ===
 === T2 ===
-=== T2bb ([[SmsDictionary#T2bb|T2bb]]) === 
+=== T2bb ===
+([[SmsDictionary#T2bb|T2bb]]) 
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS-CONF-2013-053]]<<BR>> (ATLAS 2 b + \slash{E}_{T}, 8 TeV, 20.1/fb) || no ||superseded by SUSY-2013-05 ||done with 10000 events <<BR>> [[attachment:T2bbAtlasConf053new.png|NLL]] ||||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05//|SUSY-2013-05]]<<BR>> (ATLAS 2 b + \slash{E}_{T}, 8 TeV, 20.1/fb) || no ||supersedes ATLAS-CONF-2013-053 ||done with 10000 events <<BR>> [[attachment:T2bbSUSY05new.png|NLL]] ||||
