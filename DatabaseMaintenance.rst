@@ -456,15 +456,77 @@ SUSY_2013_11:
 
 ----
 SUSY_2013_12:
+ * ss: 8 OK
+ * lumi: 20.3 OK
+ * pas: SUSY-2013-12 OK
+ * arxiv: NA -> added http://arxiv.org/abs/1402.7029 to convert.py
+ * publication: NA -> added http://link.springer.com/article/10.1007/JHEP04(2014)169 to convert.py
+ * URL: OK
+ * publishedData: NA -> added True in convert.py
+ * axes: OK
+ * orig:
+   . TChiChipmSlepL > Table 36 (aux. fig. 1A) data OK
+   . TChiChipmStauL > Table 38 (aux. fig. 1C) data OK
+   . TChiWh > Table 39 (aux. fig. 1D) data OK
+   . TChiWZ > Table 37 (aux. fig. 1B) data OK
+   . exc_slepL_expected > Table 19 (fig 7A) data OK
+   . exc_slepL_obs > Table 18 (fig 7A) data OK
+   . exc_stauL_expected > Table 23 (fig 7C) data OK
+   . exc_stauL_obs > Table 22 (fig 7C) data OK
+   . exc_tchiwh_expected > Table 25 (fig 7D) data OK
+   . exc_tchiwh_obs > Table 24 (fig 7D) data OK 
+   . exc_tchiwz_expected > Table 21 (fig 7B) data OK
+   . exc_tchiwz_obs > Table 20 (fig 7B) data OK 
+   . -> added names.txt
+ * checked: no entry
+ * lastUpdate: -> added 2014/09/23 to convert.py
 
 ----
 SUSY_2013_14:
+ * ss: 8 OK
+ * lumi: 20.3 OK
+ * pas: SUSY-2013-14 OK
+ * arxiv: NA ->  http://arxiv.org/abs/1407.0350 on twiki
+ * publication: NA -> accepted by JHEP
+ * URL: OK
+ * publishedData: NA
+ * axes: OK
+ * orig: 
+   . no data in /orig, but on twiki
 
 ----
-SUSY_2013_15:
+SUSY_2013_15: 
+ * ss: 8 OK
+ * lumi: 20.3 OK
+ * pas: ATLAS-SUSY-2013-15
+ * arxiv: NA ->  http://arxiv.org/abs/1407.0583 on twiki
+ * publication: NA -> submitted to JHEP
+ * URL: OK
+ * publishedData: NA
+ * axes: no entry
+ * orig:
+   . no data in /orig, no data on twiki
 
 ----
 SUSY_2013_19:
+ * ss: 8 OK
+ * lumi: 20.3 OK
+ * pas: ATLAS-SUSY-2013-19 OK
+ * arxiv: NA -> added http://arxiv.org/abs/1403.4853 to convert.py
+ * publication: NA -> added http://link.springer.com/article/10.1007/JHEP06(2014)124 to convert.py
+ * URL: OK
+ * publishedData: NA
+ * axes: OK
+ * orig:
+   . T2bbWW > Table 42 (aux fig 3e) data OK
+   . T2tt > Table 72 (aux fig 10a) data OK
+   . T6bbWWC106 > Table 68 (aux fig 3f) data OK 
+   . T6bbWWD010 > Table 33 (aux fig 3b) neg values?, rest OK
+   . T6bbWWLSP001 > Table 30 (aux fig 3a) data OK
+   . T6bbWWM1300 > Table 36 (aux fig 3c) data OK
+   . T6bbWWx200 > Table 39 (aux fig 3d) data OK
+ * checked: no entry
+ * lastUpdate: 2014/09/23
 
  . __ __
  please check the constraints! something is really not ok there:
