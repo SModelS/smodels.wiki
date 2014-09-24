@@ -48,7 +48,7 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-08/|SUSY_2013_08]]|| T6ttZZS180 ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|SUSY_2013_09]]||[[SmsDictionary#T1tttt|T1tttt]] <<BR>> [[SmsDictionary#T5tctc|T5tctc]] <<BR>> [[SmsDictionary#T5WW|T5WWx200]] <<BR>> [[SmsDictionary#T1tttt|T1tttt]] <<BR>> [[SmsDictionary#T6ttWW|T6ttWWx200]] <<BR>> [[SmsDictionary#T6ttWW|T6ttWWLSP060]] <<BR>> T8ChiSlep050050 <<BR>> T7ChiSlep050050 <<BR>> T8ChipmChi (?) <<BR>> T7ChipmChi (?) ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|SUSY_2013_11]]||[[SmsDictionary#TChiWW|TChiWW]] <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]] <<BR>> [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu050]] ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY_2013_12]]|| [[SmsDictionary#TChiWh|TChiWh]] <<BR>> [[SmsDictionary#TChiWZoff|TChiWZoff]] <<BR>> [[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL050]] <<BR>> [[SmsDictionary#TChiChipmStauL|TChiChipmStauL050]]||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY_2013_12]]|| [[SmsDictionary#TChiChipmHW|TChiChipmHW] <<BR>> [[SmsDictionary#TChiWZoff|TChiWZoff]] <<BR>> [[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL050]] <<BR>> [[SmsDictionary#TChiChipmStauL|TChiChipmStauL050]]||
 
 ----
 ATLAS_CONF_2012_105:
