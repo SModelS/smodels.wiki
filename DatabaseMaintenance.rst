@@ -45,6 +45,8 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/|ATLAS_CONF_2013_093]]|| TChiChipmHW ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/|SUSY_2013_04]] || T1tttt <<BR>> T5tttt <<BR>> T5WW ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY_2013_05]] || T2bb <<BR>> T6bbWWoffM1300 <<BR>> T6bbWWoffD005 <<BR>> T6bbWWoffD020 <<BR>> T6bbWWonM1300 <<BR>> T6bbWWonC150 ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-08/|SUSY_2013_08]]|| T6ttZZS180 ||
+||[[ |SUSY_2013_09]]||
 
 ----
 ATLAS_CONF_2012_105:
