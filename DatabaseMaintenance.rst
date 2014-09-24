@@ -51,7 +51,7 @@
 
 
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|SUSY_2013_09]]||[[SmsDictionary#T1tttt|T1tttt]] <<BR>> [[SmsDictionary#T5tctc|T5tctcD020]] <<BR>> [[SmsDictionary#T5WW|T5WWx200]] <<BR>> [[SmsDictionary#T6ttWW|T6ttWWLSP060]] <<BR>> T8ChiSlep050050 <<BR>> T7ChiSlep050050 <<BR>> T8ChipmChi (?) ||
-|| <<BR>> T7ChipmChi (?) || 
+|| <<BR>> bb || 
 
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/figaux_11a.png|Fig. 11a]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/figaux_11c.png|Fig. 11c]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/figaux_12a.png|Fig. 12a]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/figaux_13a.png|Fig. 13a]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/figaux_13b.png|Fig. 13b]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/figaux_12c.png|Fig. 12c]] | ?? <<BR>> 
 [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/figaux_12d.png|Fig. 12d]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/figaux_12c.png|Fig. 12c]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/figaux_12b.png|Fig. 12b]] | ?? ||
