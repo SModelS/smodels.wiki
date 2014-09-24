@@ -51,7 +51,7 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY_2013_12]]|| [[SmsDictionary#TChiChipmHW|TChiChipmHW]] <<BR>> [[SmsDictionary#TChiWZoff|TChiWZoff]] <<BR>> msDictionary#TChiChipmSlepL|TChiChipmSlepL050]] <<BR>> [[SmsDictionary#TChiChipmStauL|TChiChipmStauL050]]||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/|SUSY_2013_14]]|| TStauStau (like TSlepSlep?) <<BR>> [[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau050]] <<BR>> [[SmsDictionary#TChipChimStauSnu|TChipChimStauSnu050]]||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_15]]||no axes in info.txt||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_19]]||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_19]]|| [[SmsDictionary#T2tt|T2tt]] <<BR>> [[SmsDictionary#T2bbWW|T2bbWW]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWC106]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWx200]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWD10 (off?)]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWLSP001]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWM1300]]
 
 ----
 ATLAS_CONF_2012_105:
