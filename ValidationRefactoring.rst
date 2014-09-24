@@ -71,6 +71,16 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|SUS-12-026]]<<BR>> (multileptons, 8 TeV, 9.2/fb) || no || yes ||done with 10000 events <<BR>> [[attachment:T1ttttSUS12026new.png|NLL]] ||||
 
 === T2 ===
+[[SmsDictionary#T2|T2]]
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||
+||[[ https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS-CONF-2013-047]]<<BR>> (ATLAS hadronic TGQ, 8 TeV, 20.3/fb) || no || yes ||done with 10000 events <<BR>> [[attachment:T2AtlasConf047new.png|NLL]] ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12005|SUS-12-005]]<<BR>>  (7 TeV, 4.7/fb) || no ||yes||done with 10000 events <<BR>> [[attachment:T2SUS12005new.png|NLL]] ||not yet done -> problem with getEnvelope()!||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]]<<BR>>  (7 TeV, 4.98/fb) || no ||yes||done with 10000 events <<BR>> [[attachment:T2SUS11022new.png|NLL]] ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|SUS-12-011]]<<BR>>  (7 TeV, 4.98/fb) || no ||yes||done with 10000 events <<BR>> [[attachment:T2SUS12011new.png|NLL]] ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]]<<BR>>  (M_T2, 8 TeV, 19.5/fb) || no ||yes||done with 10000 events <<BR>> [[attachment:T2SUS13019new.png|NLL]] ||||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) || no || yes ||done with 10000 events <<BR>> [[attachment:T2SUS12028new.png|NLL]] ||||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|SUS-13-012]]<<BR>> (RA2, 8 TeV, 19.5/fb) || no ||yes ||done with 10000 events <<BR>> [[attachment:T2SUS13012new.png|NLL]] || <<BR>> (see also above)||
+
 === T2bb ===
 ([[SmsDictionary#T2bb|T2bb]]) 
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||
