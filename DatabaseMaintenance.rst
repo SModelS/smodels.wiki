@@ -363,7 +363,7 @@ SUSY_2013_04:
  * publishedData: NA -> changed to False in info.txt
  * axes: OK ''-> added T5tttt and T5WW (and T5WWLSP060 remove the # when there are upper limits) also constraint, condition, fuzzycondition, category (VM) ''
  * orig:
-  . orig: T1tttt.txt was digitized by Suchi. the plot is on twiki, but cannot find official data
+  . orig: T1tttt.txt (Aux Fig 11a) was digitized by Suchi. the plot is on twiki, but cannot find official data
   . several .root files available for exclusion lines on twiki
   . '' -> not on the twiki but on HepData, copied root files to /orig, linked the names via names.txt and added the lines to sms.root   (VM)''
   . ''-> on twiki there are upper limits for T5WW050 too, but one has to digitize them by hand'' ''(VM)''
