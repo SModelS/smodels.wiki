@@ -434,14 +434,14 @@ SUSY_2013_09:
  * publishedData: NA -> added True to convert.py
  * axes: OK
  * orig:
-  . T1tttt > Table 39 OK
-  . T5tctc > Table 40  OK
-  . T5WW > Table 38 OK
-  . T6ttWW050 > Table 43 OK
-  . T6ttWWLSP060 > Table 41 OK
-  . T7btbtWWLSP060 > Table 46 OK
-  . T7WWZZ > Table 45 OK
-  . T8WWZZ > Table 36 OK
+  . T1tttt > Table 39 (Fig 5a) OK
+  . T5tctc > Table 40 (Fig 5c) OK
+  . T5WW > Table 38 (Fig 6a) OK
+  . T6ttWW050 > Table 43 (Fig 7b) OK
+  . T6ttWWLSP060 > Table 41 (Fig 7a) OK
+  . T7btbtWWLSP060 > Table 46 (Fig 5b) OK
+  . T7WWZZ > Table 45 (Fig 6b) OK
+  . T8WWZZ > Table 36 (Fig 6c) OK
   . some additional tables are available on twiki
  * checked: not assigned
  * lastUpdate: 2014/09/19 ->added to info.txt
@@ -458,9 +458,9 @@ SUSY_2013_11:
  * publishedData: NA -> added False to convert.py
  * axes: OK
  * orig:
-  . TChipChimSlepsnu > Table 63 additional datapoints on twiki
-  . TChiWW > Table 62 data OK
-  . TChiWZ > Table 64 data OK
+  . TChipChimSlepsnu > Table 63 (Fig 19a) additional datapoints on twiki
+  . TChiWW > Table 62 (Fig 18) data OK
+  . TChiWZ > Table 64 (Fig 19b) data OK
   . TSlepSlep > seperate tables for lL, lR, and lLR. if one of these tables has been used, data has changed on twiki
  * checked: no entry
  * lastUpdate: 2014/09/19 ->added to convert.py
