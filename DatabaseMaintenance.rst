@@ -59,32 +59,7 @@
 
 
 
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]]||[[SmsDictionary#TChiChipmHW|TChiChipmHW]] <<BR>> [[SmsDictionary#TChiWZoff|TChiWZoff]] <<BR>> [[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL050]] <<BR>> [[SmsDictionary#TChiChipmStauL|TChiChipmStauL050]] 
-
-
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01d.png|Fig1d]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d36|YES]] <<BR>> 
-
-
-[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01b.png|Fig1b]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d37|YES]] <<BR>> 
-
-
-[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_0a.png|Fig1a]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d36|YES]] <<BR>> 
-
-
-[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01c.png|Fig1c]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d38|YES]]
-
-
-
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07d.png|Fig7d]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d24|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d25|EXP]] <<BR>>
-
-
- [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07b.png|Fig7b]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d20|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d21|EXP]] <<BR>> 
-
-
-[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07a.png|Fig7a]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d18|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d19|EXP]] <<BR>> 
-
-
-[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07c.png|Fig7c]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d22|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d23|EXP]]||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]]||[[SmsDictionary#TChiChipmHW|TChiChipmHW]] <<BR>> [[SmsDictionary#TChiWZoff|TChiWZoff]] <<BR>> [[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL050]] <<BR>> [[SmsDictionary#TChiChipmStauL|TChiChipmStauL050]] ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01d.png|Fig1d]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d36|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01b.png|Fig1b]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d37|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_0a.png|Fig1a]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d36|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01c.png|Fig1c]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d38|YES]]||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07d.png|Fig7d]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d24|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d25|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07b.png|Fig7b]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d20|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d21|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07a.png|Fig7a]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d18|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d19|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07c.png|Fig7c]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d22|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d23|EXP]]||
 
 ***********************
 
