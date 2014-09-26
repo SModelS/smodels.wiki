@@ -54,7 +54,7 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-08/figaux_06.png|Fig. 6]] [[http://hepdata.cedar.ac.uk/view/ins1286622/d33|YES]]
 
 
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-08/fig_04.png|Fig. 4]] | [[http://hepdata.cedar.ac.uk/view/ins1286622/d8|EXP]],[[http://hepdata.cedar.ac.uk/view/ins1286622/d9|+]]/[[http://hepdata.cedar.ac.uk/view/ins1286622/d10|-]] | [[http://hepdata.cedar.ac.uk/view/ins1286622/d11|OBS]],[[http://hepdata.cedar.ac.uk/view/ins1286622/d12|+]]/[[http://hepdata.cedar.ac.uk/view/ins1286622/d13|-]]||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-08/fig_04.png|Fig. 4]] | [[http://hepdata.cedar.ac.uk/view/ins1286622/d8|EXP]][[http://hepdata.cedar.ac.uk/view/ins1286622/d9|+]][[http://hepdata.cedar.ac.uk/view/ins1286622/d10|-]] | [[http://hepdata.cedar.ac.uk/view/ins1286622/d11|OBS]][[http://hepdata.cedar.ac.uk/view/ins1286622/d12|+]][[http://hepdata.cedar.ac.uk/view/ins1286622/d13|-]]||
 
 
 
