@@ -32,7 +32,9 @@
   . - check if slha files are available for the corresponding topology
   . - create the data grid
   . - create the plots and store them in the database
-  . - add the plots to the twiki 
+  . - add the plots to the twiki
+ * add analysis to [[PrivateListOfAnalysis|PrivateListOfAnalysis]]
+ * when it's checked and the validation is correct, add it to [[ListOfAnalysis|ListOfAnalysis]] and set the checked field 
 ----------
 == ATLAS8TeV ==
 === available data - overview ===
