@@ -5,6 +5,7 @@
  . ">" means that the left hand side is the name of the plot/topology in the database while the right hand side is the name for the same plot on PhysicsResultsSUS
  . i hope the remaining notes are self-explanatory
  . changes in database indicated by "-> corrected in convert.py" are not yet available on the server, but should be by next week (written on 12. Sept 2014)
+ . update: changes in 8TeV database indicated by "-> corrected in convert.py" are available up to SUS13015 (written on 26.09.2014)
 
 === what to do: ===
  . if lines are missing, please add them, so that every info.txt has the following content:
@@ -758,6 +759,8 @@ __ SUS13008: __
   . __expectedlimit_t1tttt > T13lbXSEC __
   . __expectedlimit_t6ttwwx200 > T6x053lbXSEC __
   . __expectedlimit_t1ttttpieter not available on PhysicsResultsSUS, but in /orig __
+ * lastUpdate: 2014/09/26
+ * checked: OK
 
 ----
 __ SUS13009: __
@@ -772,6 +775,8 @@ __ SUS13009: __
  * __axes: OK __
  * __orig:   . expectedlimit_t2fvttcc > limits_stopDM __
   . __looks different, but OK according to VM __
+ * lastUpdate: 2014/09/26
+ * checked: no entry
 
 ----
 __ SUS13011: __
@@ -788,6 +793,8 @@ __ SUS13011: __
   . __limit_t2tt > fig10a changed  (+ additional right handed top) __
   . __limit_t6bbww025 > fig10b error lines __
   . __limit_t6bbww050 > fig10c limit_t6... has line which is not available on PhysicsResultsSUS __
+ * lastUpdate: 2014/09/26
+ * checked: T2tt: VM, T6bbWW: VM
 
 ----
 __ SUS13012: __
@@ -804,6 +811,8 @@ __ SUS13012: __
   . __expectedlimit_t2 > fig_7a EL changed (cut off) __
   . __expectedlimit_t1 > fig_7b empty area in hist ? __
   . __additional SUS13012_!XsecLimits_T5VV.root available on PhysicsResultsSUS __
+ * lastUpdate: 2014/09/26
+ * checked: T1: VM, T2: VM
 
 ----
 __ SUS13013: __
@@ -823,6 +832,8 @@ __ SUS13013: __
   . __expectedlimit_T1tttt > Figure5_A1 OK __
   . __expectedlimit_t5ww050 > Figure7_C1b OK __
   . __unable to compare remaining 3 plots __
+ * lastUpdate: 2014/09/26
+ * checked: T6ttWW: VM, T5tttt: VM, T5WW: VM, T1tttt: VM
 
 ----
 __ SUS13014: __
@@ -836,6 +847,8 @@ __ SUS13014: __
  * __publishedData: True __
  * __axes: no entries __
  * __orig:   . limit_??? (sic) > Excl_bin3_met-cs OK, but name should be changed __
+ * lastUpdate: 2014/09/26
+ * checked: no entry
 
 ----
 __ SUS13015: __
@@ -849,6 +862,8 @@ __ SUS13015: __
  * __publishedData: NA __
  * __axes: OK __
  * __orig:   . limit_t2tt > t2tt_alt_combined_all_fulltoysxsec EL is cut off __
+ * lastUpdate: 2014/09/26
+ * checked: no entry
 
 ----
 __ SUS13016: __
