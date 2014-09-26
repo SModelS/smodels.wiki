@@ -55,7 +55,7 @@
 
 
 
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_06a.png|Fig. 6a]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d14|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d15|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_05.png|Fig. 5]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d12|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d13|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_07a.png|Fig. 7a]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d17|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d18|EXP]]  <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_08c.png|Fig. 8c]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d25|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d26|EXP]] ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_06a.png|Fig. 6a]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d14|OPS]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_05.png|Fig. 5]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d12|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d13|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_07a.png|Fig. 7a]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d17|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d18|EXP]]  <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_08c.png|Fig. 8c]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d25|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d26|EXP]] ||
 
 
 
