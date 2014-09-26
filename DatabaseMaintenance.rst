@@ -78,13 +78,13 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07d.png|Fig7d]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d24|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d25|EXP]] <<BR>>
 
 
- [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07b.png|Fig7b]] | YES (HepData tb. 20-21 obs and exp) <<BR>> 
+ [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07b.png|Fig7b]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d20|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d21|EXP]] <<BR>> 
 
 
-[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07a.png|Fig7a]] | YES (HepData tb. 18-19 obs and exp) <<BR>> 
+[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07a.png|Fig7a]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d18|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d19|EXP]] <<BR>> 
 
 
-[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07c.png|Fig7c]] | YES (HepData tb. 22-23 obs and exp)||
+[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07c.png|Fig7c]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d22|OPS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d23|EXP]]||
 
 ***********************
 
