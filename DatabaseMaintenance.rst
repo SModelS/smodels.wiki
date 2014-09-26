@@ -18,7 +18,21 @@
 
  . what about these guys:
   . - figures    <<BR>> - order    <<BR>> - requires    <<BR>> - missing    <<BR>> - bibtex    <<BR>>
+----------
+== future work flow ==
 
+* run a script that creates a standardized entry in the database:
+  . - folder structure + dummies
+  . - template for convert.py
+  . - link to Standardizer.py
+  . - template for names.txt in /orig
+* implement analysis
+* run script to create twiki entry
+* run validation procedure:
+  . - check if slha files are available for the corresponding topology
+  . - create the data grid
+  . - create the plots and store them in the database
+  . - add the plots to the twiki 
 ----------
 == ATLAS8TeV ==
 === available data - overview ===
