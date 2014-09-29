@@ -69,10 +69,17 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] ||[[SmsDictionary#TChiChipmHW|TChiChipmHW]] <<BR>> [[SmsDictionary#TChiWZoff|TChiWZoff]] <<BR>> [[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL050]] <<BR>> [[SmsDictionary#TChiChipmStauL|TChiChipmStauL050]] ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01d.png|Fig1d]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d36|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01b.png|Fig1b]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d37|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_0a.png|Fig1a]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d36|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01c.png|Fig1c]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d38|YES]] ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07d.png|Fig7d]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d24|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d25|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07b.png|Fig7b]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d20|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d21|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07a.png|Fig7a]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d18|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d19|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07c.png|Fig7c]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d22|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d23|EXP]] ||
 
 
+
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/|SUSY_2013_14]] ||TStauStau (like TSlepSlep?) <<BR>> [[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau050]] <<BR>> [[SmsDictionary#TChipChimStauSnu|TChipChimStauSnu050]] || no Limit Histo <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11b.png|Fig. 11b]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11a.png|Fig. 11a]] | ?? || no excl. line <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11b.png|Fig. 11b]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/fig_07b.png|Fig. 7b]] | ?? ||
+
+
+
+
 ***********************
 
 ************************
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/|SUSY_2013_14]] ||TStauStau (like TSlepSlep?) <<BR>> [[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau050]] <<BR>> [[SmsDictionary#TChipChimStauSnu|TChipChimStauSnu050]] ||
+
+
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_15]] ||no axes in info.txt ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_19]] ||[[SmsDictionary#T2tt|T2tt]] <<BR>> [[SmsDictionary#T2bbWW|T2bbWW]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWC106]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWx200]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWD10 (off?)]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWLSP001]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWM1300]] ||
 
