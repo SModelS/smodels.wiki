@@ -77,7 +77,10 @@
 ************************
 
 
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_15]] ||no axes in info.txt ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_15]] || [[SmsDictionary#T2tt|T2tt]] <<BR>> [[SmsDictionary#T2bbWW|T2bbWW]] <<BR>> T2bbWWoff <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffx200]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffC150]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffC106]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffD005]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffD020] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffD010]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffM1300]] ||
+
+
+
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_19]] ||[[SmsDictionary#T2tt|T2tt]] <<BR>> [[SmsDictionary#T2bbWW|T2bbWW]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWC106]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWx200]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWD10 (off?)]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWLSP001]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWM1300]] ||
 
 
