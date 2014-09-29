@@ -70,15 +70,15 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_09.png|Fig. 9]] | [[http://hepdata.cedar.ac.uk/resource/6095/Limits/Exclusion_per_Grid_ROOTFiles/Multijet_Gtt_limits.root|OBS/EXP]] <<BR>> 
 
 
-[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_10.png|Fig. 10]] | YES (observed and expected as root) <<BR>> 
+[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_10.png|Fig. 10]] | [[http://hepdata.cedar.ac.uk/resource/6095/Limits/Exclusion_per_Grid_ROOTFiles/Multijet_GttOnShell_limits.root||OBS/EXP <<BR>> 
 
 
-[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_11a.png|Fig. 11a]] | YES (observed and expected as root) <<BR>> 
+[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_11a.png|Fig. 11a]] | [[http://hepdata.cedar.ac.uk/resource/6095/Limits/Exclusion_per_Grid_ROOTFiles//Multijet_SM_GG_onestepCC_NE60_limits.root|OBS/EXP]] <<BR>> 
 
-[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_11b.png|Fig. 11b]] | YES (observed and expected as root) <<BR>> 
+[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_11b.png|Fig. 11b]] | [[http://hepdata.cedar.ac.uk/resource/6095/Limits/Exclusion_per_Grid_ROOTFiles/Multijet_SM_GG_onestepCC_EE60_limits.root|OBS/EXP]] <<BR>> 
 
 
-[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_12.png|Fig. 12]] | YES (observed and expected as root) <<BR>> ||
+[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_12.png|Fig. 12]] | [[http://hepdata.cedar.ac.uk/resource/6095/Limits/Exclusion_per_Grid_ROOTFiles/Multijet_SMGG2WWZZ_limits.root|OBS/EXP]] <<BR>> ||
 
 
 
