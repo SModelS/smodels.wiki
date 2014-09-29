@@ -80,7 +80,7 @@
 ||[[SmsDictionary#T6bbWW|T6bbWWoffD005]] <<BR>> ||
 ||[[SmsDictionary#T6bbWW|T6bbWWoffD020]] <<BR>> ||
 ||[[SmsDictionary#T6bbWW|T6bbWWoffD010]] <<BR>> ||
-||[[SmsDictionary#T6bbWW|T6bbWWoffM1300]]|| 
+||[[SmsDictionary#T6bbWW|T6bbWWoffM1300]]||
 
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_013.png|Fig. 13]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_014.png|Fig. 14]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_015.png|Fig. 15]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_016.png|Fig. 16]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_017.png|Fig. 17]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_018.png|Fig. 18]] ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_019.png|Fig. 19]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_020.png|Fig. 20]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_021.png|Fig. 21]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_022.png|Fig. 22]] || 
 
