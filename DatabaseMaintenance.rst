@@ -70,7 +70,7 @@
 
 
 
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/|SUSY_2013_14]] ||TStauStau (like TSlepSlep?) <<BR>> [[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau050]] <<BR>> [[SmsDictionary#TChipChimStauSnu|TChipChimStauSnu050]] || no Limit Histo <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11b.png|Fig. 11b]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11a.png|Fig. 11a]] | ?? || no excl. line <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11b.png|Fig. 11b]] | ?? <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/fig_07b.png|Fig. 7b]] | ?? ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/|SUSY_2013_14]] ||TStauStau (like TSlepSlep?) <<BR>> [[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau050]] <<BR>> [[SmsDictionary#TChipChimStauSnu|TChipChimStauSnu050]] || no Limit Histo <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11b.png|Fig. 11b]] | [[http://hepdata.cedar.ac.uk/view/ins1304288/d29|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11a.png|Fig. 11a]] | [[http://hepdata.cedar.ac.uk/view/ins1304288/d28|YES]] || no excl. line <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11b.png|Fig. 11b]] | NO <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/fig_07b.png|Fig. 7b]] | [[http://hepdata.cedar.ac.uk/view/ins1304288/d20|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1304288/d19|EXP]] ||
 
 
 
