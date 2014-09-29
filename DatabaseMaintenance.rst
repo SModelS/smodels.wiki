@@ -67,7 +67,7 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/|SUSY_2013_04]] ||[[SmsDictionary#T1tttt|T1tttt]] <<BR>> [[SmsDictionary#T5tttt|T5tttt]] <<BR>> [[SmsDictionary#T5WW|T5WW050]] <<BR>> [[SmsDictionary#T5WW|T5WWLSP060]] <<BR>> T7WZWZ050050 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_09.png|Fig. 9]] | NO <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_10.png|Fig. 10]] | NO <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_11a.png|Fig. 11a]] | NO <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_11b.png|Fig. 11b]] | NO <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_12.png|Fig. 12]] | NO <<BR>> 
 
 
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_09.png|Fig. 9]] | [[file://///hepdata.cedar.ac.uk/resource/6095/Limits/Exclusion_per_Grid_ROOTFiles/Multijet_Gtt_limits.root|OBS/EXP]] <<BR>> 
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_09.png|Fig. 9]] | [[https://hepdata.cedar.ac.uk/resource/6095/Limits/Exclusion_per_Grid_ROOTFiles/Multijet_Gtt_limits.root|OBS/EXP]] <<BR>> 
 
 
 [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/fig_10.png|Fig. 10]] | YES (observed and expected as root) <<BR>> 
