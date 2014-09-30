@@ -872,6 +872,8 @@ __ SUS13016: __
  * __publishedData: True OK __
  * __axes: OK __
  * __orig:   . limit_t1tttt > xsex_contann_n4b2y1_exp-obs-madb_smoothnew_mad3fg OK __
+ * lastUpdate: 2014/09/30
+ * checked: T1tttt: VM
 
 ----
 __ SUS13017: __
@@ -885,6 +887,8 @@ __ SUS13017: __
  * __publishedData: True OK __
  * __axes: OK __
  * __orig:   . limit_tchichipmhw > exclusion_wino2d_dow-jg-rg OK __
+ * lastUpdate: 2014/09/30
+ * checked: TChiChipmHW: VM
 
 ----
 __ SUS13018: __
@@ -898,6 +902,8 @@ __ SUS13018: __
  * __publishedData: True OK __
  * __axes: OK __
  * __orig:   . expectedlimit_t2bb > t2bbxsec OK __
+ * lastUpdate: 2014/09/18
+ * checked: no entry
 
 ----
 __ SUS13019: __
@@ -917,6 +923,8 @@ __ SUS13019: __
   . __limit_t2bb > t2bb_mt2_xsec OK, 2sigma __
   . __limit_t1tttt > t1tttt_mt2_xsec OK __
   . __limit_t2tt > t2tt_mt2_smooth_xsec OK __
+ * lastUpdate: 2014/09/30
+ * checked: not yet assigned
 
 ----
 __ SUS13021: __
