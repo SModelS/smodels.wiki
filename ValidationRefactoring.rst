@@ -106,7 +106,6 @@
 === T2tt ===
 ([[SmsDictionary#T2tt|T2tt]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[|SUS-xx-yyy]] <<BR>> (None, 8.0 TeV, 13.00/fb)||None||NO | NO||done with 10000 events <<BR>> [[[[attachment:T2ttDileptonicStop8TeVnew.png|NLL]]||not yet done -> no constraints!||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|SUS-13-011]] <<BR>> (leptonic stop, 8.0 TeV, 19.50/fb)||None||YES | YES||done with 10000 events <<BR>> [[[[attachment:T2ttSUS13011new.png|NLL]]||not yet done||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|SUS-13-004]] <<BR>> (razor (R^{2} and M_{T}), 8.0 TeV, 19.30/fb)||None||YES | YES||done with 10000 events <<BR>> [[[[attachment:T2ttSUS13004new.png|NLL]]||not yet done||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]] <<BR>> (\alpha_{T}, 8.0 TeV, 11.70/fb)||None||YES | YES||done with 10000 events <<BR>> [[[[attachment:T2ttSUS12028new.png|NLL]]||not yet done||
