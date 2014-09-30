@@ -5,7 +5,7 @@
  . ">" means that the left hand side is the name of the plot/topology in the database while the right hand side is the name for the same plot on PhysicsResultsSUS
  . i hope the remaining notes are self-explanatory
  . changes in database indicated by "-> corrected in convert.py" are not yet available on the server, but should be by next week (written on 12. Sept 2014)
- . update: changes in 8TeV database indicated by "-> corrected in convert.py" are available up to SUS13015 (written on 26.09.2014)
+ . update: changes in 8TeV database indicated by "-> corrected in convert.py" are available up to SUS13019 (written on 30.09.2014)
 
 === what to do: ===
  . if lines are missing, please add them, so that every info.txt has the following content:
