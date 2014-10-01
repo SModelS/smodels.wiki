@@ -938,6 +938,8 @@ __ SUS13021: __
  * __publishedData: True -> ?? __
  * __axes: OK __
  * __orig:   . hist looks OK, but no EL although one is available on PhysicsResultsSUS __
+ * lastUpdate: 2014/10/01
+ * checked: not yet assigned
 
 ----
 __ SUS13022: __
@@ -947,10 +949,12 @@ __ SUS13022: __
  * __pas: SUS-13-022 OK __
  * __arxiv: NA OK __
  * __publication: NA OK __
- * __URL: wrong -> changed in convert.py __
+ * URL: -> added cmspublic in convert.py 
  * __publishedData: False OK __
  * __axes: NA __
  * __orig:   . /orig is empty, no data available on PhysicsResultsSUS __
+ * lastUpdate: 2014/10/01
+ * checked: not yet assigned
 
 ----
 __ SUS13024: __
@@ -960,12 +964,14 @@ __ SUS13024: __
  * __pas: SUS-13-024 OK __
  * __arxiv: OK __
  * __publication: OK __
- * __URL: wrong -> changed in convert.py __
+ * URL:  -> added physics results in convert.py
  * __publishedData: True OK __
  * __axes: OK __
  * __orig:   . expectedlimit_t6tthhd175 > fig5a_sub1 OK __
   . __expectedlimit_t6ttzzd175 > fig5brangeleft Ok __
   . __both plots from "alternative version of plots with limits on susy parameters", new plots available under "interpretation for individual channels" on PhysicsResultsSUS __
+ * lastUpdate: 2014/09/18
+ * checked: not yet assigned
 
 ----
 __ SUS14002: __
@@ -975,10 +981,12 @@ __ SUS14002: __
  * __pas: SUS-14-002 OK __
  * __arxiv: NA OK __
  * __publication: NA OK __
- * __URL: wrong -> changed in convert.py __
+ * URL:   -> added physicsresults in convert.py
  * __publishedData: False OK __
  * __axes: OK __
  * __orig:   . no hist in sms.py, although one is available with ELs on PhysicsResultsSUS!! ("exclusion_wino2d_ab-dme-dmm-dow-jg-rg-overlay_observed") __
+ * lastUpdate: 2014/10/01
+ * checked: !#!"TChiChipmHW: VM"
 
 ----
 __ SUS14011: __
@@ -988,10 +996,12 @@ __ SUS14011: __
  * __pas: SUS-14-011 OK __
  * __arxiv: NA OK __
  * __publication: NA OK __
- * __URL: wrong ->  changed in convert.py __
+ * URL:-> added physicsresults in convert.py
  * __publishedData: False __
- * __axes: -> changed order in convert.py __
+ * axes: -> changed order in convert.py 
  * __orig:   . no histograms in sms.root, just EL although full plots with histogram available on PhysicsResultsSUS __
+ * lastUpdate: 2014/10/01
+ * checked: !#! "AL SuK"
 
 == 2011 ==
 ----------
