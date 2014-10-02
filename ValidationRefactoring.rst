@@ -132,8 +132,8 @@
 === TChiWZ ===
 ([[SmsDictionary#TChiWZon|TChiWZon]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.50/fb) ||None ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiWZonSUS13006new.png|LO * 1.2]] ||not yet done ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.30/fb) ||None ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiWZonSUSY_2013_12new.png|LO * 1.2]] ||not yet done ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.50/fb) ||None ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiWZonSUS13006new.png|LO * 1.2]] ||looks quite good <<BR>> (see also above) ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.30/fb) ||None ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiWZonSUSY_2013_12new.png|LO * 1.2]] ||check why we named it TChiWZoff in the database, so exclusionline will be available ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS-CONF-2013-035]] <<BR>> (ATLAS trilepton weakinos, 8.0 TeV, 20.70 fb-1/fb) ||None ||YES | YES ||done with 10000 events <<BR>> [[attachment:TChiWZonATLAS_CONF_2013_035new.png|LO * 1.2]] ||not yet done ||
 
 
