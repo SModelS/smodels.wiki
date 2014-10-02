@@ -32,7 +32,7 @@
 
 ----------
 
-== New Validation Tests using refactored version of SmodelS ==
+== New Validation Tests using develop version of SmodelS ==
 === T1 ===
 [[SmsDictionary#T1|T1]]
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||
