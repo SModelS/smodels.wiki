@@ -44,10 +44,7 @@
 ||[[http://arxiv.org/abs/1207.1798|SUS-12-002]] <<BR>> (None, 7.0 TeV, 4.73/fb) ||not available ||NO | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|SUS-12-011]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||not available ||YES | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
 
-
-
-
-===T1tttt===
+===T1tttt=== 
 ([[SmsDictionary#T1tttt|T1tttt]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|SUS-12-026]] <<BR>> (multileptons, 8.0 TeV, 9.20/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1ttttSUS12026new.png|NLL]] ||check M(mother) < 600GeV ||
