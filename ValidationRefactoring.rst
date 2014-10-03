@@ -36,11 +36,13 @@
 === T1 ===
 ([[SmsDictionary#T1|T1]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|SUS-13-012]] <<BR>> (RA2, 8.0 TeV, 19.50/fb)||None||NO | YES||done with 10000 events <<BR>> [[attachment:T1SUS13012new.png|NLL]]||not yet done||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]] <<BR>> (\alpha_{T}, 8.0 TeV, 11.70/fb)||None||YES | YES||done with 10000 events <<BR>> [[attachment:T1SUS12028new.png|NLL]]||not yet done||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] <<BR>> (M_{T2}, 8.0 TeV, 19.50/fb)||None||YES | NO||done with 10000 events <<BR>> [[attachment:T1SUS13019new.png|NLL]]||not yet done||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS-CONF-2013-047]] <<BR>> (ATLAS hadronic TGQ, 8.0 TeV, 20.30/fb)||None||YES | YES||done with 10000 events <<BR>> [[attachment:T1ATLAS_CONF_2013_047new.png|NLL]]||not yet done||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]] <<BR>> (\alpha_{T}, 7.0 TeV, 4.98/fb)||None||YES | YES||done with 10000 events <<BR>> [[attachment:T1SUS11022new.png|NLL]]||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|SUS-13-012]] <<BR>> (RA2, 8.0 TeV, 19.50/fb)||(None, None)<<BR>>||NO | YES||done with 10000 events <<BR>> [[attachment:T1SUS13012new.png|NLL]]||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]] <<BR>> (\alpha_{T}, 8.0 TeV, 11.70/fb)||(None, None)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T1SUS12028new.png|NLL]]||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] <<BR>> (M_{T2}, 8.0 TeV, 19.50/fb)||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T1SUS13019new.png|NLL]]||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS-CONF-2013-047]] <<BR>> (ATLAS hadronic TGQ, 8.0 TeV, 20.30/fb)||(None, None)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T1ATLAS_CONF_2013_047new.png|NLL]]||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]] <<BR>> (\alpha_{T}, 7.0 TeV, 4.98/fb)||(None, None)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T1SUS11022new.png|NLL]]||not yet done||
+||[[http://arxiv.org/abs/1207.1798|SUS-12-002]] <<BR>> (None, 7.0 TeV, 4.73/fb)||not available||NO | NO||not available||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry!||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|SUS-12-011]] <<BR>> (None, 7.0 TeV, 4.98/fb)||not available||YES | NO||not available||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry!||
 
 -----
 [[SmsDictionary#T1|T1]]
