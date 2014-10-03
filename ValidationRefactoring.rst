@@ -61,7 +61,6 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] <<BR>> (None, 8.0 TeV, 19.50/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1ttttSUS13008new.png|NLL]] ||looks quite good <<BR>> (see also above) ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS-13-013]] <<BR>> (None, 8.0 TeV, 19.50/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1ttttSUS13013new.png|NLL]] ||seems to be OK ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13016|SUS-13-016]] <<BR>> (OS + b, 8.0 TeV, 19.70/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1ttttSUS13016new.png|NLL]] ||below official line <<BR>> -> why are there "not tested dots" randomly spread ||
-||[[None]] <<BR>> (None, 8.0 TeV, 19.50/fb) ||(None, None)<<BR>> ||NO | NO ||done with 10000 events <<BR>> [[attachment:T1ttttT1ttttCombination8TeVnew.png|NLL]] ||not yet done -> no constraints! ||
 ||[[https://twiki.cern.ch/twiki/bin/viewauth/CMS/PhysicsResultsSUS14011|SUS-14-011]] <<BR>> (razor, 8.0 TeV, 19.70/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:T1ttttSUS14011new.png|NLL]] ||not yet done -> no constraints! ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] <<BR>> (M_{T2}, 8.0 TeV, 19.50/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:T1ttttSUS13019new.png|NLL]] ||not so bad -> check "hole" M(mother)=650GeV ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/|ATLAS-CONF-2012-105]] <<BR>> (ATLAS SS, 8.0 TeV, 5.80/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1ttttATLAS_CONF_2012_105new.png|NLL]] ||not so bad -> check "hole" M(mother)=700GeV ||
@@ -146,5 +145,3 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.50/fb) ||None ||YES | NO ||done with 10000 events <<BR>> [[attachment:TSlepSlepSUS13006new.png|LO * 1.2]] ||not good, exceeds offficial line ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS-CONF-2013-049]] <<BR>> (ATLAS OS e/\mu, 8.0 TeV, 20.30/fb) ||None ||YES | YES ||done with 10000 events <<BR>> [[attachment:TSlepSlepATLAS_CONF_2013_049new.png|LO * 1.2]] ||looks quite good <<BR>> (see also above) ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|SUSY-2013-11]] <<BR>> (ATLAS dilepton, 8.0 TeV, 20.30/fb) ||None ||YES | NO ||done with 10000 events <<BR>> [[attachment:TSlepSlepSUSY_2013_11new.png|LO * 1.2]] ||no official exclusion line available ||
-
-
