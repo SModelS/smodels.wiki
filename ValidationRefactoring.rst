@@ -44,7 +44,7 @@
 ||[[http://arxiv.org/abs/1207.1798|SUS-12-002]] <<BR>> (None, 7.0 TeV, 4.73/fb) ||not available ||NO | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|SUS-12-011]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||not available ||YES | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
 
-===T1tttt=== 
+=== T1tttt ===
 ([[SmsDictionary#T1tttt|T1tttt]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|SUS-12-026]] <<BR>> (multileptons, 8.0 TeV, 9.20/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1ttttSUS12026new.png|NLL]] ||check M(mother) < 600GeV ||
@@ -72,7 +72,7 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]] <<BR>> (\alpha_{T}, 7.0 TeV, 4.98/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1ttttSUS11022new.png|NLL]] ||not yet done ||
 
 === T2 ===
-[[SmsDictionary#T2|T2]]
+([[SmsDictionary#T2|T2]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''Official Data? <<BR>> (yes/no)''' ||'''plot''' ||'''comment''' ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS-CONF-2013-047]]<<BR>> (ATLAS hadronic TGQ, 8 TeV, 20.3/fb) ||no ||yes ||done with 10000 events <<BR>> [[attachment:T2AtlasConf047new.png|NLL]] ||not good ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12005|SUS-12-005]]<<BR>>  (7 TeV, 4.7/fb) ||no ||yes ||done with 10000 events <<BR>> [[attachment:T2SUS12005new.png|NLL]] ||not yet done -> problem with getEnvelope()! ||
