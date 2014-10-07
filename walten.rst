@@ -16,6 +16,8 @@ end html
 
 = Wolfgang Waltenberger =
 == TODO ==
+ * deprecate rmvunit / addunit 
+ * federico fit a signal, send suchi the odp.
  * smodels.XSectionList turn .getDictionary() into a property
  * fix the walkding to use LO xsecs for weakinos
  * tend to the examples, make them via ipython notebooks
