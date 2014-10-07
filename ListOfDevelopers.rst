@@ -4,7 +4,7 @@
 
 || '''Name''' || '''Fields''' || '''Started with SModelS''' || '''Left SModelS''' ||
 || Sabine Kraml || Theory || founding member || ||
-|| Suchita Kulkarni || Theory, ... || founding member || ||
+|| Suchita Kulkarni || Theory, and Everything Else || founding member || ||
 || Uschi Laa || Theory, Kernel Development, ... || founding member || ||
 || Alexander Leopold || Database || || ||
 || Andre Lessa || Theory, Kernel Development, ... || founding member ||  ||
