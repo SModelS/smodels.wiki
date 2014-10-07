@@ -8,7 +8,7 @@
 || Uschi Laa || Theory, Kernel Development, ... || || ||
 || Alexander Leopold || Database || || ||
 || Andre Lessa || Theory, Kernel Development, ... || ||  ||
-|| Vroni Magerl || Database || || ||
+|| Vroni Magerl || Database, pMSSM || || ||
 || Wolfi Magerl || IT, Kernel Development || || ||
 || Doris Proschofsky-Spindler || Development, Database || || ||
 || Jory Sonneveld || Likelihoods || || ||
