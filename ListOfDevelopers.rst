@@ -1,2 +1,3 @@
-#format rst
+= List of SModelS developers =
 
+...
