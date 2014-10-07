@@ -10,6 +10,6 @@
 || Andre Lessa || Theory, Kernel Development, ... || founding member ||  ||
 || Vroni Magerl || Database, pMSSM || || ||
 || Wolfi Magerl || IT, Kernel Development || founding member || ||
-|| Doris Proschofsky-Spindler || Development, Database || founding member || ||
+|| Doris Proschofsky-Spindler || Development, Database || founding member || february 2014 ||
 || Jory Sonneveld || Likelihoods, kinematic studies, UED || || ||
 || Michi Traub || Database || || ||
