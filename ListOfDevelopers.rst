@@ -1,3 +1,5 @@
+#acl +DeveloperGroup:read,write,revert -All:read,write Default 
+
 = List of SModelS developers =
 
 || Name || Fields || Started with SModelS || Left SModelS ||
