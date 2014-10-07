@@ -2,7 +2,7 @@
 
 = List of SModelS developers =
 
-|| '''Name''' || Fields || Started with SModelS || Left SModelS ||
+|| '''Name''' || '''Fields''' || '''Started with SModelS''' || '''Left SModelS''' ||
 || Sabine Kraml || Theory || || ||
 || Suchita Kulkarni || Theory, ... || || ||
 || Uschi Laa || Theory, Kernel Development, ... || || ||
