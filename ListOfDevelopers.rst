@@ -11,5 +11,5 @@
 || Vroni Magerl || Database, pMSSM || || ||
 || Wolfi Magerl || IT, Kernel Development || founding member || ||
 || Doris Proschofsky-Spindler || Development, Database || founding member || ||
-|| Jory Sonneveld || Likelihoods || || ||
+|| Jory Sonneveld || Likelihoods, kinematic studies, UED || || ||
 || Michi Traub || Database || || ||
