@@ -5,8 +5,8 @@
 || Suchita Kulkarni || Theory, ... || || ||
 || Uschi Laa || Theory, Kernel Development, ... || || ||
 || Alexander Leopold || Database || || ||
-|| Andre Lessa || Theory, Kernel Development, ... || || ||
-|| Veronika Magerl || pMSSM, Database ||  ||  || 
+|| Andre Lessa || Theory, Kernel Development, ... || ||  ||
+|| Vroni Magerl || || || ||
 || Wolfi Magerl || IT, Kernel Development || || ||
 || Doris Proschofsky-Spindler || Development, Database || || ||
 || Jory Sonneveld || Likelihoods || || ||
