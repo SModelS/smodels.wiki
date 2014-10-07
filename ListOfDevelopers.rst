@@ -2,13 +2,13 @@
 
 = List of SModelS developers =
 
-|| Name || Fields || Started with SModelS || Left SModelS ||
+|| '''Name''' || Fields || Started with SModelS || Left SModelS ||
 || Sabine Kraml || Theory || || ||
 || Suchita Kulkarni || Theory, ... || || ||
 || Uschi Laa || Theory, Kernel Development, ... || || ||
 || Alexander Leopold || Database || || ||
 || Andre Lessa || Theory, Kernel Development, ... || ||  ||
-|| Vroni Magerl || || || ||
+|| Vroni Magerl || Database || || ||
 || Wolfi Magerl || IT, Kernel Development || || ||
 || Doris Proschofsky-Spindler || Development, Database || || ||
 || Jory Sonneveld || Likelihoods || || ||
