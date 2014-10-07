@@ -3,13 +3,13 @@
 = List of SModelS developers =
 
 || '''Name''' || '''Fields''' || '''Started with SModelS''' || '''Left SModelS''' ||
-|| Sabine Kraml || Theory || || ||
-|| Suchita Kulkarni || Theory, ... || || ||
-|| Uschi Laa || Theory, Kernel Development, ... || || ||
+|| Sabine Kraml || Theory || founding member || ||
+|| Suchita Kulkarni || Theory, ... || founding member || ||
+|| Uschi Laa || Theory, Kernel Development, ... || founding member || ||
 || Alexander Leopold || Database || || ||
-|| Andre Lessa || Theory, Kernel Development, ... || ||  ||
+|| Andre Lessa || Theory, Kernel Development, ... || founding member ||  ||
 || Vroni Magerl || Database, pMSSM || || ||
-|| Wolfi Magerl || IT, Kernel Development || || ||
-|| Doris Proschofsky-Spindler || Development, Database || || ||
+|| Wolfi Magerl || IT, Kernel Development || founding member || ||
+|| Doris Proschofsky-Spindler || Development, Database || founding member || ||
 || Jory Sonneveld || Likelihoods || || ||
 || Michi Traub || Database || || ||
