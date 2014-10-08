@@ -13,3 +13,4 @@
 || Doris Proschofsky-Spindler || Development, Database || founding member || february 2014 ||
 || Jory Sonneveld || Likelihoods, kinematic studies, UED || || ||
 || Michi Traub || Database || || ||
+|| Wolfgang Waltenberger || || founding member || ||
