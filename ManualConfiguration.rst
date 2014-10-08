@@ -22,8 +22,10 @@ optional arguments:
   -f FILENAME, --filename FILENAME
                         name of SLHA or LHE input file, necessary input
   -p PARAMETERFILE, --parameterfile PARAMETERFILE
-                        name of parameter file, optional argument, if not set
-                        use all parameters from etc/parameters_default.ini
+                        name of parameter file, optional argument, if not set,
+                        use all parameters from etc/parameters_default.ini.
+                        For directory names, "$HOME" can be used for the user
+                        home directory.
   -o OUTPUTFILE, --outputfile OUTPUTFILE
                         name of output file, optional argument, default is:
                         ./summary.txt
