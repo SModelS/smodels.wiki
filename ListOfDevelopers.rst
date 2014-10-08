@@ -14,3 +14,5 @@
 || Jory Sonneveld || Likelihoods, kinematic studies, UED || || ||
 || Michi Traub || Database || || ||
 || Wolfgang Waltenberger || || founding member || ||
+
+N.B. SModelS was founded in XXX ?
