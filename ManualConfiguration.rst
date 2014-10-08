@@ -12,6 +12,8 @@ of smodels
 
 === The SModelS application ===
 
+From the runSModelS.py help:
+
 {{{
 usage: runSModelS.py [-h] -f FILENAME [-p PARAMETERFILE] [-o OUTPUTFILE]
 
