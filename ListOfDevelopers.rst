@@ -18,4 +18,4 @@
 || Michi Traub || HEPHY || Database || || ||
 || Wolfgang Waltenberger || HEPHY || Experiment, Kernel Development, Likelihoods, ... || founding member || ||
 
-N.B. SModelS was founded in XXX ?
+N.B. SModelS was founded in september 2013 (at the first SModelS Fest)
