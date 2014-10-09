@@ -16,7 +16,7 @@
 || Lennart Oymanns || RWTH || kinematic studies || || ||
 || Doris Proschofsky-Spindler || HEPHY || Development, Database || founding member || february 2014 ||
 || Jory Sonneveld || RWTH || Likelihoods, kinematic studies, UED || || ||
-|| Michi Traub || HEPHY || Database || || ||
+|| Michi Traub || HEPHY || Database, low finetuning SUSY || || ||
 || Wolfgang Waltenberger || HEPHY || Experiment, Kernel Development, Likelihoods, ... || founding member || ||
 
 N.B. SModelS was founded in september 2013 (at the first SModelS Fest)
