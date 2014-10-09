@@ -8,7 +8,7 @@
 || Sabine Kraml || LPSC || Theory || founding member || ||
 || Michael Krämer || RWTH, Stanford || Theory || || ||
 || Suchita Kulkarni || LPSC, HEPHY || Theory, and Everything Else || founding member || ||
-|| Uschi Laa || HEPHY, LPSC || Theory, Kernel Development, ... || founding member || ||
+|| Uschi Laa || HEPHY, LPSC || Theory, Kernel Development, SUSY-beyond-pMSSM || founding member || ||
 || Alexander Leopold || HEPHY || Database || || ||
 || Andre Lessa || Sao Paolo || Theory, Kernel Development, HCSP, ... || founding member ||  ||
 || Vroni Magerl || HEPHY || Database, pMSSM || || ||
