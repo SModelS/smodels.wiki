@@ -4,7 +4,7 @@
 
 || '''Name''' || '''Affiliation''' || '''Fields''' || '''Started with SModelS''' || '''Left SModelS''' ||
 || Lisa Edelhäuser || RWTH || UEDs || || ||
-|| Jan Helsig || RWTH || Kinematic Studies, HCSP || || ||
+|| Jan Heisig || RWTH || Kinematic Studies, HCSP || || ||
 || Sabine Kraml || LPSC || Theory || founding member || ||
 || Michael Krämer || RWTH, Stanford || Theory || || ||
 || Suchita Kulkarni || LPSC, HEPHY || Theory, and Everything Else || founding member || ||
@@ -13,6 +13,7 @@
 || Andre Lessa || Sao Paolo || Theory, Kernel Development, HCSP, ... || founding member ||  ||
 || Vroni Magerl || HEPHY || Database, pMSSM || || ||
 || Wolfi Magerl || HEPHY || IT, Kernel Development || founding member || ||
+|| Lennart Oymanns || RWTH || kinematic studies || || ||
 || Doris Proschofsky-Spindler || HEPHY || Development, Database || founding member || february 2014 ||
 || Jory Sonneveld || RWTH || Likelihoods, kinematic studies, UED || || ||
 || Michi Traub || HEPHY || Database || || ||
