@@ -1,6 +1,6 @@
 #acl +DeveloperGroup:read,write,revert -All:read,write Default 
 
-= (EXhaustive) List of SModelS developers =
+= (Exhaustive) List of SModelS developers =
 
 || '''Name''' || '''Affiliation''' || '''Fields''' || '''Started with SModelS''' || '''Left SModelS''' ||
 || Lisa Edelhäuser || RWTH || UEDs || || ||
