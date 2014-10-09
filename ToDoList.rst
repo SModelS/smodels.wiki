@@ -19,6 +19,7 @@
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
   . [SuK will add the code to smodels-tools]
  * move the databaseBrowser to experiment [VM,MT]
+ * deprecate addunit, rmvunit [WW]
 
 == Validation to be done for 1.0 ==
  * finish the validation [VM, MT, AlL, UL, SuK]
