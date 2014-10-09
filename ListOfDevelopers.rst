@@ -1,6 +1,6 @@
 #acl +DeveloperGroup:read,write,revert -All:read,write Default 
 
-= List of SModelS developers =
+= (EXhaustive) List of SModelS developers =
 
 || '''Name''' || '''Affiliation''' || '''Fields''' || '''Started with SModelS''' || '''Left SModelS''' ||
 || Lisa Edelhäuser || RWTH || UEDs || || ||
@@ -10,12 +10,12 @@
 || Suchita Kulkarni || LPSC, HEPHY || Theory, and Everything Else || founding member || ||
 || Uschi Laa || HEPHY, LPSC || Theory, Kernel Development, ... || founding member || ||
 || Alexander Leopold || HEPHY || Database || || ||
-|| Andre Lessa || Sao Paolo || Theory, Kernel Development, ... || founding member ||  ||
+|| Andre Lessa || Sao Paolo || Theory, Kernel Development, HCSP, ... || founding member ||  ||
 || Vroni Magerl || HEPHY || Database, pMSSM || || ||
 || Wolfi Magerl || HEPHY || IT, Kernel Development || founding member || ||
 || Doris Proschofsky-Spindler || HEPHY || Development, Database || founding member || february 2014 ||
 || Jory Sonneveld || RWTH || Likelihoods, kinematic studies, UED || || ||
 || Michi Traub || HEPHY || Database || || ||
-|| Wolfgang Waltenberger || HEPHY || || founding member || ||
+|| Wolfgang Waltenberger || HEPHY || Experiment, Kernel Development, Likelihoods, ... || founding member || ||
 
 N.B. SModelS was founded in XXX ?
