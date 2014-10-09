@@ -31,6 +31,21 @@
  * Update wiki pages [WW]
 
 == Safety switches to be put ==
+
+ * ./tools/xsecComputer.py, addXSecToFile does not check if the input file is and SLHA file. cross-sections can be written to the file only if the input file is an SLHA file. There should be an error message given in the file is not SLHA file. The current check only ensures existence of some input file and assumes it is SLHA format. 
+== Tasks for later ==
+ * Introduce pythia8 [VM]
+ * Introduce !MicroMegas as an external tool [VM, WW]
+ * turn xsecComputer into a class [WW]
+ * rethink mass compression
+ * Make the branch ordering in Elements proper. I get Element is: {{{[[[ta+],[ta-]],[[ta+],[nu]]]}}} and Element is: {{{[[[ta+],[ta-]],[[nu],[ta+]]]}}} as two distinct elements. They are the same thing. [AL?]
+
+== Tasks for much later ==
+ * Introduce efficiency maps [AL, UL, VM]
+ * Define an SLHA standard for simplified models results [Les Houches]
+ * implement HCSP and educate the rest of the smodels group about it [AL]
+
+== Done ==
  * When pythia and nllfast is not compiled, the SModelS error message should include this possibility as a hint. Right now I get 
 {{{ 
 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
@@ -48,20 +63,6 @@ Suchitas-MacBook-Pro:smodels kulkarni$
 }}}
 I would like 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output to say 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output, presumably you forgot to compile pythia. [WW]
 Also, run.py should handle this error properly and not give a traceback on screen. Put traceback in logfile. 
- * ./tools/xsecComputer.py, addXSecToFile does not check if the input file is and SLHA file. cross-sections can be written to the file only if the input file is an SLHA file. There should be an error message given in the file is not SLHA file. The current check only ensures existence of some input file and assumes it is SLHA format. 
-== Tasks for later ==
- * Introduce pythia8 [VM]
- * Introduce !MicroMegas as an external tool [VM, WW]
- * turn xsecComputer into a class [WW]
- * rethink mass compression
- * Make the branch ordering in Elements proper. I get Element is: {{{[[[ta+],[ta-]],[[ta+],[nu]]]}}} and Element is: {{{[[[ta+],[ta-]],[[nu],[ta+]]]}}} as two distinct elements. They are the same thing. [AL?]
-
-== Tasks for much later ==
- * Introduce efficiency maps [AL, UL, VM]
- * Define an SLHA standard for simplified models results [Les Houches]
- * implement HCSP and educate the rest of the smodels group about it [AL]
-
-== Done ==
  * [UL] In branch IO_ref: Put a safety switch for no slha file:
 
 Traceback (most recent call last):
