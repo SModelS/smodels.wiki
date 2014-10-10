@@ -1,6 +1,8 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
 <<ManualPage()>>
 
+[[attachment:roadmap.pdf|{{attachment:roadmap.png}}]]
+
 == People: ==
 ||SuK - [[SuchitaKulkarni|Suchita]] ||UL - [[UrsulaLaa|Ursula]] ||WM [[WolfgangMagerl|Wolfi M]] ||AL - [[Andre Lessa]] ||
 ||WW - [[walten|Wolfgang W]] ||SK - [[SabineKraml|Sabine]] ||VM - VeronikaMagerl ||MT - MichaelTraub ||
