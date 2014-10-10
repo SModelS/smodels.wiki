@@ -13,3 +13,7 @@ Lets start writing a manual, as wiki pages. Later we think about converting this
  * [[ ManualSimpleExamples | Simple examples ]] (will list the recipes)
  * [[ ManualSModelSTools | more tools for SModelS ]] 
  * [[ DevImprovements | Improvements in the Develop branch that one would like to see ]] 
+
+Here is where the real thing is developing:
+
+http://smodels.hephy.at/manual/
