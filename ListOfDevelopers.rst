@@ -3,6 +3,7 @@
 = (Exhaustive) List of SModelS developers =
 
 || '''Name''' || '''Affiliation''' || '''Fields''' || '''Started with SModelS''' || '''Left SModelS''' ||
+|| Federico Ambrogi || HEPHY || || || ||
 || Lisa Edelhäuser || RWTH || UEDs || || ||
 || Jan Heisig || RWTH || Kinematic Studies, HCSP || || ||
 || Sabine Kraml || LPSC || Theory || founding member || ||
