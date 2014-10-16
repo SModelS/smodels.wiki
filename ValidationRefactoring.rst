@@ -113,7 +113,7 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] <<BR>> (M_{T2}, 8.0 TeV, 19.50/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:T2bbSUS13019new.png|NLL]] ||seems to be quite OK ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS-CONF-2013-053]] <<BR>> (ATLAS 2 b + \slash{E}_{T}, 8.0 TeV, 20.10/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY-2013-05]] ||(None, None)<<BR>> ||NO | YES ||done with 10000 events <<BR>> [[attachment:T2bbATLAS_CONF_2013_053new.png|NLL]] ||no official line available ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY-2013-05]] <<BR>> (ATLAS 2b, 8.0 TeV, 20.10/fb)<<BR>> supersedes: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/|ATLAS_CONF_2013_001]] ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T2bbSUSY_2013_05new.png|NLL]] ||not so bad <<BR>> was there a smoothing of the official curve? <<BR>> what's with small M(mother) < 200GeV ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]] <<BR>> (\alpha_{T}, 7.0 TeV, 4.98/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T2bbSUS11022new.png|NLL]] ||not done yet <<BR>>  -> slha files with 7TeV not yet available ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]] <<BR>> (\alpha_{T}, 7.0 TeV, 4.98/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T2bbSUS11022new.png|NLL]] ||not very good <<BR>> -> do again with more points ||
 
 
 
