@@ -178,7 +178,6 @@
 
 ([[SmsDictionary#T6ttWWoff|T6ttWWoff]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[|SUS-xx-yyy]] <<BR>> (None, 8.0 TeV, 13.00/fb)||not available||NO | NO||not available||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry!||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|SUS-13-011]] <<BR>> (leptonic stop, 8.0 TeV, 19.50/fb)||not available||YES | NO||not available||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry!||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13009|SUS-13-009]] <<BR>> (monojet, 8.0 TeV, 19.70/fb)||not available||YES | NO||not available||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry!||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12026|SUS-12-026]] <<BR>> (multileptons, 8.0 TeV, 9.20/fb)<<BR>> superseded by: [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS13002]]||not available||YES | NO||not available||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry!||
