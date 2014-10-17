@@ -168,6 +168,15 @@
 
 
 === T6ttWW ===
+([[SmsDictionary#T6ttWW|T6ttWW]])
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS-13-002]] <<BR>> (multilepton, 8.0 TeV, 19.50/fb)||('fixedLSP', 5.00E+01 [GeV])<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T6ttWWLSP050SUS13002new.png|NLL with fixedLSP=5.00E+01 [GeV]]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] <<BR>> (None, 8.0 TeV, 19.50/fb)||('fixedLSP', 5.00E+01 [GeV])<<BR>>('M2/M0', 1.25)<<BR>>('M2/M0', 2.0)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T6ttWWLSP050SUS13008new.png|NLL with fixedLSP=5.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx125SUS13008new.png|NLL with M2/M0=1.25]] <<BR>> [[attachment:T6ttWWx200SUS13008new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS-13-013]] <<BR>> (None, 8.0 TeV, 19.50/fb)||('fixedLSP', 5.00E+01 [GeV])<<BR>>('M2/M0', 1.25)<<BR>>('M2/M0', 2.0)<<BR>>||NO | YES||done with 10000 events <<BR>> [[attachment:T6ttWWLSP050SUS13013new.png|NLL with fixedLSP=5.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx125SUS13013new.png|NLL with M2/M0=1.25]] <<BR>> [[attachment:T6ttWWx200SUS13013new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]] <<BR>> (ATLAS SS+b, 8.0 TeV, 20.70/fb)||('fixedLSP', 6.00E+01 [GeV])<<BR>>('M2/M0', 2.0)<<BR>>||NO | NO||done with 10000 events <<BR>> [[attachment:T6ttWWLSP060ATLAS_CONF_2013_007new.png|NLL with fixedLSP=6.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx200ATLAS_CONF_2013_007new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|SUSY-2013-09]] <<BR>> (ATLAS SS+b, 8.0 TeV, 20.30/fb)<<BR>> supersedes: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]]||('fixedLSP', 6.00E+01 [GeV])<<BR>>('M2/M0', 2.0)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T6ttWWLSP060SUSY_2013_09new.png|NLL with fixedLSP=6.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx200SUSY_2013_09new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done||
+
+
 === TChiChipmSlepL ===
 === TChiChipmSlepStau ===
 === TChiWZ ===
