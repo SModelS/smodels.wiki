@@ -78,14 +78,14 @@
 === T1bbbb ===
 ([[SmsDictionary#T1bbbb|T1bbbb]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|SUS-12-024]] <<BR>> (\slash{E}_{T}+b, 8.0 TeV, 19.40/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS12024new.png|NLL]] <<BR>> ||not yet done ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|SUS-13-004]] <<BR>> (razor (R^{2} and M_{T}), 8.0 TeV, 19.30/fb)<<BR>> superseded by: [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011|SUS14011]] ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS13004new.png|NLL]] <<BR>> ||not yet done ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]] <<BR>> (\alpha_{T}, 8.0 TeV, 11.70/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS12028new.png|NLL]] <<BR>> ||not yet done ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011|SUS-14-011]] <<BR>> (razor, 8.0 TeV, 19.30 fb-1/fb) ||(None, None)<<BR>> ||NO | NO ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS14011new.png|NLL]] <<BR>> ||not yet done ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] <<BR>> (M_{T2}, 8.0 TeV, 19.50/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS13019new.png|NLL]] <<BR>> ||not yet done ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS-CONF-2013-061]] <<BR>> (ATLAS \geq 3 b, 8.0 TeV, 20.10 fb-1/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY-2013-05]] ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1bbbbATLAS_CONF_2013_061new.png|NLL]] <<BR>> ||not yet done ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12002|SUS-12-002]] <<BR>> (M_{T2}b, 7.0 TeV, 4.73 fb-1/fb) ||(None, None)<<BR>> ||NO | NO ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS12002bnew.png|NLL]] <<BR>> ||not yet done ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]] <<BR>> (\alpha_{T}, 7.0 TeV, 4.98/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS11022new.png|NLL]] <<BR>> ||not yet done ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|SUS-12-024]] <<BR>> (\slash{E}_{T}+b, 8.0 TeV, 19.40/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS12024new.png|NLL]] <<BR>> ||to many points with highgluino mass excluded ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|SUS-13-004]] <<BR>> (razor (R^{2} and M_{T}), 8.0 TeV, 19.30/fb)<<BR>> superseded by: [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011|SUS14011]] ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS13004new.png|NLL]] <<BR>> ||good ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]] <<BR>> (\alpha_{T}, 8.0 TeV, 11.70/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS12028new.png|NLL]] <<BR>> ||good ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011|SUS-14-011]] <<BR>> (razor, 8.0 TeV, 19.30 fb-1/fb) ||(None, None)<<BR>> ||NO | NO ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS14011new.png|NLL]] <<BR>> ||good ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] <<BR>> (M_{T2}, 8.0 TeV, 19.50/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS13019new.png|NLL]] <<BR>> ||good ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS-CONF-2013-061]] <<BR>> (ATLAS \geq 3 b, 8.0 TeV, 20.10 fb-1/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY-2013-05]] ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1bbbbATLAS_CONF_2013_061new.png|NLL]] <<BR>> ||good ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12002|SUS-12-002]] <<BR>> (M_{T2}b, 7.0 TeV, 4.73 fb-1/fb) ||(None, None)<<BR>> ||NO | NO ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS12002bnew.png|NLL]] <<BR>> ||exclusionliene have to be cut ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]] <<BR>> (\alpha_{T}, 7.0 TeV, 4.98/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS11022new.png|NLL]] <<BR>> ||good ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|SUS-12-011]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||not available ||YES | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
 
 
@@ -170,15 +170,21 @@
 === T6ttWW ===
 ([[SmsDictionary#T6ttWW|T6ttWW]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS-13-002]] <<BR>> (multilepton, 8.0 TeV, 19.50/fb)||('fixedLSP', 5.00E+01 [GeV])<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T6ttWWLSP050SUS13002new.png|NLL with fixedLSP=5.00E+01 [GeV]]] <<BR>> ||not yet done||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] <<BR>> (None, 8.0 TeV, 19.50/fb)||('fixedLSP', 5.00E+01 [GeV])<<BR>>('M2/M0', 1.25)<<BR>>('M2/M0', 2.0)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T6ttWWLSP050SUS13008new.png|NLL with fixedLSP=5.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx125SUS13008new.png|NLL with M2/M0=1.25]] <<BR>> [[attachment:T6ttWWx200SUS13008new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS-13-013]] <<BR>> (None, 8.0 TeV, 19.50/fb)||('fixedLSP', 5.00E+01 [GeV])<<BR>>('M2/M0', 1.25)<<BR>>('M2/M0', 2.0)<<BR>>||NO | YES||done with 10000 events <<BR>> [[attachment:T6ttWWLSP050SUS13013new.png|NLL with fixedLSP=5.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx125SUS13013new.png|NLL with M2/M0=1.25]] <<BR>> [[attachment:T6ttWWx200SUS13013new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]] <<BR>> (ATLAS SS+b, 8.0 TeV, 20.70/fb)||('fixedLSP', 6.00E+01 [GeV])<<BR>>('M2/M0', 2.0)<<BR>>||NO | NO||done with 10000 events <<BR>> [[attachment:T6ttWWLSP060ATLAS_CONF_2013_007new.png|NLL with fixedLSP=6.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx200ATLAS_CONF_2013_007new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|SUSY-2013-09]] <<BR>> (ATLAS SS+b, 8.0 TeV, 20.30/fb)<<BR>> supersedes: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]]||('fixedLSP', 6.00E+01 [GeV])<<BR>>('M2/M0', 2.0)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T6ttWWLSP060SUSY_2013_09new.png|NLL with fixedLSP=6.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx200SUSY_2013_09new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|SUS-13-002]] <<BR>> (multilepton, 8.0 TeV, 19.50/fb) ||('fixedLSP', 5.00E+01 [GeV])<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T6ttWWLSP050SUS13002new.png|NLL with fixedLSP=5.00E+01 [GeV]]] <<BR>> ||not yet done ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008|SUS-13-008]] <<BR>> (None, 8.0 TeV, 19.50/fb) ||('fixedLSP', 5.00E+01 [GeV])<<BR>>('M2/M0', 1.25)<<BR>>('M2/M0', 2.0)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T6ttWWLSP050SUS13008new.png|NLL with fixedLSP=5.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx125SUS13008new.png|NLL with M2/M0=1.25]] <<BR>> [[attachment:T6ttWWx200SUS13008new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS-13-013]] <<BR>> (None, 8.0 TeV, 19.50/fb) ||('fixedLSP', 5.00E+01 [GeV])<<BR>>('M2/M0', 1.25)<<BR>>('M2/M0', 2.0)<<BR>> ||NO | YES ||done with 10000 events <<BR>> [[attachment:T6ttWWLSP050SUS13013new.png|NLL with fixedLSP=5.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx125SUS13013new.png|NLL with M2/M0=1.25]] <<BR>> [[attachment:T6ttWWx200SUS13013new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]] <<BR>> (ATLAS SS+b, 8.0 TeV, 20.70/fb) ||('fixedLSP', 6.00E+01 [GeV])<<BR>>('M2/M0', 2.0)<<BR>> ||NO | NO ||done with 10000 events <<BR>> [[attachment:T6ttWWLSP060ATLAS_CONF_2013_007new.png|NLL with fixedLSP=6.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx200ATLAS_CONF_2013_007new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|SUSY-2013-09]] <<BR>> (ATLAS SS+b, 8.0 TeV, 20.30/fb)<<BR>> supersedes: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]] ||('fixedLSP', 6.00E+01 [GeV])<<BR>>('M2/M0', 2.0)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:T6ttWWLSP060SUSY_2013_09new.png|NLL with fixedLSP=6.00E+01 [GeV]]] <<BR>> [[attachment:T6ttWWx200SUSY_2013_09new.png|NLL with M2/M0=2.0]] <<BR>> ||not yet done ||
+
+
+
 
 ([[SmsDictionary#T6ttWWoff|T6ttWWoff]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||There are no valid analyses for this topology||||||||||
+||There are no valid analyses for this topology ||||||||<style="text-align:center"> ||
+
+
+
 
 === TChiChipmSlepL ===
 === TChiChipmSlepStau ===
@@ -220,3 +226,5 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.50/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TSlepSlepSUS13006new.png|LO * 1.2]] <<BR>> ||not good, exceeds offficial line ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS-CONF-2013-049]] <<BR>> (ATLAS OS e/\mu, 8.0 TeV, 20.30/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:TSlepSlepATLAS_CONF_2013_049new.png|LO * 1.2]] <<BR>> ||looks quite good <<BR>> (see also above) ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|SUSY-2013-11]] <<BR>> (ATLAS dilepton, 8.0 TeV, 20.30/fb) ||(None, None)<<BR>> ||NO | NO ||done with 10000 events <<BR>> [[attachment:TSlepSlepSUSY_2013_11new.png|LO * 1.2]] <<BR>> ||no official exclusion line available ||
+
+
