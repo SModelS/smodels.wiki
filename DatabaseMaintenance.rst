@@ -9,7 +9,7 @@
 
 === what to do: ===
  . if lines are missing, please add them, so that every info.txt has the following content:
-  . - sqrts: '''make it a float and the unit will be add automatically '''<<BR>> - lumi: '''make it a float and the unit will be add automatically '''    <<BR>> - pas:    <<BR>> - URL: <<BR>> - published data: True/False    <<BR>> - axes:    <<BR>> - constraint:  one line for every topology  <<BR>> - condition:  one line for every topology  <<BR>>  - fuzzycondition:  one line for every topology  <<BR>>  - category:  one line for every topology  <<BR>> - checked:  ("not yet assigned" ?)  <<BR>> - lastUpdate: JJJJ/MM/DD    <<BR>> - private: True/False or yes/no or 1/0    <<BR>> - prettyname: (use the PAS )   <<BR>> - limit_unit:  (do we want this?)  <<BR>>
+  . - sqrts: '''make it a float and the unit will be added automatically '''<<BR>> - lumi: '''make it a float and the unit will be added automatically '''    <<BR>> - pas:    <<BR>> - URL: <<BR>> - published data: True/False    <<BR>> - axes:    <<BR>> - constraint:  one line for every topology  <<BR>> - condition:  one line for every topology  <<BR>>  - fuzzycondition:  one line for every topology  <<BR>>  - category:  one line for every topology  <<BR>> - checked:  ("not yet assigned" ?)  <<BR>> - lastUpdate: JJJJ/MM/DD    <<BR>> - private: True/False or yes/no or 1/0    <<BR>> - prettyname: (use the PAS )   <<BR>> - limit_unit:  (do we want this?)  <<BR>>
 
  . optional fields:
   . - arxiv:    <<BR>> - publication:     <<BR>> - comment:    <<BR>> - contact:   <<BR>> - superseded_by:   <<BR>> - supersedes:    <<BR>>
