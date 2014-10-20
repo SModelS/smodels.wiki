@@ -27,7 +27,7 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (8 TeV, 19.5/fb) ||[[SmsDictionary#TChiWZ|TChiWZon]] ||yes ||done with 10000 events <<BR>> [[attachment:TChiWZonSUS13006NLO.png|LO * 1.2]] ||looks quite good || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1|T1]] ||yes ||done with 10000 events <<BR>> [[attachment:T1SUS12028NLL.png|NLL]], <<BR>> [[attachment:T1SUS12028LO.png|LO]] ||[[attachment:T1ComparisonLONLL.png|compare NLL-LO]], <<BR>> [[attachment:T1ComparisonNLLref.png|compare NLL-CMS reference]], <<BR>> comparison really good || ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T1tttt|T1tttt]] ||yes ||done with 10000 events <<BR>> [[attachment:T1ttttSUS12028NLL.png|NLL]], <<BR>> [[attachment:T1ttttSUS12028LO.png|LO]] ||[[attachment:T1tttt12028ComparisonLONLL.png|compare NLL-LO]], <<BR>> [[attachment:T1tttt12028ComparisonNLLref.png|compare NLL-CMS reference]] <<BR>> smodels slightly exceeds official exclusionline, can bee seen also in the comparison for high mother masses || ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||done with 10000 events <<BR>> [[attachment:T2bbSUS12028NLL.png|NLL]], <<BR>> [[attachment:T2bbSUS12028LO.png|LO]] ||[[attachment:T2bbComparisonLONLL.png|compare NLL-LO]], <<BR>> [[attachment:T2bbComparisonNLLref.png|compare NLL-CMS reference]] <<BR>> looks quite good. What's with the comparison? || ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|SUS-12-028]]<<BR>> (jets+MET, 8 TeV, 11.7/fb) ||[[SmsDictionary#T2bb|T2bb]] ||yes ||done with 10000 events <<BR>> [[attachment:T2bbSUS12028NLL.png|NLL]], <<BR>> [[attachment:T2bbSUS12028LO.png|LO]] ||looks quite good. || ||
 
 
 ----------
@@ -226,5 +226,3 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.50/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TSlepSlepSUS13006new.png|LO * 1.2]] <<BR>> ||not good, exceeds offficial line ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS-CONF-2013-049]] <<BR>> (ATLAS OS e/\mu, 8.0 TeV, 20.30/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:TSlepSlepATLAS_CONF_2013_049new.png|LO * 1.2]] <<BR>> ||looks quite good <<BR>> (see also above) ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|SUSY-2013-11]] <<BR>> (ATLAS dilepton, 8.0 TeV, 20.30/fb) ||(None, None)<<BR>> ||NO | NO ||done with 10000 events <<BR>> [[attachment:TSlepSlepSUSY_2013_11new.png|LO * 1.2]] <<BR>> ||no official exclusion line available ||
-
-
