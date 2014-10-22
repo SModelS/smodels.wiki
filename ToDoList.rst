@@ -21,7 +21,6 @@
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
   . [SuK will add the code to smodels-tools]
  * move the databaseBrowser to experiment [VM,MT]
- * deprecate addunit, rmvunit [WW]
 
 == Validation to be done for 1.0 ==
  * finish the validation [VM, MT, AlL, UL, SuK]
@@ -53,6 +52,7 @@
  * implement HCSP and educate the rest of the smodels group about it [AL]
 
 == Done ==
+ * deprecate addunit, rmvunit [WW]
  * When pythia and nllfast is not compiled, the SModelS error message should include this possibility as a hint. Right now I get 
 {{{ 
 20:54:12.774 ERROR    smodels.tools.xsecComputer:206 LHE events not found in pythia output
