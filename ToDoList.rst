@@ -31,7 +31,6 @@
 == Safety switches to be put ==
  * both slha and lhe decomposition should check if the input file exists and has the correct format, else give corresponding error message
  * xsecComputer.computeXSec is not robust for wrongly formatted input parameters, e.g. non unum sqrts, string maxorder
- * in slhaDecomposer.decompose, error if doCompress=True and minmass=-1(=default)
 
 == Tasks for later ==
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
@@ -48,6 +47,7 @@
  * implement HCSP and educate the rest of the smodels group about it [AL]
 
 == Done ==
+ * in slhaDecomposer.decompose, error if doCompress=True and minmass=-1(=default)
  * ./tools/xsecComputer.py, addXSecToFile does not check if the input file is an SLHA file. cross-sections can be written to the file only if the input file is an SLHA file. There should be an error message given if the file is not SLHA file. The current check only ensures existence of some input file and assumes it is SLHA format. 
  * Format the onscreen output to Exp format [UL, WW].
  * migrate IO and SLHA checker to develop branch. Check the code. [UL,SuK,WW,LA]
