@@ -24,8 +24,8 @@
 
 == Presentation issues to be done for 1.0 ==
  * FAQ and recipes [AL, SuK, UL, WW]: please write ipython notebooks, see smodels/recipes. I (WW) will transform them to html pages.
- * Write the manual [WM starts]
- * Installation / deployment [WW, WM]
+ * Write the manual [All]
+ * Installation / deployment [WW]
  * Update wiki pages [WW]
 
 == Safety switches to be put ==
