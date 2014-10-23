@@ -27,9 +27,6 @@
  * Installation / deployment [WW]
  * Update wiki pages [WW]
 
-== Safety switches to be put ==
-  * xsecComputer.computeXSec is not robust for wrongly formatted input parameters, e.g. non unum sqrts, string maxorder
-
 == Tasks for later ==
  * introduce an upper bound to the computation time of pythia6 [WW] (Or: move to pythia8)
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
@@ -124,3 +121,4 @@ AttributeError: 'bool' object has no attribute 'seek' [WW: SuK, can you please a
 [SuK: we dont have exclusion lines in the public version. The public gets only upper limits in sms.py. No exclusion lines, no ROOT. WW]
  * Every database folder must have sms.root if we decide on that to be the format to give exclusion lines in
  * The format of "checked" field is different in different info.txt files, VM seems to write checked for each topology in an analysis, in the older info.txt, the field stands for all the topology in that analysis. [SuK: this is on purpose, we allow for a checking all topologies at once, and for topology-specific checks. Are you ok with this? WW]
+  * xsecComputer.computeXSec is not robust for wrongly formatted input parameters, e.g. non unum sqrts, string maxorder
