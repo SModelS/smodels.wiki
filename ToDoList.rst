@@ -10,7 +10,6 @@
 
 
 == Fixes to be done for 1.0 ==
- * introduce an upper bound to the computation time of pythia6 [WW] (Or: move to pythia8)
  * clean up database, check it all. Make sure that all the data are public [VM,AlL] 
  * Dont ship expected upper limits in the official database version [VM]
  * Check if units are added to cross-sections in the SLHA XSEC block [SuK?]
@@ -32,6 +31,7 @@
   * xsecComputer.computeXSec is not robust for wrongly formatted input parameters, e.g. non unum sqrts, string maxorder
 
 == Tasks for later ==
+ * introduce an upper bound to the computation time of pythia6 [WW] (Or: move to pythia8)
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
   . [SuK will add the code to smodels-tools]
  * Introduce pythia8 [VM]
