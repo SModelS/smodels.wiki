@@ -10,12 +10,10 @@
 
 
 == Fixes to be done for 1.0 ==
- * migrate IO and SLHA checker to develop branch. Check the code. [UL,SuK,WW,LA]
  * introduce an upper bound to the computation time of pythia6 [WW] (Or: move to pythia8)
  * clean up database, check it all. Make sure that all the data are public [VM,AlL] 
  * Dont ship expected upper limits in the official database version [VM]
  * Check if units are added to cross-sections in the SLHA XSEC block [SuK?]
- * Format the onscreen output to Exp format [UL, WW].
  * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. [AL,SuK]
  * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level. [AL?]
  * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
@@ -52,6 +50,8 @@
  * implement HCSP and educate the rest of the smodels group about it [AL]
 
 == Done ==
+ * Format the onscreen output to Exp format [UL, WW].
+ * migrate IO and SLHA checker to develop branch. Check the code. [UL,SuK,WW,LA]
  * deprecate addunit, rmvunit [WW]
  * When pythia and nllfast is not compiled, the SModelS error message should include this possibility as a hint. Right now I get 
 {{{ 
