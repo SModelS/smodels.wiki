@@ -16,8 +16,6 @@
  * Check if units are added to cross-sections in the SLHA XSEC block [SuK?]
  * Accommodate stop -> charm + neutralino results by redefining particle dictionary for jets. [AL,SuK]
  * Give an option of extending ptcl_dic in parameters.in, or bring it up on higher level. [AL?]
- * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
-  . [SuK will add the code to smodels-tools]
  * move the databaseBrowser to experiment [VM,MT]
 
 == Validation to be done for 1.0 ==
@@ -38,6 +36,8 @@
  * in slhaDecomposer.decompose, error if doCompress=True and minmass=-1(=default)
 
 == Tasks for later ==
+ * SUSYHIT file handling? Do we want to provide with a routine to break-up stop -> f fbar neutralino results?
+  . [SuK will add the code to smodels-tools]
  * Introduce pythia8 [VM]
  * Introduce !MicroMegas as an external tool [VM, WW]
  * turn xsecComputer into a class [WW]
