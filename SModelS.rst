@@ -48,7 +48,7 @@ An overview of which SMS results are currently available in the database is give
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
 
 === Talks on SModelS ===
- * ''Limits and Fits from Simplified Models''<<BR>> Jory Sonneveld, at [[http://www.nikhef.nl/pub/theory/center.html|Nikhef Theory Center Meeting]] in Amsterdam, 24 October 2014 [[phys.onmybike.nl/sonneveld_nikhef.pdf|slides]]
+ * ''Limits and Fits from Simplified Models''<<BR>> Jory Sonneveld, at [[http://www.nikhef.nl/pub/theory/center.html|Nikhef Theory Center Meeting]] in Amsterdam, 24 October 2014 [[http://phys.onmybike.nl/sonneveld_nikhef.pdf|slides]]
  * ''SModels: A Tool for Making Systematic Use of Simplified Models''<<BR>> Andre Lessa, at [[http://www.ictp-saifr.org/?page_id=5313|GOAL Workshop]] in Sao Paulo, 15 August 2014
  * ''Making the most the SMS results''<<BR>>Suchita Kulkarni, at [[http://indico.fuw.edu.pl/contributionDisplay.py?sessionId=53&contribId=235&confId=0|PASCOS]] in Warsaw, 26 June 2014.
  * ''From experimental LHC data to the Next Standard Model -- the simplified models approach''<<BR>>Wolfgang Waltenberger at the TU Wien theory seminar 12 june 2014 [[http://www.hephy.at/user/walten/grumi_seminar.pdf|slides]]
