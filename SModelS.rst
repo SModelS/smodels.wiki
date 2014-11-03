@@ -37,6 +37,13 @@ Please cite also these backend codes if you use the SModelS online interface for
 
 Finally, let us know about any comments or suggestions.  Have fun!
 
+=== Documentation ===
+
+All of SModelS' documentation is available online:
+
+ * The user manual: http://smodels.hephy.at/manual/
+
+ * The documentation of the API: http://smodels.hephy.at/documentation/
 
 === Mailing List ===
 To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
