@@ -73,6 +73,17 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]] <<BR>> (\alpha_{T}, 7.0 TeV, 4.98/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1ttttSUS11022new.png|NLL]] ||NEW, exclusion line has to be cut ||
 
 
+=== T1ttttoff ===
+([[SmsDictionary#T1ttttoff|T1ttttoff]])
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|SUS-13-012]] <<BR>> (RA2, 8.0 TeV, 19.5/fb)||(None, None)<<BR>>||NO | NO||done with 10000 events <<BR>> [[attachment:T1ttttoffSUS13012new.png|NLL]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|SUS-12-024]] <<BR>> (\slash{E}_{T}+b, 8.0 TeV, 19.4/fb)||(None, None)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T1ttttoffSUS12024new.png|NLL]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|SUS-13-004]] <<BR>> (razor (R^{2} and M_{T}), 8.0 TeV, 19.3/fb)<<BR>> superseded by: [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011|SUS14011]]||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T1ttttoffSUS13004new.png|NLL]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|SUS-13-007]] <<BR>> (e/\mu DP, 8.0 TeV, 19.3/fb)||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T1ttttoffSUS13007new.png|NLL]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|SUS-13-013]] <<BR>> (None, 8.0 TeV, 19.5/fb)||(None, None)<<BR>>||NO | NO||done with 10000 events <<BR>> [[attachment:T1ttttoffSUS13013new.png|NLL]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13016|SUS-13-016]] <<BR>> (OS + b, 8.0 TeV, 19.7/fb)||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T1ttttoffSUS13016new.png|NLL]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011|SUS-14-011]] <<BR>> (razor, 8.0 TeV, 19.3/fb)||(None, None)<<BR>>||NO | NO||done with 10000 events <<BR>> [[attachment:T1ttttoffSUS14011new.png|NLL]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019|SUS-13-019]] <<BR>> (M_{T2}, 8.0 TeV, 19.5/fb)||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T1ttttoffSUS13019new.png|NLL]] <<BR>> ||not yet done||
 
 
 === T1bbbb ===
@@ -226,5 +237,3 @@
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.50/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TSlepSlepSUS13006new.png|LO * 1.2]] <<BR>> ||not good, exceeds offficial line ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS-CONF-2013-049]] <<BR>> (ATLAS OS e/\mu, 8.0 TeV, 20.30/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:TSlepSlepATLAS_CONF_2013_049new.png|LO * 1.2]] <<BR>> ||looks quite good <<BR>> (see also above) ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|SUSY-2013-11]] <<BR>> (ATLAS dilepton, 8.0 TeV, 20.30/fb) ||(None, None)<<BR>> ||NO | NO ||done with 10000 events <<BR>> [[attachment:TSlepSlepSUSY_2013_11new.png|LO * 1.2]] <<BR>> ||no official exclusion line available ||
-
-
