@@ -44,6 +44,8 @@ All of SModelS' documentation is available online:
  * The user manual: http://smodels.hephy.at/manual/
 
  * The documentation of the API: http://smodels.hephy.at/documentation/
+ 
+ * Learning-by-doing: A list of SModelS recipes -- http://smodels.hephy.at/online/recipes.py
 
 === Mailing List ===
 To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
