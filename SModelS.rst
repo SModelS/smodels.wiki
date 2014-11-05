@@ -39,7 +39,7 @@ Finally, let us know about any comments or suggestions.  Have fun!
 
 === Documentation ===
 
-All of SModelS' documentation is available online:
+All of SModelS' documentation will become available online.
 
 
 === Mailing List ===
