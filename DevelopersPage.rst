@@ -23,6 +23,7 @@
 
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
  * ListOfAnalyses
+ * DatabaseMaintenance
 
 == Software development ==
  * [[RefactoringToDoList|Refactoring To Do List]]
@@ -33,7 +34,6 @@
  * [[DesignDocument|Design document]]
  * [[Requirements]]
  * [[SoftwareTesting|Software testing]]
- * DatabaseMaintenance
 
 == Obsolete links ==
  * SmodelsWorkshopVie2013
