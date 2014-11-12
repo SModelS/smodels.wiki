@@ -1,7 +1,6 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
 <<LockedPage()>>
 
-
 == New Validation Tests using develop version of SmodelS ==
 === T1 ===
 ([[SmsDictionary#T1|T1]])
@@ -166,7 +165,7 @@
 
 ([[SmsDictionary#T6ttWWoff|T6ttWWoff]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||There are no valid analyses for this topology ||||||||<style="&quot; &amp; quot;  &amp; amp;  quot;   &amp; amp;  amp;   quot;    &amp; amp;  amp;   amp;    quot;     &amp; amp;  amp;   amp;    amp;     quot;      &amp; amp;  amp;   amp;    amp;     amp;      quot;       &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;        &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;text-align:center&amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;        &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;       &amp; amp;  amp;   amp;    amp;     amp;      quot;      &amp; amp;  amp;   amp;    amp;     quot;     &amp; amp;  amp;   amp;    quot;    &amp; amp;  amp;   quot;   &amp; amp;  quot;  &amp; quot; &quot;"> ||
+||There are no valid analyses for this topology ||||||||<style="&quot; &amp; quot;  &amp; amp;  quot;   &amp; amp;  amp;   quot;    &amp; amp;  amp;   amp;    quot;     &amp; amp;  amp;   amp;    amp;     quot;      &amp; amp;  amp;   amp;    amp;     amp;      quot;       &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;        &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;text-align:center&amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;        &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;       &amp; amp;  amp;   amp;    amp;     amp;      quot;      &amp; amp;  amp;   amp;    amp;     quot;     &amp; amp;  amp;   amp;    quot;    &amp; amp;  amp;   quot;   &amp; amp;  quot;  &amp; quot; &quot;"> ||
 
 
 
@@ -201,8 +200,11 @@
 === TChiChipmSlepStau ===
 ([[SmsDictionary#TChiChipmStauL|TChiChipmStauL]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/|ATLAS-CONF-2013-028]] <<BR>> (ATLAS hadronic stau, 8.0 TeV, 20.7/fb)||('massSplitting', 0.5)<<BR>>||NO | YES||done with 10000 events <<BR>> [[attachment:TChiChipmStauL050ATLAS_CONF_2013_028new.png|NLL with massSplitting=0.5]] <<BR>> ||not yet done||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.3/fb)||('massSplitting', 0.5)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:TChiChipmStauL050SUSY_2013_12new.png|NLL with massSplitting=0.5]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/|ATLAS-CONF-2013-028]] <<BR>> (ATLAS hadronic stau, 8.0 TeV, 20.7/fb) ||('massSplitting', 0.5)<<BR>> ||NO | YES ||done with 10000 events <<BR>> [[attachment:TChiChipmStauL050ATLAS_CONF_2013_028new.png|NLL with massSplitting=0.5]] <<BR>> ||no official exclusionLine available ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.3/fb) ||('massSplitting', 0.5)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiChipmStauL050SUSY_2013_12new.png|NLL with massSplitting=0.5]] <<BR>> ||no official exclusionLine available ||
+
+
+
 
 === TChiWZ ===
 ([[SmsDictionary#TChiWZ|TChiWZ]])
