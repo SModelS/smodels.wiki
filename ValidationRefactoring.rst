@@ -199,6 +199,11 @@
 
 
 === TChiChipmSlepStau ===
+([[SmsDictionary#TChiChipmStauL|TChiChipmStauL]])
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/|ATLAS-CONF-2013-028]] <<BR>> (ATLAS hadronic stau, 8.0 TeV, 20.7/fb)||('massSplitting', 0.5)<<BR>>||NO | YES||done with 10000 events <<BR>> [[attachment:TChiChipmStauL050ATLAS_CONF_2013_028new.png|NLL with massSplitting=0.5]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.3/fb)||('massSplitting', 0.5)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:TChiChipmStauL050SUSY_2013_12new.png|NLL with massSplitting=0.5]] <<BR>> ||not yet done||
+
 === TChiWZ ===
 ([[SmsDictionary#TChiWZ|TChiWZ]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
