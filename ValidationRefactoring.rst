@@ -14,28 +14,28 @@
 ||T2tt||9||  ||  ||  ||  ||  ||  ||  ||
 ||T5WW||11||  ||  ||  ||  ||  ||  ||  ||
 ||T6WW||6||  ||  ||  ||  ||  ||  ||  ||
+||T6bbWW||13||  ||  ||  ||  ||  ||  ||  ||
 ||T6ttWW||12||  ||  ||  ||  ||  ||  ||  ||
-||TChiChipmStauL||1||  ||  ||  ||  ||  ||  ||  ||
+||T6bbWWoff||7||  ||  ||  ||  ||  ||  ||  ||
+||TChiChipmSlepL||7||  ||  ||  ||  ||  ||  ||  ||
+||TChiChipmStauL||2||  ||  ||  ||  ||  ||  ||  ||
+||TChiWZon||2||  ||  ||  ||  ||  ||  ||  ||
+||TChiWZ||1||  ||  ||  ||  ||  ||  ||  ||
+||TChiWZoff||2||  ||  ||  ||  ||  ||  ||  ||
+||TSlepSlep||3||  ||  ||  ||  ||  ||  ||  ||
 ||TChipChimStauSnu||1||  ||  ||  ||  ||  ||  ||  ||
 ||TChiChiSlepSlep||2||  ||  ||  ||  ||  ||  ||  ||
 ||TChiChipmHW||2||  ||  ||  ||  ||  ||  ||  ||
-||TChiWZoff||2||  ||  ||  ||  ||  ||  ||  ||
-||TChiWZ||1||  ||  ||  ||  ||  ||  ||  ||
-||TChiWZon||2||  ||  ||  ||  ||  ||  ||  ||
 ||T5WH||0||  ||  ||  ||  ||  ||  ||  ||
 ||T5tttt||6||  ||  ||  ||  ||  ||  ||  ||
 ||TChiWH||1||  ||  ||  ||  ||  ||  ||  ||
 ||T2bbWW||1||  ||  ||  ||  ||  ||  ||  ||
 ||T1tbtb||2||  ||  ||  ||  ||  ||  ||  ||
-||T6bbWWoff||7||  ||  ||  ||  ||  ||  ||  ||
-||TSlepSlep||3||  ||  ||  ||  ||  ||  ||  ||
 ||T6bbWWon||1||  ||  ||  ||  ||  ||  ||  ||
 ||T6bbZZ||1||  ||  ||  ||  ||  ||  ||  ||
-||TChiChipmSlepL||7||  ||  ||  ||  ||  ||  ||  ||
 ||T5tctc||1||  ||  ||  ||  ||  ||  ||  ||
 ||TGQ||1||  ||  ||  ||  ||  ||  ||  ||
 ||TChiChipmStauStau||2||  ||  ||  ||  ||  ||  ||  ||
-||T6bbWW||13||  ||  ||  ||  ||  ||  ||  ||
 ||TChiChipmSlepStau||6||  ||  ||  ||  ||  ||  ||  ||
 ||TChipChimSlepSnu||2||  ||  ||  ||  ||  ||  ||  ||
 
@@ -227,7 +227,7 @@
 
 
 
-=== TChiChipmSlepStau ===
+=== TChiChipmStauL ===
 ([[SmsDictionary#TChiChipmStauL|TChiChipmStauL]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/|ATLAS-CONF-2013-028]] <<BR>> (ATLAS hadronic stau, 8.0 TeV, 20.7/fb) ||('massSplitting', 0.5)<<BR>> ||NO | YES ||done with 10000 events <<BR>> [[attachment:TChiChipmStauL050ATLAS_CONF_2013_028new.png|NLL with massSplitting=0.5]] <<BR>> ||no official exclusionLine available ||
