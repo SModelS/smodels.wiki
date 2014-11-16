@@ -35,7 +35,11 @@
 ||TChiChipmSlepL||7||  ||  ||  ||  ||  ||  ||
 ||T5tctc||1||  ||  ||  ||  ||  ||  ||
 ||TGQ||1||  ||  ||  ||  ||  ||  ||
-||TChiChipmStauStau||2||  ||  ||  ||  ||  || || 
+||TChiChipmStauStau||2||  ||  ||  ||  ||  ||  ||
+||T6bbWW||13||  ||  ||  ||  ||  ||  ||
+||TChiChipmSlepStau||6||  ||  ||  ||  ||  ||  ||
+||TChipChimSlepSnu||2||  ||  ||  ||  ||  ||  ||
+||T2bb||5||  ||  ||  ||  ||  ||  ||
 
 
 ===
