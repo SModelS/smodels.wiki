@@ -20,53 +20,51 @@
 ||TChiWZon ||3 ||3 ||2 || || || ||1 || || ||
 ||TChiWZoff ||3 ||3 || ||2 || || ||1 || || ||
 ||TSlepSlep ||4 ||4 ||2 ||2 || || || || || ||
-||'''total''' ||'''142<<BR>>'''||'''116<<BR>>'''||'''42<<BR>>'''||'''25<<BR>>'''||'''9<<BR>>'''||'''20<<BR>>'''||'''19<<BR>>'''||'''10<<BR>>'''||'''13<<BR>>'''||
-|| ||6 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||0 || || || || || || || || ||
-|| ||0 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||0 || || || || || || || || ||
-|| ||2 || || || || || || || || ||
-|| ||2 || || || || || || || || ||
-|| ||3 || || || || || || || || ||
-|| ||0 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||0 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||8 || || || || || || || || ||
-|| ||0 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||0 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||6 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||3 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||2 || || || || || || || || ||
-|| ||8 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||2 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||0 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||1 || || || || || || || || ||
-|| ||5 || || || || || || || || ||
-|| ||2 || || || || || || || || ||
-|| ||2 || || || || || || ||| || ||
-|| ||1 || || || || || || || || ||
-|| ||3 || || || || || || || || ||
-|| ||0 || || || || || || || || ||
-|| ||0 || || || || || || || || ||
-|| ||3 || || || || || || || || ||
+||'''total''' ||'''142<<BR>>''' ||'''116<<BR>>''' ||'''42<<BR>>''' ||'''25<<BR>>''' ||'''9<<BR>>''' ||'''20<<BR>>''' ||'''19<<BR>>''' ||'''10<<BR>>''' ||'''13<<BR>>''' ||
 
+=== topologies still needed to be validated ===
 
+these are all topologies in the database, which have not been validated so far. Do we need all of them?
+
+T2bbWWoff
+T5gg
+T3tauh
+T6ZZtt
+TChiWh
+TChiZZ
+TChipChimStauSnu
+TChiChiSlepSlep
+TChiChipmHW
+T3lh
+TStauStau
+T2tt_offshelltop
+T5WH
+T5ZZInc
+TChiWW
+T5tttt
+TChiWH
+T2FVttcc
+TChiChipmSlepStau
+T5tbtbWoff
+T2bbWW
+T2cc
+T1tbtb
+T6bbWWoff
+T6HHtt
+T6ttHH
+T6bbWWon
+T6bbZZ
+T2ttComb
+T3tbbbWoff
+T4tbWoff
+T5ZZ
+T6ttZZ
+T5tctc
+TGQ
+TChiChipmStauStau
+T2bW
+T2llnunubb
+TChipChimSlepSnu 
 
 
 ===
@@ -234,7 +232,7 @@
 
 ([[SmsDictionary#T6ttWWoff|T6ttWWoff]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||There are no valid analyses for this topology ||||||||<style="&quot; &amp; quot;  &amp; amp;  quot;   &amp; amp;  amp;   quot;    &amp; amp;  amp;   amp;    quot;     &amp; amp;  amp;   amp;    amp;     quot;      &amp; amp;  amp;   amp;    amp;     amp;      quot;       &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;        &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;          &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          quot;           &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           quot;            &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            quot;             &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             quot;              &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              quot;               &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               quot;                &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               amp;                quot;                 &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               amp;                amp;                 quot;text-align:center&amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               amp;                amp;                 quot;                 &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               amp;                quot;                &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               quot;               &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              quot;              &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             quot;             &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            quot;            &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           quot;           &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          quot;          &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;        &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;       &amp; amp;  amp;   amp;    amp;     amp;      quot;      &amp; amp;  amp;   amp;    amp;     quot;     &amp; amp;  amp;   amp;    quot;    &amp; amp;  amp;   quot;   &amp; amp;  quot;  &amp; quot; &quot;"> ||
+||There are no valid analyses for this topology ||||||||<style="&quot; &amp; quot;  &amp; amp;  quot;   &amp; amp;  amp;   quot;    &amp; amp;  amp;   amp;    quot;     &amp; amp;  amp;   amp;    amp;     quot;      &amp; amp;  amp;   amp;    amp;     amp;      quot;       &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;        &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;          &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          quot;           &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           quot;            &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            quot;             &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             quot;              &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              quot;               &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               quot;                &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               amp;                quot;                 &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               amp;                amp;                 quot;                  &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               amp;                amp;                 amp;                  quot;text-align:center&amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               amp;                amp;                 amp;                  quot;                  &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               amp;                amp;                 quot;                 &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               amp;                quot;                &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              amp;               quot;               &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             amp;              quot;              &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            amp;             quot;             &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           amp;            quot;            &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          amp;           quot;           &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          quot;          &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;        &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;       &amp; amp;  amp;   amp;    amp;     amp;      quot;      &amp; amp;  amp;   amp;    amp;     quot;     &amp; amp;  amp;   amp;    quot;    &amp; amp;  amp;   quot;   &amp; amp;  quot;  &amp; quot; &quot;"> ||
 
 
 
