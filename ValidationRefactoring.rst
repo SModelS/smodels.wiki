@@ -2,7 +2,7 @@
 <<LockedPage()>>
 
 == New Validation Tests using develop version of SmodelS ==
-==current status:==
+== current status: ==
 ||topology ||available results <<BR>> in database ||plots <<BR>> produced ||very <<BR>> well ||quite <<BR>> good ||check <<BR>>  excluded <<BR>> region ||database <<BR>> problems ||no excl. <<BR>> line ||has to be split to <<BR>> on/off-shell ||unknown <<BR>> errors ||
 ||T1 ||7 ||5 ||2 ||3 || ||2 || || || ||
 ||T1tttt ||21 ||18 ||13 ||5 || ||3 || || || ||
