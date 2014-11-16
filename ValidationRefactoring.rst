@@ -4,42 +4,38 @@
 == New Validation Tests using develop version of SmodelS ==
 
 ==current status:==
-||topology||available results <<BR>> in database||plots <<BR>> produced||very<<BR>>well||quite<<BR>>good||no excl.<<BR>>line||unknown <<BR>> errors||
-||T6WW||6||  ||  ||  ||  ||  ||
-||T1bbbb||6||  ||  ||  ||  ||  ||
-||TChiChipmStauL||1||  ||  ||  ||  ||  ||
-||TChipChimStauSnu||1||  ||  ||  ||  ||  ||
-||TChiChiSlepSlep||2||  ||  ||  ||  ||  ||
-||TChiChipmHW||2||  ||  ||  ||  ||  ||
-||TChiWZoff||2||  ||  ||  ||  ||  ||
-||T8ChiSlep||0||  ||  ||  ||  ||  ||
-||TChiWZ||1||  ||  ||  ||  ||  ||
-||TChiWZon||2||  ||  ||  ||  ||  ||
-||T5WH||0||  ||  ||  ||  ||  ||
-||T2tt||9||  ||  ||  ||  ||  ||
-||T5tttt||6||  ||  ||  ||  ||  ||
-||T7ChiSlep||0||  ||  ||  ||  ||  ||
-||TChiWH||1||  ||  ||  ||  ||  ||
-||T5WW||11||  ||  ||  ||  ||  ||
-||T2bbWW||1||  ||  ||  ||  ||  ||
-||T7btbtWW||0||  ||  ||  ||  ||  ||
-||T1tbtb||2||  ||  ||  ||  ||  ||
-||T6bbWWoff||7||  ||  ||  ||  ||  ||
-||T6ttWW||12||  ||  ||  ||  ||  ||
-||T1tttt||16||  ||  ||  ||  ||  ||
-||T2||5||  ||  ||  ||  ||  ||
-||TSlepSlep||3||  ||  ||  ||  ||  ||
-||T1||5||  ||  ||  ||  ||  ||
-||T6bbWWon||1||  ||  ||  ||  ||  ||
-||T6bbZZ||1||  ||  ||  ||  ||  ||
-||TChiChipmSlepL||7||  ||  ||  ||  ||  ||
-||T5tctc||1||  ||  ||  ||  ||  ||
-||TGQ||1||  ||  ||  ||  ||  ||
-||TChiChipmStauStau||2||  ||  ||  ||  ||  ||
-||T6bbWW||13||  ||  ||  ||  ||  ||
-||TChiChipmSlepStau||6||  ||  ||  ||  ||  ||
-||TChipChimSlepSnu||2||  ||  ||  ||  ||  ||
-||T2bb||5||  ||  ||  ||  ||  ||
+||topology||available results <<BR>> in database||plots <<BR>> produced||very<<BR>>well||quite<<BR>>good||no constraints <<BR>> conditions..||no excl.<<BR>>line||unknown <<BR>> errors||
+||T6WW||6||  ||  ||  ||  ||  ||  ||
+||T1bbbb||6||  ||  ||  ||  ||  ||  ||
+||TChiChipmStauL||1||  ||  ||  ||  ||  ||  ||
+||TChipChimStauSnu||1||  ||  ||  ||  ||  ||  ||
+||TChiChiSlepSlep||2||  ||  ||  ||  ||  ||  ||
+||TChiChipmHW||2||  ||  ||  ||  ||  ||  ||
+||TChiWZoff||2||  ||  ||  ||  ||  ||  ||
+||T8ChiSlep||0||  ||  ||  ||  ||  ||  ||
+||TChiWZ||1||  ||  ||  ||  ||  ||  ||
+||TChiWZon||2||  ||  ||  ||  ||  ||  ||
+||T5WH||0||  ||  ||  ||  ||  ||  ||
+||T2tt||9||  ||  ||  ||  ||  ||  ||
+||T5tttt||6||  ||  ||  ||  ||  ||  ||
+||T7ChiSlep||0||  ||  ||  ||  ||  ||  ||
+||TChiWH||1||  ||  ||  ||  ||  ||  ||
+||T5WW||11||  ||  ||  ||  ||  ||  ||
+||T2bbWW||1||  ||  ||  ||  ||  ||  ||
+||T7btbtWW||0||  ||  ||  ||  ||  ||  ||
+||T1tbtb||2||  ||  ||  ||  ||  ||  ||
+||T6bbWWoff||7||  ||  ||  ||  ||  ||  ||
+||T6ttWW||12||  ||  ||  ||  ||  ||  ||
+||T1tttt||16||  ||  ||  ||  ||  ||  ||
+||T2||5||  ||  ||  ||  ||  ||  ||
+||TSlepSlep||3||  ||  ||  ||  ||  ||  ||
+||T1||5||  ||  ||  ||  ||  ||  ||
+||T6bbWWon||1||  ||  ||  ||  ||  ||  ||
+||T6bbZZ||1||  ||  ||  ||  ||  ||  ||
+||TChiChipmSlepL||7||  ||  ||  ||  ||  ||  ||
+||T5tctc||1||  ||  ||  ||  ||  ||  ||
+||TGQ||1||  ||  ||  ||  ||  ||  ||
+||TChiChipmStauStau||2||  ||  ||  || 
 
 
 ===
