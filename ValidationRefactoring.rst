@@ -184,17 +184,6 @@
 
 
 
-([[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]])
-||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|SUS-12-022]] <<BR>> (weakinos, 8.0 TeV, 9.2/fb)<<BR>> superseded by: [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS13006]] ||('massSplitting', 0.95)<<BR>>('massSplitting', 0.5)<<BR>>('massSplitting', 0.05)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:TChiChipmSlepL095SUS12022new.png|NLL with massSplitting=0.95]] <<BR>> [[attachment:TChiChipmSlepL050SUS12022new.png|NLL with massSplitting=0.5]] <<BR>> [[attachment:TChiChipmSlepL005SUS12022new.png|NLL with massSplitting=0.05]] <<BR>> ||not yet done ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.5/fb) ||('massSplitting', 0.95)<<BR>>('massSplitting', 0.5)<<BR>>('massSplitting', 0.05)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiChipmSlepL095SUS13006new.png|NLL with massSplitting=0.95]] <<BR>> [[attachment:TChiChipmSlepL050SUS13006new.png|NLL with massSplitting=0.5]] <<BR>> [[attachment:TChiChipmSlepL005SUS13006new.png|NLL with massSplitting=0.05]] <<BR>> ||not yet done ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS-CONF-2013-035]] <<BR>> (ATLAS trilepton weakinos, 8.0 TeV, 20.7/fb) ||('massSplitting', 0.5)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:TChiChipmSlepL050ATLAS_CONF_2013_035new.png|NLL with massSplitting=0.5]] <<BR>> ||not yet done ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.3/fb) ||('massSplitting', 0.5)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiChipmSlepL050SUSY_2013_12new.png|NLL with massSplitting=0.5]] <<BR>> ||not yet done ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12006|SUS-12-006]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||not available ||NO | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsEXO11045SUS11013,|SUS-11-013]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||not available ||NO | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12006|SUS-12-006]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||not available ||NO | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
-
-
 
 
 === TChiChipmSlepStau ===
