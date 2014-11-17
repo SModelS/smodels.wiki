@@ -7,7 +7,7 @@ Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang M
 
 ^1^LPSC Genoble    ^2^HEPHY Vienna   ^3^USP São Paulo
 
-[[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
+[[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]] [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
 
 
 <<TableOfContents>>
@@ -20,7 +20,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
  * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{attachment:scheme.png|SModelS working scheme|width="740"}}
 
 === SModelS Publication ===
- * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''', the SModelS team,   [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
+ * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''', the SModelS team, [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]   [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
 
 
 === SModelS online ===
