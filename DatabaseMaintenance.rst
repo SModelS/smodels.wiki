@@ -644,7 +644,7 @@ __ SUS12024: __
  * '''additional plots with too many intermediate particles (not considered)'''
 
 ----
-__ SUS12026: ?updated with more data above? __
+__ SUS12026: updated with more data above __
 
  * ss:8 OK
  * lumi: 9.2 OK
@@ -654,6 +654,7 @@ __ SUS12026: ?updated with more data above? __
  * URL: OK
  * publishedData: True OK
  * axes: OK
+ * superseded_by: OK
  * orig:   . expectedlimit_t1tttt > curve_t1tttt_overlay_expected OK
   . approved_contours_T1tttt.root from /orig is not available on PhysicsResultsSUS
   . Limit_T1tttt.root OK (available on PhysicsResultsSUS and in /orig)
