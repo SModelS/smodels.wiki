@@ -849,30 +849,30 @@ __ SUS13014: __
 ----
 __ SUS13015: __
 
- * __ss: 8 OK __
- * __lumi: 19.4 OK __
- * __pas: SUS-13-015 OK __
- * __arxiv: no entry OK __
- * __publication: no entry / OK __
- * __URL: OK __
- * __publishedData: NA __
- * __axes: OK __
- * __orig:   . limit_t2tt > t2tt_alt_combined_all_fulltoysxsec EL is cut off __
+ * ss: 8 OK
+ * lumi: 19.4 OK
+ * pas: SUS-13-015 OK
+ * arxiv: no entry OK
+ * publication: no entry / OK
+ * URL: OK
+ * publishedData: NA
+ * axes: OK
+ * orig:   . limit_t2tt > t2tt_alt_combined_all_fulltoysxsec EL is cut off
  * lastUpdate: 2014/09/26
  * checked: no entry
 
 ----
 __ SUS13016: __
 
- * __ss: 8 OK __
- * __lumi: 19.7 Ok __
- * __pas: SUS-13-016 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: True OK __
- * __axes: OK __
- * __orig:   . limit_t1tttt > xsex_contann_n4b2y1_exp-obs-madb_smoothnew_mad3fg OK __
+ * ss: 8 OK
+ * lumi: 19.7 Ok
+ * pas: SUS-13-016 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:   . limit_t1tttt > xsex_contann_n4b2y1_exp-obs-madb_smoothnew_mad3fg OK
  * lastUpdate: 2014/09/30
  * checked: T1tttt: VM
 
