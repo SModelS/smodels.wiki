@@ -625,54 +625,54 @@ __ SUS12022: __
 ----
 __ SUS12024: __
 
- * __ss:8 OK __
- * __lumi:19.4 OK __
- * __pas:SUS-12-024 OK __
- * __arxiv: OK __
- * __publication: OK __
- * __URL: OK __
- * __publishedData: True OK __
- * __axes: OK __
- * __orig:   . limit_t5ttttlsp050 > t5ttttra2bxsec OK __
-  . __limit_t1bbbb > t1bbbb_exclusions_corrected OK __
-  . __limit_t1tttt > t1tttt_exclusions_corrected OK __
-  . __limit_t5ttttm11000 > t1r1rra2vxsec OK __
-  . __two additional plots available on PhysicsResultsSUS __
+ * ss:8 OK
+ * lumi:19.4 OK
+ * pas:SUS-12-024 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:   . limit_t5ttttlsp050 > t5ttttra2bxsec OK
+  . limit_t1bbbb > t1bbbb_exclusions_corrected OK
+  . limit_t1tttt > t1tttt_exclusions_corrected OK
+  . limit_t5ttttm11000 > t1r1rra2vxsec OK
+  . two additional plots available on PhysicsResultsSUS
   . additional plots with too many intermediate particles (not considered)
 
 ----
 __ SUS12026: ?updated with more data above? __
 
- * __ss:8 OK __
- * __lumi: 9.2 OK __
- * __pas: SUS-12-026 OK __
- * __arxiv: NA OK __
- * __publication: NA __
- * __URL: OK __
- * __publishedData: True OK __
- * __axes: OK __
- * __orig:   . expectedlimit_t1tttt > curve_t1tttt_overlay_expected OK __
-  . __approved_contours_T1tttt.root from /orig is not available on PhysicsResultsSUS __
-  . __Limit_T1tttt.root OK (available on PhysicsResultsSUS and in /orig) __
+ * ss:8 OK
+ * lumi: 9.2 OK
+ * pas: SUS-12-026 OK
+ * arxiv: NA OK
+ * publication: NA
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:   . expectedlimit_t1tttt > curve_t1tttt_overlay_expected OK
+  . approved_contours_T1tttt.root from /orig is not available on PhysicsResultsSUS
+  . Limit_T1tttt.root OK (available on PhysicsResultsSUS and in /orig)
 
 ----
 __ SUS12028: __
 
- * __ss: 8 OK __
- * __lumi: 11.7 OK __
- * __pas: SUS-12-028 OK __
- * __arxiv: OK __
- * __publication: OK __
- * __URL: OK __
- * __publishedData: True OK __
- * __axes: __
- * __orig:   . all plots are smoothened on PhysicsResultsSUS __
-  . __limit_t2bb > t2bb OK __
-  . __limit_t1bbbb > t1bbbb OK __
-  . __limit_t1tttt > t1tttt OK (edge in theory line is corrected on PhysicsResultsSUS) __
-  . __limit_t1 > t1 OK __
-  . __limit_t2tt > t2tt OK __
-  . __expectedlimitp1_t2 > t2 OK __
+ * ss: 8 OK
+ * lumi: 11.7 OK
+ * pas: SUS-12-028 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: True OK
+ * axes:
+ * orig:   . all plots are smoothened on PhysicsResultsSUS
+  . limit_t2bb > t2bb OK
+  . limit_t1bbbb > t1bbbb OK
+  . limit_t1tttt > t1tttt OK (edge in theory line is corrected on PhysicsResultsSUS)
+  . limit_t1 > t1 OK
+  . limit_t2tt > t2tt OK
+  . expectedlimitp1_t2 > t2 OK
 
 ----
 __ SUS13002: __
