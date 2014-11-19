@@ -669,7 +669,7 @@ __ SUS12028: __
  * publication: OK
  * URL: OK
  * publishedData: True OK
- * axes:
+ * axes: '''what's going on with this field?'''
  * orig:   . all plots are smoothened on PhysicsResultsSUS
   . limit_t2bb > t2bb OK
   . limit_t1bbbb > t1bbbb OK
@@ -703,6 +703,7 @@ __ SUS13004: !!!update above in SUS-14-011 __
  * URL: OK
  * publishedData: True OK
  * axes: OK
+ * superseeded_by: OK
  * orig:   . expectedlimitp1_t1bbbb > t1bbbbrazorxsec OK
   . expectedlimitp1_t1tttt > t1ttttrazorxsec OK
   . expectedlimitp1_t2tt > t2ttrazorxsec OK
@@ -738,6 +739,7 @@ __ SUS13007: __
 __ SUS13007LS: __
 
  * no PhysicsResultsSUS entry
+ * ''' This is a private analysis'''
 
 ----
 __ SUS13008: __
@@ -761,6 +763,7 @@ __ SUS13008: __
   . expectedlimit_t1ttttpieter not available on PhysicsResultsSUS, but in /orig
  * lastUpdate: 2014/09/26
  * checked: OK
+ * '''comment: FIXME need to check T6bbZZ if it is still off by a factor of 100''' what is happening here? 
 
 ----
 __ SUS13009: __
@@ -777,6 +780,8 @@ __ SUS13009: __
   . looks different, but OK according to VM
  * lastUpdate: 2014/09/26
  * checked: no entry
+ * ''' No digitized data available online'''
+ * ''' Analysis marked private'''
 
 ----
 __ SUS13011: __
@@ -797,6 +802,8 @@ __ SUS13011: __
  * checked: T2tt: VM, T6bbWW: VM
 
 ----
+
+''' RESTART HERE TOMORROW SuK''' 
 __ SUS13012: __
 
  * ss: 8 OK 
