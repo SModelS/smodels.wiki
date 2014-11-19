@@ -586,6 +586,7 @@ __ SUS12017: __
   . in /orig T1ttt_!LimitsOnCarpet.C has no match on PhysicsResultsSUS
   . T1tt_!AcceptanceCarpet.root > fig10a
   . no .C or .root files on PhysicsResultsSUS!, just .pdf and .png
+ * '''There are no conditions or constraints.''' 
 
 ----
 __ SUS12018: __
@@ -599,6 +600,7 @@ __ SUS12018: __
  * publishedData: NA
  * axes: NA
  * orig:   . no data in /orig, no sms.root
+ * '''No digitized data available online''' 
 
 ----
 __ SUS12022: __
@@ -609,9 +611,10 @@ __ SUS12022: __
  * arxiv: NA OK
  * publication: NA OK
  * URL: OK
- * publishedData: True (?)
+ * publishedData: True
  * axes: -> ordering changed
- * orig:   . limit_tchiwz > exclusion_tchiwz OK, but additional line available called "observed 2l2j only" in PhysicsResultsSUS
+ * orig:   
+  . limit_tchiwz > exclusion_tchiwz OK, but additional line available called "observed 2l2j only" in PhysicsResultsSUS
   . limit_tchipchimslepsnu050 > exclusion_tchipmslepnu changed
   . limit_tchichipmslepstau005 > exclusion_tchislepsnu_2a_0_05 small changes in error line + additional line
   . limit_tchichipmslepl005 > exclusion_tchislepsnu_2i_0_05 OK, but additional line "observed SS only"
