@@ -1051,6 +1051,7 @@ __ SUS11005: Updated with full 2011 data and published (see above) __
  * axes: NA
  * orig:   . limit_T1bbbb > h_limit_MT2b_T1bbbb OK
   . efficiency_T1bbbb > h_eff_MT2b_T1bbbb OK
+ * '''There are no conditions or constraints.''' 
 
 ----
 __ SUS11006: __
