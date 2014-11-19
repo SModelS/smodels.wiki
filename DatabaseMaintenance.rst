@@ -879,51 +879,51 @@ __ SUS13016: __
 ----
 __ SUS13017: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-13-017 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: True OK __
- * __axes: OK __
- * __orig:   . limit_tchichipmhw > exclusion_wino2d_dow-jg-rg OK __
+ * ss: 8 OK 
+ * lumi: 19.5 OK
+ * pas: SUS-13-017 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:   . limit_tchichipmhw > exclusion_wino2d_dow-jg-rg OK
  * lastUpdate: 2014/09/30
  * checked: TChiChipmHW: VM
 
 ----
 __ SUS13018: __
 
- * __ss: 8 OK __
- * __lumi: 19.4 OK __
- * __pas: SUS-13-018 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: True OK __
- * __axes: OK __
- * __orig:   . expectedlimit_t2bb > t2bbxsec OK __
+ * ss: 8 OK
+ * lumi: 19.4 OK
+ * pas: SUS-13-018 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:   . expectedlimit_t2bb > t2bbxsec OK
  * lastUpdate: 2014/09/18
  * checked: no entry
 
 ----
 __ SUS13019: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-13-019 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: True ?? __
- * __axes: OK __
- * __orig:   . limit_t1bbbb > t1bbbb_mt2_xsec OK __
-  . __limit_t1 > t1qqqq_mt2_interpolated_xsec hole in histogram? __
-  . __limit_t2 + limit_t2_onesq > t2qq_mt2_xsec OK __
-  . __limit_t5whd200 > t5wh_ultimate_xsec OK, but has additional 2sigma line __
-  . __limit_t2bb > t2bb_mt2_xsec OK, 2sigma __
-  . __limit_t1tttt > t1tttt_mt2_xsec OK __
-  . __limit_t2tt > t2tt_mt2_smooth_xsec OK __
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-019 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True ??
+ * axes: OK
+ * orig:   . limit_t1bbbb > t1bbbb_mt2_xsec OK
+  . limit_t1 > t1qqqq_mt2_interpolated_xsec hole in histogram?
+  . limit_t2 + limit_t2_onesq > t2qq_mt2_xsec OK
+  . limit_t5whd200 > t5wh_ultimate_xsec OK, but has additional 2sigma line
+  . limit_t2bb > t2bb_mt2_xsec OK, 2sigma
+  . limit_t1tttt > t1tttt_mt2_xsec OK
+  . limit_t2tt > t2tt_mt2_smooth_xsec OK
  * lastUpdate: 2014/09/30
  * checked: not yet assigned
 
