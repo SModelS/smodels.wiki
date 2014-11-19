@@ -1037,6 +1037,7 @@ __ SUS11004: Updated with full 2011 data and published (see above) __
   . limit_T2 > h_limitRA2_T2_best OK
   . limit_T5zz > h_limitR2_T5zz_best OK
   . efficiency maps from sms.root cannot be found on !PhysicsResults
+ * '''There are no conditions or constraints.''' 
 
 ----
 __ SUS11005: Updated with full 2011 data and published (see above) __
