@@ -1025,32 +1025,32 @@ __ SUS11003: __
 ----
 __ SUS11004: Updated with full 2011 data and published (see above) __
 
- * __ss: 7 OK __
- * __lumi: 1.1 OK __
- * __pas: SUS-11-004 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: NA __
- * __axes: NA __
- * __orig:   . limit_T1 > h_limitRA2_T1_best OK __
-  . __limit_T2 > h_limitRA2_T2_best OK __
-  . __limit_T5zz > h_limitR2_T5zz_best OK __
-  . __efficiency maps from sms.root cannot be found on !PhysicsResults __
+ * ss: 7 OK
+ * lumi: 1.1 OK
+ * pas: SUS-11-004 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: NA
+ * axes: NA
+ * orig:   . limit_T1 > h_limitRA2_T1_best OK
+  . limit_T2 > h_limitRA2_T2_best OK
+  . limit_T5zz > h_limitR2_T5zz_best OK
+  . efficiency maps from sms.root cannot be found on !PhysicsResults
 
 ----
 __ SUS11005: Updated with full 2011 data and published (see above) __
 
- * __ss: 7 OK __
- * __lumi: 1.1 OK __
- * __pas: SUS-11-005 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: NA __
- * __axes: NA __
- * __orig:   . limit_T1bbbb > h_limit_MT2b_T1bbbb OK __
-  . __efficiency_T1bbbb > h_eff_MT2b_T1bbbb OK __
+ * ss: 7 OK
+ * lumi: 1.1 OK
+ * pas: SUS-11-005 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: NA
+ * axes: NA
+ * orig:   . limit_T1bbbb > h_limit_MT2b_T1bbbb OK
+  . efficiency_T1bbbb > h_eff_MT2b_T1bbbb OK
 
 ----
 __ SUS11006: __
