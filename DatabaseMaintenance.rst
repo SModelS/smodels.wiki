@@ -960,47 +960,47 @@ __ SUS13022: __
 ----
 __ SUS13024: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-13-024 OK __
- * __arxiv: OK __
- * __publication: OK __
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-024 OK
+ * arxiv: OK
+ * publication: OK
  * URL:  -> added physics results in convert.py
- * __publishedData: True OK __
- * __axes: OK __
- * __orig:   . expectedlimit_t6tthhd175 > fig5a_sub1 OK __
-  . __expectedlimit_t6ttzzd175 > fig5brangeleft Ok __
-  . __both plots from "alternative version of plots with limits on susy parameters", new plots available under "interpretation for individual channels" on PhysicsResultsSUS __
+ * publishedData: True OK
+ * axes: OK
+ * orig:   . expectedlimit_t6tthhd175 > fig5a_sub1 OK
+  . expectedlimit_t6ttzzd175 > fig5brangeleft Ok
+  . both plots from "alternative version of plots with limits on susy parameters", new plots available under "interpretation for individual channels" on PhysicsResultsSUS
  * lastUpdate: 2014/09/18
  * checked: not yet assigned
 
 ----
 __ SUS14002: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-14-002 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-14-002 OK
+ * arxiv: NA OK
+ * publication: NA OK
  * URL:   -> added physicsresults in convert.py
- * __publishedData: False OK __
- * __axes: OK __
- * __orig:   . no hist in sms.py, although one is available with ELs on PhysicsResultsSUS!! ("exclusion_wino2d_ab-dme-dmm-dow-jg-rg-overlay_observed") __
+ * publishedData: False OK
+ * axes: OK
+ * orig:   . no hist in sms.py, although one is available with ELs on PhysicsResultsSUS!! ("exclusion_wino2d_ab-dme-dmm-dow-jg-rg-overlay_observed")
  * lastUpdate: 2014/10/01
  * checked: !#!"TChiChipmHW: VM"
 
 ----
 __ SUS14011: __
 
- * __ss: 8 OK __
- * __lumi: 19.3 FALSE -> changed in convert.py __
- * __pas: SUS-14-011 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
+ * ss: 8 OK
+ * lumi: 19.3 FALSE -> changed in convert.py
+ * pas: SUS-14-011 OK
+ * arxiv: NA OK
+ * publication: NA OK
  * URL:-> added physicsresults in convert.py
- * __publishedData: False __
+ * publishedData: False
  * axes: -> changed order in convert.py
- * __orig:   . no histograms in sms.root, just EL although full plots with histogram available on PhysicsResultsSUS __
+ * orig:   . no histograms in sms.root, just EL although full plots with histogram available on PhysicsResultsSUS
  * lastUpdate: 2014/10/01
  * checked: !#! "AL SuK"
 
@@ -1008,19 +1008,19 @@ __ SUS14011: __
 ----------
 __ SUS11003: __
 
- * __ss: 7 OK __
- * __lumi: 1.1 OK __
- * __pas: SUS-11-003 OK __
- * __arxiv: OK __
- * __publication: OK __
- * __URL: OK __
- * __publishedData: NA __
- * __axes: NA __
- * __orig:   . limit_T1 > h_limit_T1_alphaT OK __
-  . __limit_T1 > h_limit_T2_alphaT OK __
-  . __limit_T5ZZ > h_limit_T5zz_alphaT_limit OK __
-  . __efficiency_T5ZZ > h_eff_T5zz_alphaT_efficiency OK __
-  . __two more efficiency maps available on !PhysicsResults (not in sms.root) __
+ * ss: 7 OK
+ * lumi: 1.1 OK
+ * pas: SUS-11-003 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: NA
+ * axes: NA
+ * orig:   . limit_T1 > h_limit_T1_alphaT OK
+  . limit_T1 > h_limit_T2_alphaT OK
+  . limit_T5ZZ > h_limit_T5zz_alphaT_limit OK
+  . efficiency_T5ZZ > h_eff_T5zz_alphaT_efficiency OK
+  . two more efficiency maps available on !PhysicsResults (not in sms.root)
 
 ----
 __ SUS11004: Updated with full 2011 data and published (see above) __
