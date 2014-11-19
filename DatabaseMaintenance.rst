@@ -834,15 +834,15 @@ __ SUS13013: __
 ----
 __ SUS13014: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 FALSE (19.7 -> changed in convert.py) __
- * __pas: SUS-13-014 OK __
- * __arxiv: OK __
- * __publication: OK __
- * __URL: OK __
- * __publishedData: True __
- * __axes: no entries __
- * __orig:   . limit_??? (sic) > Excl_bin3_met-cs OK, but name should be changed __
+ * ss: 8 OK
+ * lumi: 19.5 FALSE (19.7 -> changed in convert.py)
+ * pas: SUS-13-014 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: True
+ * axes: no entries
+ * orig:   . limit_??? (sic) > Excl_bin3_met-cs OK, but name should be changed
  * lastUpdate: 2014/09/26
  * checked: no entry
 
