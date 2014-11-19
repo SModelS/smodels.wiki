@@ -638,6 +638,7 @@ __ SUS12024: __
   . __limit_t1tttt > t1tttt_exclusions_corrected OK __
   . __limit_t5ttttm11000 > t1r1rra2vxsec OK __
   . __two additional plots available on PhysicsResultsSUS __
+  . additional plots with too many intermediate particles (not considered)
 
 ----
 __ SUS12026: ?updated with more data above? __
