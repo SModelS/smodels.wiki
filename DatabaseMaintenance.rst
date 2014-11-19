@@ -1,3 +1,5 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
 === how to read this: ===
  . "OK" means the value or plot in the database is up to date and can be found on PhysicsResultsSUS
  . "NA" means that there is no line for this information available in the info.txt, followed by "OK" the data is also not available on PhysicsResultsSUS
