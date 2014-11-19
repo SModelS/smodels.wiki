@@ -1069,6 +1069,7 @@ __ SUS11006: __
   . efficiency_T1tttt > h_eff_RA2b_best_T1tttt OK
   . bestsel_T1bbbb > bestSelection_T1bbbb_officialCLsCustom OK
   . bestsel_T1tttt > h_eff_RA2b_best_T1tttt_sel OK
+ * '''There are no conditions or constraints.''' 
 
 ----
 __ SUS11010: Updated with full 2011 data and published (see above) -> PhysicsResultsSUS110105fb __
