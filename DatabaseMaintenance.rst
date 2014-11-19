@@ -795,39 +795,39 @@ __ SUS13011: __
 ----
 __ SUS13012: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-13-012 OK __
- * __arxiv: OK __
- * __publication: OK __
- * __URL: OK __
- * __publishedData: NA __
- * __axes: OK __
- * __orig:   . expectedlimit_t1tttt > fig_7c EL changed __
-  . __expectedlimit_t2 > fig_7a EL changed (cut off) __
-  . __expectedlimit_t1 > fig_7b empty area in hist ? __
-  . __additional SUS13012_!XsecLimits_T5VV.root available on PhysicsResultsSUS __
+ * ss: 8 OK 
+ * lumi: 19.5 OK 
+ * pas: SUS-13-012 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: NA
+ * axes: OK
+ * orig:   . expectedlimit_t1tttt > fig_7c EL changed
+  . expectedlimit_t2 > fig_7a EL changed (cut off)
+  . expectedlimit_t1 > fig_7b empty area in hist ?
+  . additional SUS13012_!XsecLimits_T5VV.root available on PhysicsResultsSUS
  * lastUpdate: 2014/09/26
  * checked: T1: VM, T2: VM
 
 ----
 __ SUS13013: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-13-013 OK __
- * __arxiv: OK __
- * __publication: OK __
- * __URL: OK __
- * __publishedData: False OK __
- * __axes: two entries ... which ordering? __
- * __orig:   . expectedlimit_t7btbtwwm3150 unable to compare __
-  . __expectedlimit_t6ttwwx125 unable to compare __
-  . __expectedlimit_t5ww020 > figure7_c1a OK, smoothened on PhysicsResultsSUS __
-  . __expectedlimit_t7btbtwwm3300 unable to compare __
-  . __expectedlimit_T1tttt > Figure5_A1 OK __
-  . __expectedlimit_t5ww050 > Figure7_C1b OK __
-  . __unable to compare remaining 3 plots __
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-013 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: False OK
+ * axes: two entries ... which ordering?
+ * orig:   . expectedlimit_t7btbtwwm3150 unable to compare
+  . expectedlimit_t6ttwwx125 unable to compare
+  . expectedlimit_t5ww020 > figure7_c1a OK, smoothened on PhysicsResultsSUS
+  . expectedlimit_t7btbtwwm3300 unable to compare
+  . expectedlimit_T1tttt > Figure5_A1 OK
+  . expectedlimit_t5ww050 > Figure7_C1b OK
+  . unable to compare remaining 3 plots
  * lastUpdate: 2014/09/26
  * checked: T6ttWW: VM, T5tttt: VM, T5WW: VM, T1tttt: VM
 
