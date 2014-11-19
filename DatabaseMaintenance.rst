@@ -733,62 +733,62 @@ __ SUS13007: __
 ----
 __ SUS13007LS: __
 
- * __no PhysicsResultsSUS entry __
+ * no PhysicsResultsSUS entry
 
 ----
 __ SUS13008: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-13-008 OK __
- * __arxiv: no entry OK __
- * __publication: no entry OK __
- * __URL: OK __
- * __publishedData: True ?? __
- * __axes: OK (?) LSP050 ? __
- * __orig:   . expectedlimit_t7btbtwwm3150 > T71503lbXSEC __
-  . __expectedlimit_t6ttwwx125 > T6x083lbXSEC __
-  . __expectedlimit_t6bbzzd110 > T6bbZZXSEC __
-  . __expectedlimit_t7btbtwwm3300 > T73003lbXSEC __
-  . __expectedlimit_t6ttwwlsp050 > T63lbXSEC changed __
-  . __expectedlimit_t5ttttlsp050 > T53lbXSEC __
-  . __expectedlimit_t1tttt > T13lbXSEC __
-  . __expectedlimit_t6ttwwx200 > T6x053lbXSEC __
-  . __expectedlimit_t1ttttpieter not available on PhysicsResultsSUS, but in /orig __
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-008 OK
+ * arxiv: no entry OK
+ * publication: no entry OK
+ * URL: OK
+ * publishedData: True ??
+ * axes: OK (?) LSP050 ?
+ * orig:   . expectedlimit_t7btbtwwm3150 > T71503lbXSEC
+  . expectedlimit_t6ttwwx125 > T6x083lbXSEC
+  . expectedlimit_t6bbzzd110 > T6bbZZXSEC
+  . expectedlimit_t7btbtwwm3300 > T73003lbXSEC
+  . expectedlimit_t6ttwwlsp050 > T63lbXSEC changed
+  . expectedlimit_t5ttttlsp050 > T53lbXSEC
+  . expectedlimit_t1tttt > T13lbXSEC
+  . expectedlimit_t6ttwwx200 > T6x053lbXSEC
+  . expectedlimit_t1ttttpieter not available on PhysicsResultsSUS, but in /orig
  * lastUpdate: 2014/09/26
  * checked: OK
 
 ----
 __ SUS13009: __
 
- * __ss: 8 OK __
- * __lumi: 19.7 OK __
- * __pas: SUS-13-009 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: NA ?? __
- * __axes: OK __
- * __orig:   . expectedlimit_t2fvttcc > limits_stopDM __
-  . __looks different, but OK according to VM __
+ * ss: 8 OK
+ * lumi: 19.7 OK
+ * pas: SUS-13-009 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: NA ??
+ * axes: OK
+ * orig:   . expectedlimit_t2fvttcc > limits_stopDM
+  . looks different, but OK according to VM
  * lastUpdate: 2014/09/26
  * checked: no entry
 
 ----
 __ SUS13011: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-13-011 OK __
- * __arxiv: OK __
- * __publication: OK __
- * __URL: OK __
- * __publishedData: True ?? __
- * __axes: changed order in convert.py __
- * __orig:   . limit_t6bbww075 > fig10d error lines missing __
-  . __limit_t2tt > fig10a changed  (+ additional right handed top) __
-  . __limit_t6bbww025 > fig10b error lines __
-  . __limit_t6bbww050 > fig10c limit_t6... has line which is not available on PhysicsResultsSUS __
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-011 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: True ??
+ * axes: changed order in convert.py
+ * orig:   . limit_t6bbww075 > fig10d error lines missing
+  . limit_t2tt > fig10a changed  (+ additional right handed top)
+  . limit_t6bbww025 > fig10b error lines
+  . limit_t6bbww050 > fig10c limit_t6... has line which is not available on PhysicsResultsSUS
  * lastUpdate: 2014/09/26
  * checked: T2tt: VM, T6bbWW: VM
 
