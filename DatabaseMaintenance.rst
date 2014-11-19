@@ -930,30 +930,30 @@ __ SUS13019: __
 ----
 __ SUS13021: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-13-021 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: True -> ?? __
- * __axes: OK __
- * __orig:   . hist looks OK, but no EL although one is available on PhysicsResultsSUS __
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-021 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True -> ??
+ * axes: OK
+ * orig:   . hist looks OK, but no EL although one is available on PhysicsResultsSUS
  * lastUpdate: 2014/10/01
  * checked: not yet assigned
 
 ----
 __ SUS13022: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-13-022 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-022 OK
+ * arxiv: NA OK
+ * publication: NA OK
  * URL: -> added cmspublic in convert.py
- * __publishedData: False OK __
- * __axes: NA __
- * __orig:   . /orig is empty, no data available on PhysicsResultsSUS __
+ * publishedData: False OK
+ * axes: NA
+ * orig:   . /orig is empty, no data available on PhysicsResultsSUS
  * lastUpdate: 2014/10/01
  * checked: not yet assigned
 
