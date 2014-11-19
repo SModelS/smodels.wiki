@@ -603,24 +603,24 @@ __ SUS12018: __
 ----
 __ SUS12022: __
 
- * __ss:8 OK __
- * __lumi: 9.2 OK __
- * __pas: SUS-12-022 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: True (?) __
- * __axes: -> ordering changed __
- * __orig:   . limit_tchiwz > exclusion_tchiwz OK, but additional line available called "observed 2l2j only" in PhysicsResultsSUS __
-  . __limit_tchipchimslepsnu050 > exclusion_tchipmslepnu changed __
-  . __limit_tchichipmslepstau005 > exclusion_tchislepsnu_2a_0_05 small changes in error line + additional line __
-  . __limit_tchichipmslepl005 > exclusion_tchislepsnu_2i_0_05 OK, but additional line "observed SS only" __
-  . __limit_tchichipmstaustau050 > exclusion_tchistausnu_0_5 changed __
-  . __limit_tslepslep > exclusion_tslepslep changed __
-  . __limit_tchichipmslepl095 > exclusion_tchislepsnu_2i_0_95 OK __
-  . __limit_tchichipmslepl050 > exclusion_tchislepsnu_2i_0_5 OK __
-  . __limit_tchichipmslepstau095 > exclusion_tchislepsnu_2a_0_95 changed __
-  . __limit_tchichipmslepstau050 > exclusion_tchislepsnu_2a_0_5 OK __
+ * ss:8 OK
+ * lumi: 9.2 OK
+ * pas: SUS-12-022 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True (?)
+ * axes: -> ordering changed
+ * orig:   . limit_tchiwz > exclusion_tchiwz OK, but additional line available called "observed 2l2j only" in PhysicsResultsSUS
+  . limit_tchipchimslepsnu050 > exclusion_tchipmslepnu changed
+  . limit_tchichipmslepstau005 > exclusion_tchislepsnu_2a_0_05 small changes in error line + additional line
+  . limit_tchichipmslepl005 > exclusion_tchislepsnu_2i_0_05 OK, but additional line "observed SS only"
+  . limit_tchichipmstaustau050 > exclusion_tchistausnu_0_5 changed
+  . limit_tslepslep > exclusion_tslepslep changed
+  . limit_tchichipmslepl095 > exclusion_tchislepsnu_2i_0_95 OK
+  . limit_tchichipmslepl050 > exclusion_tchislepsnu_2i_0_5 OK
+  . limit_tchichipmslepstau095 > exclusion_tchislepsnu_2a_0_95 changed
+  . limit_tchichipmslepstau050 > exclusion_tchislepsnu_2a_0_5 OK
 
 ----
 __ SUS12024: __
