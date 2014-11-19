@@ -1055,31 +1055,31 @@ __ SUS11005: Updated with full 2011 data and published (see above) __
 ----
 __ SUS11006: __
 
- * __ss: 7 OK __
- * __lumi: 1.1 OK __
- * __pas: SUS-11-006 __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: NA __
- * __axes: NA __
- * __orig:   . limit_T1bbbb > bestUL_T1bbbb_officialCLsCustom OK __
-  . __limit_T1tttt > h_limit_T1tttt EL changed! __
-  . __efficiency_T1bbbb > effAtBestUL_T1bbbb_officialCLsCustom OK __
-  . __efficiency_T1tttt > h_eff_RA2b_best_T1tttt OK __
-  . __bestsel_T1bbbb > bestSelection_T1bbbb_officialCLsCustom OK __
-  . __bestsel_T1tttt > h_eff_RA2b_best_T1tttt_sel OK __
+ * ss: 7 OK
+ * lumi: 1.1 OK
+ * pas: SUS-11-006
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: NA
+ * axes: NA
+ * orig:   . limit_T1bbbb > bestUL_T1bbbb_officialCLsCustom OK
+  . limit_T1tttt > h_limit_T1tttt EL changed!
+  . efficiency_T1bbbb > effAtBestUL_T1bbbb_officialCLsCustom OK
+  . efficiency_T1tttt > h_eff_RA2b_best_T1tttt OK
+  . bestsel_T1bbbb > bestSelection_T1bbbb_officialCLsCustom OK
+  . bestsel_T1tttt > h_eff_RA2b_best_T1tttt_sel OK
 
 ----
 __ SUS11010: Updated with full 2011 data and published (see above) -> PhysicsResultsSUS110105fb __
 
- * __ss: 7 OK __
- * __lumi: 1.1 Wrong __
- * __pas: SUS-11-010 __
- * __arxiv: NA Wrong __
- * __publication: NA Wrong __
- * __URL: OK, but updated version exists on !PhysicsResults __
- * __publishedData: NA __
- * __axes: NA __
- * __orig:   . limit_T1tttt > xSec_T1tttt_SS OK __
-  . __new plots available on PhysicsResultsSUS11010 and PhysicsResultsSUS110105fb __
+ * ss: 7 OK
+ * lumi: 1.1 Wrong
+ * pas: SUS-11-010
+ * arxiv: NA Wrong
+ * publication: NA Wrong
+ * URL: OK, but updated version exists on !PhysicsResults
+ * publishedData: NA
+ * axes: NA
+ * orig:   . limit_T1tttt > xSec_T1tttt_SS OK
+  . new plots available on PhysicsResultsSUS11010 and PhysicsResultsSUS110105fb
