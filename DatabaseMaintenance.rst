@@ -572,33 +572,33 @@ __ __
 ----------
 __ SUS12017: __
 
- * __ss : 8 OK __
- * __lumi: 10.5 OK __
- * __pas: SUS-12-017 OK __
- * __arxiv: OK __
- * __publication: OK __
- * __URL: WRONG -> corrected in convert.py __
- * __publishedData: NA __
- * __axes: OK __
- * __orig:   . two histograms in in sms.root, more available on PhysicsResultsSUS __
-  . __same for exclusion lines (although model A1/ model B! etc...) __
-  . __in /orig T1ttt_lipstick.C has no match on PhysicsResultsSUS __
-  . __in /orig T1ttt_!LimitsOnCarpet.C has no match on PhysicsResultsSUS __
-  . __T1tt_!AcceptanceCarpet.root > fig10a __
-  . __no .C or .root files on PhysicsResultsSUS!, just .pdf and .png __
+ * ss : 8 OK
+ * lumi: 10.5 OK
+ * pas: SUS-12-017 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: WRONG -> corrected in convert.py
+ * publishedData: NA
+ * axes: OK
+ * orig:   . two histograms in in sms.root, more available on PhysicsResultsSUS
+  . same for exclusion lines (although model A1/ model B! etc...)
+  . in /orig T1ttt_lipstick.C has no match on PhysicsResultsSUS
+  . in /orig T1ttt_!LimitsOnCarpet.C has no match on PhysicsResultsSUS
+  . T1tt_!AcceptanceCarpet.root > fig10a
+  . no .C or .root files on PhysicsResultsSUS!, just .pdf and .png
 
 ----
 __ SUS12018: __
 
- * __ss:8 OK __
- * __lumi: 4.04 OK __
- * __pas: OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: NA __
- * __axes: NA __
- * __orig:   . no data in /orig, no sms.root __
+ * ss:8 OK
+ * lumi: 4.04 OK
+ * pas: OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: NA
+ * axes: NA
+ * orig:   . no data in /orig, no sms.root
 
 ----
 __ SUS12022: __
