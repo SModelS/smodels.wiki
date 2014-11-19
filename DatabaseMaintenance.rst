@@ -652,7 +652,7 @@ __ SUS12026: ?updated with more data above? __
  * publishedData: True OK
  * axes: OK
  * orig:   . expectedlimit_t1tttt > curve_t1tttt_overlay_expected OK
-  . <<Color2 (red|approved_contours_T1tttt.root from /orig is not available on PhysicsResultsSUS)>>
+  . approved_contours_T1tttt.root from /orig is not available on PhysicsResultsSUS
   . Limit_T1tttt.root OK (available on PhysicsResultsSUS and in /orig)
 
 ----
