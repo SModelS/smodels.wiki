@@ -1083,3 +1083,4 @@ __ SUS11010: Updated with full 2011 data and published (see above) -> PhysicsRes
  * axes: NA
  * orig:   . limit_T1tttt > xSec_T1tttt_SS OK
   . new plots available on PhysicsResultsSUS11010 and PhysicsResultsSUS110105fb
+ * '''There are no conditions or constraints.''' 
