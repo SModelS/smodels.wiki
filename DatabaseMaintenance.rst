@@ -1021,6 +1021,7 @@ __ SUS11003: __
   . limit_T5ZZ > h_limit_T5zz_alphaT_limit OK
   . efficiency_T5ZZ > h_eff_T5zz_alphaT_efficiency OK
   . two more efficiency maps available on !PhysicsResults (not in sms.root)
+ * '''There are no conditions or constraints.''' 
 
 ----
 __ SUS11004: Updated with full 2011 data and published (see above) __
