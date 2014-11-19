@@ -677,58 +677,58 @@ __ SUS12028: __
 ----
 __ SUS13002: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-13-002 OK __
- * __arxiv: NA ->http://arxiv.org/abs/1404.5801 added to convert.py __
- * __publication: NA / accepted by PRD __
- * __URL: OK __
- * __publishedData: True OK __
- * __axes: OK __
- * __orig:   . expectedlimit_t1tttt > curve_t1tttt_overlay_observed OK __
-  . __expectedlimit_t6ttwwlsp050 > curve_t6ttww_overlay_observed OK __
+ * ss: 8 OK
+ * lumi: 19.5 OK 
+ * pas: SUS-13-002 OK
+ * arxiv: NA ->http://arxiv.org/abs/1404.5801 added to convert.py
+ * publication: NA / accepted by PRD
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:   . expectedlimit_t1tttt > curve_t1tttt_overlay_observed OK
+  . expectedlimit_t6ttwwlsp050 > curve_t6ttww_overlay_observed OK
 
 ----
 __ SUS13004: !!!update above in SUS-14-011 __
 
- * __ss: 8 OK __
- * __lumi: 19.3 OK __
- * __pas: SUS-13-004 OK __
- * __arxiv: NA OK __
- * __publication: NA OK __
- * __URL: OK __
- * __publishedData: True OK __
- * __axes: OK __
- * __orig:   . expectedlimitp1_t1bbbb > t1bbbbrazorxsec OK __
-  . __expectedlimitp1_t1tttt > t1ttttrazorxsec OK __
-  . __expectedlimitp1_t2tt > t2ttrazorxsec OK __
+ * ss: 8 OK
+ * lumi: 19.3 OK
+ * pas: SUS-13-004 OK
+ * arxiv: NA OK
+ * publication: NA OK
+ * URL: OK
+ * publishedData: True OK
+ * axes: OK
+ * orig:   . expectedlimitp1_t1bbbb > t1bbbbrazorxsec OK
+  . expectedlimitp1_t1tttt > t1ttttrazorxsec OK
+  . expectedlimitp1_t2tt > t2ttrazorxsec OK
 
 ----
 __ SUS13006: __
 
- * __ss: 8 OK __
- * __lumi: 19.5 OK __
- * __pas: SUS-13-006 OK __
- * __arxiv: NA -> http://arxiv.org/abs/1405.7570 added to convert.py __
- * __publication: NA / accepted by EPJC __
- * __URL: OK __
- * __publishedData: True OK __
- * __axes: wrong order -> changed in convert.py __
- * __orig:   . plots ok __
+ * ss: 8 OK
+ * lumi: 19.5 OK
+ * pas: SUS-13-006 OK
+ * arxiv: NA -> http://arxiv.org/abs/1405.7570 added to convert.py
+ * publication: NA / accepted by EPJC
+ * URL: OK
+ * publishedData: True OK
+ * axes: wrong order -> changed in convert.py
+ * orig:   . plots ok
 
 ----
 __ SUS13007: __
 
- * __ss: 8 ok __
- * __lumi: 19.3 OK __
- * __pas: SUS-13-007 OK __
- * __arxiv: OK __
- * __publication: OK __
- * __URL: OK __
- * __publishedData: True ?? __
- * __axes: OK __
- * __orig:   . efficiency_T1tttt > combLimit_T1tttt_b.pdf EL Ok, but different histo on PhysicsResultsSUS __
-  . __new plots and EL on PhysicsResultsSUS available __
+ * ss: 8 ok
+ * lumi: 19.3 OK
+ * pas: SUS-13-007 OK
+ * arxiv: OK
+ * publication: OK
+ * URL: OK
+ * publishedData: True ??
+ * axes: OK
+ * orig:   . efficiency_T1tttt > combLimit_T1tttt_b.pdf EL Ok, but different histo on PhysicsResultsSUS
+  . new plots and EL on PhysicsResultsSUS available
 
 ----
 __ SUS13007LS: __
