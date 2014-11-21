@@ -81,7 +81,7 @@ T6bbWWon (rename to T6bbWW) '''<<BR>>'''
 
 T6bbZZ'''<<BR>>'''
 
-T2ttComb  '''<<BR>>'''
+T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!) '''<<BR>>'''
 
 T3tbbbWoff '''<<BR>>'''
 
