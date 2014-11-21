@@ -36,7 +36,7 @@ T6ZZtt (same as T6ttZZ, I would suggest T6ZZtt, so ordering in the name as in se
 
 TChiZZ (only 7 TeV results)'''<<BR>>'''
 
-TChipChimStauSnu '''<<BR>>'''
+TChipChimStauSnu (only one plane in all results)'''<<BR>>'''
 
 TChiChiSlepSlep (very particular scenario: higgsino neutralino2,3, light slepR, low priority)'''<<BR>>'''''' '''
 
