@@ -93,7 +93,7 @@ T6ttZZ (call T6ZZtt?)'''<<BR>>'''
 
 T5tctc (smodels doesn't know particle 'c')  '''<<BR>>'''
 
-TGQ '''<<BR>>'''
+TGQ (didnt you alread do this when reproducing the old validation plots?) '''<<BR>>'''
 
 TChiChipmStauStau '''<<BR>>'''
 
