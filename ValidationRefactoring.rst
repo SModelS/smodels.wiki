@@ -26,7 +26,7 @@
 === topologies still needed to be validated ===
 these are all topologies in the database, which have not been validated so far. Do we need all of them?
 
-T2bbWWoff '''<<BR>>'''
+T2bbWWoff (would be nice to have)'''<<BR>>'''
 
 T5gg (only 7TeV results? gravitino LSP)'''<<BR>>'''
 
