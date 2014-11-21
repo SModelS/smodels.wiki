@@ -72,7 +72,7 @@ T6HHtt (same topology as T6ttHH, I would call it T6ttHH) '''<<BR>>'''
 
 T6ttHH (ok)'''<<BR>>'''''' '''
 
-T6bbZZ'''<<BR>>'''
+T6bbZZ  (only one plane)'''<<BR>>'''
 
 T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!) '''<<BR>>'''
 
