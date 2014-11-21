@@ -53,11 +53,11 @@ T5WH (result only in one plane, not useful)'''<<BR>>'''
 
 T5ZZInc '''<<BR>>'''
 
-TChiWW '''<<BR>>'''
+TChiWW (priority)'''<<BR>>'''
 
-T5tttt '''<<BR>>'''
+T5tttt (priority)'''<<BR>>'''
 
-TChiWH (ok)'''<<BR>>'''
+TChiWH (ok, priority)'''<<BR>>'''
 
 T2FVttcc (smodels doesn't know particle 'c') (change to T2cc? we dont care about the initial stop and FV?)'''<<BR>>'''
 
