@@ -63,7 +63,7 @@ T2FVttcc (smodels doesn't know particle 'c') (change to T2cc? we dont care about
 
 TChiChipmSlepStau  '''<<BR>>'''
 
-T5tbtbWoff '''<<BR>>'''
+T5tbtbWoff (only one result, one plane)'''<<BR>>'''
 
 T2bbWW '''<<BR>>'''
 
