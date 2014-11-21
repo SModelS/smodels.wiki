@@ -28,7 +28,7 @@ these are all topologies in the database, which have not been validated so far. 
 
 T2bbWWoff '''<<BR>>'''
 
-T5gg '''<<BR>>'''
+T5gg (only 7TeV results? gravitino LSP)'''<<BR>>'''
 
 T3tauh '''<<BR>>'''
 
