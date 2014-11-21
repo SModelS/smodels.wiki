@@ -32,7 +32,7 @@ T5gg (only 7TeV results? gravitino LSP)'''<<BR>>'''
 
 T3tauh (only 7 TeV results, maybe call it T3tau -- h is for higgs?)'''<<BR>>'''
 
-T6ZZtt '''<<BR>>'''
+T6ZZtt (same as T6ttZZ, I would suggest T6ZZtt, so ordering in the name as in sequence of vertices)'''<<BR>>'''
 
 TChiWh'''<<BR>>'''
 
@@ -90,7 +90,7 @@ T4tbWoff '''<<BR>>'''
 
 T5ZZ '''<<BR>>'''
 
-T6ttZZ '''<<BR>>'''
+T6ttZZ (call T6ZZtt?)'''<<BR>>'''
 
 T5tctc (smodels doesn't know particle 'c')  '''<<BR>>'''
 
