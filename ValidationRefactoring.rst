@@ -44,7 +44,7 @@ TChiChiSlepSlep '''<<BR>>'''
 
 TChiChipmHW  (changed to TChiWH)'''<<BR>>'''
 
-T3lh '''<<BR>>'''
+T3lh (only 7 TeV results, again, remove h from name?)'''<<BR>>'''
 
 TStauStau (no constraint and condition) '''<<BR>>'''
 
