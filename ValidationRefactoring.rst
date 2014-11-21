@@ -88,7 +88,7 @@ T5tctc (smodels doesn't know particle 'c')  '''<<BR>>'''
 
 TGQ (didnt you alread do this when reproducing the old validation plots?) '''<<BR>>'''
 
-TChiChipmStauStau '''<<BR>>'''
+TChiChipmStauStau (only one plane in all results) '''<<BR>>'''
 
 T2bW (this should be T6bbWW, but only 7 TeV result)'''<<BR>>'''
 
