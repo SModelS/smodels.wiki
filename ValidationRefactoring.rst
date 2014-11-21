@@ -56,7 +56,7 @@ TChiWH (ok, priority)'''<<BR>>'''
 
 T2FVttcc (smodels doesn't know particle 'c') (change to T2cc? we dont care about the initial stop and FV?)'''<<BR>>'''
 
-TChiChipmSlepStau (we would want validation plots) '''<<BR>>'''
+TChiChipmSlepStau (we would want validation plots, you have already produced the cross sections for this, just BR need to be changed?) '''<<BR>>'''
 
 T5tbtbWoff (only one result, one plane)'''<<BR>>'''
 
@@ -66,7 +66,7 @@ T2cc (smodels doesn't know particle 'c') '''<<BR>>'''
 
 T1tbtb (this is gluino decaing to chargino, which is mass degenerate with neutralino, chargino decay invisible, it would be nice to have the validation plot, this would test the mass compression) '''<<BR>>'''
 
-T6bbWWoff '''<<BR>>'''
+T6bbWWoff (priority) '''<<BR>>'''
 
 T6HHtt (same topology as T6ttHH, I would call it T6ttHH) '''<<BR>>'''
 
