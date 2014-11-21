@@ -50,7 +50,7 @@ TStauStau (no constraint and condition) '''<<BR>>'''
 
 T2tt_offshelltop (rename to T2ttoff) '''<<BR>>'''
 
-T5WH '''<<BR>>'''
+T5WH (result only in one plane, not useful)'''<<BR>>'''
 
 T5ZZInc '''<<BR>>'''
 
