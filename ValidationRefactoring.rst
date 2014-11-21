@@ -34,15 +34,15 @@ T3tauh (only 7 TeV results, maybe call it T3tau -- h is for higgs?)'''<<BR>>'''
 
 T6ZZtt (same as T6ttZZ, I would suggest T6ZZtt, so ordering in the name as in sequence of vertices)'''<<BR>>'''
 
-TChiWh'''<<BR>>'''
+TChiWh (changed to TChiWH)'''<<BR>>'''
 
-TChiZZ '''<<BR>>'''
+TChiZZ (only 7 TeV results)'''<<BR>>'''
 
 TChipChimStauSnu '''<<BR>>'''
 
 TChiChiSlepSlep '''<<BR>>'''
 
-TChiChipmHW  '''<<BR>>'''
+TChiChipmHW  (changed to TChiWH)'''<<BR>>'''
 
 T3lh '''<<BR>>'''
 
@@ -58,9 +58,9 @@ TChiWW '''<<BR>>'''
 
 T5tttt '''<<BR>>'''
 
-TChiWH '''<<BR>>'''
+TChiWH (ok)'''<<BR>>'''
 
-T2FVttcc (smodels doesn't know particle 'c') '''<<BR>>'''
+T2FVttcc (smodels doesn't know particle 'c') (change to T2cc? we dont care about the initial stop and FV?)'''<<BR>>'''
 
 TChiChipmSlepStau  '''<<BR>>'''
 
