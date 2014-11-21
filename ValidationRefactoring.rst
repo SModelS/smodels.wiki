@@ -98,7 +98,7 @@ TGQ '''<<BR>>'''
 
 TChiChipmStauStau '''<<BR>>'''
 
-T2bW '''<<BR>>'''
+T2bW (this should be T6bbWW, but only 7 TeV result)'''<<BR>>'''
 
 T2llnunubb (is this a real topology? there is no pas, I would assume its a fake topology from Doris or me, can we delet the RazorMono directory?)'''<<BR>>'''
 
