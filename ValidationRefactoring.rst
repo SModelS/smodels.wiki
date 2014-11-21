@@ -87,7 +87,7 @@ T3tbbbWoff '''<<BR>>'''
 
 T4tbWoff '''<<BR>>'''
 
-T5ZZ '''<<BR>>'''
+T5ZZ (only 7 TeV, one plane)'''<<BR>>'''
 
 T6ttZZ (call T6ZZtt?)'''<<BR>>'''
 
