@@ -326,6 +326,14 @@ TChipChimSlepSnu
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.30/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiWZoffSUSY_2013_12new.png|LO * 1.2]] ||SUSY-2013-12 is not finally implemented in the database <<BR>> -> exclusionline will be available <<BR>> -> check what's wrong with the title ||
 
 
+=== TCHiWH ===
+([[SmsDictionary#TChiWH|TChiWH]])
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14002|SUS-14-002]] <<BR>> (ew higgs, 8.0 TeV, 19.5/fb)||(None, None)<<BR>>||NO | NO||done with 10000 events <<BR>> [[attachment:TChiWHSUS14002new.png|NLL]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.5/fb)||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:TChiWHSUS13006new.png|NLL]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS-13-017]] <<BR>> (ew higgs, 8.0 TeV, 19.5/fb)<<BR>> superseded by: [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14002|SUS14002]]||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:TChiWHSUS13017new.png|NLL]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.3/fb)||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:TChiWHSUSY_2013_12new.png|NLL]] <<BR>> ||not yet done||
+
 
 
 === TSlepSlep ===
