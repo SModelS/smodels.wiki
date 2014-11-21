@@ -39,7 +39,7 @@ TChiZZ (only 7 TeV results)'''<<BR>>'''
 
 TChipChimStauSnu '''<<BR>>'''
 
-TChiChiSlepSlep '''<<BR>>''''''
+TChiChiSlepSlep (very particular scenario: higgsino neutralino2,3, light slepR, low priority)'''<<BR>>''''''
 '''
 
 T3lh (only 7 TeV results, again, remove h from name?)'''<<BR>>'''
