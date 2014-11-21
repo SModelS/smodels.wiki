@@ -55,7 +55,7 @@ T5ZZInc '''<<BR>>'''
 
 TChiWW (priority)'''<<BR>>'''
 
-T5tttt (priority)'''<<BR>>'''
+T5tttt (priority, but only one analysis has more than one plane)'''<<BR>>'''
 
 TChiWH (ok, priority)'''<<BR>>'''
 
