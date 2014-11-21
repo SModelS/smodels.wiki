@@ -46,7 +46,7 @@ TChiChipmHW  (changed to TChiWH)'''<<BR>>'''
 
 T3lh (only 7 TeV results, again, remove h from name?)'''<<BR>>'''
 
-TStauStau (no constraint and condition) '''<<BR>>''''''
+TStauStau (limits too weak, no exclusion) '''<<BR>>''''''
 '''
 
 T5WH (result only in one plane, not useful)'''<<BR>>'''
