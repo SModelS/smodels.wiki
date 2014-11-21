@@ -56,7 +56,7 @@ TChiWH (ok, priority)'''<<BR>>'''
 
 T2FVttcc (smodels doesn't know particle 'c') (change to T2cc? we dont care about the initial stop and FV?)'''<<BR>>'''
 
-TChiChipmSlepStau  '''<<BR>>'''
+TChiChipmSlepStau (we would want validation plots) '''<<BR>>'''
 
 T5tbtbWoff (only one result, one plane)'''<<BR>>'''
 
