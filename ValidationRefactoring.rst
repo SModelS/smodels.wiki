@@ -60,7 +60,7 @@ TChiChipmSlepStau (we would want validation plots) '''<<BR>>'''
 
 T5tbtbWoff (only one result, one plane)'''<<BR>>'''
 
-T2bbWW '''<<BR>>'''
+T2bbWW (low priority?)'''<<BR>>'''
 
 T2cc (smodels doesn't know particle 'c') '''<<BR>>'''
 
