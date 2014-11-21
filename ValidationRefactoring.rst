@@ -51,7 +51,7 @@ TStauStau (limits too weak, no exclusion) '''<<BR>>''''''
 
 T5WH (result only in one plane, not useful)'''<<BR>>'''
 
-T5ZZInc '''<<BR>>'''
+T5ZZInc (only 7 TeV, one plane)'''<<BR>>'''
 
 TChiWW (priority)'''<<BR>>'''
 
