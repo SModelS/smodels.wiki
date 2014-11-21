@@ -30,7 +30,7 @@ T2bbWWoff '''<<BR>>'''
 
 T5gg (only 7TeV results? gravitino LSP)'''<<BR>>'''
 
-T3tauh '''<<BR>>'''
+T3tauh (only 7 TeV results, maybe call it T3tau -- h is for higgs?)'''<<BR>>'''
 
 T6ZZtt '''<<BR>>'''
 
