@@ -73,9 +73,9 @@ T1tbtb  '''<<BR>>'''
 
 T6bbWWoff '''<<BR>>'''
 
-T6HHtt '''<<BR>>'''
+T6HHtt (same topology as T6ttHH, I would call it T6ttHH) '''<<BR>>'''
 
-T6ttHH '''<<BR>>'''
+T6ttHH (ok)'''<<BR>>'''
 
 T6bbWWon (rename to T6bbWW) '''<<BR>>'''
 
