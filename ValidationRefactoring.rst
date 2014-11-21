@@ -28,25 +28,11 @@ these are all topologies in the database, which have not been validated so far. 
 
 T2bbWWoff (would be nice to have)'''<<BR>>'''
 
-T5gg (only 7TeV results? gravitino LSP)'''<<BR>>'''
-
-T3tauh (only 7 TeV results, maybe call it T3tau -- h is for higgs?)'''<<BR>>'''
-
 T6ZZtt (same as T6ttZZ, I would suggest T6ZZtt, so ordering in the name as in sequence of vertices)'''<<BR>>'''''' '''
 
-TChiZZ (only 7 TeV results)'''<<BR>>'''
+TChiChiSlepSlep (very particular scenario: higgsino neutralino2,3, light slepR, low priority)'''<<BR>>'''
 
-TChipChimStauSnu (only one plane in all results)'''<<BR>>'''
-
-TChiChiSlepSlep (very particular scenario: higgsino neutralino2,3, light slepR, low priority)'''<<BR>>'''''' '''
-
-T3lh (only 7 TeV results, again, remove h from name?)'''<<BR>>'''
-
-TStauStau (limits too weak, no exclusion) '''<<BR>>'''''' '''
-
-T5WH (result only in one plane, not useful)'''<<BR>>'''
-
-T5ZZInc (only 7 TeV, one plane)'''<<BR>>'''
+TStauStau (limits too weak, no exclusion) '''<<BR>>'''
 
 TChiWW (priority)'''<<BR>>'''
 
@@ -54,15 +40,9 @@ T5tttt (priority, but only one analysis has more than one plane)'''<<BR>>'''
 
 TChiWH (ok, priority)'''<<BR>>'''
 
-T2FVttcc (smodels doesn't know particle 'c') (change to T2cc? we dont care about the initial stop and FV?)'''<<BR>>'''
-
 TChiChipmSlepStau (we would want validation plots, you have already produced the cross sections for this, just BR need to be changed?) '''<<BR>>'''
 
-T5tbtbWoff (only one result, one plane)'''<<BR>>'''
-
 T2bbWW (low priority?)'''<<BR>>'''
-
-T2cc (smodels doesn't know particle 'c') '''<<BR>>'''
 
 T1tbtb (this is gluino decaing to chargino, which is mass degenerate with neutralino, chargino decay invisible, it would be nice to have the validation plot, this would test the mass compression) '''<<BR>>'''
 
@@ -72,29 +52,50 @@ T6HHtt (same topology as T6ttHH, I would call it T6ttHH) '''<<BR>>'''
 
 T6ttHH (ok)'''<<BR>>'''''' '''
 
-T6bbZZ  (only one plane)'''<<BR>>'''
-
-T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!) '''<<BR>>'''
-
-T3tbbbWoff (only one plane)'''<<BR>>'''
-
-T4tbWoff (this is also for degenerate chargino/neutralino, can we treat this as T1tbtb?)'''<<BR>>'''
-
-T5ZZ (only 7 TeV, one plane)'''<<BR>>'''
+T4tbWoff (this is also for degenerate chargino/neutralino, can we treat this as T1tbtb? Im not sure I understand which result this is...)'''<<BR>>'''
 
 T6ttZZ (call T6ZZtt? => found it in SUSY_2013_08 and CONF_2013_05 both have ~t2 -> Z~t1, so I renamed it)'''<<BR>>'''
 
-T5tctc (smodels doesn't know particle 'c')  '''<<BR>>'''
-
 TGQ (didnt you alread do this when reproducing the old validation plots?) '''<<BR>>'''
 
-TChiChipmStauStau (only one plane in all results) '''<<BR>>'''
+=== Low priority ===
+T3lh (only 7 TeV results, again, remove h from name?)'''<<BR>>'''
 
-T2bW (this should be T6bbWW, but only 7 TeV result)'''<<BR>>'''
+TChiZZ (only 7 TeV results)'''<<BR>>'''
+
+T5gg (only 7TeV results? gravitino LSP)'''<<BR>>'''
+
+T3tauh (only 7 TeV results, maybe call it T3tau -- h is for higgs?)'''<<BR>>'''
+
+TChipChimStauSnu (only one plane in all results)'''<<BR>>'''
+
+T5WH (result only in one plane, not useful)'''<<BR>>'''
+
+T5ZZInc (only 7 TeV, one plane)'''<<BR>>'''
+
+T2FVttcc (smodels doesn't know particle 'c') (change to T2cc? we dont care about the initial stop and FV?)'''<<BR>>'''
+
+T5tbtbWoff (only one result, one plane)'''<<BR>>'''
+
+T2cc (smodels doesn't know particle 'c') '''<<BR>>'''
+
+T6bbZZ  (only one plane)'''<<BR>>'''
+
+TChipChimSlepSnu (only one plane in all results)'''<<BR>>'''
 
 T2llnunubb (is this a real topology? there is no pas, I would assume its a fake topology from Doris or me, can we delet the RazorMono directory?)'''<<BR>>'''
 
-TChipChimSlepSnu (only one plane in all results)
+T2bW (this should be T6bbWW, but only 7 TeV result)'''<<BR>>'''
+
+TChiChipmStauStau (only one plane in all results) '''<<BR>>'''
+
+T5tctc (smodels doesn't know particle 'c')  '''<<BR>>'''
+
+T5ZZ (only 7 TeV, one plane)'''<<BR>>'''
+
+T3tbbbWoff (only one plane)'''<<BR>>'''
+
+T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 
 ===
 
