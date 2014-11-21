@@ -83,9 +83,9 @@ T6bbZZ'''<<BR>>'''
 
 T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!) '''<<BR>>'''
 
-T3tbbbWoff '''<<BR>>'''
+T3tbbbWoff (only one plane)'''<<BR>>'''
 
-T4tbWoff '''<<BR>>'''
+T4tbWoff (this is also for degenerate chargino/neutralino, can we treat this as T1tbtb?)'''<<BR>>'''
 
 T5ZZ (only 7 TeV, one plane)'''<<BR>>'''
 
