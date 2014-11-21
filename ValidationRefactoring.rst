@@ -69,7 +69,7 @@ T2bbWW '''<<BR>>'''
 
 T2cc (smodels doesn't know particle 'c') '''<<BR>>'''
 
-T1tbtb (this is gluino decaing to chargino, which is mass degenerate with neutralino, chargino decay invisible, it would be nice to have the validation plot) '''<<BR>>'''
+T1tbtb (this is gluino decaing to chargino, which is mass degenerate with neutralino, chargino decay invisible, it would be nice to have the validation plot, this would test the mass compression) '''<<BR>>'''
 
 T6bbWWoff '''<<BR>>'''
 
