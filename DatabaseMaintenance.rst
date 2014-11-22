@@ -890,7 +890,6 @@ __ SUS13016: __
 
 ----
 __ SUS13017: __
-
  * ss: 8 OK 
  * lumi: 19.5 OK
  * pas: SUS-13-017 OK
@@ -904,9 +903,7 @@ __ SUS13017: __
  * checked: TChiChipmHW: VM
 
 ----
-'''to restart here'''
 __ SUS13018: __
-
  * ss: 8 OK
  * lumi: 19.4 OK
  * pas: SUS-13-018 OK
@@ -958,6 +955,7 @@ __ SUS13021: __
 ----
 __ SUS13022: __
 
+''' Incomplete, several fields missing from info.txt'''
  * ss: 8 OK
  * lumi: 19.5 OK
  * pas: SUS-13-022 OK
@@ -972,6 +970,7 @@ __ SUS13022: __
 
 ----
 __ SUS13024: __
+
 
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -989,7 +988,7 @@ __ SUS13024: __
 
 ----
 __ SUS14002: __
-
+''' Incomplete, no sms.py? '''
  * ss: 8 OK
  * lumi: 19.5 OK
  * pas: SUS-14-002 OK
@@ -1004,7 +1003,7 @@ __ SUS14002: __
 
 ----
 __ SUS14011: __
-
+''' Seems updated, change published data to true, no checked by entry'''
  * ss: 8 OK
  * lumi: 19.3 FALSE -> changed in convert.py
  * pas: SUS-14-011 OK
