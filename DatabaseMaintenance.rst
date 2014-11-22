@@ -792,12 +792,12 @@ __ SUS13011: __
  * arxiv: OK
  * publication: OK
  * URL: OK
- * publishedData: True ??
+ * publishedData: True 
  * axes: changed order in convert.py
  * orig:   . limit_t6bbww075 > fig10d error lines missing
   . limit_t2tt > fig10a changed  (+ additional right handed top)
   . limit_t6bbww025 > fig10b error lines
-  . limit_t6bbww050 > fig10c limit_t6... has line which is not available on PhysicsResultsSUS
+  . limit_t6bbww050 > fig10c limit_t6... has line which is not available on PhysicsResultsSUS '''Check this'''
  * lastUpdate: 2014/09/26
  * checked: T2tt: VM, T6bbWW: VM
 
@@ -815,12 +815,13 @@ __ SUS13012: __
  * axes: OK
  * orig:   . expectedlimit_t1tttt > fig_7c EL changed
   . expectedlimit_t2 > fig_7a EL changed (cut off)
-  . expectedlimit_t1 > fig_7b empty area in hist ?
-  . additional SUS13012_!XsecLimits_T5VV.root available on PhysicsResultsSUS
+  . expectedlimit_t1 > fig_7b empty area in hist ? '''check this'''
+  . additional SUS13012_!XsecLimits_T5VV.root available on PhysicsResultsSUS '''check this'''
  * lastUpdate: 2014/09/26
  * checked: T1: VM, T2: VM
 
 ----
+'''check this analysis'''
 __ SUS13013: __
 
  * ss: 8 OK
@@ -855,10 +856,11 @@ __ SUS13014: __
  * orig:   . limit_??? (sic) > Excl_bin3_met-cs OK, but name should be changed
  * lastUpdate: 2014/09/26
  * checked: no entry
-
+''' this is a Gravitino LSP analysis, not priority at the moment'''
 ----
 __ SUS13015: __
 
+'''In principle not a private analysis, but no digital data is available'''
  * ss: 8 OK
  * lumi: 19.4 OK
  * pas: SUS-13-015 OK
@@ -902,6 +904,7 @@ __ SUS13017: __
  * checked: TChiChipmHW: VM
 
 ----
+'''to restart here'''
 __ SUS13018: __
 
  * ss: 8 OK
