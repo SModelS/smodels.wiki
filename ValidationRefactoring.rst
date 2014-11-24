@@ -286,7 +286,7 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.3/fb) ||('massSplitting', 0.5)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiChipmStauL050SUSY_2013_12new.png|NLL with massSplitting=0.5]] <<BR>> ||no official exclusionLine available ||
 
 
-=== TChiWZ New===
+=== TChiWZ ===
 
 ([[SmsDictionary#TChiWZ|TChiWZ]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
@@ -300,26 +300,6 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsEXO11045SUS11013,|SUS-11-013]] <<BR>> (None, 7.0 TeV, 4.98/fb)||not available||NO | NO||not available||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry!||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12006|SUS-12-006]] <<BR>> (None, 7.0 TeV, 4.98/fb)||not available||NO | NO||not available||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry!||
 
-
-
-=== TChiWZ ===
-([[SmsDictionary#TChiWZ|TChiWZ]])
-||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|SUS-12-022]] <<BR>> (weakinos, 8.0 TeV, 9.20/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:TChiWZSUS12022new.png|LO * 1.2]] ||not so bad, but a single allowed point in the excluded region ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|SUSY-2013-11]] <<BR>> (ATLAS dilepton, 8.0 TeV, 20.30/fb) ||(None, None)<<BR>> ||NO | NO ||done with 10000 events <<BR>> [[attachment:TChiWZSUSY_2013_11new.png|LO * 1.2]] ||not yet done ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsEXO11045SUS11013,|SUS-11-013]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||not available ||NO | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12006|SUS-12-006]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||not available ||NO | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
-||[[None|SUS-12-006]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||not available ||NO | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12006|SUS-12-006]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||not available ||NO | NO ||done with 10000 events <<BR>> [[attachment:TChiWZSUS12006COMBnew.png|LO * 1.2]] ||not yet done -> no constraints! ||
-
-
-
-
-([[SmsDictionary#TChiWZon|TChiWZon]])
-||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.50/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiWZonSUS13006new.png|LO * 1.2]] ||looks quite good <<BR>> (see also above) ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS-CONF-2013-035]] <<BR>> (ATLAS trilepton weakinos, 8.0 TeV, 20.70 fb-1/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:TChiWZonATLAS_CONF_2013_035new.png|LO * 1.2]] ||looks good <<BR>> (see above) <<BR>> -> check what's wrong with the official line ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.30/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiWZonSUSY_2013_12new.png|LO * 1.2]] ||SUSY-2013-12 is not finally implemented in the database <<BR>> -> exclusionline will be available <<BR>> -> check what's wrong with the title ||
 
 
 
