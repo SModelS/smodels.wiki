@@ -20,6 +20,7 @@
  * http://smodels.hephy.at/gallery/photos/
  * [[Validation]]
  * ValidationRefactoring
+ * ValidationRefactoringPrettyPlots
 
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
  * ListOfAnalyses
