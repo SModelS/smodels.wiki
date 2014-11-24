@@ -290,11 +290,11 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 
 ([[SmsDictionary#TChiWZ|TChiWZ]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.5/fb)||(None, None)<<BR>>||YES | NO||no axes||not yet done||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|SUS-12-022]] <<BR>> (weakinos, 8.0 TeV, 9.2/fb)<<BR>> superseded by: [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS13006]]||(None, None)<<BR>>||YES | YES||no axes||not yet done||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.3/fb)||(None, None)<<BR>>||YES | NO||no axes||not yet done||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|SUSY-2013-11]] <<BR>> (ATLAS dilepton, 8.0 TeV, 20.3/fb)||(None, None)<<BR>>||YES | NO||no axes||not yet done||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS-CONF-2013-035]] <<BR>> (ATLAS trilepton weakinos, 8.0 TeV, 20.7/fb)||(None, None)<<BR>>||YES | YES||no axes||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.5/fb)||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:TChiWZSUS13006new.png|NLL]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|SUS-12-022]] <<BR>> (weakinos, 8.0 TeV, 9.2/fb)<<BR>> superseded by: [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS13006]]||(None, None)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:TChiWZSUS12022new.png|NLL]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.3/fb)||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:TChiWZSUSY_2013_12new.png|NLL]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|SUSY-2013-11]] <<BR>> (ATLAS dilepton, 8.0 TeV, 20.3/fb)||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:TChiWZSUSY_2013_11new.png|NLL]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS-CONF-2013-035]] <<BR>> (ATLAS trilepton weakinos, 8.0 TeV, 20.7/fb)||(None, None)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:TChiWZATLAS_CONF_2013_035new.png|NLL]] <<BR>> ||not yet done||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12006|SUS-12-006]] <<BR>> (None, 7.0 TeV, 4.98/fb)||not available||NO | NO||no axes||not yet done -> no constraints!||
 ||[[None|SUS-12-006]] <<BR>> (None, 7.0 TeV, 4.98/fb)||not available||NO | NO||not available||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry!||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsEXO11045SUS11013,|SUS-11-013]] <<BR>> (None, 7.0 TeV, 4.98/fb)||not available||NO | NO||not available||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry!||
