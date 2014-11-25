@@ -5,8 +5,18 @@
 This page should list all available and validated analysis implemented in SModelS.
 
 ||||||<tablestyle="width: 100%">'''ATLAS_CONF_2012_105'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||cell2||cell 3||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
 
 
 ||||||<tablestyle="width: 100%">'''ATLAS_CONF_2013_007'''||
 ||[[attachment:T1tttt-ATLAS_CONF_2013_007-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2013_007-10000-NLL.png||width=100}}]]||[[attachment:T5WWx200-ATLAS_CONF_2013_007-10000-NLL.png|{{attachment:T5WWx200-ATLAS_CONF_2013_007-10000-NLL.png||width=100}}]]||
+
+
+||||||<tablestyle="width: 100%">'''ATLAS_CONF_2013_047'''||
+||[[attachment:T1-ATLAS_CONF_2013_047-10000-NLL.png|{{attachment:T1-ATLAS_CONF_2013_047-10000-NLL.png||width=100}}]]||[[attachment:T2-ATLAS_CONF_2013_047-10000-NLL.png|{{attachment:T2-ATLAS_CONF_2013_047-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS_CONF_2013_061'''||
+||[[attachment:T1bbbb-ATLAS_CONF_2013_061-10000-NLL.png|{{attachment:T1bbbb-ATLAS_CONF_2013_061-10000-NLL.png||width=100}}]]||[[attachment:T1tttt-ATLAS_CONF_2013_061-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2013_061-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''SUS11022'''||
+||[[attachment:T1-SUS11022-10000-NLL.png|{{attachment:T1-SUS11022-10000-NLL.png||width=100}}]]||[[attachment:T1bbbb-SUS11022-10000-NLL.png|{{attachment:T1bbbb-SUS11022-10000-NLL.png||width=100}}]]||[[attachment:T1tttt-SUS11022-10000-NLL.png|{{attachment:T1tttt-SUS11022-10000-NLL.png||width=100}}]]||[[attachment:T2-SUS11022-10000-NLL.png|{{attachment:T2-SUS11022-10000-NLL.png||width=100}}]]||[[attachment:T2bb-SUS11022-10000-NLL.png|{{attachment:T2bb-SUS11022-10000-NLL.png||width=100}}]]||
