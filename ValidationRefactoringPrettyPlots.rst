@@ -56,5 +56,5 @@ This page should list all available and validated analysis implemented in SModel
 ||||<tablestyle="width: 100%">'''SUS13018'''||
 ||[[attachment:T2bb-SUS13018-10000-NLL.png|{{attachment:T2bb-SUS13018-10000-NLL.png||width=100}}]]||
 
-||||<tablestyle="width: 100%">'''SUS13019'''||
+||||||||||<tablestyle="width: 100%">'''SUS13019'''||
 ||[[attachment:T1-SUS13019-10000-NLL.png|{{attachment:T1-SUS13019-10000-NLL.png||width=100}}]]||[[attachment:T1bbbb-SUS13019-10000-NLL.png|{{attachment:T1bbbb-SUS13019-10000-NLL.png||width=100}}]]||[[attachment:T2-SUS13019-10000-NLL.png|{{attachment:T2-SUS13019-10000-NLL.png||width=100}}]]||[[attachment:T2bb-SUS13019-10000-NLL.png|{{attachment:T2bb-SUS13019-10000-NLL.png||width=100}}]]||[[attachment:T2tt-SUS13019-10000-NLL.png|{{attachment:T2tt-SUS13019-10000-NLL.png||width=100}}]]||
