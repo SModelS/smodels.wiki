@@ -43,3 +43,18 @@ This page should list all available and validated analysis implemented in SModel
 
 ||||||||<tablestyle="width: 100%">'''SUS13011'''||
 ||[[attachment:T2tt-SUS13011-10000-NLL.png|{{attachment:T2tt-SUS13011-10000-NLL.png||width=100}}]]||[[attachment:T6bbWW025-SUS13011-10000-NLL.png|{{attachment:T6bbWW025-SUS13011-10000-NLL.png||width=100}}]]||[[attachment:T6bbWW050-SUS13011-10000-NLL.png|{{attachment:T6bbWW050-SUS13011-10000-NLL.png||width=100}}]]||[[attachment:T6bbWW075-SUS13011-10000-NLL.png|{{attachment:T6bbWW075-SUS13011-10000-NLL.png||width=100}}]]||
+
+||||<tablestyle="width: 100%">'''SUS13012'''||
+||[[attachment:T1-SUS13012-10000-NLL.png|{{attachment:T1-SUS13012-10000-NLL.png||width=100}}]]||[[attachment:T1tttt-SUS13012-10000-NLL.png|{{attachment:T1tttt-SUS13004-10000-NLL.png||width=100}}]]||[[attachment:T2-SUS13012-10000-NLL.png|{{attachment:T2-SUS13012-10000-NLL.png||width=100}}]]||
+
+||||<tablestyle="width: 100%">'''SUS13013'''||
+||[[attachment:T5WW020-SUS13013-10000-NLL.png|{{attachment:T5WW020-SUS13013-10000-NLL.png||width=100}}]]||[[attachment:T5WW050-SUS13013-10000-NLL.png|{{attachment:T5WW050-SUS13013-10000-NLL.png||width=100}}]]||
+
+||||<tablestyle="width: 100%">'''SUS13016'''||
+||[[attachment:T1tttt-SUS13016-10000-NLL.png|{{attachment:T1tttt-SUS13016-10000-NLL.png||width=100}}]]||
+
+||||<tablestyle="width: 100%">'''SUS13018'''||
+||[[attachment:T2bb-SUS13018-10000-NLL.png|{{attachment:T2bb-SUS13018-10000-NLL.png||width=100}}]]||
+
+||||<tablestyle="width: 100%">'''SUS13019'''||
+||[[attachment:T1-SUS13019-10000-NLL.png|{{attachment:T1-SUS13019-10000-NLL.png||width=100}}]]||[[attachment:T1bbbb-SUS13019-10000-NLL.png|{{attachment:T1bbbb-SUS13019-10000-NLL.png||width=100}}]]||[[attachment:T2-SUS13019-10000-NLL.png|{{attachment:T2-SUS13019-10000-NLL.png||width=100}}]]||[[attachment:T2bb-SUS13019-10000-NLL.png|{{attachment:T2bb-SUS13019-10000-NLL.png||width=100}}]]||[[attachment:T2tt-SUS13019-10000-NLL.png|{{attachment:T2tt-SUS13019-10000-NLL.png||width=100}}]]||
