@@ -18,5 +18,5 @@ This page should list all available and validated analysis implemented in SModel
 ||||||<tablestyle="width: 100%">'''ATLAS_CONF_2013_061'''||
 ||[[attachment:T1bbbb-ATLAS_CONF_2013_061-10000-NLL.png|{{attachment:T1bbbb-ATLAS_CONF_2013_061-10000-NLL.png||width=100}}]]||[[attachment:T1tttt-ATLAS_CONF_2013_061-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2013_061-10000-NLL.png||width=100}}]]||
 
-||||||<tablestyle="width: 100%">'''SUS11022'''||
+||||||||||<tablestyle="width: 100%">'''SUS11022'''||
 ||[[attachment:T1-SUS11022-10000-NLL.png|{{attachment:T1-SUS11022-10000-NLL.png||width=100}}]]||[[attachment:T1bbbb-SUS11022-10000-NLL.png|{{attachment:T1bbbb-SUS11022-10000-NLL.png||width=100}}]]||[[attachment:T1tttt-SUS11022-10000-NLL.png|{{attachment:T1tttt-SUS11022-10000-NLL.png||width=100}}]]||[[attachment:T2-SUS11022-10000-NLL.png|{{attachment:T2-SUS11022-10000-NLL.png||width=100}}]]||[[attachment:T2bb-SUS11022-10000-NLL.png|{{attachment:T2bb-SUS11022-10000-NLL.png||width=100}}]]||
