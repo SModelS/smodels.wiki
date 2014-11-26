@@ -231,6 +231,16 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 
 
 
+
+=== T6WW ===
+([[SmsDictionary#T6WW|T6WW]])
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS-CONF-2013-047]] <<BR>> (ATLAS hadronic TGQ, 8.0 TeV, 20.3/fb)||('massSplitting', 0.5)<<BR>>('fixedLSP', 6.00E+01 [GeV])<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T6WW050ATLAS_CONF_2013_047new.png|NLL with massSplitting=0.5]] <<BR>> [[attachment:T6WWLSP060ATLAS_CONF_2013_047new.png|NLL with fixedLSP=6.00E+01 [GeV]]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS-CONF-2013-062]] <<BR>> (ATLAS soft leptons, 8.0 TeV, 20.0/fb)||('massSplitting', 0.5)<<BR>>('fixedLSP', 6.00E+01 [GeV])<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T6WW050ATLAS_CONF_2013_062new.png|NLL with massSplitting=0.5]] <<BR>> [[attachment:T6WWLSP060ATLAS_CONF_2013_062new.png|NLL with fixedLSP=6.00E+01 [GeV]]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-089/|ATLAS-CONF-2013-089]] <<BR>> (ATLAS Razor, 8.0 TeV, 20.3/fb)||('massSplitting', 0.5)<<BR>>('fixedLSP', 6.00E+01 [GeV])<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T6WW050ATLAS_CONF_2013_089new.png|NLL with massSplitting=0.5]] <<BR>> [[attachment:T6WWLSP060ATLAS_CONF_2013_089new.png|NLL with fixedLSP=6.00E+01 [GeV]]] <<BR>> ||not yet done||
+
+
+
 === T6bbWW ===
 ([[SmsDictionary#T6bbWW|T6bbWW]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
