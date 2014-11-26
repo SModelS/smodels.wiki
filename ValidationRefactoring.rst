@@ -295,6 +295,13 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.3/fb) ||('massSplitting', 0.5)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiChipmStauL050SUSY_2013_12new.png|NLL with massSplitting=0.5]] <<BR>> ||no official exclusionLine available ||
 
 
+=== TChiChipmSlepStau ===
+([[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]])
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.5/fb)||('massSplitting', 0.05)<<BR>>('massSplitting', 0.95)<<BR>>('massSplitting', 0.5)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:TChiChipmSlepStau005SUS13006new.png|NLL with massSplitting=0.05]] <<BR>> [[attachment:TChiChipmSlepStau095SUS13006new.png|NLL with massSplitting=0.95]] <<BR>> [[attachment:TChiChipmSlepStau050SUS13006new.png|NLL with massSplitting=0.5]] <<BR>> ||not yet done||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|SUS-12-022]] <<BR>> (weakinos, 8.0 TeV, 9.2/fb)<<BR>> superseded by: [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS13006]]||('massSplitting', 0.05)<<BR>>('massSplitting', 0.95)<<BR>>('massSplitting', 0.5)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:TChiChipmSlepStau005SUS12022new.png|NLL with massSplitting=0.05]] <<BR>> [[attachment:TChiChipmSlepStau095SUS12022new.png|NLL with massSplitting=0.95]] <<BR>> [[attachment:TChiChipmSlepStau050SUS12022new.png|NLL with massSplitting=0.5]] <<BR>> ||not yet done||
+
+
 
 
 === TChiWZ ===
