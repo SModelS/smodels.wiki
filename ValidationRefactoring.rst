@@ -305,6 +305,11 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 
 
 
+=== TChiChiSlepSlep ===
+([[SmsDictionary#TChiChiSlepSlep|TChiChiSlepSlep]])
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036/|ATLAS-CONF-2013-036]] <<BR>> (ATLAS multileptons, 8.0 TeV, 20.7/fb)||('massSplitting', 0.5)<<BR>>('M1-M0', 8.00E+01 [GeV])<<BR>>||NO | YES||done with 10000 events <<BR>> [[attachment:TChiChiSlepSlep050ATLAS_CONF_2013_036new.png|NLL with massSplitting=0.5]] <<BR>> [[attachment:TChiChiSlepSlepD080ATLAS_CONF_2013_036new.png|NLL with M1-M0=8.00E+01 [GeV]]] <<BR>> ||not yet done||
+
 
 === TChiWZ ===
 ([[SmsDictionary#TChiWZ|TChiWZ]])
