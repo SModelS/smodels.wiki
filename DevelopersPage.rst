@@ -25,7 +25,7 @@
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
  * ListOfAnalyses
  * DatabaseMaintenance
- * TenSinsinSmodelS
+ * [[TenSins|Ten Sins in SmodelS]]
 
 == Software development ==
  * [[RefactoringToDoList|Refactoring To Do List]]
