@@ -37,11 +37,6 @@ Please cite also these backend codes if you use the SModelS online interface for
 
 Finally, let us know about any comments or suggestions.  Have fun!
 
-=== Documentation ===
-
-All of SModelS' documentation will become available online.
-
-
 === Mailing List ===
 To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
 
@@ -52,19 +47,7 @@ An overview of which SMS results are currently available in the database is give
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
 
 === Talks on SModelS ===
- * ''Limits and Fits from Simplified Models''<<BR>> Jory Sonneveld, at [[http://www.nikhef.nl/pub/theory/center.html|Nikhef Theory Center Meeting]] in Amsterdam, 24 October 2014 [[http://phys.onmybike.nl/sonneveld_nikhef.pdf|slides]]
- * ''SModels: A Tool for Making Systematic Use of Simplified Models''<<BR>> Andre Lessa, at [[http://www.ictp-saifr.org/?page_id=5313|GOAL Workshop]] in Sao Paulo, 15 August 2014
- * ''Making the most of the SMS results''<<BR>>Suchita Kulkarni, at [[http://indico.fuw.edu.pl/contributionDisplay.py?sessionId=53&contribId=235&confId=0|PASCOS]] in Warsaw, 26 June 2014.
- * ''From experimental LHC data to the Next Standard Model -- the simplified models approach''<<BR>>Wolfgang Waltenberger at the TU Wien theory seminar 12 june 2014 [[http://www.hephy.at/user/walten/grumi_seminar.pdf|slides]]
- * ''SModelS - Interpreting Simplified Models Results''<<BR>>Ursula Laa at GDR terascale 03 June 2014 [[https://indico.in2p3.fr/getFile.py/access?contribId=10&sessionId=4&resId=0&materialId=slides&confId=8565|slides]]
- * ''Introducing SModelS - a tool for testing LHC results using simplified  models''<<BR>>Suchita Kulkarni at PASCOS-2013, Taipei 20 Nov 2013 [[attachment:Kulkarni_PASCOS.pdf]]
- * ''Progress Report from SModelS and Aachen''<<BR>>Suchita Kulkarni at the CERN, co-ordinating simplified models effort 29 Oct 2013 [[attachment:Kulkarni_CERN.pdf]]
- * ''Introducing SModelS''<<BR>>Suchita Kulkarni at the GDR terascale 29 Oct 2013 [[attachment:Kulkarni_Annecy.pdf]]
- * ''Introducing SModelS with an application to light neutralino''<<BR>>Suchita Kulkarni at the Dark Side of the Universe meeting 15 Oct 2013 [[attachment:Kulkarni_DSU.pdf]]
- * ''Making systematic use of the experimental simplified model results.''<<BR>>Wolfgang Waltenberger in the CMS SUSY group, 1 Oct 2013 [[attachment:susypag.pdf]]
- * ''Application of ATLAS and CMS simplified models results to theories beyond the Standard Model''<<BR>>Ursula Laa at the [[http://www.oepg.at/index.php?item=156&lang=en|OePG / SPS annual meeting]] in Linz, 4 Sep 2013  [[attachment:uschi_oepg2013.pdf]]
- * ''Making systematic use of the experimental simplified model results.'' <<BR>> Andre Lessa (for W Waltenberger) at [[http://susy2013.ictp.it|SUSY13]], 26-31 Aug 2013, Trieste [[http://susy2013.ictp.it/lecturenotes/01_Monday/SUSY_Phenomenology/Lessa.pdf|slides]]
- * ''A generic SMS decomposition of SUSY spectra.'' <<BR>> Suchita Kulkarni at the Helmholtz Allianz [[https://indico.desy.de/conferenceDisplay.py?confId=7204|SUSY Workshop]], 6-8 May 2013, DESY [[https://indico.desy.de/getFile.py/access?contribId=27&sessionId=3&resId=0&materialId=slides&confId=7204|slides]]
+See the SmodelsTalks page
 
 === SMS wishlist ===
 A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
