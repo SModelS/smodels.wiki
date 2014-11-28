@@ -2,7 +2,7 @@
 #acl +DeveloperGroup:read,write,revert -All:write +All:read Default 
 
 = List Of Analyses (original SModelS paper) =
-List of analyses and topologies in the SMS results database that has been used in [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]].
+List of analyses in the SMS results database that has been used in [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]].
 
  * Has Condition: lists, whether a special condition is required in order for the constraint to be applicable.
  * Data published in digital form: has the experiment published the data in digital form? (e.g. as a ROOT file, or a HEPDATA table).
