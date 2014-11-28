@@ -214,6 +214,7 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|ATLAS-SUSY-2013-19]] <<BR>> (ATLAS stop dilepton, 8.0 TeV, 20.30/fb) ||None ||YES | NO ||done with 10000 events <<BR>> [[attachment:T2ttSUSY_2013_19new.png|NLL]] ||no official line available ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11030|SUS-11-030]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||None ||NO | NO ||done with 10000 events <<BR>> [[attachment:T2ttSUS11030new.png|NLL]] ||not yet done -> no constraints! ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]] <<BR>> (\alpha_{T}, 7.0 TeV, 4.98/fb) ||None ||YES | YES ||done with 10000 events <<BR>> [[attachment:T2ttSUS11022new.png|NLL]] ||done ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|ATLAS-SUSY-2013-15]] <<BR>> (ATLAS (aysmmetric) stop, 8.0 TeV, 20.3/fb)<<BR>> supersedes: [[None|CONF-2013-037,]]||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T2ttSUSY_2013_15new.png|NLL]] <<BR>> ||very good||
 
 
 
