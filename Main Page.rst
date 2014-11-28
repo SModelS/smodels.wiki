@@ -1,9 +1,7 @@
 == SModelS: A tool for interpreting simplified-model results from the LHC ==
-Sabine Kraml^1^, Suchita Kulkarni^1,2^, Ursula Laa^1,2^, Andre Lessa^3^, Veronika Magerl^2^, Wolfgang Magerl^2^, Doris Proschofsky^2^, Michael Traub^2^, Wolfgang Waltenberger^2^
+Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Michael Traub, Wolfgang Waltenberger
 
-^1^LPSC Genoble
-^2^HEPHY Vienna
-^3^USP São Paulo
+LPSC Genoble, HEPHY Vienna and USP São Paulo
 
 
 ||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;"> SModelS v1.0 is now available for download:||
