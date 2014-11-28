@@ -11,7 +11,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
  * the decomposition of the BSM spectrum into SMS topologies
  * a database of experimental SMS results
- * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{attachment:scheme.png|SModelS working scheme|width="740"}}
+ * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{attachment:scheme.png|SModelS working scheme|width="680"}}
 
 
 === Code releases ===
