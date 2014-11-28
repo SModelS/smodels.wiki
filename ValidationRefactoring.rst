@@ -106,6 +106,7 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]] <<BR>> (\alpha_{T}, 7.0 TeV, 4.98/fb) ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1SUS11022new.png|NLL]] ||quite good <<BR>>  -> check getEnvelope for high M(mother) ||
 ||[[http://arxiv.org/abs/1207.1798|SUS-12-002]] <<BR>> (None, 7.0 TeV, 4.73/fb) ||not available ||NO | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|SUS-12-011]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||not available ||YES | NO ||not available ||not yet done <<BR>> -> no experimental result! <<BR>> -> check database entry! ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|SUSY-2013-02]] <<BR>> (None, 8.0 TeV, 20.3/fb)<<BR>> supersedes: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS_CONF_2013_047]]||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T1SUSY_2013_02new.png|NLL]] <<BR>> ||not yet done||
 
 
 
