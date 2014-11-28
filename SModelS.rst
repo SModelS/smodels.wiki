@@ -18,6 +18,9 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
 SModelS-v1.0 is coming soon!!!
 
+=== Mailing List ===
+To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
+
 === Original SModelS paper ===
 '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]] [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
 
@@ -26,6 +29,12 @@ Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang M
 ^1^LPSC Genoble    ^2^HEPHY Vienna   ^3^USP São Paulo
 
 An overview of which SMS results were used in this publication is given on the ListOfAnalyses page.
+
+=== Publications using SModelS ===
+ * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
+
+=== Talks on SModelS ===
+See the SmodelsTalks page
 
 === SModelS online ===
 ||<style="&quot; &amp; quot;color:#FF3333;font-weight:bold;border:none;  &amp; quot; &quot;">You can try out SModelS online ||
@@ -39,16 +48,6 @@ Currently there are two options available:
 SModelS online uses [[http://pythia6.hepforge.org/|Pythia 6.4.27]], [[http://web.physik.rwth-aachen.de/service/wiki/bin/view/Kraemer/SquarksandGluinos|nllfast 1.2, 2.1, 3.0, 4.01dcpl, 5.01dcpl]], [[http://root.cern.ch|Root 5.34/09]], and [[http://www.insectnation.org/projects/pyslha|pyslha 3.0.0]] (in addition to SPheno).  Please cite also these backend codes if you use the SModelS online interface for your studies.
 
 Finally, let us know about any comments or suggestions.  Have fun!
-
-=== Mailing List ===
-To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
-
-
-=== Publications using SModelS ===
- * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
-
-=== Talks on SModelS ===
-See the SmodelsTalks page
 
 === SMS wishlist ===
 A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
