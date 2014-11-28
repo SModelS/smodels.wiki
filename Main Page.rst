@@ -5,7 +5,7 @@ Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang M
 
 
 
-=== ||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;"> SModelS v1.0 is now available for download:|| ===
+||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;"> SModelS v1.0 is now available for download:||
 
 [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]] [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
 
