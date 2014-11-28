@@ -1,10 +1,9 @@
 #acl +DeveloperGroup:read,write,revert -All:write +All:read Default 
 
 = SMS dictionary =
-This page intends to collect information about how we map the SModelS description of 
-events onto the Tx nomenclature. It has been created with the [[http://smodels.hephy.at/gitweb/?p=smodels-tools.git;a=blob;f=bin/smsDictionary.py;h=25451211ccf1d38e98c34b9d42e44deb39c6d6ea;hb=refs/heads/develop|smsDictionary.py]] tool. 
+This page provides a dictionary for the Tx nomenclature used in SModelS.  
 
-The list has been created from the database version master.
+The list has been created from the database master version.
 
 There is also a ListOfAnalyses.
 
