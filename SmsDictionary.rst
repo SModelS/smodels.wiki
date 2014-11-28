@@ -5,8 +5,6 @@ This page provides a dictionary for the Tx nomenclature used in SModelS.
 
 The list has been created from the database master version.
 
-There is also a ListOfAnalyses.
-
 The dictionary is split up by production:  [[#weakinos|weakinos and sleptons]], [[#colored|colored production]], [[#third|third generation]]
 
 == colored production ==
