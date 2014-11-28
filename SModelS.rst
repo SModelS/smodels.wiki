@@ -22,13 +22,12 @@ SModelS-v1.0 is coming soon!!!
 To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
 
 === Original SModelS paper ===
-'''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]] [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
 
-Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang Magerl^2^, Doris Proschofsky^2^, Wolfgang Waltenberger^2^
+ * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' 
+by Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa,  Wolfgang Magerl, Doris Proschofsky, Wolfgang Waltenberger, 
+[[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]] [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
 
-^1^LPSC Genoble    ^2^HEPHY Vienna   ^3^USP São Paulo
-
-An overview of which SMS results were used in this publication is given on the ListOfAnalyses page.
+An overview of which SMS results were used in this publication is given on the ListOfAnalysesEPJC2014 page.
 
 === Publications using SModelS ===
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
