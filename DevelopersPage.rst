@@ -48,3 +48,6 @@
 
 == Additional info ==
  * HelpForBeginners, HelpOnEditing, HelpOnAdministration. TechnicalInfo about svn, ssh, etc.
+
+== New Main Page (for public release) ==
+[[Main Page|Main Public Page|]]
