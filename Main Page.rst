@@ -6,8 +6,8 @@ Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfga
 
 ||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;"> SModelS v1.0 is now available for download:||
 
-||<style="&quot;border:none; &quot;"> A quick user guide can be found here:
-[[http://arxiv.org/abs/arXiv:1412.xxxx|arXiv:1412.xx]]||
+||<style="&quot;border:none; &quot;"> A quick user guide can be found here:||
+[[http://arxiv.org/abs/arXiv:1412.xxxx|arXiv:1412.xx]]
 
 
 
