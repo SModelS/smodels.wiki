@@ -268,6 +268,30 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 
 
 
+
+
+
+
+
+
+
+
+([[SmsDictionary#T6bbWW|T6bbWW]])
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
+||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|SUS-13-011]] <<BR>> (leptonic stop, 8.0 TeV, 19.5/fb)<<BR>> supersedes: [[None|CMS-PAS-SUS-12-023]]||('massSplitting', 0.75)<<BR>>('massSplitting', 0.25)<<BR>>('massSplitting', 0.5)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T6bbWW075SUS13011new.png|NLL with massSplitting=0.75]] <<BR>> [[attachment:T6bbWW025SUS13011new.png|NLL with massSplitting=0.25]] <<BR>> [[attachment:T6bbWW050SUS13011new.png|NLL with massSplitting=0.5]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|ATLAS-SUSY-2013-19]] <<BR>> (ATLAS stop dilepton, 8.0 TeV, 20.3/fb)<<BR>> supersedes: [[None|CONF-2013-048]]||('M2/M0', 2.0)<<BR>>('fixedLSP', 1.00E+00 [GeV])<<BR>>('fixedM1', 3.00E+02 [GeV])<<BR>>('fixedM2', 1.06E+02 [GeV])<<BR>>('M2-M1', 1.00E+01 [GeV])<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T6bbWWx200SUSY_2013_19new.png|NLL with M2/M0=2.0]] <<BR>> [[attachment:T6bbWWLSP001SUSY_2013_19new.png|NLL with fixedLSP=1.00E+00 [GeV]]] <<BR>> [[attachment:T6bbWWM1300SUSY_2013_19new.png|NLL with fixedM1=3.00E+02 [GeV]]] <<BR>> [[attachment:T6bbWWC106SUSY_2013_19new.png|NLL with fixedM2=1.06E+02 [GeV]]] <<BR>> [[attachment:T6bbWWD010SUSY_2013_19new.png|NLL with M2-M1=1.00E+01 [GeV]]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY-2013-05]] <<BR>> (ATLAS 2b, 8.0 TeV, 20.1/fb)<<BR>> supersedes: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/|ATLAS_CONF_2013_001]]||('fixedM1', 3.00E+02 [GeV])<<BR>>('fixedM2', 1.50E+02 [GeV])<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T6bbWWM1300SUSY_2013_05new.png|NLL with fixedM1=3.00E+02 [GeV]]] <<BR>> [[attachment:T6bbWWC150SUSY_2013_05new.png|NLL with fixedM2=1.50E+02 [GeV]]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS-CONF-2013-048]] <<BR>> (ATLAS dileptonic stop, 8.0 TeV, 20.3/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|SUSY_2013_19]]||('M2/M0', 2.0)<<BR>>('fixedLSP', 1.00E+00 [GeV])<<BR>>('fixedM1', 3.00E+02 [GeV])<<BR>>('M2-M1', 1.00E+01 [GeV])<<BR>>('fixedM2', 1.50E+02 [GeV])<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T6bbWWx200ATLAS_CONF_2013_048new.png|NLL with M2/M0=2.0]] <<BR>> [[attachment:T6bbWWLSP001ATLAS_CONF_2013_048new.png|NLL with fixedLSP=1.00E+00 [GeV]]] <<BR>> [[attachment:T6bbWWM1300ATLAS_CONF_2013_048new.png|NLL with fixedM1=3.00E+02 [GeV]]] <<BR>> [[attachment:T6bbWWD010ATLAS_CONF_2013_048new.png|NLL with M2-M1=1.00E+01 [GeV]]] <<BR>> [[attachment:T6bbWWC150ATLAS_CONF_2013_048new.png|NLL with fixedM2=1.50E+02 [GeV]]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166/|ATLAS-CONF-2012-166]] <<BR>> (ATLAS leptonic stop, 8.0 TeV, 13.0/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS_CONF_2013_037]]||('M2/M0', 2.0)<<BR>>('fixedM2', 1.50E+02 [GeV])<<BR>>||NO | YES||done with 10000 events <<BR>> [[attachment:T6bbWWx200ATLAS_CONF_2012_166new.png|NLL with M2/M0=2.0]] <<BR>> [[attachment:T6bbWWC150ATLAS_CONF_2012_166new.png|NLL with fixedM2=1.50E+02 [GeV]]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-065/|ATLAS-CONF-2013-065]] <<BR>> (ATLAS dileptonic stop, 8.0 TeV, 20.3/fb)||('fixedM1', 3.00E+02 [GeV])<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T6bbWWM1300ATLAS_CONF_2013_065new.png|NLL with fixedM1=3.00E+02 [GeV]]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS-CONF-2013-037]] <<BR>> (ATLAS leptonic stop, 8.0 TeV, 20.7/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_15]]<<BR>> supersedes: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166/|ATLAS_CONF_2012_166]]||('M2/M0', 2.0)<<BR>>('fixedM2', 1.50E+02 [GeV])<<BR>>||NO | YES||done with 10000 events <<BR>> [[attachment:T6bbWWx200ATLAS_CONF_2013_037new.png|NLL with M2/M0=2.0]] <<BR>> [[attachment:T6bbWWC150ATLAS_CONF_2013_037new.png|NLL with fixedM2=1.50E+02 [GeV]]] <<BR>> ||not yet done||
+
+
+
+
+
+
+
 === T6ttWW ===
 ([[SmsDictionary#T6ttWW|T6ttWW]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
