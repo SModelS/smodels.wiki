@@ -365,6 +365,7 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006|SUS-13-006]] <<BR>> (weakinos, 8.0 TeV, 19.5/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiWHSUS13006new.png|NLL]] <<BR>> ||unknown error ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13017|SUS-13-017]] <<BR>> (ew higgs, 8.0 TeV, 19.5/fb)<<BR>> superseded by: [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14002|SUS14002]] ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiWHSUS13017new.png|NLL]] <<BR>> ||unknown error ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] <<BR>> (ATLAS trilepton inc Wh decay, 8.0 TeV, 20.3/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:TChiWHSUSY_2013_12new.png|NLL]] <<BR>> ||unknown error ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/|ATLAS-CONF-2013-093]] <<BR>> (ATLAS ew higgs, 8.0 TeV, 20.3/fb)||(None, None)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:TChiWHATLAS_CONF_2013_093new.png|NLL]] <<BR>> ||not yet done||
 
 
 
