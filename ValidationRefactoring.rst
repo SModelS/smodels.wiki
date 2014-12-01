@@ -168,6 +168,13 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12011|SUS-12-011]] <<BR>> (None, 7.0 TeV, 4.98/fb) ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:T1bbbbSUS12011new.png|NLL]] <<BR>> ||not so good, please check ||
 
 
+=== T1tbtb ===
+([[SmsDictionary#T1tbtb|T1tbtb]])
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]] <<BR>> (ATLAS SS+b, 8.0 TeV, 20.7/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|SUSY_2013_09]]||(None, None)<<BR>>||NO | YES||done with 10000 events <<BR>> [[attachment:T1tbtbATLAS_CONF_2013_007new.png|NLL]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS-CONF-2013-061]] <<BR>> (ATLAS \geq 3 b, 8.0 TeV, 20.1/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY-2013-05]]||(None, None)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T1tbtbATLAS_CONF_2013_061new.png|NLL]] <<BR>> ||not yet done||
+
+
 
 
 === T2 ===
