@@ -33,35 +33,15 @@
 === topologies still needed to be validated ===
 these are all topologies in the database, which have not been validated so far. Do we need all of them?
 
-T2bbWWoff (would be nice to have)'''<<BR>>'''
-
 T6ZZtt (only one massplane)'''<<BR>>'''''' '''
 
-TChiChiSlepSlep (very particular scenario: not symetric)'''<<BR>>'''
-
 TStauStau (limits too weak, no exclusion) '''<<BR>>'''
-
-TChiWW (ok priority)'''<<BR>>'''
-
-T5tttt (priority, but only one analysis has more than one plane)'''<<BR>>'''
-
-TChiWH (ok, priority)'''<<BR>>'''
-
-TChiChipmSlepStau (we would want validation plots, you have already produced the cross sections for this, just BR need to be changed?) '''<<BR>>'''
-
-T2bbWW (low priority?)'''<<BR>>'''
-
-T1tbtb (this is gluino decaing to chargino, which is mass degenerate with neutralino, chargino decay invisible, it would be nice to have the validation plot, this would test the mass compression) '''<<BR>>'''
-
-T6bbWWoff (priority) '''<<BR>>'''
 
 T6HHtt (same topology as T6ttHH, in SUS13021 and SUS13024 it's ~t2->H~t1, so I renamed it to T6HHtt) '''<<BR>>'''
 
 ''' '''''' '''
 
 T4tbWoff (this is also for degenerate chargino/neutralino, can we treat this as T1tbtb? Im not sure I understand which result this is...)'''<<BR>>'''
-
-TGQ (didnt you alread do this when reproducing the old validation plots?) '''<<BR>>'''
 
 === Low priority ===
 T3lh (only 7 TeV results, again, remove h from name?)'''<<BR>>'''
