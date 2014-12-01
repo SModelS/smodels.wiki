@@ -368,6 +368,11 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 
 
 
+=== TChiWW ===
+([[SmsDictionary#TChiWW|TChiWW]])
+||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|SUSY-2013-11]] <<BR>> (ATLAS dilepton, 8.0 TeV, 20.3/fb)<<BR>> supersedes: [[None|CONF-2012-154]]||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:TChiWWSUSY_2013_11new.png|NLL]] <<BR>> ||not yet done||
+
 
 === TSlepSlep ===
 ([[SmsDictionary#TSlepSlep|TSlepSlep]])
