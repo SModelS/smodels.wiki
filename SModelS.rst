@@ -19,7 +19,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 SModelS-v1.0 is coming soon!!!
 
 === Mailing List ===
-To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
+To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-users|SModelS-users mailing list]]
 
 === Original SModelS paper ===
 
