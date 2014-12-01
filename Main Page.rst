@@ -19,7 +19,6 @@ If you use SModelS please cite:
  * PySLHA
 ------
 
-<<TableOfContents>>
 
 === Introduction ===
 SModelS is based on a general procedure to decompose Beyond the Standard Model (BSM) collider signatures presenting a Z,,2,, symmetry into Simplified Model Spectrum (SMS) topologies. Our method provides a way to cast BSM predictions for the LHC in a model independent framework,  which can be directly confronted with the relevant experimental constraints.  Our concrete implementation currently focusses on supersymmetry searches with missing energy, for which a large variety of SMS results from ATLAS and CMS are available. The main ingredients are
@@ -33,20 +32,18 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
 SModelS-v1.0 is coming soon!!!
 
-=== Mailing List ===
-To receive future announcements about SModelS (such as public release, updates, new studies, etc), you can subscribe to the [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|SModelS-info mailing list]]
-
 === Original SModelS paper ===
-'''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]] [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
-
-Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang Magerl^2^, Doris Proschofsky^2^, Wolfgang Waltenberger^2^
-
-^1^LPSC Genoble    ^2^HEPHY Vienna   ^3^USP São Paulo
 
 An overview of which SMS results were used in this publication is given on the ListOfAnalyses page.
 
 === Publications using SModelS ===
 See the SmodelsPublications 
+
+ * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]] [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
+
+Sabine Kraml^1^, Suchita Kulkarni^1^, Ursula Laa^2^, Andre Lessa^3^,  Wolfgang Magerl^2^, Doris Proschofsky^2^, Wolfgang Waltenberger^2^
+^1^LPSC Genoble    ^2^HEPHY Vienna   ^3^USP São Paulo
+
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
 
 === Talks on SModelS ===
