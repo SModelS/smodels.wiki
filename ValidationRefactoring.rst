@@ -4,11 +4,12 @@
 == New Validation Tests using SmodelS 1.0 ==
 == current status: ==
 ||topology ||available results <<BR>> in database ||plots <<BR>> produced ||very <<BR>> well ||quite <<BR>> good ||check <<BR>>  excluded <<BR>> region ||database <<BR>> problems ||no excl. <<BR>> line ||has to be split to <<BR>> on/off-shell ||unknown <<BR>> errors ||
-||T1 ||7 ||5 ||2 ||3 || ||2 || || || ||
+||T1 ||8 ||6 ||3 ||3 || ||2 || || || ||
 ||T1tttt ||21 ||18 ||13 ||5 || ||3 || || || ||
 ||T1ttttoff ||8 ||7 ||4 || ||3 ||1 || || || ||
 ||T1bbbb ||9 ||9 ||6 ||2 ||1 || || || || ||
-||T2 ||7 ||5 ||2 ||1 ||2 ||2 || || || ||
+||T1tbtb ||2 ||2 || || || || || || || 2||
+||T2 ||8 ||6 ||3 ||1 ||2 ||2 || || || ||
 ||T2bb ||6 ||4 ||1 ||3 ||1 || ||1 || || ||
 ||T2tt ||14 ||6 ||2 || || ||3 ||3 ||1 ||1 ||
 ||T5WW ||11 ||11 ||1 || || || ||5 ||3 ||2 ||
