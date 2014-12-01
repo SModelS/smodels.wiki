@@ -8,7 +8,7 @@
 ||T1tttt ||21 ||18 ||13 ||5 || ||3 || || || ||
 ||T1ttttoff ||8 ||7 ||4 || ||3 ||1 || || || ||
 ||T1bbbb ||9 ||9 ||6 ||2 ||1 || || || || ||
-||T1tbtb ||2 ||2 || || || || || || || 2||
+||T1tbtb ||2 ||2 || || || || || || ||2 ||
 ||T2 ||8 ||6 ||3 ||1 ||2 ||2 || || || ||
 ||T2bb ||6 ||4 ||1 ||3 ||1 || ||1 || || ||
 ||T2tt ||14 ||6 ||2 || || ||3 ||3 ||1 ||1 ||
@@ -227,18 +227,26 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS11022|SUS-11-022]] <<BR>> (\alpha_{T}, 7.0 TeV, 4.98/fb) ||None ||YES | YES ||done with 10000 events <<BR>> [[attachment:T2ttSUS11022new.png|NLL]] ||done ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|ATLAS-SUSY-2013-15]] <<BR>> (ATLAS (aysmmetric) stop, 8.0 TeV, 20.3/fb)<<BR>> supersedes: [[None|CONF-2013-037,]] ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:T2ttSUSY_2013_15new.png|NLL]] <<BR>> ||very good ||
 
+
+
+
 === T2bbWW ===
 ([[SmsDictionary#T2bbWW|T2bbWW]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|ATLAS-SUSY-2013-19]] <<BR>> (ATLAS stop dilepton, 8.0 TeV, 20.3/fb)<<BR>> supersedes: [[None|CONF-2013-048]]||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T2bbWWSUSY_2013_19new.png|NLL]] <<BR>> ||not yet done||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS-CONF-2013-048]] <<BR>> (ATLAS dileptonic stop, 8.0 TeV, 20.3/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|SUSY_2013_19]]||(None, None)<<BR>>||YES | YES||done with 10000 events <<BR>> [[attachment:T2bbWWATLAS_CONF_2013_048new.png|NLL]] <<BR>> ||not yet done||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|ATLAS-SUSY-2013-15]] <<BR>> (ATLAS (aysmmetric) stop, 8.0 TeV, 20.3/fb)<<BR>> supersedes: [[None|CONF-2013-037,]]||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T2bbWWSUSY_2013_15new.png|NLL]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|ATLAS-SUSY-2013-19]] <<BR>> (ATLAS stop dilepton, 8.0 TeV, 20.3/fb)<<BR>> supersedes: [[None|CONF-2013-048]] ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:T2bbWWSUSY_2013_19new.png|NLL]] <<BR>> ||made by Suchi <<BR>> good ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS-CONF-2013-048]] <<BR>> (ATLAS dileptonic stop, 8.0 TeV, 20.3/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|SUSY_2013_19]] ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T2bbWWATLAS_CONF_2013_048new.png|NLL]] <<BR>> ||made by Suchi <<BR>> no exclusion line ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|ATLAS-SUSY-2013-15]] <<BR>> (ATLAS (aysmmetric) stop, 8.0 TeV, 20.3/fb)<<BR>> supersedes: [[None|CONF-2013-037,]] ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:T2bbWWSUSY_2013_15new.png|NLL]] <<BR>> ||made by Suchi <<BR>> good ||
+
+
 
 
 === T2bbWWoff ===
 ([[SmsDictionary#T2bbWWoff|T2bbWWoff]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|ATLAS-SUSY-2013-15]] <<BR>> (ATLAS (aysmmetric) stop, 8.0 TeV, 20.3/fb)<<BR>> supersedes: [[None|CONF-2013-037,]]||(None, None)<<BR>>||YES | NO||done with 10000 events <<BR>> [[attachment:T2bbWWoffSUSY_2013_15new.png|NLL]] <<BR>> ||not yet done||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|ATLAS-SUSY-2013-15]] <<BR>> (ATLAS (aysmmetric) stop, 8.0 TeV, 20.3/fb)<<BR>> supersedes: [[None|CONF-2013-037,]] ||(None, None)<<BR>> ||YES | NO ||done with 10000 events <<BR>> [[attachment:T2bbWWoffSUSY_2013_15new.png|NLL]] <<BR>> ||made by Suchi <<BR>> not good ||
+
+
+
 
 === T5WW ===
 ([[SmsDictionary#T5WW|T5WW]])
