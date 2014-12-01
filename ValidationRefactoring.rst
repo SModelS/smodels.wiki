@@ -280,7 +280,7 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS-CONF-2013-037]] <<BR>> (ATLAS leptonic stop, 8.0 TeV, 20.7/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_15]]<<BR>> supersedes: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166/|ATLAS_CONF_2012_166]] ||('M2/M0', 2.0)<<BR>>('fixedM2', 1.50E+02 [GeV])<<BR>> ||NO | YES ||done with 10000 events <<BR>> [[attachment:T6bbWWx200ATLAS_CONF_2013_037new.png|NLL with M2/M0=2.0]] <<BR>> [[attachment:T6bbWWC150ATLAS_CONF_2013_037new.png|NLL with fixedM2=1.50E+02 [GeV]]] <<BR>> ||don't look very good, discrepancies because of orig data ||
 
 
-=== T6bbWWpff ===
+=== T6bbWWoff ===
 ([[SmsDictionary#T6bbWWoff|T6bbWWoff]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
 ||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011|SUS-14-011]] <<BR>> (razor, 8.0 TeV, 19.3/fb)<<BR>> supersedes: [[None|SUS-13-004]]||('M2-M0', 5.00E+00 [GeV])<<BR>>||NO | NO||done with 10000 events <<BR>> [[attachment:T6bbWWoffD005SUS14011new.png|NLL with M2-M0=5.00E+00 [GeV]]] <<BR>> ||not yet done||
