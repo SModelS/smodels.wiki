@@ -1,5 +1,6 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
 <<LockedPage()>>
+
 === how to read this: ===
  . "OK" means the value or plot in the database is up to date and can be found on PhysicsResultsSUS
  . "NA" means that there is no line for this information available in the info.txt, followed by "OK" the data is also not available on PhysicsResultsSUS
@@ -11,7 +12,7 @@
 
 === what to do: ===
  . if lines are missing, please add them, so that every info.txt has the following content:
-  . - sqrts: '''if you make it a float the unit will be added automatically but also a string 8.0*TeV will be OK'''<<BR>> - lumi: '''if you make it a float the unit will be added automatically but also a string 20.3/fb will be OK'''    <<BR>> - pas:    <<BR>> - URL: <<BR>> - published data: True/False    <<BR>> - axes:    <<BR>> - constraint:  one line for every topology  <<BR>> - condition:  one line for every topology  <<BR>>  - fuzzycondition:  one line for every topology  <<BR>>  - category:  one line for every topology  <<BR>> - checked:  ("not yet assigned" ?)  <<BR>> - lastUpdate: JJJJ/MM/DD    <<BR>> - private: True/False or yes/no or 1/0    <<BR>> - prettyname: (use the PAS )   <<BR>> - limit_unit:  (do we want this?)  <<BR>>
+  . - sqrts: '''if you make it a float the unit will be added automatically but also a string 8.0*TeV will be OK'''<<BR>> - lumi: '''if you make it a float the unit will be added automatically but also a string 20.3/fb will be OK'''    <<BR>> - pas:    <<BR>> - URL: <<BR>> - published data: True/False    <<BR>> - axes:    <<BR>> - constraint:  one line for every topology  <<BR>> - condition:  one line for every topology  <<BR>>  - fuzzycondition:  one line for every topology  <<BR>>  - category:  one line for every topology  <<BR>> - checked:  ("not yet assigned" ?)  <<BR>> - lastUpdate: JJJJ/MM/DD    <<BR>> - private: True/False or yes/no or 1/0    <<BR>> - prettyname: (use the PAS )   <<BR>> - branch condition: (symmetric branches)   <<BR>> - limit_unit:  (do we want this?)  <<BR>>
 
  . optional fields:
   . - arxiv:    <<BR>> - publication:     <<BR>> - comment:    <<BR>> - contact:   <<BR>> - superseded_by:   <<BR>> - supersedes:    <<BR>>
@@ -70,7 +71,7 @@
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|SUSY_2013_11]] ||[[SmsDictionary#TChiWW|TChiWW]] <<BR>> [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu050]]  <<BR>>  [[SmsDictionary#TChiWZ|TChiWZ]] <<BR>> [[SmsDictionary#TSlepSlep|TSlepSlep]] ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/figaux_18.png|Fig.(aux) 18]] |  [[http://hepdata.cedar.ac.uk/view/ins1286761/d62|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/figaux_19a.png|Fig.(aux) 19a]] |  [[http://hepdata.cedar.ac.uk/view/ins1286761/d63|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/figaux_19b.png|Fig.(aux) 19b]] |  [[http://hepdata.cedar.ac.uk/view/ins1286761/d64|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/figaux_20c.png|Fig.(aux) 20c]] |  [[http://hepdata.cedar.ac.uk/view/ins1286761/d67|YES]] ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_06a.png|Fig. 6a]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d14|OBS]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_05.png|Fig. 5]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d12|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d13|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_07a.png|Fig. 7a]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d17|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d18|EXP]]  <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/fig_08c.png|Fig. 8c]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d25|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1286761/d26|EXP]] ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|SUSY-2013-12]] ||[[SmsDictionary#TChiChipmHW|TChiChipmHW]] <<BR>> [[SmsDictionary#TChiWZoff|TChiWZoff]] <<BR>> [[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL050]] <<BR>> [[SmsDictionary#TChiChipmStauL|TChiChipmStauL050]] ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01d.png|Fig.(aux) 1d]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d36|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01b.png|Fig.(aux) 1b]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d37|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01a.png|Fig.(aux) 1a]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d36|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/figaux_01c.png|Fig.(aux) 1c]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d38|YES]] ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07d.png|Fig7d]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d24|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d25|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07b.png|Fig7b]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d20|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d21|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07a.png|Fig7a]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d18|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d19|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/fig_07c.png|Fig7c]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d22|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1282905/d23|EXP]] ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/|SUSY_2013_14]] ||TStauStau (like TSlepSlep?) <<BR>> [[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau050]] <<BR>> [[SmsDictionary#TChipChimStauSnu|TChipChimStauSnu050]] ||no Limit Histo <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11b.png|Fig.(aux) 11b]] | [[http://hepdata.cedar.ac.uk/view/ins1304288/d29|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11a.png|Fig.(aux) 11a]] | [[http://hepdata.cedar.ac.uk/view/ins1304288/d28|YES]] ||no excl. line <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/figaux_11b.png|Fig.(aux) 11b]] | NO <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/fig_07b.png|Fig. 7b]] | [[http://hepdata.cedar.ac.uk/view/ins1304288/d20|OBS]] | [[http://hepdata.cedar.ac.uk/view/ins1304288/d19|EXP]] ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_15]] ||[[SmsDictionary#T2tt|T2tt]] <<BR>> [[SmsDictionary#T2bbWW|T2bbWW]] <<BR>> T2bbWWoff <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffx200]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffC150]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffC106]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffD005]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffD020]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffD010]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffM1300]]||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_013.png|Fig.(aux) 13]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d1|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_014.png|Fig.(aux) 14]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d4|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_015.png|Fig.(aux) 15]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d7|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_016.png|Fig.(aux) 16]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d10|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_017.png|Fig.(aux) 17]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d13|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_018.png|Fig.(aux) 18]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d16|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_019.png|Fig.(aux) 19]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d19|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_020.png|Fig.(aux) 20]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d22|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_021.png|Fig.(aux) 21]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d25|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_022.png|Fig.(aux) 22]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d28|YES]] || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_015.png|Fig. 15]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d2|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_015.png|Fig. 15]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d2|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_015.png|Fig. 15]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d2|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig016.png|Fig. 16]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d11|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_017.png|Fig. 17]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d14|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_018.png|Fig. 18]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d17|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_019.png|Fig. 19]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d20|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_020.png|Fig. 20]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d23|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_021.png|Fig. 21]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d26|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_022.png|Fig. 22]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d29|YES]] ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|SUSY_2013_15]] ||[[SmsDictionary#T2tt|T2tt]] <<BR>> [[SmsDictionary#T2bbWW|T2bbWW]] <<BR>> T2bbWWoff <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffx200]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffC150]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffC106]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffD005]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffD020]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffD010]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWoffM1300]] ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_013.png|Fig.(aux) 13]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d1|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_014.png|Fig.(aux) 14]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d4|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_015.png|Fig.(aux) 15]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d7|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_016.png|Fig.(aux) 16]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d10|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_017.png|Fig.(aux) 17]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d13|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_018.png|Fig.(aux) 18]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d16|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_019.png|Fig.(aux) 19]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d19|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_020.png|Fig.(aux) 20]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d22|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_021.png|Fig.(aux) 21]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d25|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/figaux_022.png|Fig.(aux) 22]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d28|YES]] ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_015.png|Fig. 15]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d2|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_015.png|Fig. 15]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d2|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_015.png|Fig. 15]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d2|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig016.png|Fig. 16]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d11|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_017.png|Fig. 17]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d14|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_018.png|Fig. 18]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d17|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_019.png|Fig. 19]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d20|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_020.png|Fig. 20]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d23|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_021.png|Fig. 21]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d26|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/fig_022.png|Fig. 22]] | [[http://hepdata.cedar.ac.uk/view/ins1304456/d29|YES]] ||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|SUSY_2013_19]] ||[[SmsDictionary#T2tt|T2tt DF(?)]] <<BR>> [[SmsDictionary#T2tt|T2tt SF(?)]] <<BR>> [[SmsDictionary#T2bbWW|T2bbWW]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWC106]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWx200]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWD10 (off?)]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWLSP001]] <<BR>> [[SmsDictionary#T6bbWW|T6bbWWM1300]] ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/figaux_10a.png|Fig.(aux) 10a]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d72|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/figaux_10b.png|Fig.(aux) 10b]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d73|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/figaux_03e.png|Fig.(aux) 3e]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d42|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/figaux_03f.png|Fig.(aux) 3f]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d68|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/figaux_03d.png|Fig.(aux) 3d]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d39|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/figaux_03b.png|Fig.(aux) 3b]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d33|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/figaux_03a.png|Fig.(aux) 3a]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d30|YES]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/figaux_03c.png|Fig.(aux) 3c]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d36|YES]] ||excl-line for SF+DF (?) data next line <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/fig_18.png|Fig. 18]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d19|OBS]][[http://hepdata.cedar.ac.uk/view/ins1286444/d21|-]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d20|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/fig_19.png|Fig. 19]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d22|OBS]][[http://hepdata.cedar.ac.uk/view/ins1286444/d24|-]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d20|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/fig_20.png|Fig. 20]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d25|OBS]][[http://hepdata.cedar.ac.uk/view/ins1286444/d27|-]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d26|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/fig_17.png|Fig. 17]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d16|OBS]][[http://hepdata.cedar.ac.uk/view/ins1286444/d18|-]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d17|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/fig_15.png|Fig. 15]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d10|OBS]][[http://hepdata.cedar.ac.uk/view/ins1286444/d12|-]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d11|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/fig_14.png|Fig. 14]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d7|OBS]][[http://hepdata.cedar.ac.uk/view/ins1286444/d9|-]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d8|EXP]] <<BR>> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/fig_16.png|Fig. 16]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d13|OBS]][[http://hepdata.cedar.ac.uk/view/ins1286444/d15|-]] | [[http://hepdata.cedar.ac.uk/view/ins1286444/d14|EXP]] ||
 
 
@@ -586,7 +587,7 @@ __ SUS12017: __
   . in /orig T1ttt_!LimitsOnCarpet.C has no match on PhysicsResultsSUS
   . T1tt_!AcceptanceCarpet.root > fig10a
   . no .C or .root files on PhysicsResultsSUS!, just .pdf and .png
- * '''There are no conditions or constraints.''' 
+ * '''There are no conditions or constraints.'''
 
 ----
 __ SUS12018: __
@@ -600,7 +601,7 @@ __ SUS12018: __
  * publishedData: NA
  * axes: NA
  * orig:   . no data in /orig, no sms.root
- * '''No digitized data available online''' 
+ * '''No digitized data available online'''
 
 ----
 __ SUS12022: __
@@ -613,7 +614,7 @@ __ SUS12022: __
  * URL: OK
  * publishedData: True
  * axes: -> ordering changed
- * orig:   
+ * orig:
   . limit_tchiwz > exclusion_tchiwz OK, but additional line available called "observed 2l2j only" in PhysicsResultsSUS
   . limit_tchipchimslepsnu050 > exclusion_tchipmslepnu changed
   . limit_tchichipmslepstau005 > exclusion_tchislepsnu_2a_0_05 small changes in error line + additional line
@@ -682,7 +683,7 @@ __ SUS12028: __
 __ SUS13002: __
 
  * ss: 8 OK
- * lumi: 19.5 OK 
+ * lumi: 19.5 OK
  * pas: SUS-13-002 OK
  * arxiv: NA ->http://arxiv.org/abs/1404.5801 added to convert.py
  * publication: NA / accepted by PRD
@@ -763,7 +764,7 @@ __ SUS13008: __
   . expectedlimit_t1ttttpieter not available on PhysicsResultsSUS, but in /orig
  * lastUpdate: 2014/09/26
  * checked: OK
- * '''comment: FIXME need to check T6bbZZ if it is still off by a factor of 100''' what is happening here? 
+ * '''comment: FIXME need to check T6bbZZ if it is still off by a factor of 100''' what is happening here?
 
 ----
 __ SUS13009: __
@@ -792,7 +793,7 @@ __ SUS13011: __
  * arxiv: OK
  * publication: OK
  * URL: OK
- * publishedData: True 
+ * publishedData: True
  * axes: changed order in convert.py
  * orig:   . limit_t6bbww075 > fig10d error lines missing
   . limit_t2tt > fig10a changed  (+ additional right handed top)
@@ -802,11 +803,10 @@ __ SUS13011: __
  * checked: T2tt: VM, T6bbWW: VM
 
 ----
-
 __ SUS13012: __
 
- * ss: 8 OK 
- * lumi: 19.5 OK 
+ * ss: 8 OK
+ * lumi: 19.5 OK
  * pas: SUS-13-012 OK
  * arxiv: OK
  * publication: OK
@@ -821,8 +821,7 @@ __ SUS13012: __
  * checked: T1: VM, T2: VM
 
 ----
-'''check this analysis'''
-__ SUS13013: __
+'''check this analysis''' __ SUS13013: __
 
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -856,11 +855,14 @@ __ SUS13014: __
  * orig:   . limit_??? (sic) > Excl_bin3_met-cs OK, but name should be changed
  * lastUpdate: 2014/09/26
  * checked: no entry
+
 ''' this is a Gravitino LSP analysis, not priority at the moment'''
+
 ----
 __ SUS13015: __
 
 '''In principle not a private analysis, but no digital data is available'''
+
  * ss: 8 OK
  * lumi: 19.4 OK
  * pas: SUS-13-015 OK
@@ -890,7 +892,8 @@ __ SUS13016: __
 
 ----
 __ SUS13017: __
- * ss: 8 OK 
+
+ * ss: 8 OK
  * lumi: 19.5 OK
  * pas: SUS-13-017 OK
  * arxiv: NA OK
@@ -904,6 +907,7 @@ __ SUS13017: __
 
 ----
 __ SUS13018: __
+
  * ss: 8 OK
  * lumi: 19.4 OK
  * pas: SUS-13-018 OK
@@ -956,6 +960,7 @@ __ SUS13021: __
 __ SUS13022: __
 
 ''' Incomplete, several fields missing from info.txt'''
+
  * ss: 8 OK
  * lumi: 19.5 OK
  * pas: SUS-13-022 OK
@@ -970,7 +975,6 @@ __ SUS13022: __
 
 ----
 __ SUS13024: __
-
 
  * ss: 8 OK
  * lumi: 19.5 OK
@@ -987,8 +991,8 @@ __ SUS13024: __
  * checked: not yet assigned
 
 ----
-__ SUS14002: __
-''' Incomplete, no sms.py? '''
+__ SUS14002: __ ''' Incomplete, no sms.py? '''
+
  * ss: 8 OK
  * lumi: 19.5 OK
  * pas: SUS-14-002 OK
@@ -1002,8 +1006,8 @@ __ SUS14002: __
  * checked: !#!"TChiChipmHW: VM"
 
 ----
-__ SUS14011: __
-''' Seems updated, change published data to true, no checked by entry'''
+__ SUS14011: __ ''' Seems updated, change published data to true, no checked by entry'''
+
  * ss: 8 OK
  * lumi: 19.3 FALSE -> changed in convert.py
  * pas: SUS-14-011 OK
@@ -1033,7 +1037,7 @@ __ SUS11003: __
   . limit_T5ZZ > h_limit_T5zz_alphaT_limit OK
   . efficiency_T5ZZ > h_eff_T5zz_alphaT_efficiency OK
   . two more efficiency maps available on !PhysicsResults (not in sms.root)
- * '''There are no conditions or constraints.''' 
+ * '''There are no conditions or constraints.'''
 
 ----
 __ SUS11004: Updated with full 2011 data and published (see above) __
@@ -1050,7 +1054,7 @@ __ SUS11004: Updated with full 2011 data and published (see above) __
   . limit_T2 > h_limitRA2_T2_best OK
   . limit_T5zz > h_limitR2_T5zz_best OK
   . efficiency maps from sms.root cannot be found on !PhysicsResults
- * '''There are no conditions or constraints.''' 
+ * '''There are no conditions or constraints.'''
 
 ----
 __ SUS11005: Updated with full 2011 data and published (see above) __
@@ -1065,7 +1069,7 @@ __ SUS11005: Updated with full 2011 data and published (see above) __
  * axes: NA
  * orig:   . limit_T1bbbb > h_limit_MT2b_T1bbbb OK
   . efficiency_T1bbbb > h_eff_MT2b_T1bbbb OK
- * '''There are no conditions or constraints.''' 
+ * '''There are no conditions or constraints.'''
 
 ----
 __ SUS11006: __
@@ -1084,7 +1088,7 @@ __ SUS11006: __
   . efficiency_T1tttt > h_eff_RA2b_best_T1tttt OK
   . bestsel_T1bbbb > bestSelection_T1bbbb_officialCLsCustom OK
   . bestsel_T1tttt > h_eff_RA2b_best_T1tttt_sel OK
- * '''There are no conditions or constraints.''' 
+ * '''There are no conditions or constraints.'''
 
 ----
 __ SUS11010: Updated with full 2011 data and published (see above) -> PhysicsResultsSUS110105fb __
@@ -1099,4 +1103,4 @@ __ SUS11010: Updated with full 2011 data and published (see above) -> PhysicsRes
  * axes: NA
  * orig:   . limit_T1tttt > xSec_T1tttt_SS OK
   . new plots available on PhysicsResultsSUS11010 and PhysicsResultsSUS110105fb
- * '''There are no conditions or constraints.''' 
+ * '''There are no conditions or constraints.'''
