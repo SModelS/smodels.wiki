@@ -17,7 +17,7 @@
  * A quick user guide can be found here: [[http://arxiv.org/abs/arXiv:1412.xxxx|arXiv:1412.xx]]
  * The SModelS manual can be accessed here: [[http://|INCLUDE MANUAL LINK]]
 
-<<BR>> <<BR>>
+<<BR>>
 
 If you use SModelS please cite:
 
