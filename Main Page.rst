@@ -31,7 +31,7 @@ SModelS-v1.0
 
 
 === Publications and Talks ===
-See the [[publications and talks|SmodelsTalks]] page
+See the [[SmodelsTalks|publications and talks]] page
 
 
 === SMS wishlist ===
