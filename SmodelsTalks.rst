@@ -5,7 +5,6 @@
 
 == Talks on SModelS ==
 
- * ''Limits and Fits from Simplified Models''<<BR>> Jory Sonneveld, at [[http://www.nikhef.nl/pub/theory/center.html|Nikhef Theory Center Meeting]] in Amsterdam, 24 October 2014 [[http://phys.onmybike.nl/sonneveld_nikhef.pdf|slides]]
  * ''SModels: A Tool for Making Systematic Use of Simplified Models''<<BR>> Andre Lessa, at [[http://www.ictp-saifr.org/?page_id=5313|GOAL Workshop]] in Sao Paulo, 15 August 2014
  * ''Making the most of the SMS results''<<BR>>Suchita Kulkarni, at [[http://indico.fuw.edu.pl/contributionDisplay.py?sessionId=53&contribId=235&confId=0|PASCOS]] in Warsaw, 26 June 2014.
  * ''From experimental LHC data to the Next Standard Model -- the simplified models approach''<<BR>>Wolfgang Waltenberger at the TU Wien theory seminar 12 june 2014 [[http://www.hephy.at/user/walten/grumi_seminar.pdf|slides]]
@@ -18,3 +17,6 @@
  * ''Application of ATLAS and CMS simplified models results to theories beyond the Standard Model''<<BR>>Ursula Laa at the [[http://www.oepg.at/index.php?item=156&lang=en|OePG / SPS annual meeting]] in Linz, 4 Sep 2013  [[attachment:uschi_oepg2013.pdf]]
  * ''Making systematic use of the experimental simplified model results.'' <<BR>> Andre Lessa (for W Waltenberger) at [[http://susy2013.ictp.it|SUSY13]], 26-31 Aug 2013, Trieste [[http://susy2013.ictp.it/lecturenotes/01_Monday/SUSY_Phenomenology/Lessa.pdf|slides]]
  * ''A generic SMS decomposition of SUSY spectra.'' <<BR>> Suchita Kulkarni at the Helmholtz Allianz [[https://indico.desy.de/conferenceDisplay.py?confId=7204|SUSY Workshop]], 6-8 May 2013, DESY [[https://indico.desy.de/getFile.py/access?contribId=27&sessionId=3&resId=0&materialId=slides&confId=7204|slides]]
+
+== Talks related to simplified models == 
+ * ''Limits and Fits from Simplified Models''<<BR>> Jory Sonneveld, at [[http://www.nikhef.nl/pub/theory/center.html|Nikhef Theory Center Meeting]] in Amsterdam, 24 October 2014 [[http://phys.onmybike.nl/sonneveld_nikhef.pdf|slides]]
