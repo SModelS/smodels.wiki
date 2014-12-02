@@ -31,10 +31,8 @@ SModelS-v1.0
 
 
 === Publications and Talks ===
-See the SmodelsTalks page
+See the [[publications and talks||SmodelsTalks]] page
 
-
-Finally, let us know about any comments or suggestions.  Have fun!
 
 === SMS wishlist ===
 A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
