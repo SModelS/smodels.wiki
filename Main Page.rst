@@ -33,15 +33,6 @@ SModelS-v1.0
 === Publications and Talks ===
 See the SmodelsTalks page
 
-=== SModelS online ===
-||<style="&quot; &amp; quot;  &amp; amp;  quot;color:#FF3333;font-weight:bold;border:none;   &amp; amp;  quot;  &amp; quot; &quot;">You can try out SModelS online ||
-
-
-Currently there are two options available:
-
- * the generic [[http://smodels.hephy.at/online/slha.py|SLHA web interface]] to SModelS, where you can upload a SUSY spectrum in SLHA format (we recommend that input file contains the decay branching ratios as well) and
-
-SModelS online uses [[http://pythia6.hepforge.org/|Pythia 6.4.27]], [[http://web.physik.rwth-aachen.de/service/wiki/bin/view/Kraemer/SquarksandGluinos|nllfast 1.2, 2.1, 3.0, 4.01dcpl, 5.01dcpl]], [[http://root.cern.ch|Root 5.34/09]], and [[http://www.insectnation.org/projects/pyslha|pyslha 3.0.0]] (in addition to SPheno).  Please cite also these backend codes if you use the SModelS online interface for your studies.
 
 Finally, let us know about any comments or suggestions.  Have fun!
 
