@@ -5,6 +5,7 @@
 
 `Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa,` <<BR>> `Veronika Magerl, Wolfgang Magerl, Doris Proschofsky,`<<BR>> `Michael Traub, Wolfgang Waltenberger`
 
+------
 
 ||<style="&quot; &amp; quot;color:#FF3333;font-weight:bold;border:none;  &amp; quot; &quot;">SModelS v1.0 is now available for download: ||
 
