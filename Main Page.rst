@@ -1,3 +1,5 @@
+<<LockedPage()>>
+
 ||<style="&quot; &amp; quot;border:none;  &amp; quot; &quot;"> ||<99%  style="&quot; &amp; quot;text-align:center;border:none;  &amp; quot; &quot; "> {{http://smodels.hephy.at/images/banner.png}} ||
 
 == SModelS: A tool for interpreting simplified-model results from the LHC ==
