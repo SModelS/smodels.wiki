@@ -3,10 +3,9 @@
 
 ||<style="&quot; &amp; quot;border:none;  &amp; quot; &quot;"> ||<99%  style="&quot; &amp; quot;text-align:center;border:none;  &amp; quot; &quot; "> {{http://smodels.hephy.at/images/banner.png}} ||
 
-== SModelS: A tool for interpreting simplified-model results from the LHC ==
-Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Michael Traub, Wolfgang Waltenberger
+Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Michael Traub, Wolfgang Waltenberger (LPSC Genoble, HEPHY Vienna and USP São Paulo)
 
-(LPSC Genoble, HEPHY Vienna and USP São Paulo)
+
 ||<style="&quot; &amp; quot;color:#FF3333;font-weight:bold;border:none;  &amp; quot; &quot;">SModelS v1.0 is now available for download: ||
 
 
