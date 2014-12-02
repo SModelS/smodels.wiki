@@ -1,7 +1,7 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
 <<LockedPage()>>
 
-||<style="&quot; &amp; quot;border:none;  &amp; quot; &quot;"> ||<99%  style="&quot; &amp; quot;text-align:center;border:none;  &amp; quot; &quot; "> {{http://smodels.hephy.at/images/banner.png}} ||
+||<style="&quot; &amp; quot;border:none;  &amp; quot; &quot;"> ||<80%  style="&quot; &amp; quot;text-align:center;border:none;  &amp; quot; &quot; "> {{http://smodels.hephy.at/images/banner.png}} ||
 
 `Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa,` <<BR>> `Veronika Magerl, Wolfgang Magerl, Doris Proschofsky,`<<BR>> `Michael Traub, Wolfgang Waltenberger`
 
