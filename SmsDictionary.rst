@@ -38,6 +38,8 @@ The dictionary is split up by production:  [[#none|not categorized]], [[#weakino
 ||19||<:>'''T6ttWW'''<<Anchor(T6ttWW)>>||vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>> `[[[t+],[W-]],[[t+],[W-]]]+[[[t-],[W+]],[[t-],[W+]]]+[[[t+],[W-]],[[t-],[W+]]]`||{{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||width="150"}}||
 ||20||<:>'''T2bbWWoff'''<<Anchor(T2bbWWoff)>>||vertices: (2)(2) <<BR>>  insertions: (3,0)(3,0) <<BR>> `2.3*([[[b,L,nu]],[[b,jet,jet]]])`||{{http://smodels.hephy.at/feyn/T2bbWWoff_feyn.png||width="150"}}||
 ||21||<:>'''T6bbWWoff'''<<Anchor(T6bbWWoff)>>||vertices: (3)(3) <<BR>>  insertions: (1,2,0)(1,2,0) <<BR>> `2.3*([[[b],[L,nu]],[[b],[jet,jet]]])`||{{http://smodels.hephy.at/feyn/T6bbWWoff_feyn.png||width="150"}}||
+||35||<:>'''T5tttt'''<<Anchor(T5tttt)>>||vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>> `[[[t],[t]],[[t],[t]]]`||{{http://smodels.hephy.at/feyn/T5tttt_feyn.png||width="150"}}||
+
 
 == weakinos and sleptons ==
 <<Anchor(weakinos)>>
@@ -55,12 +57,5 @@ The dictionary is split up by production:  [[#none|not categorized]], [[#weakino
 ||32||<:>'''TChipChimStauSnu'''<<Anchor(TChipChimStauSnu)>>||vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>> `[[[ta-],[nu]],[[nu],[ta+]]] + [[[ta+],[nu]],[[nu],[ta-]]] + [[[ta+],[nu]],[[ta-],[nu]]] + [[[nu],[ta+]],[[nu],[ta-]]]`||{{http://smodels.hephy.at/feyn/TChipChimStauSnu_feyn.png||width="150"}}||
 ||33||<:>'''TChiChipmSlepStau'''<<Anchor(TChiChipmSlepStau)>>||vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>> `[[[L],[L]],[[nu],[ta]]]`||{{http://smodels.hephy.at/feyn/TChiChipmSlepStau_feyn.png||width="150"}}||
 ||34||<:>'''TChiChipmStauStau'''<<Anchor(TChiChipmStauStau)>>||vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>> `[[[ta],[ta]],[[nu],[ta]]]`||{{http://smodels.hephy.at/feyn/TChiChipmStauStau_feyn.png||width="150"}}||
-
-== not categorized ==
-<<Anchor(none)>>
-||<#EEEEEE:> '''#''' ||<#EEEEEE:> '''Tx''' ||<#EEEEEE:> '''Topology''' ||<#EEEEEE:> '''Graph''' ||
-||35||<:>'''T5ttcc'''<<Anchor(T5ttcc)>>||vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>> `[[[t],[jet]],[[t],[jet]]]`||{{http://smodels.hephy.at/feyn/T5ttcc_feyn.png||width="150"}}||
-||36||<:>'''T5tttt'''<<Anchor(T5tttt)>>||vertices: (3)(3) <<BR>>  insertions: (1,1,0)(1,1,0) <<BR>> `[[[t],[t]],[[t],[t]]]`||{{http://smodels.hephy.at/feyn/T5tttt_feyn.png||width="150"}}||
-
 
 N.B.: Each "()" group corresponds to a branch
