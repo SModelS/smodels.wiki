@@ -25,6 +25,11 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
  * the decomposition of the BSM spectrum into SMS topologies
  * a database of experimental SMS results
  * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{attachment:scheme.png|SModelS working scheme|width="680"}}
+
+=== Original SModelS paper ===
+
+ * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' <<BR>> Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa,  Wolfgang Magerl, Doris Proschofsky, Wolfgang Waltenberger,[[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]][[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]] <<BR>> <<BR>> An overview of which SMS results were used in this publication is given on the ListOfAnalysesEpjcPaper page.
+
 ------
 === Code releases ===
 Download [[http://smodels.hephy.at/smodels-v1.0beta.tgz|SModelS-v1.0]] 
