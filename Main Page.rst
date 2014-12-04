@@ -16,9 +16,7 @@ Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfga
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
 
-<<BR>>
-
-If you use SModelS please use the bib files provided with the code for citation purposes.
+If you use SModelS please use the .bib files provided with the code for citation purposes.
 
 ------
 
