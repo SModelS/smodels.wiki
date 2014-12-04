@@ -19,7 +19,13 @@ Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfga
 If you use SModelS please use the .bib files provided with the code for citation purposes.
 
 ------
+=== Introduction ===
+SModelS is based on a general procedure to decompose Beyond the Standard Model (BSM) collider signatures presenting a Z,,2,, symmetry into Simplified Model Spectrum (SMS) topologies. Our method provides a way to cast BSM predictions for the LHC in a model independent framework,  which can be directly confronted with the relevant experimental constraints.  Our concrete implementation currently focusses on supersymmetry searches with missing energy, for which a large variety of SMS results from ATLAS and CMS are available. The main ingredients are
 
+ * the decomposition of the BSM spectrum into SMS topologies
+ * a database of experimental SMS results
+ * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{attachment:scheme.png|SModelS working scheme|width="680"}}
+------
 === Code releases ===
 Download [[http://smodels.hephy.at/smodels-v1.0beta.tgz|SModelS-v1.0]] 
 
