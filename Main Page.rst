@@ -10,9 +10,8 @@ Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfga
 
 
 
-
- * The SModelS manual can be accessed here: [[http://smodels.hephy.at/manual/v1.0/|Manual v1.0]]
  * A quick user guide is available on: [[http://arxiv.org/abs/arXiv:1412.xxxx|arXiv]]
+ * The SModelS manual can be accessed here: [[http://smodels.hephy.at/manual/v1.0/|Manual v1.0]]
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
 
