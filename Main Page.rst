@@ -32,7 +32,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
 ------
 === Code releases ===
-Download [[http://smodels.hephy.at/smodels-v1.0beta.tgz|SModelS-v1.0]] 
+[[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1.0beta.tgz]] 
 
 
 === Database updates ===
