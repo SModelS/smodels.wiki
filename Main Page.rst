@@ -40,7 +40,7 @@ An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wik
 
 
 === Database updates ===
-None right now, current release (version {{{GrenobleNov2014 (27/11/2014)}}})is included in SModelS-v1.0. 
+None right now, current release (version {{{GrenobleNov2014 (27/11/2014)}}}) is included in SModelS-v1.0. 
 
 === Publications and Talks ===
 See the [[SmodelsTalks|publications and talks]] page
