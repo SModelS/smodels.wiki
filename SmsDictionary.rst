@@ -8,7 +8,7 @@ The list has been created from the database version afs:27/11/2014.
 
 There is also a ListOfAnalyses.
 
-The dictionary is split up by production:  [[#none|not categorized]], [[#weakinos|weakinos and sleptons]], [[#colored|colored production]], [[#third|third generation]]
+The dictionary is split up by production:  [[#weakinos|weakinos and sleptons]], [[#colored|colored production]], [[#third|third generation]]
 
 == colored production ==
 <<Anchor(colored)>>
