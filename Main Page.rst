@@ -24,6 +24,9 @@ If you use SModelS please use the bib files provided with the code for citation 
 === Code releases ===
 SModelS-v1.0
 
+=== Database releases ===
+None right now
+
 === Publications and Talks ===
 See the [[SmodelsTalks|publications and talks]] page
 
