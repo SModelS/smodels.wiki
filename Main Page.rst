@@ -13,7 +13,7 @@
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
  * A quick user guide can be found here: [[http://arxiv.org/abs/arXiv:1412.xxxx|arXiv:1412.xx]]
- * The SModelS manual can be accessed here: [[http://|INCLUDE MANUAL LINK]]
+ * The SModelS manual can be accessed here: [[http://smodels.hephy.at/manual/|Manual]]
 
 <<BR>>
 
