@@ -17,6 +17,6 @@
  * ''Making systematic use of the experimental simplified model results.'' <<BR>> Andre Lessa (for W Waltenberger) at [[http://susy2013.ictp.it|SUSY13]], 26-31 Aug 2013, Trieste [[http://susy2013.ictp.it/lecturenotes/01_Monday/SUSY_Phenomenology/Lessa.pdf|slides]]
  * ''A generic SMS decomposition of SUSY spectra.'' <<BR>> Suchita Kulkarni at the Helmholtz Allianz [[https://indico.desy.de/conferenceDisplay.py?confId=7204|SUSY Workshop]], 6-8 May 2013, DESY [[https://indico.desy.de/getFile.py/access?contribId=27&sessionId=3&resId=0&materialId=slides&confId=7204|slides]]
 
-=== Talks related to simplified models ===
+=== Related talks ===
 
  * ''Limits and Fits from Simplified Models''<<BR>> Jory Sonneveld, at [[http://www.nikhef.nl/pub/theory/center.html|Nikhef Theory Center Meeting]] in Amsterdam, 24 October 2014 [[http://phys.onmybike.nl/sonneveld_nikhef.pdf|slides]]
