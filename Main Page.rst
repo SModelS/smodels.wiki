@@ -35,8 +35,8 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 Download [[http://smodels.hephy.at/smodels-v1.0beta.tgz|SModelS-v1.0]] 
 
 
-=== Database releases ===
-None right now
+=== Database updates ===
+None right now, current release is included in SModelS-v1.0. 
 
 === Publications and Talks ===
 See the [[SmodelsTalks|publications and talks]] page
