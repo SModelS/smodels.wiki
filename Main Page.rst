@@ -4,7 +4,7 @@
 
 
 
-||<^|3> Top (Combined) ||<50%>Center (Combined) ||<v|3> Bottom (Combined) ||
+||<^|3> Top (Combined) ||<50% :>Center (Combined) ||<v|3> Bottom (Combined) ||
 ===== Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Michael Traub, Wolfgang Waltenberger =====
 ------
 ||<style="&quot; &amp; quot;  &amp; amp;  quot;   &amp; amp;  amp;   quot;    &amp; amp;  amp;   amp;    quot;     &amp; amp;  amp;   amp;    amp;     quot;color:#FF3333;font-weight:bold;border:none;      &amp; amp;  amp;   amp;    amp;     quot;     &amp; amp;  amp;   amp;    quot;    &amp; amp;  amp;   quot;   &amp; amp;  quot;  &amp; quot; &quot;">SModelS v1.0 is now available for download: ||
