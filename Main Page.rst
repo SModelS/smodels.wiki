@@ -6,12 +6,12 @@
 == SModelS: A tool for interpreting simplified-model results from the LHC ==
 Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Michael Traub, Wolfgang Waltenberger
 ------
-||<style="color:#FF3333;font-weight:bold;border:none;">SModelS v1.0 is now available for download:||<style="border:none;"> [[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1beta.tgz]] ||
+||<style="color:#FF3333;font-weight:bold;border:none;">SModelS v1.0 is now available for download:||<style="border:none;"> [[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1.0beta.tgz]] ||
 
 
 
 
- * The SModelS manual can be accessed here: [[http://smodels.hephy.at/manual/|Manual v1.0]]
+ * The SModelS manual can be accessed here: [[http://smodels.hephy.at/manual/v1.0/|Manual v1.0]]
  * A quick user guide is available on: [[http://arxiv.org/abs/arXiv:1412.xxxx|arXiv]]
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
