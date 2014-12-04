@@ -22,7 +22,7 @@
 If you use SModelS please cite:
 
  * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]] [[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
- * '''Pythia6''' [[https://pythia6.hepforge.org/]]
+ * '''Pythia6''' [[https://pythia6.hepforge.org/|pythia6 website]]
  * NLLfast
  * PySLHA
 
