@@ -32,7 +32,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
 
 === SMS dictionary ===
-An SMS dictionary with Tx names explaining the bracket notation is given [[http://smodels.hephy.at/wiki/SmsDictionary|here]]
+An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wiki/SmsDictionary|here]]
 
 ------
 === Code releases ===
