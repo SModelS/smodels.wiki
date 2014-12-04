@@ -22,7 +22,7 @@ If you use SModelS please use the bib files provided with the code for citation 
 ------
 
 === Code releases ===
-SModelS-v1.0 ||<style="border:none;"> [[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1beta.tgz]] ||
+SModelS-v1.0  [[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1beta.tgz]] ||
 
 
 === Database releases ===
