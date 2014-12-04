@@ -1,11 +1,11 @@
 #acl Known:read,write,revert All:read
 ||<style="border:none;"> ||<100%  style="text-align:center;border:none;"> {{http://smodels.hephy.at/images/banner.png}} ||
-	
+
 
 == SModelS: A tool for interpreting simplified-model results from the LHC ==
 Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Michael Traub, Wolfgang Waltenberger
 ------
-||<style="color:#FF3333;font-weight:bold;border:none;">SModelS v1.0 is now available for download:||<style="border:none;"onclick=”_gaq.push(['_trackEvent','Download','PDF',this.href]);”> [[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1.0beta.tgz]] ||
+||<style="color:#FF3333;font-weight:bold;border:none;">SModelS v1.0 is now available for download:||<style="border:none;> [[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1.0beta.tgz]] ||
 
 
 
@@ -34,11 +34,11 @@ An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wik
 
 ------
 === Code releases ===
-[[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1.0beta.tgz]] 
+[[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1.0beta.tgz]]
 
 
 === Database updates ===
-None right now, current release ({{{GrenobleNov2014}}}) is included in SModelS-v1.0. 
+None right now, current release ({{{GrenobleNov2014}}}) is included in SModelS-v1.0.
 
 === Publications and Talks ===
 See the [[SmodelsTalks|publications and talks]] page
