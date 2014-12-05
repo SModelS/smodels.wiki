@@ -6,7 +6,7 @@
 Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Michael Traub, Wolfgang Waltenberger
 
 ------
-||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">SModelS v1.0 is now available for download: ||<style="&quot;border:none; &quot;">[[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1.0beta.tgz]] ||
+||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">SModelS v1.0 is now available for download: ||<style="&quot;border:none; &quot;">[[http://smodels.hephy.at/smodels-v1.0.tgz|smodels-v1.0.tgz]] ||
 
 
 
@@ -34,7 +34,7 @@ An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wik
 
 ------
 === Code releases ===
-[[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1.0beta.tgz]]
+[[http://smodels.hephy.at/smodels-v1.0.tgz|smodels-v1.0.tgz]]
 
 === Database updates ===
 None right now, current release ({{{GrenobleNov2014}}}) is included in SModelS-v1.0.
