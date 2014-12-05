@@ -7,12 +7,12 @@ Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfga
 ------
 ||<style="color:#FF3333;font-weight:bold;border:none;">SModelS v1.0 is now available for download:||<style="border:none;"> [[http://smodels.hephy.at/smodels-v1.0beta.tgz|smodels-v1.0beta.tgz]] ||
 
- * A quick user guide is available on: [[http://arxiv.org/abs/arXiv:1412.xxxx|arXiv:1412.xxxx]]
- * The SModelS manual can be accessed here: [[http://smodels.hephy.at/manual/v1.0/|Manual v1.0]]
- * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
+ * A quick user guide is available as  [[http://arxiv.org/abs/arXiv:1412.1745|arXiv:1412.1745]]
+ * A more detailed documentation is available in the  [[http://smodels.hephy.at/manual/v1.0/|online Manual v1.0]]
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
+ * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
 
-If you use SModelS please use the .bib files provided with the code for citation purposes.
+"If you use SModelS, please cite" the quick guide (arXiv:1412.1745), the original SModelS paper (arXiv:1312.4175) as well as the tools used by the code: Phythia6.4, NLL-fast and PySLHA. For convenience a .bib file is provided with the code containing all relevant references. Likewise, a .bib file is provided in the database with references to all the ATLAS and CMS analyses used.
 
 ------
 === Introduction ===
