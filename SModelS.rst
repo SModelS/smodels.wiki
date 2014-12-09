@@ -16,7 +16,7 @@ Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfga
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
 
-'''If you use SModelS, please cite''' the quick guide (arXiv:1412.1745), the original SModelS paper (arXiv:1312.4175) as well as the tools used by the code: Phythia6.4, NLL-fast and PySLHA. For convenience a .bib file is provided with the code containing all relevant references. Likewise, a .bib file is provided in the database folder with references to all the ATLAS and CMS analyses used.
+'''If you use SModelS, please cite''' the quick guide (arXiv:1412.1745), the original SModelS paper (arXiv:1312.4175) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA. For convenience a .bib file is provided with the code containing all relevant references. Likewise, a .bib file is provided in the database folder with references to all the ATLAS and CMS analyses used.
 
 ------
 === Introduction ===
