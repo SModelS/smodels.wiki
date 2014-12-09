@@ -161,8 +161,8 @@ T2ttComb (this is mixture of T2tt and T6bbWW? no validation for now?!)
 === T1tbtb ===
 ([[SmsDictionary#T1tbtb|T1tbtb]])
 ||'''Analysis  <<BR>>  (√s,lum)''' ||'''mass parametrization''' ||'''published data | checked''' ||'''plot''' ||'''comment''' ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]] <<BR>> (ATLAS SS+b, 8.0 TeV, 20.7/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|SUSY_2013_09]] ||(None, None)<<BR>> ||NO | YES ||done with 10000 events <<BR>> [[attachment:T1tbtbATLAS_CONF_2013_007new.png|NLL]] <<BR>> ||everything excluded <<BR>> slha files made by andre, minmassgap set to 5GeV ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS-CONF-2013-061]] <<BR>> (ATLAS \geq 3 b, 8.0 TeV, 20.1/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY-2013-05]] ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1tbtbATLAS_CONF_2013_061new.png|NLL]] <<BR>> ||nearly everything excluded <<BR>> slha files made by andre, minmassgap set to 5GeV ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]] <<BR>> (ATLAS SS+b, 8.0 TeV, 20.7/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|SUSY_2013_09]] ||(None, None)<<BR>> ||NO | YES ||done with 10000 events <<BR>> [[attachment:T1tbtbATLAS_CONF_2013_007new.png|NLL]] <<BR>> ||NEW quite good<<BR>> slha files made by Uschi, minmassgap set to 5GeV ||
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS-CONF-2013-061]] <<BR>> (ATLAS \geq 3 b, 8.0 TeV, 20.1/fb)<<BR>> superseded by: [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|SUSY-2013-05]] ||(None, None)<<BR>> ||YES | YES ||done with 10000 events <<BR>> [[attachment:T1tbtbATLAS_CONF_2013_061new.png|NLL]] <<BR>> ||NEW quite good<<BR>> slha files made by Uschi, minmassgap set to 5GeV ||
 
 
 
