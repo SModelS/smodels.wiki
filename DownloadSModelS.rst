@@ -4,6 +4,7 @@
 
 ------
 
-Older versions of SModelS:
+
+'''Older versions of SModelS:'''
 
 none yet
