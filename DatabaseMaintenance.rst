@@ -2,6 +2,10 @@
 <<LockedPage()>>
 
 
+||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|ATLAS-SUSY-2013-05]]||[[smsDictionary#T2bb|T2bb]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]||Eq(mother,x)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(lsp,y)_Eq(inter,y+5.0)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/figaux_04.png|Fig.(aux) 4]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/figaux_08a.png|Fig.(aux) 8a]]||[[http://hepdata.cedar.ac.uk/view/ins1247462/d32|OBS]]<<BR>>[[http://hepdata.cedar.ac.uk/view/ins1247462/d37|OBS]]||[[http://hepdata.cedar.ac.uk/view/ins1247462/d1|OBS]][[http://hepdata.cedar.ac.uk/view/ins1247462/d3|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d2|-]][[http://hepdata.cedar.ac.uk/view/ins1247462/d4|EXP]][[http://hepdata.cedar.ac.uk/view/ins1247462/d5|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d5|-]]<<BR>>[[http://hepdata.cedar.ac.uk/view/ins1247462/d19|OBS]][[http://hepdata.cedar.ac.uk/view/ins1247462/d21|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d20|-]][[http://hepdata.cedar.ac.uk/view/ins1247462/d22|EXP]][[http://hepdata.cedar.ac.uk/view/ins1247462/d24|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d23|-]]||
+
+
+
 
 === how to read this: ===
  . "OK" means the value or plot in the database is up to date and can be found on PhysicsResultsSUS
