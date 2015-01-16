@@ -6,6 +6,7 @@
  * KnownIssuesWithExternalTools issues in the tools we use that we know about (and that affect smodels)
  * ToDoList  things to do for SModelS 1.0 and later
  * ListOfDevelopers
+ * ListOfSubscribers -- list of ppl who want to be informed about updates, etc.
 
 = Developers' area =
  * The [[SModelS]] group introduces itself
