@@ -6,13 +6,10 @@
 Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Michael Traub, Wolfgang Waltenberger
 
 ------
-||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">SModelS v1.0 is now available for download: ||<style="&quot;border:none; &quot;">[[http://smodels.hephy.at/cgi-bin/download.py?version=1.0|smodels-v1.0.tgz]] ||<style="&quot;border:none; &quot;">(5 Dec 2014, 17:00 CET: small bug in cross section writer fixed)||
-
-
-
+||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">SModelS v1.0.1 is now available for download: ||<style="&quot;border:none; &quot;">[[http://smodels.hephy.at/cgi-bin/download.py?version=1.0.1|smodels-v1.0.1.tgz]] 
 
  * A quick user guide is available as  [[http://arxiv.org/abs/arXiv:1412.1745|arXiv:1412.1745]]
- * A more detailed documentation is available in the  [[http://smodels.hephy.at/manual/v1.0/|online Manual v1.0]] *
+ * A more detailed documentation is available in the  [[http://smodels.hephy.at/manual/v1.0/|online Manual v1.0.1]] *
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
 
@@ -34,8 +31,8 @@ An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wik
 
 ------
 === Code releases ===
-[[http://smodels.hephy.at/smodels-v1.0.tgz|smodels-v1.0.tgz]]
-(5 Dec 2014, 17:00 CET: small bug in cross section writer fixed)
+ * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.0.1|smodels-v1.0.1.tgz]] 
+ * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.0|smodels-v1.0.tgz]] (5 Dec 2014, 17:00 CET: small bug in cross section writer fixed)
 
 === Database updates ===
 None right now, current release ({{{GrenobleNov2014}}}) is included in SModelS-v1.0.
