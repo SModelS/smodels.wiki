@@ -37,6 +37,7 @@ An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wik
 
 === Database updates ===
 None right now, current release ({{{v1.0.1}}}) is included in SModelS-v1.0.1.
+See the release notes [[http://smodels.hephy.at/downloads/ReleaseNotes|here]].
 
 === Publications and Talks ===
 See the [[SmodelsTalks|publications and talks]] page
