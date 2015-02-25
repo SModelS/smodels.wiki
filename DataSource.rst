@@ -2,12 +2,6 @@ under construction !!!
 
 === ATLAS: ===
 
-||'''publication/conf.-note'''||'''txname'''||'''axes (plot information)'''||'''Figure'''||'''upper limits on''' <<BR>> '''production cross'''<<BR>>'''sections'''||'''efficiency<<BR>>maps'''||'''exclusion lines'''||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/|ATLAS-CONF-2012-105]]||[[smsDictionary#T1tttt|T1tttt]]||Eq(mother,x)_Eq(lsp,y)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/fig_03.png|Fig. 3]]||None||None||None||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166/|ATLAS-CONF-2012-166]]<<BR>>ss_by: ATLAS-CONF-2013-037||[[smsDictionary#T2tt|T2tt]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]||Eq(mother,x)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(lsp,y)_Eq(inter,150.0)<<BR>>Eq(mother,x)_Eq(lsp,y)_Eq(inter,2.0*y)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//figaux_03.png|Fig.(aux) 3]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//figaux_04.png|Fig.(aux) 4]under construction !!!
-
-=== ATLAS: ===
-
 ||'''publication/conf.-note'''||'''txname'''||'''axes (plot information)'''||'''Figure'''||'''upper limits'''<<BR>>'''on production'''<<BR>>'''cross sections'''||'''efficiency<<BR>>maps'''||'''exclusion lines'''||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/|ATLAS-CONF-2012-105]]||[[smsDictionary#T1tttt|T1tttt]]||Eq(mother,x)_Eq(lsp,y)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/fig_03.png|Fig. 3]]||None||None||None||
 ||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166/|ATLAS-CONF-2012-166]]<<BR>>ss_by: ATLAS-CONF-2013-037||[[smsDictionary#T2tt|T2tt]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]||Eq(mother,x)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(lsp,y)_Eq(inter,150.0)<<BR>>Eq(mother,x)_Eq(lsp,y)_Eq(inter,2.0*y)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//figaux_03.png|Fig.(aux) 3]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//figaux_04.png|Fig.(aux) 4]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//figaux_05.png|Fig.(aux) 5]]||None<<BR>>None<<BR>>None||None<<BR>>None<<BR>>None||None<<BR>>None<<BR>>None||
