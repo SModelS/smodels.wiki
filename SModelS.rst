@@ -10,7 +10,7 @@ Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfga
 
  * Release notes are available [[http://smodels.hephy.at/downloads/ReleaseNotes|here]].
  * A quick user guide is available as  [[http://arxiv.org/abs/arXiv:1412.1745|arXiv:1412.1745]]
- * A more detailed documentation is available in the  [[http://smodels.hephy.at/docs/v1.0.2/manual/build/html/|online Manual v1.0.2]]
+ * A more detailed documentation is available in the  [[http://smodels.hephy.at/docs/v1.0.3/manual/build/html/|online Manual v1.0.3]]
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
 
