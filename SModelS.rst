@@ -38,6 +38,9 @@ For previous code releases, see PreviousCodeReleases.
 None right now, current release ({{{v1.0.3}}}) is included in SModelS-v1.0.3.
 See the release notes [[http://smodels.hephy.at/downloads/ReleaseNotes|here]].
 
+=== Known issues ===
+ * The [[http://smodels.hephy.at/downloads/database.bib | database.bib ]]  file is missing in v1.0.2 and v1.0.3.
+
 === Publications and Talks ===
 See the [[SmodelsTalks|publications and talks]] page
 
