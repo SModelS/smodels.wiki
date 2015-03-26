@@ -1,7 +1,7 @@
 = List of analyses used in SModelS v1.0.3 =
 
+== ATLAS ==
 ||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
-|| '''ATLAS''' || || || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|ATLAS-SUSY-2013-02]] || 0 leptons + 2-6 jets + Etmiss || 20.3 ||  T1, T2||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/| ATLAS-SUSY-2013-04]] || 0 leptons + >= 7-10 jets + Etmiss || 20.3 || T1tttt  ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|ATLAS-SUSY-2013-05]] || 0 leptons + 2 b-jets + Etmiss || 20.1 || T2bb ||
@@ -16,7 +16,9 @@
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/| ATLAS-CONF-2013-024]] || 0 lepton + 6 (2 b-)jets + Etmiss || 20.5 || T2tt||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/| ATLAS-CONF-2013-061]] || 0-1 leptons + >= 3 b-jets + Etmiss || 20.1 ||  T1bbbb, T1tttt||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-065/| ATLAS-CONF-2013-065]] || 2 leptons + (b)jets + Etmiss || 20.3 ||  T2tt||
-|| '''CMS''' || || || ||
+
+== CMS ==
+||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024| CMS-SUS-12-024]] || 0 leptons + >= 3(1 b-)jets + Etmiss || 19.4 ||  T1bbbb, T1tttt(off), T5tttt||
 ||  [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|CMS-SUS-12-028]] || jets + Etmiss, alpha_T|| 11.7 ||  T1, T1bbbb, T1tttt, T2, T2bb||
 ||  [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|CMS-SUS-13-002]] || >= 3 leptons (+jets) + Etmiss || 19.5 ||  T1tttt||
