@@ -1,12 +1,12 @@
 ||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
-|| ATLAS-SUSY-2013-02 || 0 leptons + 2-6 jets + Etmiss || 20.3 ||  T1, T2||
-|| ATLAS-SUSY-2013-04 || 0 leptons + >= 7-10 jets + Etmiss || 20.3 || T1tttt  ||
-|| ATLAS-SUSY-2013-05 || 0 leptons + 2 b-jets + Etmiss || 20.1 || T2bb ||
-|| ATLAS-SUSY-2013-11 || 2 leptons (e,mu) + Etmiss || 20.3 ||  TChiWZ, TSlepSlep||
-|| ATLAS-SUSY-2013-12 || 3 leptons (e,mu,tau) + Etmiss || 20.3 || TChiWH, TChiWZ(off)||
-|| ATLAS-SUSY-2013-14 || 2 taus + Etmiss || 20.3 ||  TStauStau||
-|| ATLAS-SUSY-2013-15 || 1 lepton + 4(1 b-)jets + Etmiss || 20.3 ||  T2tt, T2bbWW||
-|| ATLAS-SUSY-2013-19 || 2 leptons + (b)jets + Etmiss || 20.3 ||  T2tt, T2bbWW, T6bbWW||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|ATLAS-SUSY-2013-02]] || 0 leptons + 2-6 jets + Etmiss || 20.3 ||  T1, T2||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/| ATLAS-SUSY-2013-04]] || 0 leptons + >= 7-10 jets + Etmiss || 20.3 || T1tttt  ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|ATLAS-SUSY-2013-05]] || 0 leptons + 2 b-jets + Etmiss || 20.1 || T2bb ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|ATLAS-SUSY-2013-11]] || 2 leptons (e,mu) + Etmiss || 20.3 ||  TChiWZ, TSlepSlep||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|ATLAS-SUSY-2013-12]] || 3 leptons (e,mu,tau) + Etmiss || 20.3 || TChiWH, TChiWZ(off)||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/|ATLAS-SUSY-2013-14]] || 2 taus + Etmiss || 20.3 ||  TStauStau||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|ATLAS-SUSY-2013-15]] || 1 lepton + 4(1 b-)jets + Etmiss || 20.3 ||  T2tt, T2bbWW||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|ATLAS-SUSY-2013-19]] || 2 leptons + (b)jets + Etmiss || 20.3 ||  T2tt, T2bbWW, T6bbWW||
 
 || ATLAS-CONF-2012-105 || 2 SS leptons + >= 4 jets + Etmiss || 5.7 || T1tttt ||
 || ATLAS-CONF-2013-007 || 2 SS leptons + 0-3 b-jets + Etmiss || 20.7 || T1tttt||
@@ -15,7 +15,7 @@
 || ATLAS-CONF-2013-065 || 2 leptons + (b)jets + Etmiss || 20.3 ||  T2tt||
 
 || CMS-SUS-12-024 || 0 leptons + >= 3(1 b-)jets + Etmiss || 19.4 ||  T1bbbb, T1tttt(off), T5tttt||
-|| CMS-SUS-12-028 || jets + Etmiss, alpha,,T,,|| 11.7 ||  T1, T1bbbb, T1tttt, T2, T2bb||
+|| CMS-SUS-12-028 || jets + Etmiss, alpha_T|| 11.7 ||  T1, T1bbbb, T1tttt, T2, T2bb||
 || CMS-SUS-13-002 || >= 3 leptons (+jets) + Etmiss || 19.5 ||  T1tttt||
 || CMS-SUS-13-006 || EW productions with decays to leptons, W, Z, and Higgs   || 19.5 ||  TChiWZ(off), TSlepSlep, TChiChipmSlepL, TChiChipmSlepStau ||
 || CMS-SUS-13-007 || 1 lepton + >= 2 b-jets + Etmiss || 19.3 ||  T1tttt(off)||
@@ -24,7 +24,7 @@
 || CMS-SUS-13-013 || 2 SS leptons + (b-)jets + Etmiss || 19.5 ||  T1tttt(off),||
 
 || CMS-PAS-SUS-13-008 || 3 leptons + (b)jets + Etmiss || 19.5 ||  T6ttWW, T1tttt||
-|| CMS-PAS-SUS-13-016 ||  2 OS leptons,+ >= 4(2b-)jets + Etmiss || 19.7 ||  T1tttt(off)||
-|| CMS-PAS-SUS-13-018 || 1-2 b-jets + Etmiss, M,,CT,, || 19.4 ||  T2bb||
+|| CMS-PAS-SUS-13-016 ||  2 OS leptons + >= 4(2b-)jets + Etmiss || 19.7 ||  T1tttt(off)||
+|| CMS-PAS-SUS-13-018 || 1-2 b-jets + Etmiss, M_{CT} || 19.4 ||  T2bb||
 || CMS-PAS-SUS-13-019 || hadronic M,,T2,, || 19.5 ||  T1, T1bbbb, T1tttt(off), T2, T2tt, T2bb||
 || CMS-PAS-SUS-14-011 || razor with b-jets || 19.3  ||  T1bbbb, T1tttt(off), T2tt ||
