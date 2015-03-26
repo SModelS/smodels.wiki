@@ -11,7 +11,7 @@ Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfga
  * Release notes are available [[http://smodels.hephy.at/downloads/ReleaseNotes|here]].
  * A quick user guide is available as  [[http://arxiv.org/abs/arXiv:1412.1745|arXiv:1412.1745]]
  * A more detailed documentation is available in the  [[http://smodels.hephy.at/docs/v1.0.3/manual/build/html/|online Manual v1.0.3]]
- * know problems are listed [[#knownissues|here]]
+ * known problems are listed [[#knownissues|here]]
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
 
@@ -32,16 +32,16 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wiki/SmsDictionary|here]]
 
 ------
+=== Known issues ===
+<<Anchor(knownissues)>>
+ * The [[http://smodels.hephy.at/downloads/database.bib | database.bib ]]  file is missing in v1.0.2 and v1.0.3.
+
 === Code releases ===
 For previous code releases, see PreviousCodeReleases.
 
 === Database updates ===
 None right now, current release ({{{v1.0.3}}}) is included in SModelS-v1.0.3.
 See the release notes [[http://smodels.hephy.at/downloads/ReleaseNotes|here]].
-
-=== Known issues ===
-<<Anchor(knownissues)>>
- * The [[http://smodels.hephy.at/downloads/database.bib | database.bib ]]  file is missing in v1.0.2 and v1.0.3.
 
 === Publications and Talks ===
 See the [[SmodelsTalks|publications and talks]] page
