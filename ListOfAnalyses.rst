@@ -14,14 +14,14 @@
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/| ATLAS-CONF-2013-061]] || 0-1 leptons + >= 3 b-jets + Etmiss || 20.1 ||  T1bbbb, T1tttt||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-065/| ATLAS-CONF-2013-065]] || 2 leptons + (b)jets + Etmiss || 20.3 ||  T2tt||
 
-|| CMS-SUS-12-024 || 0 leptons + >= 3(1 b-)jets + Etmiss || 19.4 ||  T1bbbb, T1tttt(off), T5tttt||
-|| CMS-SUS-12-028 || jets + Etmiss, alpha_T|| 11.7 ||  T1, T1bbbb, T1tttt, T2, T2bb||
-|| CMS-SUS-13-002 || >= 3 leptons (+jets) + Etmiss || 19.5 ||  T1tttt||
-|| CMS-SUS-13-006 || EW productions with decays to leptons, W, Z, and Higgs   || 19.5 ||  TChiWZ(off), TSlepSlep, TChiChipmSlepL, TChiChipmSlepStau ||
-|| CMS-SUS-13-007 || 1 lepton + >= 2 b-jets + Etmiss || 19.3 ||  T1tttt(off)||
-|| CMS-SUS-13-011 || 1 lepton + >= 4(1 b-)jets + Etmiss || 19.5 || T2tt, T6bbWW ||
-|| CMS-SUS-13-012 || jet multiplicity + HTmiss || 19.5 ||  T1, T1tttt(off), T2||
-|| CMS-SUS-13-013 || 2 SS leptons + (b-)jets + Etmiss || 19.5 ||  T1tttt(off),||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024| CMS-SUS-12-024]] || 0 leptons + >= 3(1 b-)jets + Etmiss || 19.4 ||  T1bbbb, T1tttt(off), T5tttt||
+||  [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|CMS-SUS-12-028]] || jets + Etmiss, alpha_T|| 11.7 ||  T1, T1bbbb, T1tttt, T2, T2bb||
+||  [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|CMS-SUS-13-002]] || >= 3 leptons (+jets) + Etmiss || 19.5 ||  T1tttt||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13006| CMS-SUS-13-006]] || EW productions with decays to leptons, W, Z, and Higgs   || 19.5 ||  TChiWZ(off), TSlepSlep, TChiChipmSlepL, TChiChipmSlepStau ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007| CMS-SUS-13-007]] || 1 lepton + >= 2 b-jets + Etmiss || 19.3 ||  T1tttt(off)||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011| CMS-SUS-13-011]] || 1 lepton + >= 4(1 b-)jets + Etmiss || 19.5 || T2tt, T6bbWW ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012| CMS-SUS-13-012]] || jet multiplicity + HTmiss || 19.5 ||  T1, T1tttt(off), T2||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012| CMS-SUS-13-013]] || 2 SS leptons + (b-)jets + Etmiss || 19.5 ||  T1tttt(off),||
 
 || CMS-PAS-SUS-13-008 || 3 leptons + (b)jets + Etmiss || 19.5 ||  T6ttWW, T1tttt||
 || CMS-PAS-SUS-13-016 ||  2 OS leptons + >= 4(2b-)jets + Etmiss || 19.7 ||  T1tttt(off)||
