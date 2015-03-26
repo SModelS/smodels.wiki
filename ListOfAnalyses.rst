@@ -21,10 +21,10 @@
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007| CMS-SUS-13-007]] || 1 lepton + >= 2 b-jets + Etmiss || 19.3 ||  T1tttt(off)||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011| CMS-SUS-13-011]] || 1 lepton + >= 4(1 b-)jets + Etmiss || 19.5 || T2tt, T6bbWW ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012| CMS-SUS-13-012]] || jet multiplicity + HTmiss || 19.5 ||  T1, T1tttt(off), T2||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012| CMS-SUS-13-013]] || 2 SS leptons + (b-)jets + Etmiss || 19.5 ||  T1tttt(off),||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013| CMS-SUS-13-013]] || 2 SS leptons + (b-)jets + Etmiss || 19.5 ||  T1tttt(off),||
 
-|| CMS-PAS-SUS-13-008 || 3 leptons + (b)jets + Etmiss || 19.5 ||  T6ttWW, T1tttt||
-|| CMS-PAS-SUS-13-016 ||  2 OS leptons + >= 4(2b-)jets + Etmiss || 19.7 ||  T1tttt(off)||
-|| CMS-PAS-SUS-13-018 || 1-2 b-jets + Etmiss, M_{CT} || 19.4 ||  T2bb||
-|| CMS-PAS-SUS-13-019 || hadronic M,,T2,, || 19.5 ||  T1, T1bbbb, T1tttt(off), T2, T2tt, T2bb||
-|| CMS-PAS-SUS-14-011 || razor with b-jets || 19.3  ||  T1bbbb, T1tttt(off), T2tt ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13008| CMS-PAS-SUS-13-008]] || 3 leptons + (b)jets + Etmiss || 19.5 ||  T6ttWW, T1tttt||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13016| CMS-PAS-SUS-13-016]] ||  2 OS leptons + >= 4(2b-)jets + Etmiss || 19.7 ||  T1tttt(off)||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018| CMS-PAS-SUS-13-018]] || 1-2 b-jets + Etmiss, M_{CT} || 19.4 ||  T2bb||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019| CMS-PAS-SUS-13-019]] || hadronic M,,T2,, || 19.5 ||  T1, T1bbbb, T1tttt(off), T2, T2tt, T2bb||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011| CMS-PAS-SUS-14-011]] || razor with b-jets || 19.3  ||  T1bbbb, T1tttt(off), T2tt ||
