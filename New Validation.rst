@@ -3,8 +3,8 @@ To list the validation plots and the status of validation for each result.
 The color coding for the plots is the following:
   * Green: allowed points
   * Red: excluded points
-  * Dark Green: ''allowed points if the theoretical prediction is lowered by 20%''
-  * Orange: ''excluded points if the theoretical prediction is increased by 20%''
+  * Orange: ''allowed points if the theoretical prediction is lowered by 20%''
+  * Dark Green: ''excluded points if the theoretical prediction is increased by 20%''
 
 
 ||<#EEEEEE:> '''Result''' ||<#EEEEEE:> '''Txname''' ||<#EEEEEE:> '''Validated?''' ||<#EEEEEE:> '''Validation Plots''' ||<#EEEEEE:> '''comment''' ||
