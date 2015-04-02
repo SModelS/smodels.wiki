@@ -1,4 +1,4 @@
-Describe likelihoods here.
+See also [[jory|ToDoList]] for likelihoods effort
 
 == Likelihoods ==
 Currently two methods are being implemented to calculate likelihoods:
