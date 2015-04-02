@@ -2,8 +2,9 @@
 = Jory Sonneveld =
 http://phys.onmybike.nl
 
+working on [[http://smodels.hephy.at/wiki/likelihoods|likelihoods]]
 
-== TODO list for the [[http://smodels.hephy.at/wiki/likelihoods|likelihoods effort]] ==
+== TODO list for the likelihoods effort ==
  * likelihood from efficiencies: write unittests for chi2
  * try combinations of likelihoods for efficiency method
  * test likelihoods with efficiencies from smodels-develop
