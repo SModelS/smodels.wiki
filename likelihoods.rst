@@ -11,5 +11,12 @@ Both are intended for use to compute \chi^2 and which can then be used in fits. 
 The second method needs efficiency maps (it is currently tested with CMS efficiencies from own database).
 
 === Likelihoods from upper limits ===
+Mathematical procedure for likelihoods [[http://phys.onmybike.nl/likelihoods_ul.pdf|from upper limits]]
+Based on [[http://arxiv.org/abs/1202.3415|arxiv:1202.3415]]
+Not satisfactory because of weak exclusions in comparison with e.g. Atlas for e.g. cMSSM:
+
+
+
 
 === Likelihoods from efficiencies ===
+Mathematical procedure for likelihoods from efficiencies: [[http://phys.onmybike.nl/likelihood_notes.pdf|meeting Vienna 2014-12-10]]
