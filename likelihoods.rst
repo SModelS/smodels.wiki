@@ -12,11 +12,10 @@ The second method needs efficiency maps (it is currently tested with CMS efficie
 
 === Likelihoods from upper limits ===
 Mathematical procedure for likelihoods [[http://phys.onmybike.nl/likelihoods_ul.pdf|from upper limits]]
+
 Based on [[http://arxiv.org/abs/1202.3415|arxiv:1202.3415]]
-Not satisfactory because of weak exclusions in comparison with e.g. Atlas for e.g. cMSSM:
 
-
-
+Not satisfactory because of weak exclusions in comparison with e.g. Atlas for e.g. cMSSM (with expected=observed upper limit): {{attachment:chi2_upperlimits.png||width="900"}}
 
 === Likelihoods from efficiencies ===
 Mathematical procedure for likelihoods from efficiencies: [[http://phys.onmybike.nl/likelihood_notes.pdf|meeting Vienna 2014-12-10]]
