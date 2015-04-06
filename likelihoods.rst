@@ -23,4 +23,4 @@ Mathematical procedure for likelihoods from efficiencies: [[http://phys.onmybike
 Seems to give close upper limits for MHT analysis; however need more tests and other way to calculate upper limit from chi2 (chi2 is based on CLs+b instead of CLs).
 {{attachment:chi2_efficiencies.png||width="900"}}
 
-See also more [[http://poisson:gauss/phys.onmybike.nl/fits/gaussian_approx.pdf|extensive draft]] on likelihoods.
+See also more [[http://poisson:gauss@phys.onmybike.nl/fits/gaussian_approx.pdf|extensive draft]] on likelihoods.
