@@ -1,87 +1,25 @@
-''' Agendas for Grenoble SModelS Fest I: 15-19 Sept, 2013'''
-
-'''People present:''' WW, Andre, Ursula, Doris, SuK, SK, WM
+''' Agenda for Sao Paulo Meeting: 5-15 May, 2015'''
 
 
-'''Code Development'''
+== Week 1 ==
+    * Tue (05/05): New features implemented in SP (database structure, browser,interpolation)
 
-  * Status review - an introduction to where we stand
-    * Overall code structure
-      * Theoretical predictions (main objects/methods) (AL)
-      * Experimental results (interpolation, limit getting) (UnD)
-    * Recent updates (arbitrary interpolation, ROOTless version, new objects) (all)
+    * Wed (06/05): New features implemented in SP (efficiency maps,theory predictions,validation)
 
-  * Validation
-    * Regression tests review
-    * Regression tests future
+    * Thur (07/05): New features from Europe (MadAnalysis, Checkmate interfaces,...)
 
-  * Code Cleaning
-    * Numerical evaluation of constraints conditions (AL,WM)
-    * Cross-section info (!XsecInfo)  (AL)
-    * Remove obsolete objects/methods (WM)
-    * Template code (SMSmain)
-    * Refactoring
-
-  * Algorithm Improvements
-    * Sigmacut
-    * Interpolation (?)
-    * Profiling (?)
-
-  * User Interface
-    * Friendly interface (semi-graphical?)
-    * Additional functions for simple code applications
-      * Getting results for one analysis
-      * Getting results for one topology
-      * Get results for the 'most sensitive' topology
-      * Get results for the lowest mass combination
-    * Easier looping structure and output as an array/dictionary of the code
-    * Automated installation
-    * Friendly wiki page (public?)
-
-  * Conceptual Improvements
-    * Calculation of theoretical uncertainties (?)
-    * Use of expected upper limit
-
-  * Mid-to-Long Term Improvements
-    * Inclusion of ''theoretical'' SMS results
-    * Use of efficiencies
-    * R-even (non-SM Higgs) decays
-    * Likelihoods?
-    * RPV
-    * include asymmetric decays
-
-'''Physics (and others)'''
-
- * Pioneer scan results
-   * Cache interpolation?
-   * What is missing?
-   * What needs to be checked?
-
- * Applicability of the SMS approach, what we can say and what not
-   * Compilation of SMS kinematical studies
-   * Full sim comparison?
-
- * UED plans
-
- * Coordinate effort, where do we fit? (an overview before CERN workshop)
+    * Fri (08/05): What is missing for v1.1 release (database, testing, release fastlim efficiencies?, task assignments)
 
 
+--------------------
 
-----------
+== Week 2 ==
+    * Mon (11/05): Publication strategy and case studies (which models to investigate, use of eff maps,...)
 
-'''Questions:'''
-  * The Vienna T2 does not have a global filesystem. This seems needed to me (WW), though, when running 
-    smodels with anaconda (anaconda is big). Does Grenoble or Sao Paolo have a cluster with a global filesystem?
+    * Tue (12/05): Publication strategy and case studies (which models to investigate, use of eff maps,...)
 
+    * Wed (13/05): Hands-on activity in SP? (present SMoldelS to some of the local HEP groups)
 
-'''Comments:'''
+    * Thur (14/05): Future plans and organization
 
-  * Suggestion: Create an object that will describe the event- will include a higher level structure that contains the branches together.
- * How to proceed with reproducing experimental results, does Wolfgang have any grid or good suggestions about how to proceed?
- * Add a regression test to make sure that the topology structure does not break
-  * start with SLHA file containing single topology and see is SModelS returns it
- * Add regression test to compare SLHA based decomposition with event based decomposition
- * Drawbacks of efficiency maps approach - Wolfgang has some thoughts about it?
-
- * What has been done about contacting the conveners?
-  * List of the results given and the process is in progress
+    * Fri (15/05): Future plans and organization
