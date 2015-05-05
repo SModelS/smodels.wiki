@@ -23,3 +23,11 @@
     * Thur (14/05): Publication strategy and case studies (which models to investigate, use of eff maps,...)
 
     * Fri (15/05): Remaining topics/Future plans and organization
+
+
+=== ToDo for v1.1 ===
+    * Update documentation
+    * Update recipes
+    * Fix runSModelS (use new printers)
+    * Testing?
+    
