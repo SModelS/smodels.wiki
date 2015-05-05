@@ -26,6 +26,7 @@
 
 
 === ToDo for v1.1 ===
+    * Add CMS results
     * Update documentation
     * Update recipes
     * Fix runSModelS (use new printers)
