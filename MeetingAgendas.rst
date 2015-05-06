@@ -5,11 +5,11 @@
     * Wed (06/05): New features implemented in SP
        * [[attachment:smodelsDatabase.pdf|Database structure]]
        * [[attachment:smodelsBrowser.pdf|Database Browser]]
-       * Interpolation
+       * [[attachment:interpolation.pdf|Interpolation]]
        
     * Thur (07/05): New features implemented in SP
         * [[attachment:smodelsTheoryPrediction.pdf|Theory Predictions]]
-        * Validation
+        * [[attachment:database_tools.pdf|Validation]]
 
     * Fri (08/05): Efficiency maps and new features from Europe (MadAnalysis, Checkmate interfaces,...)
 
