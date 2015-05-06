@@ -2,13 +2,13 @@
 
 
 == Week 1 ==
-    * Tue (05/05): New features implemented in SP (database structure, browser,interpolation)
+    * Wed (06/05): New features implemented in SP (database structure, browser,interpolation)
 
-    * Wed (06/05): New features implemented in SP (theory predictions,validation)
+    * Thur (07/05): New features implemented in SP (theory predictions,validation)
 
-    * Thur (07/05): Efficiency maps and new features from Europe (MadAnalysis, Checkmate interfaces,...)
+    * Fri (08/05): Efficiency maps and new features from Europe (MadAnalysis, Checkmate interfaces,...)
 
-    * Fri (08/05): Remaining topics for week 1
+
 
 
 --------------------
