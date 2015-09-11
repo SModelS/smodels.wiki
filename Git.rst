@@ -26,7 +26,7 @@ To authorize your machine(s) and gain access to the repository, please proceed w
   }}}
   This program will prompt you for several options. Just hit enter to stay with the default values. You should now have the two files in the directory mentioned in 2).
 
-  1. Send me your public key ("id_rsa.pub") via email (wolfgang.magerl@gmail.com). I will add it to a list of authorized keys.
+  1. Send me your public key ("id_rsa.pub") via email (wolfgang.waltenberger@gmail.com). I will add it to a list of authorized keys.
 
 Repeat the above steps for each machine you want to authorize. When sending me the key, describe the origin of the key (e.g., notebook, work, home), since I need to be able to identify individual keys in case you want me to remove or update a key later. Also, we recommend to do it for the smodels machine.
 
