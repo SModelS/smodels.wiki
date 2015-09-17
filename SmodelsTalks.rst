@@ -1,5 +1,6 @@
 == Publications using SModelS ==
 
+ * '''Simplified Models for Exotic BSM Searches''' <<BR>>  by Jan Heisig, Andre Lessa, Loic Quertenmont, [[http://arxiv.org/abs/arXiv:1509.00473|arXiv:1509.00473]]
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
 
 == Talks on SModelS ==
