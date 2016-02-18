@@ -2,8 +2,10 @@
 = Jory Sonneveld =
 http://phys.onmybike.nl
 
-working on [[http://smodels.hephy.at/wiki/likelihoods|likelihoods]]
-working on [[http://smodels.hephy.at/wiki/pid_patch|missing topology PIDs patch]]
+Working on [[http://smodels.hephy.at/wiki/likelihoods|likelihoods]]
+
+Also working on:
+* a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PIDs patch]]
 
 == TODO list for the likelihoods effort ==
  * likelihood from efficiencies: write unittests for chi2
