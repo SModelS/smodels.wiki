@@ -29,7 +29,7 @@ from CMS is shown (blue), which coincides with
   1. The contour through \chi^2 = 2.71 corresponding to one degree of freedom and a one-sided 95% C.L. (orange, dashed);
   1. The confidence level computed from \chi^2 = 0.95 (pink, dotted).
 The expected exclusion contour from CMS is also shown (blue, dashed).
-In case no expected limits are present, it is assumed that the expected limit is equal to the observed upper limit. The contour through \chi^2=2.71 where a \chi^2 was computed using observed upper limits only is also shown (green, dashed line).
+In case no expected limits are present, it is assumed that the expected limit is equal to the observed upper limit. The contour through \chi^2 = 2.71 where a \chi^2 was computed using observed upper limits only is also shown (green, dashed line).
 {{attachment:chi2_cls.png | width=900}}
 
 The heat map below shows results with the \chi^2 computed using observed upper limits only:
