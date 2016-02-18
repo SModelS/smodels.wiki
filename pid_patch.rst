@@ -6,14 +6,22 @@ I here make an effort to write patch similar to Uschi's that could be used with 
 Example: currently the SModelS output for missing topologies is would look like this:
 
 ----------------------------------------------
+
 Missing topology: [[[W]],[[jet],[t,t],[higgs]]] 
+
 Weight: 3.30E-05 [pb]
 
+
 It would be nice if that could have the additional information on intermediate particle IDs:
+
 ----------------------------------------------
+
 Missing topology: [[[W]],[[jet],[t,t],[higgs]]] 
+
 Weight: 3.30E-05 [pb]
+
 Weights by pid: {(((1000001, 1000003), (1000021,), (1000024, 1000023), (1000022,)), ((1000024, 1000023), (1000022,))): 3.30E-05 [pb]}
+
 Sum of individual weights by pid: 3.30E-05 [pb]
 
 Furthermore, it is desirable to have xml output.
