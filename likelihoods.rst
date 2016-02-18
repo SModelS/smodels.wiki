@@ -1,4 +1,4 @@
-See also [[jory|ToDoList]] for likelihoods effort
+See also [[jory|ToDoList]] for likelihoods effort.
 
 == Likelihoods ==
 Currently two methods are being implemented to calculate likelihoods:
@@ -21,10 +21,29 @@ The program is implemented in smodels/tools/likelihoods.py , where a mean and st
 As a check, only when the upper limits can be recomputed from this mean and standard deviation a result (likelihood or \chi^2) is given. This is built into the program.
 There are also several unit tests written for this program.
 
-To show closure, the CMS analysis SUS-13012 was used which had provided both observed and expected upper limits.
-In this figure the upper limit for the T2 (squark production, with the squark decaying to a quark and LSP) from CMS is shown (blue), the upper limit 
+To show closure, the CMS analysis SUS-13012 was used which had provided both observed and expected upper limits: the contour from \chi^2 = 2.71 (corresponding to one degree of freedom and a one-sided 95% C.L.) is compared to the original limit contour from CMS.
+
+In this figure \chi^2 are shown for the T2 (squark production, with the squark decaying to a quark and LSP) simplified model.
+from CMS is shown (blue), which coincides with 
+  1. The contour obtained from SModelS results where theory/observed upper limit = 1 (red);
+  1. The contour through \chi^2 = 2.71 corresponding to one degree of freedom and a one-sided 95% C.L. (orange, dashed);
+  1. The confidence level computed from \chi^2 = 0.95 (pink, dotted).
+The expected exclusion contour from CMS is also shown (blue, dashed).
+In case no expected limits are present, it is assumed that the expected limit is equal to the observed upper limit. The contour through \chi^2=2.71 where a \chi^2 was computed using observed upper limits only is also shown (green, dashed line).
+{{attachment:chi2_cls.pdf}}
+
+The heat map below shows results with the \chi^2 computed using observed upper limits only:
+[[attachment:mht_t2_chi2_obs_only.pdf]]
+
+See also http://phys.onmybike.nl/sonneveld_thesis_RWTHAachen.pdf.
+
+
 
 === Likelihoods from efficiencies ===
+
+With the above method for likelihoods from upper limits one could obtain Gaussian likelihoods and \chi^2 indirectly from efficiencies using the observed and expected upper limits that are computed from efficiencies.
+
+One can also directly compute likelihoods from efficiencies.
 Mathematical procedure for likelihoods from efficiencies: [[http://phys.onmybike.nl/likelihood_notes.pdf|meeting Vienna 2014-12-10]]
 
 Seems to give close upper limits for MHT analysis; however need more tests and other way to calculate upper limit from chi2 (chi2 is based on CLs+b instead of CLs).
