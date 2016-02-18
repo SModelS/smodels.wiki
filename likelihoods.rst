@@ -6,16 +6,23 @@ Currently two methods are being implemented to calculate likelihoods:
  1. From upper limits
  1. From efficiencies
 
-Both are intended for use to compute \chi^2 and which can then be used in fits. The first method seems not to yield satisfactory results. It misses parts of parameter space in exclusions which could lead to preferred fit regions that should not be there.
+Both are intended for use to compute \chi^2 and which can then be used in fits of (SUSY) models to show regions of interest.
 
-The second method needs efficiency maps (it is currently tested with CMS efficiencies from own database).
+Whereever results (upper limits or efficiencies) are not covering a part of the parameter space of a certain model, the \chi^2 drops and also shows a 'region of interest'.
+
+The first method has been fully developed, and can also be used for the second by using upper limits (observed and expected) computed from efficiencies.
 
 === Likelihoods from upper limits ===
-Mathematical procedure for likelihoods [[http://phys.onmybike.nl/likelihoods_ul.pdf|from upper limits]]
+A Gaussian likelihood is computed from an observed and an expected upper limit.
+The procedure is described in section 6.2 in [[http://phys.onmybike.nl/sonneveld_thesis_RWTHAachen.pdf|my phd thesis.]]
+This procedure is based on the one described in [[http://arxiv.org/abs/1202.3415|arxiv:1202.3415]].
 
-Based on [[http://arxiv.org/abs/1202.3415|arxiv:1202.3415]]
+The program is implemented in smodels/tools/likelihoods.py , where a mean and standard deviation for the Gaussian likelihood are computed from observed and expected upper limits.
+As a check, only when the upper limits can be recomputed from this mean and standard deviation a result (likelihood or \chi^2) is given. This is built into the program.
+There are also several unit tests written for this program.
 
-Not satisfactory because of weak exclusions in comparison with e.g. Atlas for e.g. cMSSM (with expected=observed upper limit): {{attachment:chi2_upperlimits.png||width="900"}}
+To show closure, the CMS analysis SUS-13012 was used which had provided both observed and expected upper limits.
+In this figure the upper limit for the T2 (squark production, with the squark decaying to a quark and LSP) from CMS is shown (blue), the upper limit 
 
 === Likelihoods from efficiencies ===
 Mathematical procedure for likelihoods from efficiencies: [[http://phys.onmybike.nl/likelihood_notes.pdf|meeting Vienna 2014-12-10]]
