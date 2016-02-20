@@ -31,6 +31,6 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
  * tried combinations of likelihoods for upper limit method. still missing areas in exclusion (weak exclusions).
  * compute the χ^2^ variable: unit tests and a recipe exist for this
  * compute the likelihood (Eq 3.21) for upper limit method
- * For upper limit method: simulate experiments, draws nb, ns, nobs from Poissonian distributions.  Produce "fake" experimental results, i.e. compute the 95% CL upper  limits (observed and expected), put that into our machinery, compute the  μ,,max,,, compute the χ^2^, compute the χ^2^ probability (see [[http://poisson:gauss@phys.onmybike.nl/fits/gaussian_approx.pdf|extensive document]] )
+ * For upper limit method: simulate experiments, draws nb, ns, nobs from Poissonian distributions.  Produce "fake" experimental results, i.e. compute the 95% CL upper  limits (observed and expected), put that into our machinery, compute the  μ,,max,,, compute the χ^2^, compute the χ^2^ probability (see [[http://phys.onmybike.nl/sonneveld_thesis_RWTHAachen.pdf|extensive document]] )
  * get gealistic values for s,b,nobs from the database
  * apply SModelS with likelihoods to the cMSSM, discuss the result in great detail
