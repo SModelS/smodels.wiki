@@ -4,7 +4,7 @@ http://phys.onmybike.nl
 
 Working on [[http://smodels.hephy.at/wiki/likelihoods|likelihoods]]
 
-Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PIDs patch]]
+Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PIDs SModelS v1.0.3 extension]]
 
 
 == TODO list for the likelihoods effort ==
