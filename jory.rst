@@ -13,7 +13,7 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
     * Get chi2, upper limit results for T1 and T2 over a range of masses in steps of 20 GeV
     * Show a heat map of the chi2 and contours for 
       1. the SModelS simplified model exclusion
-      1. chi2 = 2.71 corresponding to 95% CL
+      1. a value of chi2 corresponding to 95% CL
  * convert validation into unit test
  * prepare a patch for public version of SModelS
  * merge the git "likelihoods" branch with or add the module and unit test to develop or master
