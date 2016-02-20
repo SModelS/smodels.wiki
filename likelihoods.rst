@@ -35,7 +35,7 @@ In case no expected limits are present, it is assumed that the expected limit is
 The heat map below shows results with the \chi^2 computed using observed upper limits only:
 {{attachment:mht_t2_chi2_obs_only.png| width=900}}
 
-See also http://phys.onmybike.nl/sonneveld_thesis_RWTHAachen.pdf.
+See also [[http://phys.onmybike.nl/sonneveld_thesis_RWTHAachen.pdf|my phd thesis]].
 
 
 
@@ -49,4 +49,4 @@ Mathematical procedure for likelihoods from efficiencies: [[http://phys.onmybike
 Seems to give close upper limits for MHT analysis; however need more tests and other way to calculate upper limit from chi2 (chi2 is based on CLs+b instead of CLs).
 {{attachment:chi2_efficiencies.png||width="900"}}
 
-See also more [[http://poisson:gauss@phys.onmybike.nl/fits/gaussian_approx.pdf|extensive draft]] on likelihoods.
+See also a more elaborate description in  [[http://phys.onmybike.nl/sonneveld_thesis_RWTHAachen.pdf|my phd thesis]].
