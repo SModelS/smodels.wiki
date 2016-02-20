@@ -20,3 +20,7 @@ Weights by pid: {(((1000001, 1000003), (1000021,), (1000024, 1000023), (1000022,
 Sum of individual weights by pid: 3.30E-05 [pb]
 }}}
 Furthermore, it is desirable to have xml output.
+
+== TODO list ==
+  * write a unit test
+  * speed up process through carrying out pyslha only once
