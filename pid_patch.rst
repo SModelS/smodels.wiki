@@ -1,6 +1,6 @@
 Ideally, when a missing topology is given, one would like to know the intermediate particle IDs.
-This was implemented by Uschi in SModelS but is not yet publicly available.
-I here make an effort to write patch similar to Uschi's that could be used with the public version of SModelS.
+This was implemented in the developing version of SModelS but is not yet publicly available.
+I am creating a patch that could be used with the public version of SModelS.
 
 
 Example: currently the SModelS output for missing topologies is would look like this:
