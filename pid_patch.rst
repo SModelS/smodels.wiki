@@ -23,4 +23,4 @@ Furthermore, it is desirable to have xml output.
 
 == TODO list ==
   * write a unit test
-  * speed up process through carrying out pyslha only once
+  * speed up process by calling pyslha only once
