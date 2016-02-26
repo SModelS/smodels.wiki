@@ -1,5 +1,7 @@
 See also [[jory|ToDoList]] for likelihoods effort.
 
+For likelihoods from efficiencies, see [[llhdeff]].
+
 == Likelihoods ==
 Currently two methods are being implemented to calculate likelihoods:
 
