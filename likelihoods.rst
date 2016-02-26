@@ -33,6 +33,14 @@ The heat map below shows results with the \chi^2 computed using observed upper l
 See also [[http://phys.onmybike.nl/sonneveld_thesis_RWTHAachen.pdf|my phd thesis]].
 
 === Validation in SModelS develop branch (February 2016) ===
+Below are validations for the T1 simplified model in the developing version of SModelS for four analyses with efficiency results.
+Note that the purple and red solid lines should coincide if the \chi^2 is to give the same limit as the ratio ('R'-value) from SModelS.
+The blue dashed line (using expected limits from SModelS) and the magenta dashed line (a \chi^2 computed with only observed upper limits showing the error when no expected limits are available) are not expected to agree.
+{{attachment:t1_chi2_validation_eff_ATLAS-CONF-2013-054.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ATLAS-CONF-2013-047.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ATLAS-SUSY-2013-02.png|width=600}}
+{{attachment:t1_chi2_validation_eff_CMS-SUS-13-012.png|width=600}}
+
 Below are validations for the T1 simplified model in the developing version of SModelS using the result with the largest ratio (theory/observed upper limit) for efficiency results (top), efficiency and upper limit results (middle), and upper limit results only (bottom).
 {{attachment:t1_chi2_validation.png| width=600}}
 {{attachment:t1_chi2_validation_ul_and_eff.png| width=600}}
