@@ -35,3 +35,5 @@ See also [[http://phys.onmybike.nl/sonneveld_thesis_RWTHAachen.pdf|my phd thesis
 === Validation in SModelS develop branch (February 2016) ===
 Below are validations for the T1 simplified model in the developing version of SModelS using the result with the largest ratio (theory/observed upper limit) for efficiency results (top), efficiency and upper limit results (middle), and upper limit results only (bottom).
 {{attachment:t1_chi2_validation.png| width=600}}
+{{attachment:t1_chi2_validation_ul_and_eff.png| width=600}}
+{{attachment:t1_chi2_validation_ul.png| width=600}}
