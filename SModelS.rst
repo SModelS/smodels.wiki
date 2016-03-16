@@ -6,11 +6,11 @@
 Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Michael Traub, Wolfgang Waltenberger
 
 ------
-||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">Wed Mar 17: SModelS v1.0.3 is now available for download: ||<style="&quot;border:none; &quot;">[[http://smodels.hephy.at/cgi-bin/download.py?version=1.0.3|smodels-v1.0.3.tgz]] ||
+||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">Wed Mar 16 2016: SModelS v1.0.4 is now available for download: ||<style="&quot;border:none; &quot;">[[http://smodels.hephy.at/cgi-bin/download.py?version=1.0.4|smodels-v1.0.4.tgz]] ||
 
  * Release notes are available [[http://smodels.hephy.at/downloads/ReleaseNotes|here]].
  * A quick user guide is available as  [[http://arxiv.org/abs/arXiv:1412.1745|arXiv:1412.1745]]
- * A more detailed documentation is available in the  [[http://smodels.hephy.at/docs/v1.0.3/manual/build/html/|online Manual v1.0.3]]
+ * A more detailed documentation is available in the  [[http://smodels.hephy.at/docs/v1.0.4/manual/build/html/|online Manual v1.0.4]]
  * known problems are listed [[#knownissues|here]]
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
