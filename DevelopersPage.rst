@@ -2,6 +2,7 @@
 <<LockedPage()>>
 
 = Current =
+ * SModelsFestIII
  * http://smodels.hephy.at/online/recipes.py a developing list of python recipes on how to use SModelS.
  * KnownIssuesWithExternalTools issues in the tools we use that we know about (and that affect smodels)
  * ToDoList  things to do for SModelS 1.0 and later
