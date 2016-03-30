@@ -4,6 +4,8 @@
 = SModelS Fest IV =
 '''May 9 - 13, 2016, Vienna'''
 
+'''Participants''': Federico, Suchita, Wolfgang, Andre, Uschi, Jory, Sabine(?)
+
 '''Venue''':
 
  * We will meet at [[ https://goo.gl/maps/3EHbc8gpfrs | Wohllebengasse 12-14, second floor ]].
