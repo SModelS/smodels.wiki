@@ -22,6 +22,7 @@
   * What about fastlim results?
   * What about homegrown results?
  * Publication for v1.1: which physics scenario?
+ * Interpolation regular grid versus irregular grid?
  * What more?
 
 
