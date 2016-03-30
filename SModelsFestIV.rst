@@ -1,18 +1,18 @@
 # acl +DeveloperGroup:read,write,revert -All:write Default
 
-= SModelS Fest III =
-'''May 9 - 13, Vienna'''
+= SModelS Fest IV =
+'''May 9 - 13, 2016, Vienna'''
 
 '''Venue''':
 
- * Throughout the week we will use the library, and, if needed, office space at the institute. Information about the [[http://www.hephy.at/en/institute/location/|location]] and [[http://www.hephy.at/en/institute/location/how-to-reach-us/|how to get there]] can be found on [[http://www.hephy.at|www.hephy.at]] . We will also have our coffee breaks at the institute. FIXME, or maybe at WLG?
+ * We will meet at Wohllebengasse 12-14, second floor, see [[ https://goo.gl/maps/3EHbc8gpfrs | this map ]].
+ * My phone number is +43 650 3376466
 
 '''Social events''':
 
- * I am thinking of 
- * We have reserved for a common dinner on Wednesday evening at 19:30 in a restaurant close to the institute (Waldviertlerhof, Schönbrunnerstrasse 20, 1050 Wien)
-
-An overview of the locations mentioned above can be found [[https://maps.google.com/maps/ms?ie=UTF&msa=0&msid=216936291460109491352.0004eca2cd7bc7c547c2e|on this map]] .
+ * Let's have a dinner on wednesday, May 11th, FIXME where?
+ * I would like to invite you to my place on monday, 9th may, [[ https://goo.gl/maps/cozfULKjRSs | Margaretenstraße 2-4 / 9 ]].
+   Ring at "UNS" (bottommost doorbell)
 
 '''Topics''':
  * SModelS v1.1: What do we release, and when? LHCP goes in v1.1 or v1.2?
