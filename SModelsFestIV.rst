@@ -18,15 +18,21 @@
    Ring at "UNS" (bottommost doorbell)
 
 '''Topics''':
- * SModelS v1.1: What do we release, and when? LHCP goes in v1.1 or v1.2?
+ * SModelS v1.1: What do we release, and when? 
+  * HSCP goes in v1.1 or v1.2?
+  * What is missing for release? (database, manual, physics scenario,...)
  * Database: what do we release? 
   * The binary database (light version or full version?) or text database? 
   * How much transparency?
   * What about fastlim results?
   * What about homegrown results?
+  * What about the GUI version?
  * Publication for v1.1: which physics scenario?
  * Interpolation regular grid versus irregular grid?
  * What more?
+ * Version v1.2 (Andre): 
+  * Particle class
+  * Flexibility for new constraints (HSCP, R-Parity violation, resonances?)
 
 
 See you soon in Vienna!
