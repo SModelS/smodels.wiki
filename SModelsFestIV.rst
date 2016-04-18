@@ -27,7 +27,7 @@
   * How much transparency?
   * What about fastlim results?
   * What about homegrown results?
-  * What about the GUI version?
+  * What about the GUI?
  * Publication for v1.1: which physics scenario?
  * Interpolation regular grid versus irregular grid?
  * What more?
