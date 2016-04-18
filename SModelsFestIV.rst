@@ -8,7 +8,7 @@
 
 '''Venue''':
 
- * We will meet at [[ https://goo.gl/maps/3EHbc8gpfrs | Wohllebengasse 12-14, second floor ]].
+ * We will meet at [[ https://goo.gl/maps/3EHbc8gpfrs | Wohllebengasse 12-14, second floor, 2A03 ]].
  * My phone number is +43 650 3376466
 
 '''Social events''':
