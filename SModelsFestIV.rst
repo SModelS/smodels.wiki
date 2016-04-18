@@ -19,8 +19,8 @@
 
 '''Topics''':
  * SModelS v1.1: What do we release, and when? 
-  * HSCP goes in v1.1 or v1.2?
-  * Likelihoods and chi2s go into v1.1?
+  * Does support for HSCP go into v1.1 or v1.2?
+  * Will Likelihoods and chi2 values make it into v1.1?
   * What is missing for release? (database, manual, physics scenario,...)
  * Database: what do we release? 
   * The binary database (light version or full version?) or text database? 
