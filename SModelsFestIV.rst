@@ -32,9 +32,9 @@
  * Publication for v1.1: which physics scenario? ATLAS pMSSM points?
  * Interpolation: regular grid versus irregular grid?
  * What more?
- * Version v1.2 (Andre): 
+ * Ideas/projects for version v1.2:
   * Particle class
   * Flexibility for new constraints (HSCP, R-Parity violation, resonances?)
-
+  * More complex likelihoods with 1-sigma bands on upper limits?
 
 See you soon in Vienna!
