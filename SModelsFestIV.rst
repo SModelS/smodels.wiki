@@ -29,7 +29,7 @@
   * What about homegrown results?
   * What about the GUI?
  * Publication for v1.1: which physics scenario?
- * Interpolation regular grid versus irregular grid?
+ * Interpolation: regular grid versus irregular grid?
  * What more?
  * Version v1.2 (Andre): 
   * Particle class
