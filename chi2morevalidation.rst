@@ -2,8 +2,14 @@
 
 It was proposed to look into the 'islands' that showed up in exclusions derived from chi2 numbers.
 Two studies were proposed:
-1. plot only chi2 results where fluctations relative to the background were small and sufficient number of events (>10) existed;
-2. change the value of drawing an exclusion line for theory/observed upper limit from 1 to a lower value to see if that coincides with the chi2 islands.
+  1. plot only chi2 results where fluctations relative to the background were small and sufficient number of events (>10) existed;
+  1. change the value of drawing an exclusion line for theory/observed upper limit from 1 to a lower value to see if that coincides with the chi2 islands.
+
+For first results, see below.
+This needs further investigation:
+  1. chi2 results where only fluctuations relative to background were small;
+  1. chi2 results where only a sufficient number of events was present;
+  1. ratios inside islands (no restrictions on chi2).
 
 
 === Results for only small fluctuations and sufficient number of data events ===
