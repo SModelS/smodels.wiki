@@ -13,7 +13,7 @@
 
 '''Social events''':
 
- * Let's have a dinner on tuesday, May 10th, at the Donauturm (reminder: we need to reserve!)
+ * Let's have dinner together on tuesday, May 10th, at the Donauturm (reminder: we need to reserve!)
  * I would like to invite you to my place on thursday, May 12th, [[ https://goo.gl/maps/cozfULKjRSs | Margaretenstraße 2-4 / 9 ]].
    Ring at "UNS" (bottommost doorbell)
 
