@@ -5,8 +5,8 @@ Two studies were proposed:
   1. plot only chi2 results where fluctations relative to the background were small and sufficient number of events (>10) existed;
   1. change the value of drawing an exclusion line for theory/observed upper limit from 1 to a lower value to see if that coincides with the chi2 islands.
 
-For first results, see below.
-This needs further investigation:
+For first results, see below. Many points were not passing the criteria of small fluctuations, large number of observed events.
+The island still present indeed has higher ratios than other points around it, but this needs more clarity. In particular, it would be interesting to see:
   1. chi2 results where only fluctuations relative to background were small;
   1. chi2 results where only a sufficient number of events was present;
   1. ratios inside islands (no restrictions on chi2).
