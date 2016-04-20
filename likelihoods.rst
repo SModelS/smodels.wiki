@@ -2,6 +2,8 @@ See also [[jory|ToDoList]] for likelihoods effort.
 
 For likelihoods from efficiencies, see [[llhdeff]].
 
+See also [[chi2morevalidation]] for further studies of the validation in SModelS develop branch shown below.
+
 This module is intended for use to compute \chi^2 and which can then be used in fits of (SUSY) models to show regions of interest.
 
 Whereever results (upper limits or efficiencies) are not covering a part of the parameter space of a certain model, the \chi^2 drops and also shows a 'region of interest'.
@@ -32,7 +34,7 @@ The heat map below shows results with the \chi^2 computed using observed upper l
 
 See also [[http://phys.onmybike.nl/sonneveld_thesis_RWTHAachen.pdf|my phd thesis]].
 
-See also [[chi2morevalidation]] for further studies of the validation in SModelS develop branch shown below.
+
 
 === Validation in SModelS develop branch (February 2016) ===
 Below are validations for the T1 simplified model in the developing version of SModelS for four analyses with efficiency results.
