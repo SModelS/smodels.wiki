@@ -27,6 +27,7 @@
   * The binary database (light version or full version?) or text database? 
   * How much transparency?
   * What about fastlim results?
+  * Checkmate?
   * What about homegrown results?
   * What about the GUI?
  * Publication for v1.1: which physics scenario? ATLAS pMSSM points?
