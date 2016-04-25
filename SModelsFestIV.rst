@@ -30,6 +30,7 @@
   * Checkmate?
   * What about homegrown results?
   * What about the GUI?
+  * Include the hepdata version number in smodels-database?
  * Publication for v1.1: which physics scenario? ATLAS pMSSM points?
  * Interpolation: regular grid versus irregular grid?
  * What more?
