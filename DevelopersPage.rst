@@ -29,6 +29,7 @@
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
  * ListOfAnalyses
  * DatabaseMaintenance
+ * DatabaseMaintenance_test
  * [[TenSins|Ten Sins in SmodelS]]
 
 == Software development ==
