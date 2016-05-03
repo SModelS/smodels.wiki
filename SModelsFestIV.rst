@@ -9,13 +9,12 @@
 '''Venue''':
 
  * We will meet at [[ https://goo.gl/maps/3EHbc8gpfrs | Wohllebengasse 12-14, second floor, 2A03 ]].
- * W. Walternberger phone number is +43 650 3376466
+ * Wolfgang W's phone number is +43 650 3376466
 
 '''Social events''':
 
  * Let's have dinner together on Thursday, May 12th, at the Donauturm at 18:30 (Reserved for seven people!)
- * W. Waltenberger would like to invite you for dinner on thursday, May 12th, [[ https://goo.gl/maps/cozfULKjRSs | Margaretenstraße 2-4 / 9 ]].
-   Ring at "UNS" (bottommost doorbell)
+ * Wolfgang W would like to invite you for dinner on thursday, May 12th, [[ https://goo.gl/maps/cozfULKjRSs | Margaretenstraße 2-4 / 9 ]]. Ring at "UNS" (bottommost doorbell)
 
 '''Topics''':
  * SModelS v1.1: What do we release, and when? 
