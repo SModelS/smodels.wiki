@@ -38,6 +38,6 @@
   * Particle class
   * Flexibility for new constraints (HSCP, R-Parity violation, resonances?)
   * More complex likelihoods with 1-sigma bands on upper limits?
- * Clean up of the SModelS webpage and creation of online database
+ * Clean up of the SModelS twiki and creation of online database
 
 See you soon in Vienna!
