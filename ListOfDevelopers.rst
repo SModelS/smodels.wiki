@@ -10,7 +10,7 @@
 || Michael Krämer || RWTH, Stanford || Theory || || ||
 || Suchita Kulkarni || LPSC, HEPHY || Theory, and Everything Else || founding member || ||
 || Uschi Laa || HEPHY, LPSC || Theory, Kernel Development, SUSY-beyond-pMSSM || founding member || ||
-|| Alexander Leopold || HEPHY || Database || || ||
+|| Alexander Leopold || HEPHY || Database || || ?? ||
 || Andre Lessa || Sao Paolo || Theory, Kernel Development, HCSP, ... || founding member ||  ||
 || Vroni Magerl || HEPHY || Database, pMSSM || || June 2015 ||
 || Wolfi Magerl || HEPHY || IT, Kernel Development || founding member || January 2016 ||
