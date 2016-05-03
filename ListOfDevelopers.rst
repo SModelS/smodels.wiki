@@ -3,7 +3,7 @@
 = (Exhaustive) List of SModelS developers =
 
 || '''Name''' || '''Affiliation''' || '''Fields''' || '''Started with SModelS''' || '''Left SModelS''' ||
-|| Federico Ambrogi || HEPHY || statistics || november 2014 || ||
+|| Federico Ambrogi || HEPHY || Efficiency maps development || november 2014 || ||
 || Lisa Edelhäuser || RWTH || UEDs || || ?? ||
 || Jan Heisig || RWTH || Kinematic Studies, HCSP || || ||
 || Sabine Kraml || LPSC || Theory || founding member || ||
