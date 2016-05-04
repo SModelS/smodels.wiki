@@ -14,8 +14,8 @@
 '''Social events''':
 
  * The institute invites you for dinner together on thursday, May 12th, at the Donauturm at 18:30 (Reserved for seven people!)
- * Suchita invites all of us over to her place on on saturday, May 14th. 
- * Wolfgang W would like to invite you for dinner on thursday, May 12th, [[ https://goo.gl/maps/cozfULKjRSs | Margaretenstraße 2-4 / 9 ]]. Ring at "UNS" (bottommost doorbell)
+ * Suchita invites all of us over to her place on on saturday, May 14th. Pizza is on you, we buy them nextdoor. Drinks are on Suchita. The address is: 
+ * Wolfgang W would like to invite you for dinner on tuesday, May 10th, [[ https://goo.gl/maps/cozfULKjRSs | Margaretenstraße 2-4 / 9 ]]. Ring at "UNS" (bottommost doorbell)
 
 '''Topics''':
  * SModelS v1.1: What do we release, and when? 
