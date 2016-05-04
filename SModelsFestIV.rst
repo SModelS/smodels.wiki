@@ -13,7 +13,8 @@
 
 '''Social events''':
 
- * Let's have dinner together on Thursday, May 12th, at the Donauturm at 18:30 (Reserved for seven people!)
+ * The institute invites you for dinner together on thursday, May 12th, at the Donauturm at 18:30 (Reserved for seven people!)
+ * Suchita invites all of us over to her place on on saturday, May 14th. 
  * Wolfgang W would like to invite you for dinner on thursday, May 12th, [[ https://goo.gl/maps/cozfULKjRSs | Margaretenstraße 2-4 / 9 ]]. Ring at "UNS" (bottommost doorbell)
 
 '''Topics''':
