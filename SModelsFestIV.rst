@@ -8,8 +8,8 @@
 
 '''Venue''':
 
- * We will meet at [[ https://goo.gl/maps/3EHbc8gpfrs | Wohllebengasse 12-14, second floor, 2A03 ]].
- * Wolfgang W's phone number is +43 650 3376466
+ * We will meet at [[ https://goo.gl/maps/3EHbc8gpfrs | Wohllebengasse 12-14, second floor, 2A03 ]]. Ring at hephy. If nobody opens, call Suchita.
+ * Wolfgang W's phone number is +43 650 3376466, Suchi's is  +43 660 7210884.
 
 '''Social events''':
 
