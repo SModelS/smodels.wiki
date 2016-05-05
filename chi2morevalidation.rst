@@ -1,6 +1,6 @@
 == Further validation of chi2 method in SModelS Develop branch ==
 
-It was proposed to look into the 'islands' that showed up in exclusions derived from chi2 numbers.
+It was proposed to look into the 'islands' that showed up in exclusions derived from chi2 numbers: see [[likelihoods]].
 Two studies were proposed:
   1. plot only chi2 results where fluctations relative to the background were small and sufficient number of events (>10) existed;
   1. change the value of drawing an exclusion line for theory/observed upper limit from 1 to a lower value to see if that coincides with the chi2 islands.
