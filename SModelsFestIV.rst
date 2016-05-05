@@ -8,8 +8,8 @@
 
 '''Venue''':
 
- * We will meet at [[ https://goo.gl/maps/3EHbc8gpfrs | Wohllebengasse 12-14, second floor, 2A03 ]]. The easiest way to reach our place is to go to the metro station "Karlsplatz",
-and walk from there past the Karlskirche. When you arrive at Wohllebengasse 12-14, ring at "hephy". If nobody opens, call Suchita.
+ * We will meet at [[ https://goo.gl/maps/3EHbc8gpfrs | Wohllebengasse 12-14, second floor, 2A03 ]]. The easiest way to reach our place is to arrive at the metro station "Karlsplatz",
+and then walk from there past the Karlskirche. When you arrive at Wohllebengasse 12-14, ring at "hephy". If nobody opens, call Suchita.
  * Wolfgang W's phone number is +43 650 3376466, Suchi's is  +43 660 7210884.
  * Please make sure you have an eduroam account.
 
