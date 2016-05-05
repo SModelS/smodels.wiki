@@ -2,15 +2,15 @@ Here different curves through different ratios of (theory)/(observed UL) are sho
 See also the main page on [[likelihoods]] and [[chi2morevalidation]].
 
 == Curve through R = 0.3 ==
-{{attachment:t1_chi2_validation_eff_ATLAS-CONF-2013-047_excl_ratio03.png.png|width=600}}
-{{attachment:t1_chi2_validation_eff_ATLAS-SUSY-2013-02_excl_ratio03.png.png|width=600}}
-{{attachment:t1_chi2_validation_eff_CMS-SUS-13-012_excl_ratio03.png.png|width=600}}
-{{attachment:t1_chi2_validation_eff_ATLAS-CONF-2013-054_excl_ratio03.png.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ATLAS-CONF-2013-047_excl_ratio03.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ATLAS-SUSY-2013-02_excl_ratio03.png|width=600}}
+{{attachment:t1_chi2_validation_eff_CMS-SUS-13-012_excl_ratio03.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ATLAS-CONF-2013-054_excl_ratio03.png|width=600}}
 
 == Curve through R = 0.2 ==
-{{attachment:t1_chi2_validation_eff_ATLAS-CONF-2013-047_excl_ratio02.png.png|width=600}}
-{{attachment:t1_chi2_validation_eff_ATLAS-SUSY-2013-02_excl_ratio02.png.png|width=600}}
-{{attachment:t1_chi2_validation_eff_CMS-SUS-13-012_excl_ratio02.png.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ATLAS-CONF-2013-047_excl_ratio02.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ATLAS-SUSY-2013-02_excl_ratio02.png|width=600}}
+{{attachment:t1_chi2_validation_eff_CMS-SUS-13-012_excl_ratio02.png|width=600}}
 
 == Curve through R = 0.1 ==
 {{attachment:t1_chi2_validation_eff_ATLAS-CONF-2013-047_excl_ratio01.png.png|width=600}}
@@ -18,9 +18,9 @@ See also the main page on [[likelihoods]] and [[chi2morevalidation]].
 {{attachment:t1_chi2_validation_eff_CMS-SUS-13-012_excl_ratio01.png.png|width=600}}
 
 == Curve through R = 0.4 ==
-{{attachment:t1_chi2_validation_eff_ATLAS-CONF-2013-047_excl_ratio01.png|width=600}}
-{{attachment:t1_chi2_validation_eff_ATLAS-SUSY-2013-02_excl_ratio01.png|width=600}}
-{{attachment:t1_chi2_validation_eff_CMS-SUS-13-012_excl_ratio01.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ATLAS-CONF-2013-047_excl_ratio04.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ATLAS-SUSY-2013-02_excl_ratio04.png|width=600}}
+{{attachment:t1_chi2_validation_eff_CMS-SUS-13-012_excl_ratio04.png|width=600}}
 
 
 == Curve through R = 0.5 ==
