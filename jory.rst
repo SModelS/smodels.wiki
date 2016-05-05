@@ -9,16 +9,9 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
 
 == TODO list for the likelihoods effort ==
 === Current ===
- * make a few validation plots for likelihoods from upper limits in smodels-develop:
-    * Get chi2, upper limit results for T1 and T2 over a range of masses in steps of 20 GeV
-    * Show a heat map of the chi2 and contours for 
-      1. the SModelS simplified model exclusion
-      1. a value of chi2 corresponding to 95% CL
- * convert validation into unit test
- * prepare a patch for public version of SModelS
- * merge the git "likelihoods" branch with or add the module and unit test to develop or master
 
 === More ideas ===
+ * incorporate errors from luminosity, upper limits, theory cross section
  * try combinations of likelihoods for efficiency method
  * likelihood from efficiencies: write unittests for chi2
  * create likelihood objects for the "Bayesian priors" given in the fittino paper (Table 2 in arXiv:1204.4199)
@@ -26,6 +19,14 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
  * ideally, if the experiments also published the "+-1 sigma_experiment" upper limits, we could also take into account the nuisances. Unfortunately they don't.
 
 == Done ==
+ * make a few validation plots for likelihoods from upper limits in smodels-develop:
+    * Get chi2, upper limit results for T1 and T2 over a range of masses in steps of 20 GeV
+    * Show a heat map of the chi2 and contours for 
+      1. the SModelS simplified model exclusion
+      1. a value of chi2 corresponding to 95% CL see below and [[chi2morevalidation]]
+ * convert validation into unit test [[in develop]]
+ * prepare a patch for public version of SModelS -- deprecated (in develop now)
+ * merge the git "likelihoods" branch with or add the module and unit test to develop or master
  * document our mathematical procedure with latex: [[http://phys.onmybike.nl/likelihoods_ul.pdf|from upper limits]], from efficiencies: [[http://phys.onmybike.nl/likelihood_notes.pdf|meeting Vienna 2014-12-10]]
  * closure test: start from a 95% CL upper limit on the xsec, compute chi2,  compute L, compute the 95% CL upper limit again. Compare. Assume that  observed == expected. Implementation: chi2 function will not return the mean of the Gaussian approximation for the chi2 unless closure holds.
  * tried combinations of likelihoods for upper limit method. still missing areas in exclusion (weak exclusions).
