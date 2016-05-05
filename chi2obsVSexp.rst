@@ -10,5 +10,5 @@ This can lead to differences between the contours through
 
 {{attachment:t1_chi2_validation_eff_expVS_obs_ATLAS-CONF-2013-047.png|width=600}}
 {{attachment:t1_chi2_validation_eff_expVS_obs_ATLAS-SUSY-2013-02.png|width=600}}
-{{attachment:t1_chi2_validation_eff_expVS_obs_ATLAS-CONF-2013-054.png|width=600}}
 {{attachment:t1_chi2_validation_eff_expVS_obs_CMS-SUS-13-012.png|width=600}}
+{{attachment:t1_chi2_validation_eff_expVS_obs_ATLAS-CONF-2013-054.png|width=600}}
