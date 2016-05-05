@@ -3,7 +3,7 @@
 
 It was proposed to look into the 'islands' that showed up in exclusions derived from chi2 numbers: see [[likelihoods]].
 
-It seems that this comes from a larger difference between the expected and observed upper limits: [[chi2obsVSexpected]].
+It seems that this comes from a larger difference between the expected and observed upper limits: [[chi2obsVSexp]].
 
 Two other studies were proposed:
   1. plot only chi2 results where fluctations relative to the background were small and sufficient number of events (>10) existed;
