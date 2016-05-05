@@ -2,11 +2,15 @@ See also [[jory|ToDoList]] for likelihoods effort.
 
 For likelihoods from efficiencies, see [[llhdeff]].
 
-See also [[chi2morevalidation]] for further studies of the validation in SModelS develop branch shown below.
+
+See also [[chi2morevalidation]], [[chi2altratios]] (earlier suggested studies) and [[chi2expVSobs]] (possible explanation for the 'islands') for further studies of the validation in SModelS develop branch shown below.
+
 
 This module is intended for use to compute \chi^2 and which can then be used in fits of (SUSY) models to show regions of interest.
 
 Whereever results (upper limits or efficiencies) are not covering a part of the parameter space of a certain model, the \chi^2 drops and also shows a 'region of interest'.
+
+See also {{attachment:llhd.pdf}}
 
 Attached are recipes for
   * Computing a chi2 from upper limits in the database: [[attachment:recipe_chi2_upperlimit.ipynb]]
