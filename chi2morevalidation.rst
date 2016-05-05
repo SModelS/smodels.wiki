@@ -1,13 +1,19 @@
 == Further validation of chi2 method in SModelS Develop branch ==
 
+
 It was proposed to look into the 'islands' that showed up in exclusions derived from chi2 numbers: see [[likelihoods]].
-Two studies were proposed:
+It seems that this comes from a larger difference between the expected and observed upper limits: [[chi2obsVSexpected]].
+
+Two other studies were proposed:
   1. plot only chi2 results where fluctations relative to the background were small and sufficient number of events (>10) existed;
   1. change the value of drawing an exclusion line for theory/observed upper limit from 1 to a lower value to see if that coincides with the chi2 islands.
 
 For lines through different ratios of theory/observed upper limit see [[chi2altratios]].
+For conservative plots (the first point above) see below.
+
 
 === Results for only small fluctuations and sufficient number of data events ===
+See also [[attachment:llhd.pdf]].
 For estimating fluctuations compared to the background and the number of data events the computed mean and standard deviation (mean, std) used for the Gaussian approximation are used.
 Small fluctuations compared to background is defined as:
 
