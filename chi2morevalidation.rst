@@ -41,6 +41,14 @@ because std = sqrt(nobs)/lumi by construction.
 
 Note that the purple and red solid lines should coincide if the \chi^2 is to give the same limit as the ratio ('R'-value) from SModelS.
 The blue dashed line (using expected limits from SModelS) and the magenta dashed line (a \chi^2 computed with only observed upper limits showing the error when no expected limits are available) are not expected to agree.
+{{attachment:t1_chi2_validation_eff_ratios_small_fluctATLAS-CONF-2013-054.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ratios_small_fluctATLAS-CONF-2013-047.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ratios_small_fluctATLAS-SUSY-2013-02.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ratios_small_fluctCMS-SUS-13-012.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ratios_large_nobsATLAS-CONF-2013-054.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ratios_large_nobsATLAS-CONF-2013-047.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ratios_large_nobsATLAS-SUSY-2013-02.png|width=600}}
+{{attachment:t1_chi2_validation_eff_ratios_large_nobsCMS-SUS-13-012.png|width=600}}
 {{attachment:t1_chi2_validation_eff_ratios_valid_gaussATLAS-CONF-2013-054.png|width=600}}
 {{attachment:t1_chi2_validation_eff_ratios_valid_gaussATLAS-CONF-2013-047.png|width=600}}
 {{attachment:t1_chi2_validation_eff_ratios_valid_gaussATLAS-SUSY-2013-02.png|width=600}}
