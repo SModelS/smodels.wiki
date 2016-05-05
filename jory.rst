@@ -9,8 +9,7 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
 
 == TODO list for the likelihoods effort ==
 === Current ===
- * Looking into 'islands' produced with chi2 method
-   Show difference expected and observed upper limits
+
 
 === More ideas ===
  * incorporate errors from luminosity, upper limits, theory cross section
@@ -21,6 +20,8 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
  * ideally, if the experiments also published the "+-1 sigma_experiment" upper limits, we could also take into account the nuisances. Unfortunately they don't.
 
 == Done ==
+ * Looking into 'islands' produced with chi2 method
+   Showed difference expected and observed upper limits: [[chi2obsVSexp]]
  * make a few validation plots for likelihoods from upper limits in smodels-develop:
     * Get chi2, upper limit results for T1 and T2 over a range of masses in steps of 20 GeV
     * Show a heat map of the chi2 and contours for 
