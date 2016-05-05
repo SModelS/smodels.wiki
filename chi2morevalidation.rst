@@ -5,16 +5,7 @@ Two studies were proposed:
   1. plot only chi2 results where fluctations relative to the background were small and sufficient number of events (>10) existed;
   1. change the value of drawing an exclusion line for theory/observed upper limit from 1 to a lower value to see if that coincides with the chi2 islands.
 
-==== Results ====
-For first results, see below. Many points were not passing the criteria of small fluctuations, large number of observed events.
-One island still present indeed has higher ratios than other points around it, but not both. 
-
-==== ToDo ====
-It would be interesting to see:
-  1. chi2 results where only fluctuations relative to background were small;
-  1. chi2 results where only a sufficient number of events was present;
-  1. ratios inside islands (no restrictions on chi2).
-
+For lines through different ratios of theory/observed upper limit see [[chi2altratios]].
 
 === Results for only small fluctuations and sufficient number of data events ===
 For estimating fluctuations compared to the background and the number of data events the computed mean and standard deviation (mean, std) used for the Gaussian approximation are used.
