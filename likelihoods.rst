@@ -8,6 +8,11 @@ This module is intended for use to compute \chi^2 and which can then be used in 
 
 Whereever results (upper limits or efficiencies) are not covering a part of the parameter space of a certain model, the \chi^2 drops and also shows a 'region of interest'.
 
+Attached are recipes for
+  * Computing a chi2 from upper limits in the database: [[attachment:recipe_chi2_upperlimit.ipynb]]
+  * Computing a chi2 from upper limits from efficiency map results in the database: [[attachment:recipe_chi2_efficiencymap_upperlimits.ipynb]]
+  * Drawing the likelihood used for computing a chi2 and obtaining UL back from the likelihood: [[attachment:method_chi2_from_upper_limits.ipynb]].
+    The latter is always used as a check -- when the UL cannot be obtained back from the likelihood no chi2 will be given.
 
 === Likelihoods from upper limits ===
 A Gaussian likelihood is computed from an observed and an expected upper limit.
