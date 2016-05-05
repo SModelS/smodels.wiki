@@ -18,6 +18,7 @@ and walk from there past the Karlskirche. When you arrive at Wohllebengasse 12-1
  * The institute invites you for dinner together on thursday, May 12th, at the Donauturm at 18:30 (Reserved for seven people!)
  * Suchita invites all of us over to her place on on saturday, May 14th. Pizza is on you, we buy them nextdoor. Drinks are on Suchita. The address is: 
  * Wolfgang W would like to invite you for dinner on tuesday, May 10th, [[ https://goo.gl/maps/cozfULKjRSs | Margaretenstraße 2-4 / 9 ]]. Ring at "UNS" (bottommost doorbell)
+ * Of course, also ex-smodels members are invited to our social events.
 
 '''Topics''':
  * SModelS v1.1: What do we release, and when? 
