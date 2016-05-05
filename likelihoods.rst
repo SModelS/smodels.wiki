@@ -11,7 +11,7 @@ Whereever results (upper limits or efficiencies) are not covering a part of the 
 Attached are recipes for
   * Computing a chi2 from upper limits in the database: [[attachment:recipe_chi2_upperlimit.ipynb]]
   * Computing a chi2 from upper limits from efficiency map results in the database: [[attachment:recipe_chi2_efficiencymap_upperlimits.ipynb]]
-  * Drawing the likelihood used for computing a chi2 and obtaining UL back from the likelihood: [[attachment:method_chi2_from_upper_limits.ipynb]].
+  * Drawing the likelihood used for computing a chi2 and obtaining UL back from the likelihood: [[attachment:method_chi2_from_upper_limits.ipynb]]
     The latter is always used as a check -- when the UL cannot be obtained back from the likelihood no chi2 will be given.
 
 === Likelihoods from upper limits ===
