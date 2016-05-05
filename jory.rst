@@ -9,6 +9,8 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
 
 == TODO list for the likelihoods effort ==
 === Current ===
+ * Looking into 'islands' produced with chi2 method
+   Show difference expected and observed upper limits
 
 === More ideas ===
  * incorporate errors from luminosity, upper limits, theory cross section
