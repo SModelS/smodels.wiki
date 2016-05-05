@@ -1,4 +1,4 @@
-(( Go back to [[jory]] | Go to [[morechi2validation]] | Go to [[likelihoods]] ))
+(( Go back to [[jory]] | [[chi2morevalidation]] | [[likelihoods]] ))
 
 The so-called islands that arise in drawing a contour through chi2=2.71 arise for larger differences between the observed and expected upper limits.
 
