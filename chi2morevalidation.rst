@@ -2,6 +2,7 @@
 
 
 It was proposed to look into the 'islands' that showed up in exclusions derived from chi2 numbers: see [[likelihoods]].
+
 It seems that this comes from a larger difference between the expected and observed upper limits: [[chi2obsVSexpected]].
 
 Two other studies were proposed:
@@ -14,6 +15,7 @@ For conservative plots (the first point above) see below.
 
 === Results for only small fluctuations and sufficient number of data events ===
 See also [[attachment:llhd.pdf]].
+
 For estimating fluctuations compared to the background and the number of data events the computed mean and standard deviation (mean, std) used for the Gaussian approximation are used.
 Small fluctuations compared to background is defined as:
 
