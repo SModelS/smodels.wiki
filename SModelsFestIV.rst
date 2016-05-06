@@ -42,5 +42,6 @@ and then walk from there past the Karlskirche. When you arrive at Wohllebengasse
   * Flexibility for new constraints (HSCP, R-Parity violation, resonances?)
   * More complex likelihoods with 1-sigma bands on upper limits?
  * Clean up of the SModelS twiki and creation of online database
+ * How to deal with unit tests (.py versus .ipynb)
 
 See you soon in Vienna!
