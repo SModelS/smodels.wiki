@@ -46,7 +46,7 @@ and then walk from there past the Karlskirche. When you arrive at Wohllebengasse
 
 See you soon in Vienna!
 
-TODO-LIST:
+'''TODO''':
  * Check GUI technologies (WW)
  * XML output - work without XMLJSON? (J)
  * Txt(python) + XML output (J,WW,A)
@@ -54,3 +54,10 @@ TODO-LIST:
  * 'Advertise' SmodelS within CMS (J,W)
  * 'Advertise' SmodelS within ATLAS (S,J)
  * Python environment to load externally the database (WW,J)
+
+'''Agenda''':
+ * Tuesday
+ * Wednesday
+ * Thursday
+ * Friday
+ * Next week
