@@ -52,3 +52,5 @@ TODO-LIST:
  * Txt(python) + XML output (J,WW,A)
  * Keep track of slow-points (J)
  * 'Advertise' SmodelS within CMS (J,W)
+ * 'Advertise' SmodelS within ATLAS (S,J)
+ * 
