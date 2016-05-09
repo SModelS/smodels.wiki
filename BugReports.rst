@@ -1,6 +1,33 @@
 = Bug Reports =
 This page will keep track of bugs found in the code while testing. The bug found should be described or the screen output should be pasted along with the options in SMSGlobal.py file, like !DoCompress or !DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found.
 
+= New Reports v1.1 =
+
+{{{
+Traceback (most recent call last):
+  File "./runSModelS.py", line 276, in <module>
+    main(args.filename, args.parameterFile, args.outputDir)
+  File "./runSModelS.py", line 192, in main
+    theorypredictions = theoryPredictionsFor(expResult, smstoplist)
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/theoryPrediction.py", line 118, in theoryPredictionsFor
+    predList = _getDataSetPredictions(dataset,smsTopList,maxMassDist)
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/theoryPrediction.py", line 210, in _getDataSetPredictions
+    theoryPrediction.conditions = _evalConditions(cluster)
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/theoryPrediction.py", line 336, in _evalConditions
+    exprvalue = _evalExpression(cond,cluster)
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/theoryPrediction.py", line 384, in _evalExpression
+    exprvalue = eval(expr)
+  File "<string>", line 1, in <module>
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/crossSection.py", line 229, in __rmul__
+    return self * other
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/crossSection.py", line 224, in __mul__
+    newList[ixsec] = xsec * other
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/crossSection.py", line 103, in __mul__
+    raise SModelSError()
+SModelSTheoryError: None
+}}}
+
+
 = Open Issues =
 
 '''Bug:''' Inconsistant output for the analysis ATLAS_CONF_2013_028:TChiChipmStauL <<BR>> '''Anchor:''' ATLAS2013028Bug <<Anchor(ATLAS2013028Bug)>><<BR>> '''Submitted by:''' Suchi <<BR>> '''For:''' Andre, WW <<BR>> '''Input_file:''' [[attachment:ATLAS_CONF_2013_028_bug.slha]] <<BR>> '''Number of events:''' 10k <<BR>> '''SMSGlobals options:''' Defaults <<BR>>
