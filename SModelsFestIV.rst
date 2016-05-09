@@ -54,6 +54,7 @@ See you soon in Vienna!
  * 'Advertise' SmodelS within CMS (J,W)
  * 'Advertise' SmodelS within ATLAS (S,J)
  * Python environment to load externally the database (WW,J)
+ * Truncate the numbers in database (WW) 
 
 '''Agenda''':
  * Tuesday
