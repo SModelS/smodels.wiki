@@ -3,6 +3,7 @@ This page will keep track of bugs found in the code while testing. The bug found
 
 = New Reports v1.1 =
 '''Bug:''' theory prediction crashes
+'''Crash report:''' [[attachment:smodels-20160509184147370227.crash]]
 {{{
 Traceback (most recent call last):
   File "./runSModelS.py", line 276, in <module>
