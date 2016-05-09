@@ -10,9 +10,11 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
 == TODO list for the likelihoods effort ==
 === Current ===
  * XML printer
-      * no nonstandard dependencies
+      * no nonstandard dependencies (see e.g. MadAnalysis)
       * xml, json, python output
       * decide what to put into python dictionary 
+      * test in develop
+      * provide ipython notebook
  * Most problematic/slowest points as seen by Fittino?
  * Adverstise SModelS within CMS (with Wolfgang) and ATLAS (with Suchita and others)
  * Documentation on likelihoods in twiki
