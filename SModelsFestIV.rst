@@ -57,7 +57,15 @@ See you soon in Vienna!
 
 '''Agenda''':
  * Tuesday
+  * morning: discussion of likelihoods
+  * afternoon: overall status report (with Sabine)
  * Wednesday
+  * morning: creation of efficiency maps
+  * afternoon: what goes into SModelS v1.1 (code)
  * Thursday
+  * morning: what goes into database v1.1?
+  * afternoon: HSCP
  * Friday
+  * morning: physics case
+  * afternoon: v1.2
  * Next week
