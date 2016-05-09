@@ -9,6 +9,17 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
 
 == TODO list for the likelihoods effort ==
 === Current ===
+ * XML printer
+      * no nonstandard dependencies
+      * xml, json, python output
+      * decide what to put into python dictionary 
+ * Most problematic/slowest points as seen by Fittino?
+ * Adverstise SModelS within CMS (with Wolfgang) and ATLAS (with Suchita and others)
+ * Documentation on likelihoods in twiki
+ * How to use 1sigma bands on upper limits in likelihoods
+ * Loading SModelS database in other codes:
+      * from C++: externally loading database with pointer
+      * keep python session opened in C++
 
 
 === More ideas ===
