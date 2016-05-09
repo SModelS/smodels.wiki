@@ -53,4 +53,4 @@ TODO-LIST:
  * Keep track of slow-points (J)
  * 'Advertise' SmodelS within CMS (J,W)
  * 'Advertise' SmodelS within ATLAS (S,J)
- * 
+ * Python environment to load externally the database (WW,J)
