@@ -45,3 +45,10 @@ and then walk from there past the Karlskirche. When you arrive at Wohllebengasse
  * How to deal with unit tests (.py versus .ipynb)
 
 See you soon in Vienna!
+
+TODO-LIST:
+* Check GUI technologies (WW)
+* XML output - work without XMLJSON? (J)
+* Txt(python) + XML output (J,WW,A)
+* Keep track of slow-points (J)
+* 'Advertise' SmodelS within CMS (J,W)
