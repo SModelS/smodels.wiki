@@ -57,6 +57,7 @@ See you soon in Vienna!
  * Truncate the numbers in database (WW) 
  * add and validate 13 TeV results, ideally one from ATLAS, one from CMS (SuK)
  * Check if 'old' hepdata links still work with new hepdata system (WW)
+ * Extend the xsec computer unit test to 13 TeV (WW)
 
 '''Agenda''':
  * Tuesday
