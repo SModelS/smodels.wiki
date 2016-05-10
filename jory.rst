@@ -15,6 +15,7 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
       * Decide what to put into python dictionary;
       * Test in develop;
       * Provide ipython notebook.
+ * Missing topologies: way of displaying missing simplified models (definition?);
  * Most problematic/slowest points as seen by Fittino?
  * Likelihoods:
       * Compute likelihood directly from n, b, deltab;
