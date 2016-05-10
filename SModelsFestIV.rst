@@ -60,6 +60,7 @@ See you soon in Vienna!
  * Extend the xsec computer unit test to 13 TeV (WW)
  * Compute the chi2 from efficiency map (JS)
  * Study the likelihood reconstruction with systematic errors (WW,AL,JS)
+ * Check database (WW)
 
 '''Agenda''':
  * Tuesday
