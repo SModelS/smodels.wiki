@@ -58,6 +58,8 @@ See you soon in Vienna!
  * add and validate 13 TeV results, ideally one from ATLAS, one from CMS (SuK)
  * Check if 'old' hepdata links still work with new hepdata system (WW)
  * Extend the xsec computer unit test to 13 TeV (WW)
+ * Compute the chi2 from efficiency map (JS)
+ * Study the likelihood reconstruction with systematic errors (WW,AL,JS)
 
 '''Agenda''':
  * Tuesday
