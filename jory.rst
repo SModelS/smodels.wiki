@@ -7,21 +7,27 @@ Working on [[http://smodels.hephy.at/wiki/likelihoods|likelihoods]]
 Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PIDs SModelS v1.0.3 extension]]
 
 
-== TODO list for the likelihoods effort ==
+== TODO list ==
 === Current ===
- * XML printer
+ * XML printer:
       * no nonstandard dependencies (see e.g. MadAnalysis)
-      * xml, json, python output
-      * decide what to put into python dictionary 
-      * test in develop
-      * provide ipython notebook
+      * XML, JSON, python output;
+      * Decide what to put into python dictionary;
+      * Test in develop;
+      * Provide ipython notebook.
  * Most problematic/slowest points as seen by Fittino?
- * Adverstise SModelS within CMS (with Wolfgang) and ATLAS (with Suchita and others)
- * Documentation on likelihoods in twiki
- * How to use 1sigma bands on upper limits in likelihoods
+ * Likelihoods:
+      * Compute likelihood directly from n, b, deltab;
+      * Compare chi2 and likelihoods from both methods;
+      * Maps with standard deviation from nobs not nb;
+      * Show differences in chi2 from both methods.
+ * Adverstise SModelS within CMS (with Wolfgang) and ATLAS (with Suchita and others);
+ * Documentation on likelihoods in twiki;
+ * How to use 1sigma bands on upper limits in likelihoods;
  * Loading SModelS database in other codes:
-      * from C++: externally loading database with pointer
-      * keep python session opened in C++
+      * from C++: externally loading database with pointer;
+      * keep python session opened in C++;
+ * Published 13 TeV results SUS-15-002 online;
 
 
 === More ideas ===
