@@ -18,8 +18,10 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
  * Missing topologies: way of displaying missing simplified models (definition?);
  * Most problematic/slowest points as seen by Fittino?
  * Likelihoods:
-      * Compute likelihood directly from n, b, deltab;
+      * Chi2 validation using observed and expected UL results in database;
+      * Compute likelihood directly from n, b, deltab (efficiency map);
       * Compare chi2 and likelihoods from both methods;
+      * Show statistical and systematic errors with it (in database, see which dominates);
       * Maps with standard deviation from nobs not nb;
       * Show differences in chi2 from both methods.
  * Adverstise SModelS within CMS (with Wolfgang) and ATLAS (with Suchita and others);
