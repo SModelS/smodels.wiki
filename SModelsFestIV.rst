@@ -56,6 +56,7 @@ See you soon in Vienna!
  * Python environment to load externally the database (WW,JS)
  * Truncate the numbers in database (WW) 
  * add and validate 13 TeV results, ideally one from ATLAS, one from CMS (SuK)
+ * Check if 'old' hepdata links still work with new hepdata system (WW)
 
 '''Agenda''':
  * Tuesday
