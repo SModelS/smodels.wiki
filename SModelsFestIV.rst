@@ -48,12 +48,12 @@ See you soon in Vienna!
 
 '''TODO''':
  * Check GUI technologies (WW)
- * XML output - work without XMLJSON? (J)
- * Txt(python) + XML output (J,WW,A)
- * Keep track of slow-points (J)
- * 'Advertise' SmodelS within CMS (J,W)
- * 'Advertise' SmodelS within ATLAS (S,J)
- * Python environment to load externally the database (WW,J)
+ * XML output - work without XMLJSON? (JS)
+ * Txt(python) + XML output (JS,WW,AL)
+ * Keep track of slow-points (JS)
+ * 'Advertise' SmodelS within CMS (JS,WW)
+ * 'Advertise' SmodelS within ATLAS (SuK,JS)
+ * Python environment to load externally the database (WW,JS)
  * Truncate the numbers in database (WW) 
 
 '''Agenda''':
@@ -64,7 +64,7 @@ See you soon in Vienna!
   * morning: creation of efficiency maps
   * afternoon: what goes into SModelS v1.1 (code)
  * Thursday
-  * morning: what goes into database v1.1?
+  * morning: what goes into the database v1.1?
   * afternoon: HSCP
  * Friday
   * morning: physics case
