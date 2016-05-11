@@ -2,8 +2,43 @@
 This page will keep track of bugs found in the code while testing. The bug found should be described or the screen output should be pasted along with the options in SMSGlobal.py file, like !DoCompress or !DoInvisible turned on or not. If possible the questions can be directed to specific person/team. Do not forget to attach the slha file used when the bug was found.
 
 = New Reports v1.1 =
+
+'''Bug:''' theory prediction (clustering) crashes <<BR>>
+'''Crash report:'''
+{{{
+Now testing /data2/theo/uschi/atlas_pmssm/Bino_forSModelS_corrected/157341191.slha
+Traceback (most recent call last):
+  File "./runSModelS.py", line 279, in <module>
+    main(args.filename, args.parameterFile, args.outputDir)
+  File "./runSModelS.py", line 195, in main
+    theorypredictions = theoryPredictionsFor(expResult, smstoplist)
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/theoryPrediction.py", line 119, in theoryPredictionsFor
+    predList = _getDataSetPredictions(dataset,smsTopList,maxMassDist)
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/theoryPrediction.py", line 203, in _getDataSetPredictions
+    clusters = _combineElements(elements, dataset, maxDist=maxMassDist)
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/theoryPrediction.py", line 279, in _combineElements
+    txnameClusters = clusterTools.clusterElements(txnameEls, maxDist)
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/clusterTools.py", line 321, in clusterElements
+    clusters = _doCluster(elements, txdata, maxDist)
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/clusterTools.py", line 360, in _doCluster
+    indexCluster = IndexCluster(massMap, posMap, weightMap, set(indices),txdata)
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/clusterTools.py", line 164, in __init__
+    self.avgPosition = self._getAvgPosition()
+  File "/theo/uschi/smodelsDevelop/smodels/smodels/theory/clusterTools.py", line 250, in _getAvgPosition
+    avgPos = self.txdata.getValueFor(clusterMass)/fb
+  File "/theo/uschi/smodelsDevelop/smodels//Unum-4.1.3-py2.7.egg/unum/__init__.py", line 411, in __rdiv__
+    return Unum.coerceToUnum(other).__div__(self)
+  File "/theo/uschi/smodelsDevelop/smodels//Unum-4.1.3-py2.7.egg/unum/__init__.py", line 322, in __div__
+    return Unum(unit, self._value / other._value)
+TypeError: unsupported operand type(s) for /: 'NoneType' and 'int'
+}}}
+
+
+
 '''Bug:''' theory prediction crashes <<BR>>
 '''Crash report:''' [[attachment:smodels-20160509184147370227.crash]]
+'''FIXED'''
+
 {{{
 Traceback (most recent call last):
   File "./runSModelS.py", line 276, in <module>
