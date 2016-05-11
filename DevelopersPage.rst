@@ -1,6 +1,9 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
 <<LockedPage()>>
 
+= SModelS v1.1 Release =
+ * ToDoLists
+
 = Current =
  * We will have a [[ SModelsFestIV ]] in may 2016 in Vienna
  * http://smodels.hephy.at/online/recipes.py a developing list of python recipes on how to use SModelS.
