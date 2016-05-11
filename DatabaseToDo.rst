@@ -8,5 +8,5 @@
   * Add 1 sigma bands (when available) to validation plots (WW)
   * Build validation plots for EM with best SR, temperature for efficiencies and  produce comparison of  (SR upper limit)/efficiency   versus official UL  (AL)
   * Cross-check the database (UL)
-  * Add homegrown EM (CheckMATE and MA5) (UL,F)
+  * Add homegrown EM (CheckMATE and MA5) (UL,FA)
   * Clean database for release
