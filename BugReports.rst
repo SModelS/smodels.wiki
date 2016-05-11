@@ -4,7 +4,7 @@ This page will keep track of bugs found in the code while testing. The bug found
 = New Reports v1.1 =
 
 '''Bug:''' theory prediction (clustering) crashes <<BR>>
-'''Crash report:'''
+'''Crash report:''' [[attachment:smodels-20160511104614235733.crash]]
 {{{
 Now testing /data2/theo/uschi/atlas_pmssm/Bino_forSModelS_corrected/157341191.slha
 Traceback (most recent call last):
@@ -36,7 +36,7 @@ TypeError: unsupported operand type(s) for /: 'NoneType' and 'int'
 
 
 '''Bug:''' theory prediction crashes <<BR>>
-'''Crash report:''' [[attachment:smodels-20160509184147370227.crash]]
+'''Crash report:''' [[attachment:smodels-20160509184147370227.crash]]<<BR>>
 '''FIXED'''
 
 {{{
