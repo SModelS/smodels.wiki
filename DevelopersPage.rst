@@ -2,7 +2,8 @@
 <<LockedPage()>>
 
 = SModelS v1.1 Release =
- * ToDoLists
+ * [[Code ToDo List|CodeToDo]]
+ * [[Database ToDo List|DatabaseToDo]]
 
 = Current =
  * We will have a [[ SModelsFestIV ]] in may 2016 in Vienna
