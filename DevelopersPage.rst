@@ -4,6 +4,7 @@
 = SModelS v1.1 Release =
  * [[CodeToDo|Code ToDo List]]
  * [[DatabaseToDo|Database ToDo List]]
+ * [[DocsToDo|Documentation ToDo List]]
 
 = Current =
  * We will have a [[ SModelsFestIV ]] in may 2016 in Vienna
