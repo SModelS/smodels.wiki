@@ -19,11 +19,14 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
  * Most problematic/slowest points as seen by Fittino?
  * Likelihoods:
       * Chi2 validation using observed and expected UL results in database;
-      * Compute likelihood directly from n, b, deltab (efficiency map);
+      * Implement likelihoods directly from efficiency maps;
       * Compare chi2 and likelihoods from both methods;
       * Show statistical and systematic errors with it (in database, see which dominates);
       * Maps with standard deviation from nobs not nb;
-      * Show differences in chi2 from both methods.
+      * Show differences in chi2 from both methods;
+      * Discuss with someone from experiment (like Philip Bechtle)
+              * the method for computing chi2 from upper lmits;
+              * the treatment of systematics in chi2 from UL and efficiencies (Normal? LogNormal?)
  * Adverstise SModelS within CMS (with Wolfgang) and ATLAS (with Suchita and others);
  * Documentation on likelihoods in twiki;
  * How to use 1sigma bands on upper limits in likelihoods;
