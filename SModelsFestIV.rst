@@ -61,6 +61,7 @@ See you soon in Vienna!
  * Compute the chi2 from efficiency map (JS)
  * Study the likelihood reconstruction with systematic errors (WW,AL,JS)
  * Check database (WW)
+ * Understand error(nb) better, i.e. ist that considered to be Gaussian or log-normal or sth else (WW)
 
 '''Agenda''':
  * Tuesday
