@@ -11,7 +11,7 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
 === Current ===
  * XML printer:
       * no nonstandard dependencies (see e.g. MadAnalysis)
-      * XML, JSON, python output;
+      * XML, JSON, python dictionary (units and unitless) output (separate module);
       * Decide what to put into python dictionary;
       * Test in develop;
       * Provide ipython notebook.
