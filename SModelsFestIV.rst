@@ -64,6 +64,7 @@ See you soon in Vienna!
  * Understand error(nb) better, i.e. ist that considered to be Gaussian or log-normal or sth else (WW)
 
 '''Agenda''':
+Valid for 9 - 13 May 2016
  * Tuesday
   * morning: discussion of likelihoods
   * afternoon: overall status report (with Sabine)
@@ -76,4 +77,4 @@ See you soon in Vienna!
  * Friday
   * morning: physics case
   * afternoon: v1.2
- * Next week -- still free, no planned activities (we will work until Tuesday including Monday which is a public holiday in Austria)
+ * Next week (16 - 20 May 2016) -- still free, no planned activities (we will work until Tuesday including Monday which is a public holiday in Austria)
