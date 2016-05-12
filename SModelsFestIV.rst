@@ -76,4 +76,4 @@ See you soon in Vienna!
  * Friday
   * morning: physics case
   * afternoon: v1.2
- * Next week
+ * Next week -- still free, no planned activities (we will work until Tuesday including Monday which is a public holiday in Austria)
