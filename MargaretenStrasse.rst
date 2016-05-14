@@ -16,3 +16,6 @@
 ||<style="border:none;">  [[attachment:Zusatzartikel.pdf]] ||<:style="border:none;">  Deputy des Richters: Leo ||<:style="border:none;"> Assoziierte Mitglieder: C'Grid, Fabian, Yannick  ||
 ||<style="border:none;">  ||<:style="border:none;">  Sheriff: C'Grid ||<:style="border:none;"> Permanente Besucher: Hila, Sylvia, Roland, Johanna, Tom  ||
 ||<style="border:none;">  ||<:style="border:none;">  Deputy des Sheriffs: Gegenwärtig unbesetzt ||<:style="border:none;"> Normale Besucher: Leo, Mia, Jan  ||
+
+
+-- [[walten]] <<DateTime(2016-05-14T07:36:43Z)>>
