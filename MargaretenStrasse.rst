@@ -3,4 +3,4 @@
 ||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
 ||<:style="border:none;font-size: 1.5em;"> Verfassung ||<:style="border:none;font-size: 1.5em;"> Gesetze und Kommuniqués ||<:style="border:none;font-size: 1.5em;"> Sitzungsprotokolle ||
 ||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
-||<style="border:none;"> Verfassungsgesetz  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">  Protokoll 23.4.2016 ||
+||<style="border:none;"> [[attachment:Verfassung.pdf||Verfassungsgesetz]]  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;"> [[attachment:Protokoll_23.4.2016.pdf||23.4.2016]] ||
