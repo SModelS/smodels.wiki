@@ -1,1 +1,6 @@
-||<style="border:none;"> {{attachment:Blume.png||width=200pt}} ||<style="border:none;"> ~+'''Margaretenstraße 2-4 / 9'''+~ <<BR>>'''Dokumentenserver ||<style="border:none;"> {{attachment:flagge.png||width=400pt}}  ||
+||<style="border:none;"> {{attachment:Blume.png||width=150pt}} ||<:style="border:none;font-size: 2em;"> ~+'''Margaretenstraße 2-4 / 9'''+~ <<BR>> '''Dokumentenserver''' ||<style="border:none;"> {{attachment:flagge.png||width=300pt}}  ||
+||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
+||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
+||<:style="border:none;font-size: 1.5em;"> Verfassung ||<:style="border:none;font-size: 1.5em;"> Gesetze und Kommuniqués ||<:style="border:none;font-size: 1.5em;"> Sitzungsprotokolle ||
+||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
+||<style="border:none;"> Verfassungsgesetz  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">  Protokoll 23.4.2016 ||
