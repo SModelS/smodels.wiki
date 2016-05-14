@@ -1,5 +1,5 @@
 ##
-# acl +All:read,write,revert
+# acl All:read,write,revert
 
 ||<style="border:none;"> {{attachment:Blume.png||width=150pt}} ||<:style="border:none;font-size: 2em;"> ~+'''Margaretenstraße 2-4 / 9'''+~ <<BR>> '''Dokumentenserver''' ||<style="border:none;"> {{attachment:flagge.png||width=300pt}}  ||
 ||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
