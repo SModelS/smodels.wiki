@@ -4,3 +4,7 @@
 ||<:style="border:none;font-size: 1.5em;"> Verfassung ||<:style="border:none;font-size: 1.5em;"> Gesetze und Kommuniqués ||<:style="border:none;font-size: 1.5em;"> Sitzungsprotokolle ||
 ||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
 ||<style="border:none;"> [[attachment:Verfassung.pdf||Verfassungsgesetz]]  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;"> [[attachment:Protokoll_23.4.2016.pdf||23.4.2016]] ||
+||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
+||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
+||<:style="border:none;font-size: 1.5em;"> Drafts ||<:style="border:none;font-size: 1.5em;"> Ämter ||<:style="border:none;font-size: 1.5em;"> Mitgliedsstatus ||
+||<style="border:none;">  [[attachment:Allgemeine_Rechte_1.pdf]] ||<:style="border:none;">  Versammlungssprecher: Mia ||<:style="border:none;"> Volle Mitglieder: Xi'An, Anna, Waldi  ||
