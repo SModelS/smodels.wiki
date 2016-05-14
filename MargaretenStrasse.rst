@@ -1,6 +1,7 @@
 ||<style="border:none;"> {{attachment:Blume.png||width=150pt}} ||<:style="border:none;font-size: 2em;"> ~+'''Margaretenstraße 2-4 / 9'''+~ <<BR>> '''Dokumentenserver''' ||<style="border:none;"> {{attachment:flagge.png||width=300pt}}  ||
 ||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
-||<style="border:none;">  [[DateLastModified]] ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
+||<style="border:none;">  Stand: [[DateLastModified]] ||<:style="border:none;font-size: 1.3em;"> Nächste allgemeine Versammlung: '''21.5.2016'''  ||<style="border:none;">   ||
+||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
 ||<:style="border:none;font-size: 1.5em;"> '''Verfassung''' ||<:style="border:none;font-size: 1.5em;"> '''Gesetze und Kommuniqués''' ||<:style="border:none;font-size: 1.5em;"> '''Sitzungsprotokolle''' ||
 ||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
 ||<style="border:none;"> [[attachment:Verfassung.pdf||Verfassungsgesetz]]  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;"> [[attachment:Protokoll_23.4.2016.pdf||23.4.2016]] ||
