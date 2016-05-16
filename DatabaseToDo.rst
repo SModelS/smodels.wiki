@@ -12,3 +12,6 @@
   * Cross-check the database (UL)
   * Add homegrown EM (CheckMATE and MA5) (UL,FA)
   * Clean database for release
+
+= Done = 
+  * Include ATLAS and CMS 13 TeV (showcases) (FA,UL) [Done with implementation and validation of ATLAS UL 13 TeV, CMS UL 13 TeV implemented but not validated]
