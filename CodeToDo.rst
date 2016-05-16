@@ -1,6 +1,5 @@
 = Code ToDo List =
   * chi2 for EM (JS)
-  * Printout facilities (AL,JS)
   * Database pickling (or simply impose force_load='txt' in browser and remove light database) (WW)
   * Implement multicore in runSModelS.py (AL,WW)
   * Unit tests (WW,SK->13TeV)
@@ -11,3 +10,4 @@
 == Done ==
   * Fix Database validation (AL)
   * Bug fixes (AL,WW)
+  * Printout facilities (AL,JS)
