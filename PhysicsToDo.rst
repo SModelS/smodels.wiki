@@ -16,4 +16,4 @@
 
 === non-SUSY showcase ===
 
- * ask Jori for UED scan (addition benefit: validation of LHE decomposition)
+ * ask Jori for UED scan (additional benefit: validation of LHE decomposition)
