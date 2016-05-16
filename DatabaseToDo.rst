@@ -7,7 +7,7 @@
   * Add homegrown EM (CheckMATE and MA5) (UL,FA) [TSlepSlep from ATLAS-SUSY-2013-11, done and validated, TChiWZ on the way: SuK]
   * Clean database for release
 
-= Done = 
+== Done ==
 
   * Include ATLAS and CMS 13 TeV (showcases) (FA,UL) [Done with implementation and validation of ATLAS UL 13 TeV, CMS UL 13 TeV implemented but not validated]
   * Truncate numbers in EMs and UL values (WW)
