@@ -2,9 +2,9 @@
 
   * Validate Fastlim (available txnames) (AL)
   * Check validation plots (both EM and UL) (AL)
-  * Build validation plots for EM with best SR, temperature for efficiencies and  produce comparison of  (SR upper limit)/efficiency   versus official UL  (AL)
-  * Cross-check the database (UL)
-  * Add homegrown EM (CheckMATE and MA5) (UL,FA)
+  * Build validation plots for EM with best SR, temperature for efficiencies and  produce comparison of  (SR upper limit)/efficiency   versus official UL  (AL) [Andre will do at the time of validating fastlim]
+  * Cross-check the database (UL) [Long term]
+  * Add homegrown EM (CheckMATE and MA5) (UL,FA) [TSlepSlep from ATLAS-SUSY-2013-11, done and validated, TChiWZ on the way: SuK]
   * Clean database for release
 
 = Done = 
