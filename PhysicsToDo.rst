@@ -1,2 +1,19 @@
-#format rst
+== Physics ToDo list ==
 
+=== pMSSM scan ===
+
+ * Run over pMSSM points excluded by ATLAS (60K points done)
+ * Plot excluded and not-excluded points in different mass planes, first using ATLAS analyses only
+ * 1D histograms of fraction of excluded points as function of different particle masses, separately for bino and higgsino cases; visualise improvement from ATLAS to ATLAS+CMS for instance by full and dashed histograms
+ * 2D histograms of fraction of excluded points
+ * histogram of which analyses should exclude points not excluded by SModelS
+ * analyse and classify why not-excluded point are not excluded:
+   * outside mass grid
+   * complicated decay chain (not an SMS)
+   * mixed decays/asymmetric branches dominate
+   * ...
+ * discuss coverage 
+
+=== non-SUSY showcase ===
+
+ * ask Jori for UED scan (addition benefit: validation of LHE decomposition)
