@@ -5,6 +5,7 @@
  * [[CodeToDo|Code ToDo List]]
  * [[DatabaseToDo|Database ToDo List]]
  * [[DocsToDo|Documentation ToDo List]]
+ * [[PhysicsToDo|Physics ToDo List]]
 
 = Current =
  * We will have a [[ SModelsFestIV ]] in may 2016 in Vienna
