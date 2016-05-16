@@ -1,7 +1,7 @@
 = Code ToDo List =
   * chi2 for EM (JS)
   * Database pickling (or simply impose force_load='txt' in browser and remove light database) (WW)
-  * Implement multicore in runSModelS.py (AL,WW)
+  * Implement multicore in runSModelS.py (WW)
   * Unit tests (WW,SK->13TeV)
   * Updated installation scripts (WW)
   * Include NLLfast 13 TeV (WW)
