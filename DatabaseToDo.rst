@@ -1,7 +1,5 @@
 = Database ToDo List =
 
-  * Include ATLAS and CMS 13 TeV (showcases) (FA,UL)
-  * Truncate numbers in EMs and UL values (WW)
   * Validate Fastlim (available txnames) (AL)
   * Check validation plots (both EM and UL) (AL)
   * HepDATA versioning (SK,WW) 
@@ -14,4 +12,6 @@
   * Clean database for release
 
 = Done = 
+
   * Include ATLAS and CMS 13 TeV (showcases) (FA,UL) [Done with implementation and validation of ATLAS UL 13 TeV, CMS UL 13 TeV implemented but not validated]
+  * Truncate numbers in EMs and UL values (WW)
