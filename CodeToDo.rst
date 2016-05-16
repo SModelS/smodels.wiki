@@ -5,6 +5,7 @@
   * Unit tests (WW,SK->13TeV)
   * Updated installation scripts (WW)
   * Clean repo for release (WW,AL)
+  * check the difference in interpolation (WW)
 
 == Done ==
   * Fix Database validation (AL)
