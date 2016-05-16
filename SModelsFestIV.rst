@@ -77,4 +77,9 @@ Valid for 9 - 13 May 2016
  * Friday
   * morning: physics case
   * afternoon: v1.2
- * Next week (16 - 20 May 2016) -- still free, no planned activities (we will work until Tuesday including Monday which is a public holiday in Austria)
+ * Second week monday
+  * morning:
+  * afternoon:
+ * Second week tuesday 
+  * morning:
+  * afternoon:
