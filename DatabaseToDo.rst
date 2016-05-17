@@ -7,6 +7,9 @@
   * Add homegrown EM (CheckMATE and MA5) (UL,FA) [TSlepSlep from ATLAS-SUSY-2013-11, done and validated, TChiWZ on the way: SuK]
   * Clean database for release
 
+  *correct "superseded by" field so it is set only when the results that supersedes is actually available in the DB
+  *move other "superseded by" cases to comment field
+
 == Done ==
 
   * Include ATLAS and CMS 13 TeV (showcases) (FA,UL) 
