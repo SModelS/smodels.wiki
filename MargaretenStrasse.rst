@@ -18,8 +18,8 @@
 ||<style="border:none;">  ||<:style="border:none;">  Deputy des Sheriffs: Gegenwärtig unbesetzt ||<:style="border:none;"> Normale Besucher: Leo, Mia, Jan  ||
 
 == Vorläufige Tagesordnung für 21.5. 20:00 ==
- * Abstimmung über Gesetzesvorlagung
+ * Abstimmung über Gesetzesvorlagen
  * Abstimmung Flagge
  * Abstimmung Nationalhymne
- * Statusänderung Hila (assoziiertes Mitglied)
+ * Statusänderung Hila (assoziiertes Mitglied), Suchi (permanenter Besucher)
  * Allfälliges
