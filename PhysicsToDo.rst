@@ -30,6 +30,18 @@ SK: a first though about how to analyse points that are not excluded by SModelS:
 
 Idea from AL: make list of PID and sigma(#Int>1) 
  
+Preliminary conclusions about scenarios that get missed by SModelS
+
+ * Light gluinos (400 GeV - 1 TeV) 
+     * long cascades: 2 or more steps
+     * gluino decays into neutralino 2,3,4 or chargino1
+     * gluino decays via very light squarkR [[[q],[q]],[[q],[q]]] and [[[q]],[[q],[q]]] topologies
+
+ * Light stops (and/or sbottoms) below ~600 GeV
+     * small mu in bino LSP case gives rather compressed neutrino spectrum; the stop decays with large BR into top + neutralino 2,3 which decays further into Z (often off-shell) + neutralino1
+     * found also points where the stop decays dominantly into an even lighter sbottom+W
+
+
 === non-SUSY showcase ===
 
  * ask Jori for UED scan (additional benefit: validation of LHE decomposition)
