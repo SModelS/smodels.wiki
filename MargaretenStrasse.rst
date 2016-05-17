@@ -17,7 +17,7 @@
 ||<style="border:none;">  ||<:style="border:none;">  Sheriff: C'Grid ||<:style="border:none;"> Permanente Besucher: Hila, Sylvia, Roland, Johanna, Tom  ||
 ||<style="border:none;">  ||<:style="border:none;">  Deputy des Sheriffs: Gegenwärtig unbesetzt ||<:style="border:none;"> Normale Besucher: Leo, Mia, Jan  ||
 
-== Vorlöufige Tagesordnung für 21.5. 20:00 ==
+== Vorläufige Tagesordnung für 21.5. 20:00 ==
  * Abstimmung über Gesetzesvorlagung
  * Abstimmung Flagge
  * Abstimmung Nationalhymne
