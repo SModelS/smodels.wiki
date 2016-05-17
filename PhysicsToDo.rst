@@ -35,7 +35,7 @@ Preliminary conclusions about scenarios that get missed by SModelS
  * Light gluinos (400 GeV - 1 TeV) 
      * long cascades: 2 or more steps
      * gluino decays into neutralino 2,3,4 or chargino1
-     * gluino decays via very light squarkR [[[q],[q]],[[q],[q]]] and [[[q]],[[q],[q]]] topologies
+     * gluino decays via very light squarkR `[[[q],[q]],[[q],[q]]]` and `[[[q]],[[q],[q]]]` topologies
 
  * Light stops (and/or sbottoms) below ~600 GeV
      * small mu in bino LSP case gives rather compressed neutrino spectrum; the stop decays with large BR into top + neutralino 2,3 which decays further into Z (often off-shell) + neutralino1
