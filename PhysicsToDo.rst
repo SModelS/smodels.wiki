@@ -2,9 +2,16 @@
 
 === pMSSM scan ===
 
- * Run over pMSSM points excluded by ATLAS (60K points done)
+Scan itself
+ * get missing topologies right, summing over j=u,d,c,s,g and l=e,mu
+ * list xsections for topos outside mass grid 
+ * list xsections for long decay chains and asymmetric branches 
+ * don't use superseded analyses
+
+Interpretation:
  * Plot excluded and not-excluded points in different mass planes, first using ATLAS analyses only
- * 1D histograms of fraction of excluded points as function of different particle masses, separately for bino and higgsino cases; visualise improvement from ATLAS to ATLAS+CMS for instance by full and dashed histograms
+ * 1D histograms of (fraction of) excluded points as function of different particle masses, separately for bino and higgsino cases; visualise improvement from ATLAS to ATLAS+CMS for instance by full and dashed histograms
+ * 1D histograms of (fraction of) excluded points as function of different particle masses, visualising 
  * 2D histograms of fraction of excluded points
  * histogram of which analyses should exclude points not excluded by SModelS
  * analyse and classify why not-excluded point are not excluded:
