@@ -5,7 +5,7 @@
   * Unit tests (WW,SK->13TeV)
   * Updated installation scripts (WW)
   * Clean repo for release (WW,AL)
-  * check the difference in interpolation (WW)
+  * Check the difference in interpolation, think about whether or not to ship the pickle file (WW)
 
 == Done ==
   * Fix Database validation (AL)
