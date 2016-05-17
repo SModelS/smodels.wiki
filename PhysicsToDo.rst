@@ -15,6 +15,8 @@
  * discuss coverage 
 
 SK: a first though about how to analyse points that are not excluded by SModelS: see what search should exclude the point; for all points for which stop search should be sensitive do histogram of stop branding ratios; for points for which gluino search (T1qqqq, T1bbbb ...) should be sensitive, histogram gluino branching ratios and so on
+
+Idea from AL: make list of PID and sigma(#Int>1) 
  
 === non-SUSY showcase ===
 
