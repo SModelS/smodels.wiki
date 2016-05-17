@@ -2,6 +2,11 @@
 
 === pMSSM scan ===
 
+Database issues:
+ * correct "superseded by" field so it is set only when the results that supersedes is actually available in the DB
+ * move other "superseded by" cases to comment field
+ * don't use superseded analyses
+
 Scan itself
  * get missing topologies right, summing over j=u,d,c,s,g and l=e,mu
  * list xsections for topos outside mass grid 
