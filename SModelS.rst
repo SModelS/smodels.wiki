@@ -35,10 +35,7 @@ An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wik
 === Known issues ===
 <<Anchor(knownissues)>>
  * The [[http://smodels.hephy.at/downloads/database.bib | database.bib ]]  file is missing in v1.0.2 and v1.0.3.
- * In version <= v1.0.3: Temporary directories created while using the cross section computer 
-(via script runTools.py) are not removed from the memory.
-They are empty as the contents are automatically deleted. 
-Manually cleaning temporary directories is advised especially when running on a large number of points.
+ * In version <= v1.0.3: Temporary directories created while using the cross section computer (via script runTools.py) are not removed from the memory. They are empty as the contents are automatically deleted. Manually cleaning temporary directories is advised especially when running on a large number of points.
 
 === Code releases ===
 For previous code releases, see PreviousCodeReleases.
