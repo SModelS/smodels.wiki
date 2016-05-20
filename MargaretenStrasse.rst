@@ -13,13 +13,15 @@
 ||<:style="border:none;font-size: 1.5em;"> '''Drafts''' ||<:style="border:none;font-size: 1.5em;"> '''Ämter''' ||<:style="border:none;font-size: 1.5em;"> '''Mitgliedsstatus''' ||
 ||<style="border:none;">  [[attachment:Allgemeine_Rechte_1.pdf]] ||<:style="border:none;">  Versammlungssprecher: Mia ||<:style="border:none;"> Volle Mitglieder: Xi'An, Anna, Waldi  ||
 ||<style="border:none;">  [[attachment:Strafgesetz.pdf]] ||<:style="border:none;">  Oberster Richter: Fabian ||<:style="border:none;"> Normale Mitglieder: keine  ||
-||<style="border:none;">  [[attachment:Zusatzartikel.pdf]] ||<:style="border:none;">  Deputy des Richters: Leo ||<:style="border:none;"> Assoziierte Mitglieder: C'Grid, Fabian, Yannick  ||
+||<style="border:none;">  [[attachment:Zusatzartikel.pdf]] ||<:style="border:none;">  Vizerichter: Leo ||<:style="border:none;"> Assoziierte Mitglieder: C'Grid, Fabian, Yannick  ||
 ||<style="border:none;">  ||<:style="border:none;">  Sheriff: C'Grid ||<:style="border:none;"> Permanente Besucher: Hila, Sylvia, Roland, Johanna, Tom  ||
-||<style="border:none;">  ||<:style="border:none;">  Deputy des Sheriffs: Gegenwärtig unbesetzt ||<:style="border:none;"> Normale Besucher: Leo, Mia, Jan  ||
 
 == Vorläufige Tagesordnung für 21.5. 20:00 ==
- * Abstimmung über Gesetzesvorlagen
- * Abstimmung Flagge
- * Abstimmung Nationalhymne
- * Statusänderung Hila (assoziiertes Mitglied), Suchi (permanenter Besucher)
- * Allfälliges
+1. Statusänderung zum ass. Mitglied von Hila
+2. Statusänderung zum per. Besucher von Suchi
+3. Abstimmung über den 1. und 2. Verfassungszusatz
+4. Abstimmung über die Allgemeine Definition der Rechte
+5. Abstimmung über das Strafgesetz
+6. Abstimmung über die Flagge
+7. Abstimmung über die Nationalhymne
+8. Weitere Tagespunkte
