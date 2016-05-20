@@ -17,11 +17,11 @@
 ||<style="border:none;">  ||<:style="border:none;">  Sheriff: C'Grid ||<:style="border:none;"> Permanente Besucher: Hila, Sylvia, Roland, Johanna, Tom  ||
 
 == Vorläufige Tagesordnung für 21.5. 20:00 ==
-1. Statusänderung zum ass. Mitglied von Hila
-2. Statusänderung zum per. Besucher von Suchi
-3. Abstimmung über den 1. und 2. Verfassungszusatz
-4. Abstimmung über die Allgemeine Definition der Rechte
-5. Abstimmung über das Strafgesetz
-6. Abstimmung über die Flagge
-7. Abstimmung über die Nationalhymne
-8. Weitere Tagespunkte
+ 1. Statusänderung zum ass. Mitglied von Hila
+ 2. Statusänderung zum per. Besucher von Suchi
+ 3. Abstimmung über den 1. und 2. Verfassungszusatz
+ 4. Abstimmung über die Allgemeine Definition der Rechte
+ 5. Abstimmung über das Strafgesetz
+ 6. Abstimmung über die Flagge
+ 7. Abstimmung über die Nationalhymne
+ 8. Weitere Tagespunkte
