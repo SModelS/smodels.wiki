@@ -3,7 +3,7 @@
 
 ||<style="border:none;"> {{attachment:Blume.png||width=150pt}} ||<:style="border:none;font-size: 2em;"> ~+'''Margaretenstraße 2-4 / 9'''+~ <<BR>> '''Dokumentenserver''' ||<style="border:none;"> {{attachment:flagge.png||width=300pt}}  ||
 ||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
-||<style="border:none;">  Stand -- [[walten]] <<DateTime(2016-05-14T07:40:17Z)>> ||<:style="border:none;font-size: 1.3em;"> Nächste allgemeine Versammlung: <<BR>> '''21.5.2016, 20:00'''  ||<style="border:none;"> Vorläufige Tagesordnung: <<BR>> siehe unten   ||
+||<style="border:none;">  Stand -- [[walten]] <<DateTime(2016-05-14T07:40:17Z)>> ||<:style="border:none;font-size: 1.3em;"> Letzte allgemeine Versammlung: <<BR>> '''21.5.2016, 20:00'''  ||<style="border:none;"> Vorläufige Tagesordnung: <<BR>> siehe unten   ||
 ||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
 ||<:style="border:none;font-size: 1.5em;"> '''Verfassung''' ||<:style="border:none;font-size: 1.5em;"> '''Gesetze und Kommuniqués''' ||<:style="border:none;font-size: 1.5em;"> '''Sitzungsprotokolle''' ||
 ||<style="border:none;">  ||<:style="border:none;font-size: 2em;">  ||<style="border:none;">   ||
@@ -17,7 +17,7 @@
 ||<style="border:none;">  [[attachment:Zusatzartikel.pdf]] ||<:style="border:none;">  Vizerichter: Leo ||<:style="border:none;"> Assoziierte Mitglieder: C'Grid, Fabian, Yannick  ||
 ||<style="border:none;">  ||<:style="border:none;">  Sheriff: C'Grid ||<:style="border:none;"> Permanente Besucher: Hila, Sylvia, Roland, Johanna, Tom  ||
 
-== Vorläufige Tagesordnung für 21.5. 20:00 ==
+== Tagesordnung für 21.5. 20:00 ==
  1. Statusänderung zum ass. Mitglied von Hila
  2. Statusänderung zum per. Besucher von Suchi
  3. Abstimmung über den 1. und 2. Verfassungszusatz
