@@ -14,8 +14,8 @@
 ||<:style="border:none;font-size: 1.5em;"> '''Drafts''' ||<:style="border:none;font-size: 1.5em;"> '''Ämter''' ||<:style="border:none;font-size: 1.5em;"> '''Mitgliedsstatus''' ||
 ||<style="border:none;">  [[attachment:Deklaration.pdf]] ||<:style="border:none;">  Versammlungssprecher: Mia ||<:style="border:none;"> Volle Mitglieder: Xi'An, Anna, Waldi  ||
 ||<style="border:none;">  [[attachment:Strafgesetz.pdf]] ||<:style="border:none;">  Oberster Richter: Fabian ||<:style="border:none;"> Normale Mitglieder: keine  ||
-||<style="border:none;">  [[attachment:Zusatzartikel.pdf]] ||<:style="border:none;">  Vizerichter: Leo ||<:style="border:none;"> Assoziierte Mitglieder: C'Grid, Fabian, Yannick  ||
-||<style="border:none;">  ||<:style="border:none;">  Sheriff: C'Grid ||<:style="border:none;"> Permanente Besucher: Hila, Sylvia, Roland, Johanna, Tom  ||
+||<style="border:none;">  [[attachment:Zusatzartikel.pdf]] ||<:style="border:none;">  Vizerichter: Leo ||<:style="border:none;"> Assoziierte Mitglieder: C'Grid, Fabian, Yannick, Hila  ||
+||<style="border:none;">  ||<:style="border:none;">  Sheriff: C'Grid ||<:style="border:none;"> Permanente Besucher: Sylvia, Roland, Johanna, Tom, Berndji, Gerhard  ||
 
 == Tagesordnung für 21.5. 20:00 ==
  1. Statusänderung zum ass. Mitglied von Hila
