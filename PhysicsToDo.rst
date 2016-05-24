@@ -48,3 +48,5 @@ Preliminary conclusions about scenarios that get missed by SModelS
 === non-SUSY showcase ===
 
  * ask Jori for UED scan (additional benefit: validation of LHE decomposition)
+
+{{attachment:image.png}}
