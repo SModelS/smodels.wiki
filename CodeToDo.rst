@@ -7,9 +7,9 @@
   * fix memoize memory leak (WW)
   * Check the difference in interpolation, think about whether or not to ship the pickle file (WW)
   * Bug fixes (AL,WW)
+  * Unit tests (WW,SK->13TeV)
 
 == Done ==
   * Fix Database validation (AL)
   * Printout facilities (AL,JS)
   * Include NLLfast 13 TeV (WW)
-  * Unit tests (WW,SK->13TeV)
