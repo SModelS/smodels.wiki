@@ -6,10 +6,10 @@
   * Clean repo for release (WW,AL)
   * fix memoize memory leak (WW)
   * Check the difference in interpolation, think about whether or not to ship the pickle file (WW)
+  * Bug fixes (AL,WW)
 
 == Done ==
   * Fix Database validation (AL)
-  * Bug fixes (AL,WW)
   * Printout facilities (AL,JS)
   * Include NLLfast 13 TeV (WW)
   * Unit tests (WW,SK->13TeV)
