@@ -53,3 +53,6 @@ Preliminary conclusions about scenarios that get missed by SModelS
 
 
 {{attachment:pmssm_plan.jpg||width=1000}}
+
+
+{{attachment:smsstudies_future.jpg||width=1000}}
