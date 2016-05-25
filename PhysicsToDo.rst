@@ -50,3 +50,6 @@ Preliminary conclusions about scenarios that get missed by SModelS
  * ask Jori for UED scan (additional benefit: validation of LHE decomposition)
 
 {{attachment:pmssm_sabine.jpg||width=1000}}
+
+
+{{attachment:pmssm_plan.jpg||width=1000}}
