@@ -19,7 +19,7 @@ Breakup of points (update 7th June)
  * Excluded by UL results only: 1738
  * Excluded by EM results only: 1588
 
-==Wino==
+== Wino ==
  * Total number of points: 36554
  * Number of 'bad' input files: 34103
  * Total number of excluded points: 607
