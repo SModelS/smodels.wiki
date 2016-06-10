@@ -9,6 +9,7 @@
 
   *correct "superseded by" field so it is set only when the results that supersedes is actually available in the DB [DONE, FA]
   *move other "superseded by" cases to comment field
+  *Fix CMS-SUS-13-021 EM buggy in EM names'
 
 == Done ==
 
