@@ -7,7 +7,7 @@
   * Add homegrown EM (CheckMATE and MA5) (UL,FA) [TSlepSlep from ATLAS-SUSY-2013-11, done and validated, TChiWZ on the way: SuK]
   * Clean database for release
 
-  *correct "superseded by" field so it is set only when the results that supersedes is actually available in the DB [DONE, FA]
+
   *move other "superseded by" cases to comment field
   *Fix CMS-SUS-13-021 EM buggy in EM names'
 
@@ -19,3 +19,4 @@
     * HepDATA versioning is coded in the URL, unfortunately, the URLs for existing analyses change if we want to take versioning into account. There is no obvious way to turn an existing URL into version compatible HepDATA URL. May be we can ask F. Krauss to guide us about whether there is a systematic way to change our existing URLs to the new ones? [SuK]
      SK: no need to modify 8 TeV database, just use new HEPData format from now on (for 13 teV results)
   * Add 1 sigma bands (when available) to validation plots (WW)
+  *correct "superseded by" field so it is set only when the results that supersedes is actually available in the DB [FA]
