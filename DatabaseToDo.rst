@@ -1,5 +1,5 @@
 = Ongoing = 
- * [DatabaseValidation|Database validation checks]
+ * [[DatabaseValidation|Database validation checks]]
 = Database ToDo List =
 
   * Validate Fastlim (available txnames) (AL)
