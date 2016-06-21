@@ -1,6 +1,5 @@
 = Code ToDo List =
   * chi2 for EM (JS)
-  * Database pickling (or simply impose force_load='txt' in browser and remove light database) (WW)
   * Implement multicore in runSModelS.py (WW,UL)
   * Clean repo for release (WW,AL)
   * Check the difference in interpolation, think about whether or not to ship the pickle file (WW)
@@ -13,3 +12,4 @@
   * Fix Database validation (AL)
   * Printout facilities (AL,JS)
   * Include NLLfast 13 TeV (WW)
+  * Database pickling (or simply impose force_load='txt' in browser and remove light database) (WW)
