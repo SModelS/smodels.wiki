@@ -1,3 +1,5 @@
+= Ongoing = 
+ * [Database validation checks||DatabaseValidation]
 = Database ToDo List =
 
   * Validate Fastlim (available txnames) (AL)
@@ -6,8 +8,6 @@
   * Cross-check the database (UL) [Long term]
   * Add homegrown EM (CheckMATE and MA5) (UL,FA) [TSlepSlep from ATLAS-SUSY-2013-11, done and validated, TChiWZ on the way: SuK]
   * Clean database for release
-
-
   *move other "superseded by" cases to comment field
   *Fix CMS-SUS-13-021 EM buggy in EM names'
 
