@@ -1,4 +1,4 @@
-= Ongoing = 
+= Ongoing =
 
  * [[DatabaseValidation|Database validation checks]]
 
