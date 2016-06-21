@@ -1,7 +1,3 @@
-= Ongoing =
-
- * [[DatabaseValidation|Database validation checks]]
-
 = Database ToDo List =
 
   * Validate Fastlim (available txnames) (AL)
@@ -12,6 +8,7 @@
   * Clean database for release
   *move other "superseded by" cases to comment field
   *Fix CMS-SUS-13-021 EM buggy in EM names'
+  * [[DatabaseValidation|Database validation checks]]
 
 == Done ==
 
