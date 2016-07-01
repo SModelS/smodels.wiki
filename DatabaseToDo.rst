@@ -9,6 +9,7 @@
   *move other "superseded by" cases to comment field
   *Fix CMS-SUS-13-021 EM buggy in EM names'
   * [[DatabaseValidation|Database validation checks]]
+  * CMS-SUS-13-015 is a PAS and not a pub analysis -> to be fixed
 
 == Done ==
 
