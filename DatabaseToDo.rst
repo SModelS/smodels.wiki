@@ -6,10 +6,11 @@
   * Cross-check the database (UL) [Long term]
   * Add homegrown EM (CheckMATE and MA5) (UL,FA) [TSlepSlep from ATLAS-SUSY-2013-11, done and validated, TChiWZ on the way: SuK]
   * Clean database for release
-  *move other "superseded by" cases to comment field
-  *Fix CMS-SUS-13-021 EM buggy in EM names'
+  * move other "superseded by" cases to comment field
+  * Fix CMS-SUS-13-021 EM buggy in EM names'
   * [[DatabaseValidation|Database validation checks]]
-  * CMS-SUS-13-015 is a PAS and not a pub analysis -> to be fixed
+  * Fix factors, condition, constraints in the convertion code for FastLim Em analyses [WW]
+
 
 == Done ==
 
@@ -20,3 +21,4 @@
      SK: no need to modify 8 TeV database, just use new HEPData format from now on (for 13 teV results)
   * Add 1 sigma bands (when available) to validation plots (WW)
   *correct "superseded by" field so it is set only when the results that supersedes is actually available in the DB [FA]
+  * CMS-SUS-13-015 is a PAS and not a pub analysis -> to be fixed DONE [FA]
