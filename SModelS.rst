@@ -41,7 +41,7 @@ An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wik
 For previous code releases, see PreviousCodeReleases.
 
 === Database updates ===
-None right now, current release ({{{v1.0.3}}}) is included the latest version.
+None right now, current release ({{{v1.0.3}}}) is included in the latest version.
 See the release notes [[http://smodels.hephy.at/downloads/ReleaseNotes|here]].
 
 === Publications and Talks ===
