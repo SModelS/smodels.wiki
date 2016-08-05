@@ -1,6 +1,7 @@
 == Publications using SModelS ==
  * '''Collider and Dark Matter Searches in the Inert Doublet Model from Peccei-Quinn Symmetry''' <<BR>> by A. Alves et al,  [[https://arxiv.org/abs/1606.07086|arXiv:1606.07086]]
- * '''Natural NMSSM after LHC Run I and the Higgsino dominated dark matter scenario'' <<BR>> by Junjie Cao, Yangle He, Liangliang Shang, Wei Su and Yang Zhang, [[https://arxiv.org/abs/1606.04416|arXiv:1606.04416]]
+ * '''Natural NMSSM after LHC Run I and the Higgsino dominated dark matter scenario''' <<BR>> by Junjie Cao, Yangle He, Liangliang Shang, Wei Su and Yang Zhang, [[https://arxiv.org/abs/1606.04416|arXiv:1606.04416]]
+ * '''Collider limits on new physics within micrOMEGAs'''<<BR>> by D. Barducc et al, [[https://arxiv.org/abs/1606.03834|arXiv:1606.03834]]
  * '''Simplified Models for Exotic BSM Searches''' <<BR>>  by Jan Heisig, Andre Lessa, Loic Quertenmont, [[http://arxiv.org/abs/arXiv:1509.00473|arXiv:1509.00473]]
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
  * A complete list of publications can be found [[http://inspirehep.net/search?ln=en&p=refersto%3Arecid%3A1269436&sf=earliestdate|here]]
