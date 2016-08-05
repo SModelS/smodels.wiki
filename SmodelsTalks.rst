@@ -22,4 +22,5 @@
 
 === Related talks ===
 
+ * ''Constraining Exotic Signatures Using Simplified Models''<<BR>> Andre Lessa at [[https://indico.cern.ch/event/443176/|SUSY 2016]], 7 July 2016 [[attachment:susy2016.pdf]]
  * ''Limits and Fits from Simplified Models''<<BR>> Jory Sonneveld, at [[http://www.nikhef.nl/pub/theory/center.html|Nikhef Theory Center Meeting]] in Amsterdam, 24 October 2014 [[http://phys.onmybike.nl/sonneveld_nikhef.pdf|slides]]
