@@ -4,7 +4,7 @@
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
 
 == Talks on SModelS ==
-
+ * ''Interpreting the simplified models results from the LHC with SModelS''<<BR>> Federico Ambrogi at [[https://indico.cern.ch/event/443176/|SUSY 2016]], 4 July 2016 [[attachment:FedericoA_SModelS_SUSY2016.pdf]]
  * ''SModelS''<<BR>>Andre Lessa at [[https://indico.cern.ch/event/525142/|CERN Re-interpretation Workshop]], 15 June 2016 [[attachment:interpretation.pdf]]
  * ''Constraining Low Fine Tuned Supersymmetric Models With Simplified Models Spectra Results Based On CMS And ATLAS Searches''<<BR>>Veronika Magerl, applying for a PhD position, October 2015 [[attachment:presentation_Veronika_Magerl.pdf]]
  * ''SModels: A Tool for Making Systematic Use of Simplified Models''<<BR>> Andre Lessa, at [[http://www.ictp-saifr.org/?page_id=5313|GOAL Workshop]] in Sao Paulo, 15 August 2014
@@ -23,4 +23,6 @@
 === Related talks ===
 
  * ''Constraining Exotic Signatures Using Simplified Models''<<BR>> Andre Lessa at [[https://indico.cern.ch/event/443176/|SUSY 2016]], 7 July 2016 [[attachment:susy2016.pdf]]
+ * ''On the coverage of the pMSSM by Simplified Model results''<<BR>> Ursula Laa at  [[https://indico.cern.ch/event/525142/|CERN Re-interpretation Workshop]], 17 June 2016 [[attachment:reinterpretation_LAA.pdf]]
+ * ''Simplified Models for HSCP''<<BR>> Jan Heisig at [[https://indico.cern.ch/event/525142/|CERN Re-interpretation Workshop]], 17 June 2016 [[attachment:Heisig_HSCP_SMS_CERN.pdf]]
  * ''Limits and Fits from Simplified Models''<<BR>> Jory Sonneveld, at [[http://www.nikhef.nl/pub/theory/center.html|Nikhef Theory Center Meeting]] in Amsterdam, 24 October 2014 [[http://phys.onmybike.nl/sonneveld_nikhef.pdf|slides]]
