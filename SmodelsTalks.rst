@@ -4,7 +4,7 @@
  * '''Collider limits on new physics within micrOMEGAs'''<<BR>> by D. Barducc et al, [[https://arxiv.org/abs/1606.03834|arXiv:1606.03834]]
  * '''Simplified Models for Exotic BSM Searches''' <<BR>>  by Jan Heisig, Andre Lessa, Loic Quertenmont, [[http://arxiv.org/abs/arXiv:1509.00473|arXiv:1509.00473]]
  * '''LHC constraints on light neutralino dark matter in the MSSM''' <<BR>>  by Genevieve Belanger, Guillaume Drieu La Rochelle, Beranger Dumont, Rohini M. Godbole, Sabine Kraml, Suchita Kulkarni, [[http://arxiv.org/abs/arXiv:1308.3735|arXiv:1308.3735]]
- * A complete list of publications can be found [[http://inspirehep.net/search?ln=en&p=refersto%3Arecid%3A1269436&sf=earliestdate|here]]
+ * A complete list of publications related to SModelS can be found [[http://inspirehep.net/search?ln=en&p=refersto%3Arecid%3A1269436&sf=earliestdate|here]]
 
 == Talks on SModelS ==
  * ''Interpreting the simplified models results from the LHC with SModelS''<<BR>> Federico Ambrogi at [[https://indico.cern.ch/event/443176/|SUSY 2016]], 4 July 2016 [[attachment:FedericoA_SModelS_SUSY2016.pdf]]
