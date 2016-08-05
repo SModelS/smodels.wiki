@@ -5,7 +5,7 @@
 
 == Talks on SModelS ==
 
- * ''SModelS''<<BR>>Andre Lessa at (Re)interpreting the results of new physics searches at the LHC, 15 June 2016 [[attachment:interpretation.pdf]]
+ * ''SModelS''<<BR>>Andre Lessa at [[https://indico.cern.ch/event/525142/|CERN Re-interpretation Workshop]], 15 June 2016 [[attachment:interpretation.pdf]]
  * ''Constraining Low Fine Tuned Supersymmetric Models With Simplified Models Spectra Results Based On CMS And ATLAS Searches''<<BR>>Veronika Magerl, applying for a PhD position, October 2015 [[attachment:presentation_Veronika_Magerl.pdf]]
  * ''SModels: A Tool for Making Systematic Use of Simplified Models''<<BR>> Andre Lessa, at [[http://www.ictp-saifr.org/?page_id=5313|GOAL Workshop]] in Sao Paulo, 15 August 2014
  * ''Making the most of the SMS results''<<BR>>Suchita Kulkarni, at [[http://indico.fuw.edu.pl/contributionDisplay.py?sessionId=53&contribId=235&confId=0|PASCOS]] in Warsaw, 26 June 2014.
