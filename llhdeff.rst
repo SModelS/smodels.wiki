@@ -12,9 +12,24 @@ Whereever results (upper limits or efficiencies) are not covering a part of the 
 
 The first method has been fully developed, and can also be used for the second by using upper limits (observed and expected) computed from efficiencies.
 
+Important note: A \chi^2 is conservative when it excludes more, which means it finds less. This is the opposite for limits, where one generally does not want to exclude too much: with a \chi^2, one does not want to 'find' too many interesting regions.
 
 
 === Likelihoods from efficiencies ===
+Shown here are a chi2 from upper limits (magenta line), the chi2 as computed from CLs (SModelS chi2, green dotted line), and the SModelS exclusion line (red dotted line).
+The CLs is obtained using the statistics module function _getPValue/_getPValue(s=0). 
+
+{{attachment:t1_chi2cls_validation_eff_ATLAS-CONF-2013-047.png||width="900"}}
+
+{{attachment:t1_chi2cls_validation_eff_ATLAS-SUSY-2013-02.png||width="900"}}
+
+{{attachment:t1_chi2cls_validation_eff_ATLAS-CONF-2013-054.png||width="900"}}
+
+{{attachment:t1_chi2cls_validation_eff_CMS-SUS-13-012.png||width="900"}}
+
+
+
+=== [Work from 2014] Likelihoods from efficiencies ===
 
 With the above method for likelihoods from upper limits one could obtain Gaussian likelihoods and \chi^2 indirectly from efficiencies using the observed and expected upper limits that are computed from efficiencies.
 
