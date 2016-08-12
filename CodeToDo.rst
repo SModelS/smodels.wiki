@@ -1,12 +1,12 @@
 = Code ToDo List =
   * chi2 for EM (JS)
-  * Implement multicore in runSModelS.py (WW,UL)
   * Clean repo for release (WW,AL)
   * Check the difference in interpolation, think about whether or not to ship the pickle file (WW)
   * Bug fixes (AL,WW)
 
 == Done ==
   * Updated installation scripts (WW)
+  * Implement multicore in runSModelS.py (WW,UL)
   * Unit tests (WW,SK->13TeV)
   * Fix Database validation (AL)
   * Printout facilities (AL,JS)
