@@ -2,9 +2,9 @@
   * chi2 for EM (JS)
   * Clean repo for release (WW,AL)
   * Check the difference in interpolation, think about whether or not to ship the pickle file (WW)
-  * Bug fixes (AL,WW)
 
 == Done ==
+  * Bug fixes (AL,WW)
   * Updated installation scripts (WW)
   * Implement multicore in runSModelS.py (WW,UL)
   * Unit tests (WW,SK->13TeV)
