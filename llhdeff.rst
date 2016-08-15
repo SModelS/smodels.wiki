@@ -18,6 +18,9 @@ Important note: A \chi^2 is conservative when it excludes more, which means it f
 === Likelihoods from efficiencies ===
 Shown here are a chi2 from upper limits (magenta line), the chi2 as computed from CLs (SModelS chi2, green dotted line), and the SModelS exclusion line (red dotted line).
 The CLs is obtained using the statistics module function _getPValue/_getPValue(s=0). 
+A chi2 is then computed as on p2 of 
+[[http://arxiv.org/abs/1102.4693 | arXiv:1102.4693]] (CLs+b) or p11 of 
+http://arxiv.org/abs/0706.0652 | arXiv:0706.0652]] (CLs).
 
 {{attachment:t1_chi2cls_validation_eff_ATLAS-CONF-2013-047.png||width="900"}}
 
