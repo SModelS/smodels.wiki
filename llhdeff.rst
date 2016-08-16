@@ -30,6 +30,13 @@ A chi2 is then computed as on p2 of
 
 {{attachment:t1_chi2cls_validation_eff_CMS-SUS-13-012.png||width="900"}}
 
+{{attachment:t1_clsb_validation_eff_ATLAS-CONF-2013-047.png||width="900"}}
+
+{{attachment:t1_clsb_validation_eff_ATLAS-SUSY-2013-02.png||width="900"}}
+
+{{attachment:t1_clsb_validation_eff_ATLAS-CONF-2013-054.png||width="900"}}
+
+{{attachment:t1_clsb_validation_eff_CMS-SUS-13-012.png||width="900"}}
 
 
 === [Work from 2014] Likelihoods from efficiencies ===
