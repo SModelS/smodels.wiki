@@ -10,6 +10,7 @@
   * Check the difference in interpolation
   * introduce improvements for regular grids, maybe the interpolation becomes faster still?
   * Parallelize convert.py
+  * Reduce memory footprint of database
 
 == Done ==
   * Bug fixes (AL,WW)
