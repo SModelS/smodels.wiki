@@ -9,6 +9,7 @@
   * parallelize more smartly
   * Check the difference in interpolation
   * introduce improvements for regular grids, maybe the interpolation becomes faster still?
+  * Parallelize convert.py
 
 == Done ==
   * Bug fixes (AL,WW)
