@@ -1,7 +1,14 @@
 = Code ToDo List =
+
+== TODO ==
   * chi2 for EM (JS)
   * Clean repo for release (WW,AL)
-  * Check the difference in interpolation, think about whether or not to ship the pickle file (WW)
+ 
+== TODO for 1.2 ==
+  * build database in parallelized fashion
+  * parallelize more smartly
+  * Check the difference in interpolation
+  * introduce improvements for regular grids, maybe the interpolation becomes faster still?
 
 == Done ==
   * Bug fixes (AL,WW)
