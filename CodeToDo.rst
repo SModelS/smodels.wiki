@@ -11,6 +11,7 @@
   * introduce improvements for regular grids, maybe the interpolation becomes faster still?
   * Parallelize convert.py
   * Reduce memory footprint of database
+  * Monitor efficiency of interpolation cache
 
 == Done ==
   * Bug fixes (AL,WW)
