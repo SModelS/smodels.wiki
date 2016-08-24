@@ -13,6 +13,7 @@
   * Reduce memory footprint of database
   * Monitor efficiency of interpolation cache
   * Fix extrapolation inconsistency
+  * Can we make the memory footprint of the database smaller by removing the parts of the data that cannot be used because they dont fulfill the kinematical constraints of the simplified model?
 
 == Done ==
   * Bug fixes (AL,WW)
