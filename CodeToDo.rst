@@ -12,6 +12,7 @@
   * Parallelize convert.py
   * Reduce memory footprint of database
   * Monitor efficiency of interpolation cache
+  * Fix extrapolation inconsistency
 
 == Done ==
   * Bug fixes (AL,WW)
