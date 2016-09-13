@@ -8,35 +8,35 @@ Two methods can be used to calculate likelihoods:
 
 Both are intended for use to compute \chi^2 and which can then be used in fits of (SUSY) models to show regions of interest.
 
-Whereever results (upper limits or efficiencies) are not covering a part of the parameter space of a certain model, the \chi^2 drops and also shows a 'region of interest'.
+Whereever results (upper limits or efficiencies) are not covering a part of the parameter space of a certain model, the chi2 drops and also shows a 'region of interest'.
 
 The first method has been fully developed, and can also be used for the second by using upper limits (observed and expected) computed from efficiencies.
 
-Important note: A \chi^2 is conservative when it excludes more, which means it finds less. This is the opposite for limits, where one generally does not want to exclude too much: with a \chi^2, one does not want to 'find' too many interesting regions.
+Important note: A chi2 is conservative when it excludes more, which means it finds less. This is the opposite for limits, where one generally does not want to exclude too much: with a chi2, one does not want to 'find' too many interesting regions.
 
 
 === Likelihoods from efficiencies ===
-Shown here are a chi2 from upper limits (magenta line), the chi2 as computed from CLs (SModelS chi2, green dotted line), and the SModelS exclusion line (red dotted line).
-The CLs is obtained using the statistics module function _getPValue/_getPValue(s=0). 
+Shown here are the chi2 as computed from CLs using the function from MA5 (blue) and the SModelS exclusion line (red dotted line). For comparison, the chi2 as computed from what was discussed with Rudi is also shown (green dotted line), as well as the chi2 from upper limits (magenta dotted line).
+The CLs can also be obtained using the statistics module function _getPValue/_getPValue(s=0). 
 A chi2 is then computed as on p2 of 
 [[http://arxiv.org/abs/1102.4693 | arXiv:1102.4693]] (CLs+b) or p11 of 
 [[http://arxiv.org/abs/0706.0652 | arXiv:0706.0652]] (CLs).
 
-{{attachment:t1_chi2cls_validation_eff_ATLAS-CONF-2013-047.png||width="900"}}
+{{attachment:t1_chi2cls_validation_eff_few2.71ATLAS-CONF-2013-047.png||width="900"}}
 
-{{attachment:t1_chi2cls_validation_eff_ATLAS-SUSY-2013-02.png||width="900"}}
+{{attachment:t1_chi2cls_validation_eff_few2.71ATLAS-SUSY-2013-02.png||width="900"}}
 
-{{attachment:t1_chi2cls_validation_eff_ATLAS-CONF-2013-054.png||width="900"}}
+{{attachment:t1_chi2cls_validation_eff_few2.71ATLAS-CONF-2013-054.png||width="900"}}
 
-{{attachment:t1_chi2cls_validation_eff_CMS-SUS-13-012.png||width="900"}}
+{{attachment:t1_chi2cls_validation_eff_few2.71CMS-SUS-13-012.png||width="900"}}
 
-{{attachment:t1_clsb_validation_eff_ATLAS-CONF-2013-047.png||width="900"}}
+{{attachment:t1_cls_validation_eff_few5ATLAS-CONF-2013-047.png||width="900"}}
 
-{{attachment:t1_clsb_validation_eff_ATLAS-SUSY-2013-02.png||width="900"}}
+{{attachment:t1_cls_validation_eff_few5ATLAS-SUSY-2013-02.png||width="900"}}
 
-{{attachment:t1_clsb_validation_eff_ATLAS-CONF-2013-054.png||width="900"}}
+{{attachment:t1_clsb_validation_eff_few5ATLAS-CONF-2013-054.png||width="900"}}
 
-{{attachment:t1_clsb_validation_eff_CMS-SUS-13-012.png||width="900"}}
+{{attachment:t1_clsb_validation_eff_few5CMS-SUS-13-012.png||width="900"}}
 
 
 === [Work from 2014] Likelihoods from efficiencies ===
