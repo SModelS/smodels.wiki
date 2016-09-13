@@ -21,6 +21,8 @@ The CLs can also be obtained using the statistics module function _getPValue/_ge
 A chi2 is then computed as on p2 of 
 [[http://arxiv.org/abs/1102.4693 | arXiv:1102.4693]] (CLs+b) or p11 of 
 [[http://arxiv.org/abs/0706.0652 | arXiv:0706.0652]] (CLs).
+Here, the scipy.stats.(i)sf function is used to convert between CLs and Chi2.
+See {{attachment:chi2cls.pdf||this document}} for more details.
 
 {{attachment:t1_chi2cls_validation_eff_few2.71ATLAS-CONF-2013-047.png||width="900"}}
 
