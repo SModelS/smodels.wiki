@@ -39,9 +39,9 @@ See {{attachment:chi2cls.pdf||this document}} for more details.
 
 {{attachment:t1_cls_validation_eff_few05ATLAS-SUSY-2013-02.png||width="900"}}
 
-{{attachment:t1_clsb_validation_eff_few05ATLAS-CONF-2013-054.png||width="900"}}
+{{attachment:t1_cls_validation_eff_few05ATLAS-CONF-2013-054.png||width="900"}}
 
-{{attachment:t1_clsb_validation_eff_few05CMS-SUS-13-012.png||width="900"}}
+{{attachment:t1_cls_validation_eff_few05CMS-SUS-13-012.png||width="900"}}
 
 
 === [Work from 2014] Likelihoods from efficiencies ===
