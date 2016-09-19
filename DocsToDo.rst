@@ -2,5 +2,7 @@
 
   * Wiki for validation (SK)
   * Documentation (manual) (AL, UL, SK)
-  * Docstrings checking  (*SK)
+  * Docstrings checking  (SK)
   * Write ipynb examples -> database browser, efficiency maps, extended Example.py, printing facilities and revise previous notebooks (AL)
+  * Document topology coverage / missing topologies section in the html/sphinx documentation
+  * Write more examples for public release including examples related to efficiencies
