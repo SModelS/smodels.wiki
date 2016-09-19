@@ -3,6 +3,18 @@
 == TODO ==
   * chi2 for EM (JS)
   * Clean repo for release (WW,AL)
+  * Revalidate the database
+  * Modify and polish the output interface 
+  * Modify the bibtex reference file to include references to new analysis  
+  * Finalise Jory's chisq code, 
+      * the code should include only efficiency maps calculations
+      * the code output should be formatted 
+      * include interface to runSModelS.py 
+      * Make a physics case
+  * Polish and recheck the python, xml and summary.txt printers, they go public
+  * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps 
+  * Ask fastlim authors for usage of their efficiency maps. 
+
  
 == TODO for 1.2 ==
   * build database in parallelized fashion
