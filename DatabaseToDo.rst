@@ -22,3 +22,4 @@
   * Add 1 sigma bands (when available) to validation plots (WW)
   *correct "superseded by" field so it is set only when the results that supersedes is actually available in the DB [FA]
   * CMS-SUS-13-015 is a PAS and not a pub analysis -> to be fixed DONE [FA]
+  * Discuss possibility of giving our validations to CheckMATE people to publish on their website/ to link our page 
