@@ -28,6 +28,7 @@
   * Do not interpolate between zeroes, be smarter when building up the simplices
   * Add expResultObj.getEfficiencyMapFor convenience function
   * Add automated SLHA/LHE file detection
+  * Maybe construct a matrix that shows which signal regions can be combined trivially?
 
 == Done ==
   * Bug fixes (AL,WW)
