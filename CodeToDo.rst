@@ -11,7 +11,7 @@
       * the code output should be formatted 
       * include interface to runSModelS.py 
   * Polish and recheck the python, xml and summary.txt printers, they go public
-  * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps 
+  * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
   * Ask fastlim authors for usage of their efficiency maps. 
 
  
