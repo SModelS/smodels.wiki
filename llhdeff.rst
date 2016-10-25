@@ -10,12 +10,30 @@ Both are intended for use to compute \chi^2 and which can then be used in fits o
 
 Whereever results (upper limits or efficiencies) are not covering a part of the parameter space of a certain model, the chi2 drops and also shows a 'region of interest'.
 
-The first method has been fully developed, and can also be used for the second by using upper limits (observed and expected) computed from efficiencies.
+The first method can also be used for the second by using upper limits (observed and expected) computed from efficiencies.
 
 Important note: A chi2 is conservative when it excludes more, which means it finds less. This is the opposite for limits, where one generally does not want to exclude too much: with a chi2, one does not want to 'find' too many interesting regions.
 
 
 === Likelihoods from efficiencies ===
+Shown below are the likelihood computed using
+  1. a method using toys (that was previously called blike), which is now used in SModelS;
+  1. a method used in CheckMATE using toys;
+  1. a method using scipy numeric integration (simple poisson*gauss)
+  1. a method using upper limits computed with SModelS
+For each of these the chi2 is also computed using -2*log(likelihood/max(likelihood_s)) where the likelihood in the numerator is maximized over the number of signal events (nsig = nobs-nb).
+A chi2 using an alternative method with ROOT in CheckMATE is also shown.
+{{http://www.desy.de/~sonnevej/llhd/600.0_100.0_llhd.png||width="300"}}
+{{http://www.desy.de/~sonnevej/llhd/600.0_100.0_chi2.png||width="300"}}
+
+
+
+
+
+
+
+
+=== Likelihoods from efficiencies, spring 2016 ===
 Shown here are the chi2 as computed from CLs using the function from MA5 (blue) and the SModelS exclusion line (red dotted line). For comparison, the chi2 as computed from what was discussed with Rudi is also shown (green dotted line), as well as the chi2 from upper limits (magenta dotted line).
 The CLs can also be obtained using the statistics module function _getPValue/_getPValue(s=0). 
 A chi2 is then computed as on p2 of 
