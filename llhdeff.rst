@@ -22,9 +22,8 @@ Shown below are the likelihood computed using
   1. a method using scipy numeric integration (simple poisson*gauss)
   1. a method using upper limits computed with SModelS
 For each of these the chi2 is also computed using -2*log(likelihood/max(likelihood_s)) where the likelihood in the numerator is maximized over the number of signal events (nsig = nobs-nb).
-
-
 A chi2 using an alternative method with ROOT in CheckMATE is also shown.
+
 {{http://www.desy.de/~sonnevej/llhd/600.0_100.0_llhd.png||width="450"}}
 {{http://www.desy.de/~sonnevej/llhd/600.0_100.0_chi2.png||width="450"}}
 
