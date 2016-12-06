@@ -4,8 +4,6 @@
   * Cross-check the database (UL) [Long term]
   * Add homegrown EM (CheckMATE and MA5) (UL,FA) [TSlepSlep from ATLAS-SUSY-2013-11, done and validated, TChiWZ on the way: SuK]
   * Clean database for release
-  * move other "superseded by" cases to comment field
-  * Fix CMS-SUS-13-021 EM buggy in EM names'
   * [[DatabaseValidation|Database validation checks]]
   * Fix factors, condition, constraints in the convertion code for FastLim Em analyses [WW]
 
@@ -23,3 +21,5 @@
   *correct "superseded by" field so it is set only when the results that supersedes is actually available in the DB [FA]
   * CMS-SUS-13-015 is a PAS and not a pub analysis -> to be fixed DONE [FA]
   * Discuss possibility of giving our validations to CheckMATE people to publish on their website/ to link our page 
+  * move other "superseded by" cases to comment field [FA]
+  * Fix CMS-SUS-13-021 EM buggy in EM names' [FA] ??? I guess it was 14021 since 13021 is not in the database
