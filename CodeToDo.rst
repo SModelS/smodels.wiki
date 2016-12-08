@@ -12,11 +12,7 @@
 
  
 == TODO for 1.2 ==
-  * chi2 for EM (JS)
-  * Finalise Jory's chisq code, 
-      * the code should include only efficiency maps calculations
-      * the code output should be formatted 
-      * include interface to runSModelS.py 
+
   * build database in parallelized fashion
   * parallelize more smartly
   * Check the difference in interpolation
@@ -32,6 +28,11 @@
   * Maybe construct a matrix that shows which signal regions can be combined trivially?
 
 == Done ==
+  * chi2 for EM (JS)
+  * Finalise Jory's chisq code, 
+      * the code should include only efficiency maps calculations
+      * the code output should be formatted 
+      * include interface to runSModelS.py 
   * Bug fixes (AL,WW)
   * Updated installation scripts (WW)
   * Implement multicore in runSModelS.py (WW,UL)
