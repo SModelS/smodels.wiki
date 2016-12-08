@@ -17,7 +17,9 @@ Important note: A chi2 is conservative when it excludes more, which means it fin
 
 === Likelihoods from efficiencies ===
 Shown below are the likelihood computed using
-  1. a method using toys (that was previously called blike), which is now used in SModelS;
+  1. a method using scipy numeric integration which is now used in SModelS;
+     this method is based on a previous method that used toys instead;
+     it is called blike in the plots below.
   1. a method used in CheckMATE using toys;
   1. a method using scipy numeric integration (simple poisson*gauss)
   1. a method using upper limits computed with SModelS
