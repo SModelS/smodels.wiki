@@ -3,7 +3,7 @@ See also [[jory|ToDoList]] for likelihoods effort.
 For likelihoods from efficiencies, see [[llhdeff]].
 
 
-See also [[chi2morevalidation]], [[chi2altratios]] (earlier suggested studies) and [[chi2expVSobs]] (possible explanation for the 'islands') for further studies of the validation in SModelS develop branch shown below.
+For older results see also [[chi2morevalidation]], [[chi2altratios]] (earlier suggested studies) and [[chi2expVSobs]] (possible explanation for the 'islands') for further studies of the validation in SModelS develop branch (spring 2016) shown below.
 
 
 This module is intended for use to compute \chi^2 and which can then be used in fits of (SUSY) models to show regions of interest.
