@@ -22,6 +22,8 @@ Shown below are the likelihood computed using
      it is called blike in the plots below.
   1. a method used in CheckMATE using toys;
   1. a method using scipy numeric integration (simple poisson*gauss)
+     Note that this one is not yet properly normalized like the first integration
+     method above
   1. a method using upper limits computed with SModelS
 For each of these the chi2 is also computed using -2*log(likelihood/max(likelihood_s)) where the likelihood in the numerator is maximized over the number of signal events (nsig = nobs-nb).
 A chi2 using an alternative method with ROOT in CheckMATE is also shown.
