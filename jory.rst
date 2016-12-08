@@ -18,23 +18,12 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
  * Missing topologies: way of displaying missing simplified models (definition?);
  * Most problematic/slowest points as seen by Fittino?
  * Likelihoods:
-      * Chi2 validation using observed and expected UL results in database;
-      * Implement likelihoods directly from efficiency maps;
-      * Compare chi2 and likelihoods from both methods;
       * Show statistical and systematic errors with it (in database, see which dominates);
-      * Maps with standard deviation from nobs not nb;
-      * Show differences in chi2 from both methods;
-      * Discuss with someone from experiment (like Philip Bechtle)
-              * the method for computing chi2 from upper lmits;
-              * the treatment of systematics in chi2 from UL and efficiencies (Normal? LogNormal?)
- * Adverstise SModelS within CMS (with Wolfgang) and ATLAS (with Suchita and others);
- * Documentation on likelihoods in twiki;
+ * Advertise SModelS within CMS (with Wolfgang) and ATLAS (with Suchita and others);
  * How to use 1sigma bands on upper limits in likelihoods;
  * Loading SModelS database in other codes:
       * from C++: externally loading database with pointer;
       * keep python session opened in C++;
- * Published 13 TeV results SUS-15-002 online;
-
 
 === More ideas ===
  * incorporate errors from luminosity, upper limits, theory cross section
@@ -43,10 +32,24 @@ Also working on: a [[http://smodels.hephy.at/wiki/pid_patch|missing topology PID
  * create likelihood objects for the "Bayesian priors" given in the fittino paper (Table 2 in arXiv:1204.4199)
  * apply SModelS to a model other than the cMSSM (maybe the LFT model?)
  * ideally, if the experiments also published the "+-1 sigma_experiment" upper limits, we could also take into account the nuisances. Unfortunately they don't.
+ * Likelihoods:
+     * Maps with standard deviation from nobs not nb;
+     * Discuss with someone from experiment (like Philip Bechtle)
+              * the method for computing chi2 from upper limits;
+              * the treatment of systematics in chi2 from UL and efficiencies (Normal? LogNormal?)
 
 == Done ==
+ * Likelihoods:
+      * Chi2 validation using observed and expected UL results in database;
+      * Implement likelihoods directly from efficiency maps;
+      * Compare chi2 and likelihoods from both methods;
+      * Chi2 validation using observed and expected UL results in database;
+      * Implement likelihoods directly from efficiency maps;
+      * Compare chi2 and likelihoods from both methods;
+ * Documentation on likelihoods in twiki;
  * Looking into 'islands' produced with chi2 method
    Showed difference expected and observed upper limits: [[chi2obsVSexp]]
+ * Published 13 TeV results SUS-15-002 online;
  * make a few validation plots for likelihoods from upper limits in smodels-develop:
     * Get chi2, upper limit results for T1 and T2 over a range of masses in steps of 20 GeV
     * Show a heat map of the chi2 and contours for 
