@@ -6,6 +6,7 @@
   * Clean database for release
   * [[DatabaseValidation|Database validation checks]]
   * Fix factors, condition, constraints in the convertion code for FastLim Em analyses [WW]
+  * Discuss possibility of giving our validations to CheckMATE people to publish on their website/ to link our page 
 
 
 == Done ==
@@ -20,6 +21,5 @@
   * Add 1 sigma bands (when available) to validation plots (WW)
   *correct "superseded by" field so it is set only when the results that supersedes is actually available in the DB [FA]
   * CMS-SUS-13-015 is a PAS and not a pub analysis -> to be fixed DONE [FA]
-  * Discuss possibility of giving our validations to CheckMATE people to publish on their website/ to link our page 
   * move other "superseded by" cases to comment field [FA]
   * Fix CMS-SUS-13-021 EM buggy in EM names' [FA] ??? I guess it was 14021 since 13021 is not in the database
