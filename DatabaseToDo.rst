@@ -1,12 +1,14 @@
 = Database ToDo List =
   
   * Check validation plots (both EM and UL) (AL, SuK)
-  * Fix factors, condition, constraints in the convertion code for FastLim Em analyses [WW]
+
+== Long term ==
   * Discuss possibility of giving our validations to CheckMATE people to publish on their website/ to link our page 
 
 
 == Done ==
 
+  * Fix factors, condition, constraints in the convertion code for FastLim Em analyses [WW]
   * Add homegrown EM (CheckMATE and MA5) (UL,FA) [TSlepSlep from ATLAS-SUSY-2013-11, done and validated, TChiWZ on the way: SuK]
   * Cross-check the database (UL) [Long term]
   * Build validation plots for EM with best SR, temperature for efficiencies and  produce comparison of  (SR upper limit)/efficiency   versus official UL  (AL) [Andre will do at the time of validating fastlim]
