@@ -6,10 +6,17 @@
   * Revalidate the database
     SuKu (Dec 19)
   * Modify and polish the output interface 
+  * Check printers (AL)
   * Modify the bibtex reference file to include references to new analysis  
+    one Fastlim bibtex, one SModelS bibtex (SuKu)
   * Polish and recheck the python, xml and summary.txt printers, they go public
   * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
-    WW (sends tarball), JS (SL6), AL (Ubuntu), FA (Mac), SaKr (SL7)
+      * send tarball (WW)
+      * remove unvalidated results automatically (WW)
+      * SL6 (JS),
+      * Ubuntu (AL)
+      * Mac (FA) 
+      * SL7 (SaKr)
   * Ask fastlim authors for usage of their efficiency maps. 
 
  
@@ -28,6 +35,7 @@
   * Add expResultObj.getEfficiencyMapFor convenience function
   * Add automated SLHA/LHE file detection
   * Maybe construct a matrix that shows which signal regions can be combined trivially?
+  * Printing configuration of topologies (-> simplified models)
 
 == Done ==
   * chi2 for EM (JS)
