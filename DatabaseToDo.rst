@@ -1,7 +1,6 @@
 = Database ToDo List =
   
-  * Check validation plots (both EM and UL) (AL)
-  * Cross-check the database (UL) [Long term]
+  * Check validation plots (both EM and UL) (AL, SuK)
   * Add homegrown EM (CheckMATE and MA5) (UL,FA) [TSlepSlep from ATLAS-SUSY-2013-11, done and validated, TChiWZ on the way: SuK]
   * Clean database for release
   * [[DatabaseValidation|Database validation checks]]
@@ -11,6 +10,7 @@
 
 == Done ==
 
+  * Cross-check the database (UL) [Long term]
   * Build validation plots for EM with best SR, temperature for efficiencies and  produce comparison of  (SR upper limit)/efficiency   versus official UL  (AL) [Andre will do at the time of validating fastlim]
   * Validate Fastlim (available txnames) (AL)
   * Include ATLAS and CMS 13 TeV (showcases) (FA,UL) 
