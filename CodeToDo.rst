@@ -15,8 +15,8 @@
       * SL6 (JS),
       * Ubuntu (AL)
       * Mac (FA) 
-      * SL7 (SaKr)
-  * Ask fastlim authors for usage of their efficiency maps. 
+      * SL7 (SK)
+  * Ask fastlim authors for usage of their efficiency maps (SK)
 
  
 == TODO for 1.2 ==
