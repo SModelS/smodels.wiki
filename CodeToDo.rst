@@ -4,11 +4,9 @@
 
   * Clean repo for release (WW,AL)
   * Revalidate the database (SuKu, Dec 19)
-  * Modify and polish the output interface 
   * Check printers (AL)
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
-  * Polish and recheck the python, xml and summary.txt printers, they go public
   * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
       * send tarball (WW)
       * remove unvalidated results automatically (WW)
@@ -21,6 +19,8 @@
  
 == TODO for 1.2 ==
 
+  * Modify and polish the output interface 
+  * Polish and recheck the python, xml and summary.txt printers, they go public
   * build database in parallelized fashion
   * parallelize more smartly
   * Check the difference in interpolation
