@@ -1,8 +1,6 @@
 = Database ToDo List =
   
   * Check validation plots (both EM and UL) (AL, SuK)
-  * Clean database for release
-  * [[DatabaseValidation|Database validation checks]]
   * Fix factors, condition, constraints in the convertion code for FastLim Em analyses [WW]
   * Discuss possibility of giving our validations to CheckMATE people to publish on their website/ to link our page 
 
