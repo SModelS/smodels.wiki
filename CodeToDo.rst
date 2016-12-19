@@ -20,6 +20,7 @@ Other todo lists: DatabaseToDo, DocsToDo
 
  
 == TODO for 1.2 ==
+  * auto-compile tools
   * Add toolbox to smodelsTools
   * ANSI colors for printer
   * Can we use C containers for database objects?
