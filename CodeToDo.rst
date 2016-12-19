@@ -20,7 +20,8 @@ Other todo lists: DatabaseToDo, DocsToDo
 
  
 == TODO for 1.2 ==
-
+  * ANSI colors for printer
+  * Can we use C containers for database objects?
   * Modify and polish the output interface 
   * Polish and recheck the python, xml and summary.txt printers, they go public
   * build database in parallelized fashion
