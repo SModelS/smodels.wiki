@@ -1,5 +1,8 @@
 = Documentation ToDo List =
 
+Other todo lists: CodeToDo, DatabaseToDo
+
+== TODO for v1.1 ==
   * Wiki for validation (SuKu)
   * Documentation (manual) (AL, UL, SK)
   * Docstrings checking  (SK)
