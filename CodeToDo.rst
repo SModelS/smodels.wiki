@@ -1,5 +1,7 @@
 = Code ToDo List =
 
+Other todo lists: DatabaseToDo, DocsToDo
+
 == TODO ==
 
   * Clean repo for release (WW,AL)
