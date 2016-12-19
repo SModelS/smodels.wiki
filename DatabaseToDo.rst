@@ -1,6 +1,7 @@
 = Database ToDo List =
   
-  * Check validation plots (both EM and UL) (AL, SuK)
+== TODO for v1.1 == 
+ * Check validation plots (both EM and UL) (AL, SuK)
 
 == Long term ==
   * Discuss possibility of giving our validations to CheckMATE people to publish on their website/ to link our page 
