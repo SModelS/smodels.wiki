@@ -1,6 +1,8 @@
 = Database ToDo List =
-  
-== TODO for v1.1 == 
+
+Other todo lists: CodeToDo, DocsToDo
+
+== TODO for v1.1 ==
  * Check validation plots (both EM and UL) (AL, SuK)
 
 == Long term ==
