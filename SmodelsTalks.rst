@@ -7,6 +7,7 @@
  <<BR>><<BR>>''A complete list of publications related to SModelS can be found [[http://inspirehep.net/search?ln=en&p=refersto%3Arecid%3A1269436&sf=earliestdate|here]]''
 
 == Talks on SModelS ==
+ * ''SModelS -- future directions''<<BR>>Wolfgang Waltenberger at [[https://indico.cern.ch/event/571190/|(Re)interpreting the results of new physics searches at the LHC]], 12-14 Dec 2016, CERN.
  * ''Interpreting the simplified models results from the LHC with SModelS''<<BR>> Federico Ambrogi at [[https://indico.cern.ch/event/443176/|SUSY 2016]], 4 July 2016 [[attachment:FedericoA_SModelS_SUSY2016.pdf]]
  * ''SModelS''<<BR>>Andre Lessa at [[https://indico.cern.ch/event/525142/|CERN Re-interpretation Workshop]], 15 June 2016 [[attachment:interpretation.pdf]]
  * ''Constraining Low Fine Tuned Supersymmetric Models With Simplified Models Spectra Results Based On CMS And ATLAS Searches''<<BR>>Veronika Magerl, applying for a PhD position, October 2015 [[attachment:presentation_Veronika_Magerl.pdf]]
@@ -28,4 +29,5 @@
  * ''Constraining Exotic Signatures Using Simplified Models''<<BR>> Andre Lessa at [[https://indico.cern.ch/event/443176/|SUSY 2016]], 7 July 2016 [[attachment:susy2016.pdf]]
  * ''On the coverage of the pMSSM by Simplified Model results''<<BR>> Ursula Laa at  [[https://indico.cern.ch/event/525142/|CERN Re-interpretation Workshop]], 17 June 2016 [[attachment:reinterpretation_LAA.pdf]]
  * ''Simplified Models for HSCP''<<BR>> Jan Heisig at [[https://indico.cern.ch/event/525142/|CERN Re-interpretation Workshop]], 17 June 2016 [[attachment:Heisig_HSCP_SMS_CERN.pdf]]
+ * ''Reinterpretation efforts: (Tools for) testing BSM scenarios against the LHC results''<<BR>>Sabine Kraml at the [[https://indico.desy.de/conferenceDisplay.py?confid=13792|Bethe Forum "Model Building in the 13 TeV Era"]], 3 June 2016 in Bonn.
  * ''Limits and Fits from Simplified Models''<<BR>> Jory Sonneveld, at [[http://www.nikhef.nl/pub/theory/center.html|Nikhef Theory Center Meeting]] in Amsterdam, 24 October 2014 [[http://phys.onmybike.nl/sonneveld_nikhef.pdf|slides]]
