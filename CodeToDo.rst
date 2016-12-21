@@ -5,7 +5,6 @@ Other todo lists: DatabaseToDo, DocsToDo
 == TODO ==
 
   * Clean repo for release (WW,AL)
-  * Revalidate the database (SuKu, Dec 19)
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
   * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
@@ -40,6 +39,7 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Printing configuration of topologies (-> simplified models)
 
 == Done ==
+  * Revalidate the database (SuKu, Dec 19)
   * Ask fastlim authors for usage of their efficiency maps (SK)
   * Check printers (AL)
   * chi2 for EM (JS)
