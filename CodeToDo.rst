@@ -6,7 +6,6 @@ Other todo lists: DatabaseToDo, DocsToDo
 
   * Clean repo for release (WW,AL)
   * Revalidate the database (SuKu, Dec 19)
-  * Check printers (AL)
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
   * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
@@ -16,7 +15,6 @@ Other todo lists: DatabaseToDo, DocsToDo
       * Ubuntu (AL)
       * Mac (FA) 
       * SL7 (SK)
-  * Ask fastlim authors for usage of their efficiency maps (SK)
 
  
 == TODO for 1.2 ==
@@ -42,6 +40,8 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Printing configuration of topologies (-> simplified models)
 
 == Done ==
+  * Ask fastlim authors for usage of their efficiency maps (SK)
+  * Check printers (AL)
   * chi2 for EM (JS)
   * Finalise Jory's chisq code, 
       * the code should include only efficiency maps calculations
