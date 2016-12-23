@@ -17,6 +17,7 @@ Other todo lists: DatabaseToDo, DocsToDo
 
  
 == TODO for 1.2 ==
+  * Increase tol in txnameObj.find_simplex
   * auto-compile tools
   * Add toolbox to smodelsTools
   * ANSI colors for printer
