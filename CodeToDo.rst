@@ -17,6 +17,7 @@ Other todo lists: DatabaseToDo, DocsToDo
 
  
 == TODO for 1.2 ==
+  * Deal with "di-offshell" topologies in data preparation, see ATLAS-CONF-2012-166/T6bbWWoff and Andre's email, dating to dec 26.
   * Increase tol in txnameObj.find_simplex
   * auto-compile tools
   * Add toolbox to smodelsTools
