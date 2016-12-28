@@ -3,7 +3,6 @@
 Other todo lists: DatabaseToDo, DocsToDo
 
 == TODO ==
-  * check browserGUI
   * Clean repo for release (WW,AL)
   * move browserGUI (WW)
   * Modify the bibtex reference file to include references to new analysis  
