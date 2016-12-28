@@ -5,6 +5,7 @@ Other todo lists: DatabaseToDo, DocsToDo
 == TODO ==
   * check browserGUI
   * Clean repo for release (WW,AL)
+  * move browserGUI (WW)
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
   * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
