@@ -12,7 +12,7 @@
 == Issues ==
  * Negative mass data for CMS-PAS-SUS-16-015
  * Running convert.py takes a long time
- * Data file is not created after running convert.py
+ * Data file is not created after running convert.py for 16-015,016,019,024
 
 
 == Done ==
