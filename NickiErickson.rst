@@ -13,7 +13,6 @@
  * Negative mass data for CMS-PAS-SUS-16-015
  * Running convert.py takes a long time
  * Data file is not created after running convert.py for 16-(015), (016), (019), (024)
-    * Can you tell me what the errors for each of the analyses are? (I am not going to run every file, figure out the error and correct if for you, that's your job! -- suchita)
 
 
 == Done ==
