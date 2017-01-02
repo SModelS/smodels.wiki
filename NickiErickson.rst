@@ -14,7 +14,7 @@
  * Running convert.py takes a long time
 
 ---- /!\ '''Edit conflict - other version:''' ----
- * runValidation gives "can't find database" and "check constraints and conditions" on all analyses.
+ * runValidation gives -can't find database- and -check constraints and conditions- on all analyses.
 
 ---- /!\ '''Edit conflict - your version:''' ----
  * runValidation gives "can't find database" and "check constraints and conditions" on all analyses.
