@@ -12,7 +12,14 @@
 == Issues ==
  * Negative mass data for CMS-PAS-SUS-16-015
  * Running convert.py takes a long time
+
+---- /!\ '''Edit conflict - other version:''' ----
  * runValidation gives "can't find database" and "check constraints and conditions" on all analyses.
+
+---- /!\ '''Edit conflict - your version:''' ----
+ * runValidation gives "can't find database" and "check constraints and conditions" on all analyses.
+
+---- /!\ '''End of edit conflict''' ----
 
 
 == Done ==
