@@ -9,8 +9,7 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
       * send tarball (WW)
       * remove unvalidated results automatically (WW)
-      * SL6 (JS),
-      * Ubuntu (AL)
+      * SL6 (JS)
       * Mac (FA) 
       * SL7 (SK)
 
