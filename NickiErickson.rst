@@ -10,7 +10,6 @@
  * Note: CMS-SUS-PAS-15-002 is indeed CMS-PAS-SUS-15-002 see http://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/SUS-15-002/index.html - please correct entry in the database
 
 == Issues ==
- * Negative mass data for CMS-PAS-SUS-16-015
  * Running convert.py takes a long time
 
 ---- /!\ '''Edit conflict - other version:''' ----
@@ -24,3 +23,4 @@
 
 == Done ==
  * Add first 13 TeV result
+ * Negative mass data for CMS-PAS-SUS-16-015
