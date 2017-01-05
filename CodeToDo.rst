@@ -4,7 +4,6 @@ Other todo lists: DatabaseToDo, DocsToDo
 
 == TODO ==
   * Clean repo for release (WW,AL)
-  * move browserGUI (WW)
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
   * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
@@ -41,8 +40,10 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Add automated SLHA/LHE file detection
   * Maybe construct a matrix that shows which signal regions can be combined trivially?
   * Printing configuration of topologies (-> simplified models)
+  * Add browserGUI
 
 == Done ==
+  * move browserGUI (WW)
   * Revalidate the database (SuKu, Dec 19)
   * Ask fastlim authors for usage of their efficiency maps (SK)
   * Check printers (AL)
