@@ -4,6 +4,7 @@ Other todo lists: CodeToDo, DocsToDo
 
 == TODO for v1.1 ==
  * Talk with WA about the observed->expected UL maps (WW)
+ * Clean up tarball (WW)
 
 == Long term ==
   * Discuss possibility of giving our validations to CheckMATE people to publish on their website/ to link our page 
