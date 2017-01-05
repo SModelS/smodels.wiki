@@ -10,7 +10,8 @@ Other todo lists: DatabaseToDo, DocsToDo
       * send tarball (WW)
       * remove unvalidated results automatically (WW)
       * SL6 (JS)
-      * Mac (FA) 
+      * Mac (FA)
+      * Mac/Anaconda (AL)
       * SL7 (SK)
 
  
