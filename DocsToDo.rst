@@ -5,9 +5,9 @@ Other todo lists: CodeToDo, DatabaseToDo
 == TODO for v1.1 ==
   * Wiki for validation (SuKu)
   * Docstrings checking  (SK)
-  * Make a simple physics example case to demonstrate chisq code (JS)
 
 == Done ==
+  * Make a simple physics example case to demonstrate chisq code (AL)
   * (Unclear) should chisq have it's own unit tests
   * Documentation (manual) (AL, UL, SK)
   * Write ipynb examples -> database browser, efficiency maps, extended Example.py, printing facilities and revise previous notebooks (AL)
