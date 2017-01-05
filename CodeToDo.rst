@@ -43,6 +43,8 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Add browserGUI
 
 == Done ==
+  * Check Installation and deployment instructions:
+      * Ubuntu (AL)
   * move browserGUI (WW)
   * Revalidate the database (SuKu, Dec 19)
   * Ask fastlim authors for usage of their efficiency maps (SK)
