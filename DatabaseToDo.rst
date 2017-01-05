@@ -3,7 +3,6 @@
 Other todo lists: CodeToDo, DocsToDo
 
 == TODO for v1.1 ==
- * Check validation plots (both EM and UL) (AL, SuK)
  * Talk with WA about the observed->expected UL maps (WW)
 
 == Long term ==
@@ -11,7 +10,7 @@ Other todo lists: CodeToDo, DocsToDo
 
 
 == Done ==
-
+  * Check validation plots (both EM and UL) (AL, SuK)
   * Fix factors, condition, constraints in the convertion code for FastLim Em analyses [WW]
   * Add homegrown EM (CheckMATE and MA5) (UL,FA) [TSlepSlep from ATLAS-SUSY-2013-11, done and validated, TChiWZ on the way: SuK]
   * Cross-check the database (UL) [Long term]
