@@ -16,6 +16,7 @@ Other todo lists: DatabaseToDo, DocsToDo
 
  
 == TODO for 1.2 ==
+  * Add warning about single mass plane results
   * Allow for asymmetric errors in bg estimate
   * Understand the negative efficiencies in the interpolation 
   * Deal with "di-offshell" topologies in data preparation, see ATLAS-CONF-2012-166/T6bbWWoff and Andre's email, dating to dec 26.
