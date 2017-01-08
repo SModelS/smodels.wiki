@@ -4,6 +4,7 @@ Other todo lists: CodeToDo, DatabaseToDo
 
 == TODO for v1.1 ==
   * Wiki for validation (SuKu)
+  * Update txnames dictionary wiki
   * Docstrings checking  (SK)
 
 == Done ==
