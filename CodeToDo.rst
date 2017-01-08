@@ -16,6 +16,7 @@ Other todo lists: DatabaseToDo, DocsToDo
 
  
 == TODO for 1.2 ==
+  * Dont read T*txt files twice in txnameObj
   * Add warning about single mass plane results
   * Allow for asymmetric errors in bg estimate
   * Understand the negative efficiencies in the interpolation 
