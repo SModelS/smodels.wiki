@@ -2,7 +2,9 @@
 
 = List of analyses used in SModelS v1.0.3 =
 
-== ATLAS ==
+== Upper limit results ==
+
+=== ATLAS ===
 ||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|ATLAS-SUSY-2013-02]] || 0 leptons + 2-6 jets + Etmiss || 20.3 ||  T1, T2||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/| ATLAS-SUSY-2013-04]] || 0 leptons + >= 7-10 jets + Etmiss || 20.3 || T1tttt  ||
@@ -36,7 +38,7 @@
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-089/| ATLAS-CONF-2013-089]] ||  || 20.3 ||  T6WW||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/| ATLAS-CONF-2013-093]] ||  || 20.3 ||  TChiWH||
 
-== CMS ==
+=== CMS ===
 ||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024| CMS-SUS-12-024]] || 0 leptons + >= 3(1 b-)jets + Etmiss || 19.4 ||  T1bbbb, T1tttt(off), T5tttt||
 ||  [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|CMS-SUS-12-028]] || jets + Etmiss, alpha_T|| 11.7 ||  T1, T1bbbb, T1tttt, T2, T2bb||
@@ -52,3 +54,5 @@
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13018| CMS-PAS-SUS-13-018]] || 1-2 b-jets + Etmiss, M_{CT} || 19.4 ||  T2bb||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13019| CMS-PAS-SUS-13-019]] || hadronic M,,T2,, || 19.5 ||  T1, T1bbbb, T1tttt(off), T2, T2tt, T2bb||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011| CMS-PAS-SUS-14-011]] || razor with b-jets || 19.3  ||  T1bbbb, T1tttt(off), T2tt ||
+
+== Efficiency maps results ==
