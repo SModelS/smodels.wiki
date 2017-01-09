@@ -1,6 +1,6 @@
 #acl Known:read,write,revert
 
-= List of analyses used in SModelS v1.0.3 =
+= List of analyses used in SModelS v1.1 =
 
 == Upper limit results ==
 
@@ -80,3 +80,9 @@
 ||  ||  ||  ||  ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13015| CMS-PAS-SUS-13-015]] ||  || 8 || 19.4 ||  T2tt, T2ttoff||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13016| CMS-PAS-SUS-13-016]] ||  || 8 || 19.7 ||  T1tttt, T1ttttoff||
+
+= Extended List of analyses used in SModelS v1.1 imported from fastlim =
+== Efficiency maps results ==
+=== ATLAS ===
+||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''sqrts''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/| ATLAS-CONF-2013-024]] ||  || 8 || 20.5 || T1, T1bbbb, T1bbbt, T1bbqq, T1bbtt, T1btbt, T1btqq, T1bttt, T1qqtt, T1tttt, T2, T2bb, T2bt, T2tt, T5bbbb, T5bbbt, T5btbt, T5tbtb, T5tbtt, T5tttt, TGQ, TGQbbq, TGQbtq, TGQqtt ||
