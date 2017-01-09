@@ -40,4 +40,26 @@ To experiment: [[#CMS|CMS]], [[#ATLAS|ATLAS]]
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS-CONF-2013-037]]|| || 20.7 || 8 || (from fastlim) ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS-CONF-2013-047]]|| || 20.3 || 8 || (from fastlim) ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS-CONF-2013-048]]|| || 20.3 || 8 || (from fastlim) ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS-CONF-2013-049]]|| || 20.3 || 8 || (from
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS-CONF-2013-049]]|| || 20.3 || 8 || (from fastlim) ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS-CONF-2013-053]]|| || 20.1 || 8 || (from fastlim) ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-054/|ATLAS-CONF-2013-054]]|| || 20.3 || 8 || (from fastlim) ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS-CONF-2013-061]]|| || 20.1 || 8 || (from fastlim) ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS-CONF-2013-062]]|| || 20.3 || 8 || (from fastlim) ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-089/|ATLAS-CONF-2013-089]]|| || 20.3 || 8 || T6WW ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/|ATLAS-CONF-2013-093]]|| || 20.3 || 8 || (from fastlim) ||
+|| || || || || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|ATLAS-SUSY-2013-02]]|| || 20.3 || 8 || T2, T1 ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/|ATLAS-SUSY-2013-04]]|| || 20.3 || 8 || T5ZZ, T1tttt, T5WWoff, T5ZZoff, T5WW ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|ATLAS-SUSY-2013-05]]|| || 20.1 || 8 || T2bb ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-08/|ATLAS-SUSY-2013-08]]|| || 20.3 || 8 || T6ZZtt ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|ATLAS-SUSY-2013-09]]|| || 20.3 || 8 || T1tttt ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|ATLAS-SUSY-2013-11]]|| || 20.3 || 8 || TSlepSlep ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|ATLAS-SUSY-2013-12]]|| || 20.3 || 8 || TChiChipmStauL, TChiWH, TChiWZ, TChiWZoff, TChiChipmSlepL ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|ATLAS-SUSY-2013-15]]|| || 20.3 || 8 || T2tt ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-16/|ATLAS-SUSY-2013-16]]|| || 20.1 || 8 || T2tt, T6bbWWoff, T6bbWW ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-18/|ATLAS-SUSY-2013-18]]|| || 20.1 || 8 || T1bbbb, T1tttt ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|ATLAS-SUSY-2013-19]]|| || 20.3 || 8 || T2bbWW, T2tt ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-21/|ATLAS-SUSY-2013-21]]|| || 20.3 || 8 || T2bbWW, T2cc, T2bbWWoff, T2bb ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-23/|ATLAS-SUSY-2013-23]]|| || 20.3 || 8 || TChiWH ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2014-03/|ATLAS-SUSY-2014-03]]|| || 20.3 || 8 || TScharm ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-09/|ATLAS-SUSY-2015-09]]|| || 3.2 || 13 || T1tttt ||
