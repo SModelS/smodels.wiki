@@ -39,7 +39,7 @@
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/| ATLAS-CONF-2013-093]] ||  || 8 || 20.3 ||  TChiWH||
 
 === CMS ===
-||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
+||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''sqrts''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024| CMS-SUS-12-024]] || 0 leptons + >= 3(1 b-)jets + Etmiss || 8 || 19.4 ||  T1bbbb, T1tttt(off), T5tttt||
 ||  [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12028|CMS-SUS-12-028]] || jets + Etmiss, alpha_T|| 8 || 11.7 ||  T1, T1bbbb, T1tttt, T2, T2bb||
 ||  [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13002|CMS-SUS-13-002]] || >= 3 leptons (+jets) + Etmiss || 8 || 19.5 ||  T1tttt||
@@ -58,7 +58,7 @@
 == Efficiency maps results ==
 
 === ATLAS ===
-||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
+||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''sqrts''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|ATLAS-SUSY-2013-02]] || 0 leptons + 2-6 jets + Etmiss || 8 || 20.3 ||  T1, T2||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/|ATLAS-SUSY-2013-04]] || 0 leptons + >= 7-10 jets + Etmiss  || 8 || 20.3 ||  T1tttt, T5WW, T5WWoff, T5ZZ, T5ZZoff||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|ATLAS-SUSY-2013-05]] || 0 leptons + 2 b-jets + Etmiss || 8 || 20.1 ||  T2bb||
@@ -71,7 +71,7 @@
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2014-03/|ATLAS-SUSY-2014-03]] ||  || 20.3 || 8 ||  TScharm||
 
 === CMS ===
-||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
+||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''sqrts''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024| CMS-SUS-12-024]] ||  || 8 || 19.4 ||  T1bbbb, T1tttt, T1ttttoff||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007| CMS-SUS-13-007]] ||  || 8 || 19.3 ||  T1tttt, T1ttttoff||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011| CMS-SUS-13-011]] ||  || 8 || 19.5 ||  T2tt, T2ttoff||
