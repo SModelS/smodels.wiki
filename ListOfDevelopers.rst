@@ -19,5 +19,6 @@
 || Jory Sonneveld || RWTH || Likelihoods, kinematic studies, UED || || ||
 || Michi Traub || HEPHY || Database, low finetuning SUSY || || October 2015 ||
 || Wolfgang Waltenberger || HEPHY || Experiment, Kernel Development, Likelihoods, ... || founding member || ||
+|| Nicki Erickson || HEPHY || Database, 13 TeV || Oct 2016 || ||
 
 N.B. SModelS was founded in september 2013 (at the first SModelS Fest)
