@@ -56,3 +56,14 @@
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011| CMS-PAS-SUS-14-011]] || razor with b-jets || 19.3  ||  T1bbbb, T1tttt(off), T2tt ||
 
 == Efficiency maps results ==
+||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|ATLAS-SUSY-2013-02]] || 0 leptons + 2-6 jets + Etmiss || 20.3 ||  T1, T2||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/|ATLAS-SUSY-2013-04]] ||  || 20.3 ||  T1tttt, T5WW, T5WWoff, T5ZZ, T5ZZoff||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|ATLAS-SUSY-2013-05]] ||  || 20.1 ||  T2bb||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|ATLAS-SUSY-2013-09]] ||  || 20.3 ||  T1tttt||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|ATLAS-SUSY-2013-11]] ||  || 20.3 ||  TSlepSlep||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|ATLAS-SUSY-2013-15]] ||  || 20.3 ||  T2tt||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-16/|ATLAS-SUSY-2013-16]] ||  || 20.1 ||  T2tt||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-18/|ATLAS-SUSY-2013-18]] ||  || 20.1 ||  T1tttt||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-21/|ATLAS-SUSY-2013-21]] ||  || 20.3 ||  T2bb, T2bbWW, T2bbWWoff||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2014-03/|ATLAS-SUSY-2014-03]] ||  || 20.3 ||  TScharm||
