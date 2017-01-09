@@ -5,7 +5,7 @@
 == Upper limit results ==
 
 === ATLAS ===
-||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||||<#EEEEEE:> '''sqrts''' ||<#EEEEEE:> '''Tx names''' ||
+||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''sqrts''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|ATLAS-SUSY-2013-02]] || 0 leptons + 2-6 jets + Etmiss || 8 || 20.3 ||  T1, T2||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/|ATLAS-SUSY-2013-04]] || 0 leptons + >= 7-10 jets + Etmiss || 8 || 20.3 || T1tttt  ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|ATLAS-SUSY-2013-05]] || 0 leptons + 2 b-jets + Etmiss || 8 || 20.1 || T2bb ||
