@@ -2,7 +2,8 @@
 
 = SMS dictionary =
 This page intends to collect information about how we map the SModelS description of 
-events onto the Tx nomenclature. 
+events onto the Tx nomenclature. It has been created with the 
+[[http://smodels.hephy.at/gitweb/?p=smodels-utils.git;a=blob;f=bin/smsDictionary.py;h=25451211ccf1d38e98c34b9d42e44deb39c6d6ea;hb=refs/heads/develop|smsDictionary.py]] tool. 
 
 The list has been created from the database version 1.1.0 (Silvester 2016).
 
@@ -23,7 +24,7 @@ There is also a ListOfAnalyses.
 ||12||<:>'''T2'''<<Anchor(T2)>>||`[[[jet]],[[jet]]]`||{{http://smodels.hephy.at/feyn/T2_feyn.png||width="150"}}||
 ||13||<:>'''T2bb'''<<Anchor(T2bb)>>||`[[[b]],[[b]]]`||{{http://smodels.hephy.at/feyn/T2bb_feyn.png||width="150"}}||
 ||14||<:>'''T2bbWW'''<<Anchor(T2bbWW)>>||`[[[b,W]],[[b,W]]]`||{{http://smodels.hephy.at/feyn/T2bbWW_feyn.png||width="150"}}||
-||15||<:>'''T2bbWWoff'''<<Anchor(T2bbWWoff)>>||`[[[b,l,nu]],[[b,jet,jet]]]`||{{http://smodels.hephy.at/feyn/T2bbWWoff_feyn.png||width="150"}}||
+||15||<:>'''T2bbWWoff'''<<Anchor(T2bbWWoff)>>||`[[[b,mu,nu]],[[b,jet,jet]]]`||{{http://smodels.hephy.at/feyn/T2bbWWoff_feyn.png||width="150"}}||
 ||16||<:>'''T2bt'''<<Anchor(T2bt)>>||`[[[b]],[[t]]]`||{{http://smodels.hephy.at/feyn/T2bt_feyn.png||width="150"}}||
 ||17||<:>'''T2cc'''<<Anchor(T2cc)>>||`[[[c]],[[c]]]`||{{http://smodels.hephy.at/feyn/T2cc_feyn.png||width="150"}}||
 ||18||<:>'''T2tt'''<<Anchor(T2tt)>>||`[[[t]],[[t]]]`||{{http://smodels.hephy.at/feyn/T2tt_feyn.png||width="150"}}||
@@ -41,25 +42,29 @@ There is also a ListOfAnalyses.
 ||30||<:>'''T5tttt'''<<Anchor(T5tttt)>>||`[[[t],[t]],[[t],[t]]]`||{{http://smodels.hephy.at/feyn/T5tttt_feyn.png||width="150"}}||
 ||31||<:>'''T5ttttoff'''<<Anchor(T5ttttoff)>>||`[[[b,W],[b,W]],[[b,W],[b,W]]]`||{{http://smodels.hephy.at/feyn/T5ttttoff_feyn.png||width="150"}}||
 ||32||<:>'''T6WW'''<<Anchor(T6WW)>>||`[[[jet],[W]],[[jet],[W]]]`||{{http://smodels.hephy.at/feyn/T6WW_feyn.png||width="150"}}||
-||33||<:>'''T6ZZtt'''<<Anchor(T6ZZtt)>>||`[[[Z],[t]],[[Z],[t]]]`||{{http://smodels.hephy.at/feyn/T6ZZtt_feyn.png||width="150"}}||
-||34||<:>'''T6bbWW'''<<Anchor(T6bbWW)>>||`[[[b],[W]],[[b],[W]]]`||{{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||width="150"}}||
-||35||<:>'''T6bbWWoff'''<<Anchor(T6bbWWoff)>>||`[[[b],[L,nu]],[[b],[jet,jet]]]`||{{http://smodels.hephy.at/feyn/T6bbWWoff_feyn.png||width="150"}}||
-||36||<:>'''T6ttWW'''<<Anchor(T6ttWW)>>||`[[[t],[W]],[[t],[W]]]`||{{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||width="150"}}||
-||37||<:>'''T6ttWWoff'''<<Anchor(T6ttWWoff)>>||`[[[t],[L,nu]],[[t],[jet,jet]]]`||{{http://smodels.hephy.at/feyn/T6ttWWoff_feyn.png||width="150"}}||
-||38||<:>'''TChiChipmSlepL'''<<Anchor(TChiChipmSlepL)>>||`[[[L],[L]],[[L],[nu]]]+`<<BR>>`[[[L],[L]],[[nu],[L]]]`||{{http://smodels.hephy.at/feyn/TChiChipmSlepL_feyn.png||width="150"}}||
-||39||<:>'''TChiChipmSlepStau'''<<Anchor(TChiChipmSlepStau)>>||`[[[L],[L]],[[nu],[ta]]]`||{{http://smodels.hephy.at/feyn/TChiChipmSlepStau_feyn.png||width="150"}}||
-||40||<:>'''TChiChipmStauL'''<<Anchor(TChiChipmStauL)>>||`[[[nu],[ta]],[[ta+],[ta-]]]+`<<BR>>`[[[ta],[nu]],[[ta+],[ta-]]]+`<<BR>>`[[[nu],[ta]],[[ta-],[ta+]]]+`<<BR>>`[[[ta],[nu]],[[ta-],[ta+]]]`||{{http://smodels.hephy.at/feyn/TChiChipmStauL_feyn.png||width="150"}}||
-||41||<:>'''TChiWH'''<<Anchor(TChiWH)>>||`[[[W]],[[higgs]]]`||{{http://smodels.hephy.at/feyn/TChiWH_feyn.png||width="150"}}||
-||42||<:>'''TChiWW'''<<Anchor(TChiWW)>>||`[[[W+]],[[W-]]]`||{{http://smodels.hephy.at/feyn/TChiWW_feyn.png||width="150"}}||
-||43||<:>'''TChiWZ'''<<Anchor(TChiWZ)>>||`[[[W]],[[Z]]]`||{{http://smodels.hephy.at/feyn/TChiWZ_feyn.png||width="150"}}||
-||44||<:>'''TChiWZoff'''<<Anchor(TChiWZoff)>>||`[[[mu+,mu-]],[[l,nu]]]+`<<BR>>`[[[e+,e-]],[[l,nu]]]`||{{http://smodels.hephy.at/feyn/TChiWZoff_feyn.png||width="150"}}||
-||45||<:>'''TChipChimSlepSnu'''<<Anchor(TChipChimSlepSnu)>>||`[[[L-],[nu]],[[nu],[L+]]]+`<<BR>>`[[[L+],[nu]],[[nu],[L-]]]+`<<BR>>`[[[L+],[nu]],[[L-],[nu]]]+`<<BR>>`[[[nu],[L+]],[[nu],[L-]]]`||{{http://smodels.hephy.at/feyn/TChipChimSlepSnu_feyn.png||width="150"}}||
-||46||<:>'''TGQ'''<<Anchor(TGQ)>>||`[[[jet]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/TGQ_feyn.png||width="150"}}||
-||47||<:>'''TGQbbq'''<<Anchor(TGQbbq)>>||`[[[b,b]],[[jet]]]`||{{http://smodels.hephy.at/feyn/TGQbbq_feyn.png||width="150"}}||
-||48||<:>'''TGQbtq'''<<Anchor(TGQbtq)>>||`[[[b,t]],[[jet]]]`||{{http://smodels.hephy.at/feyn/TGQbtq_feyn.png||width="150"}}||
-||49||<:>'''TGQqtt'''<<Anchor(TGQqtt)>>||`[[[jet]],[[t+,t-]]]`||{{http://smodels.hephy.at/feyn/TGQqtt_feyn.png||width="150"}}||
-||50||<:>'''TScharm'''<<Anchor(TScharm)>>||`[[[c]],[[c]]]`||{{http://smodels.hephy.at/feyn/TScharm_feyn.png||width="150"}}||
-||51||<:>'''TSlepSlep'''<<Anchor(TSlepSlep)>>||`[[[e+]],[[e-]]]+`<<BR>>`[[[mu+]],[[mu-]]]`||{{http://smodels.hephy.at/feyn/TSlepSlep_feyn.png||width="150"}}||
+||33||<:>'''T6WWoff'''<<Anchor(T6WWoff)>>||`[[[jet],[jet,jet]],[[jet],[jet,jet]]]`||{{http://smodels.hephy.at/feyn/T6WWoff_feyn.png||width="150"}}||
+||34||<:>'''T6ZZtt'''<<Anchor(T6ZZtt)>>||`[[[Z],[t]],[[Z],[t]]]`||{{http://smodels.hephy.at/feyn/T6ZZtt_feyn.png||width="150"}}||
+||35||<:>'''T6bbWW'''<<Anchor(T6bbWW)>>||`[[[b],[W]],[[b],[W]]]`||{{http://smodels.hephy.at/feyn/T6bbWW_feyn.png||width="150"}}||
+||36||<:>'''T6bbWWoff'''<<Anchor(T6bbWWoff)>>||`[[[b],[L,nu]],[[b],[jet,jet]]]`||{{http://smodels.hephy.at/feyn/T6bbWWoff_feyn.png||width="150"}}||
+||37||<:>'''T6ttWW'''<<Anchor(T6ttWW)>>||`[[[t],[W]],[[t],[W]]]`||{{http://smodels.hephy.at/feyn/T6ttWW_feyn.png||width="150"}}||
+||38||<:>'''T6ttWWoff'''<<Anchor(T6ttWWoff)>>||`[[[t],[L,nu]],[[t],[jet,jet]]]`||{{http://smodels.hephy.at/feyn/T6ttWWoff_feyn.png||width="150"}}||
+||39||<:>'''TChiChiSlepSlep'''<<Anchor(TChiChiSlepSlep)>>||`[[[e+],[e-]],[[e+],[e-]]]+`<<BR>>`[[[e-],[e+]],[[e-],[e+]]]+`<<BR>>`[[[e+],[e-]],[[e-],[e+]]]+`<<BR>>`[[[mu+],[mu-]],[[mu+],[mu-]]]+`<<BR>>`[[[mu-],[mu+]],[[mu-],[mu+]]]+`<<BR>>`[[[mu+],[mu-]],[[mu-],[mu+]]]+`<<BR>>`[[[e+],[e-]],[[mu+],[mu-]]]+`<<BR>>`[[[e-],[e+]],[[mu-],[mu+]]]+`<<BR>>`[[[e+],[e-]],[[mu-],[mu+]]]`||{{http://smodels.hephy.at/feyn/TChiChiSlepSlep_feyn.png||width="150"}}||
+||40||<:>'''TChiChipmSlepL'''<<Anchor(TChiChipmSlepL)>>||`[[[L],[L]],[[L],[nu]]]+`<<BR>>`[[[L],[L]],[[nu],[L]]]`||{{http://smodels.hephy.at/feyn/TChiChipmSlepL_feyn.png||width="150"}}||
+||41||<:>'''TChiChipmSlepStau'''<<Anchor(TChiChipmSlepStau)>>||`[[[L],[L]],[[nu],[ta]]]`||{{http://smodels.hephy.at/feyn/TChiChipmSlepStau_feyn.png||width="150"}}||
+||42||<:>'''TChiChipmStauL'''<<Anchor(TChiChipmStauL)>>||`[[[ta],[ta]],[[nu],[ta]]]+`<<BR>>`[[[ta],[ta]],[[ta],[nu]]]`||{{http://smodels.hephy.at/feyn/TChiChipmStauL_feyn.png||width="150"}}||
+||43||<:>'''TChiChipmStauStau'''<<Anchor(TChiChipmStauStau)>>||`[[[ta],[ta]],[[nu],[ta]]]`||{{http://smodels.hephy.at/feyn/TChiChipmStauStau_feyn.png||width="150"}}||
+||44||<:>'''TChiWH'''<<Anchor(TChiWH)>>||`[[[W]],[[higgs]]]`||{{http://smodels.hephy.at/feyn/TChiWH_feyn.png||width="150"}}||
+||45||<:>'''TChiWW'''<<Anchor(TChiWW)>>||`[[[W+]],[[W-]]]`||{{http://smodels.hephy.at/feyn/TChiWW_feyn.png||width="150"}}||
+||46||<:>'''TChiWZ'''<<Anchor(TChiWZ)>>||`[[[W]],[[Z]]]`||{{http://smodels.hephy.at/feyn/TChiWZ_feyn.png||width="150"}}||
+||47||<:>'''TChiWZoff'''<<Anchor(TChiWZoff)>>||`[[[mu+,mu-]],[[l,nu]]]+`<<BR>>`[[[e+,e-]],[[l,nu]]]`||{{http://smodels.hephy.at/feyn/TChiWZoff_feyn.png||width="150"}}||
+||48||<:>'''TChipChimSlepSnu'''<<Anchor(TChipChimSlepSnu)>>||`[[[L-],[nu]],[[nu],[L+]]]+`<<BR>>`[[[L+],[nu]],[[nu],[L-]]]+`<<BR>>`[[[L+],[nu]],[[L-],[nu]]]+`<<BR>>`[[[nu],[L+]],[[nu],[L-]]]`||{{http://smodels.hephy.at/feyn/TChipChimSlepSnu_feyn.png||width="150"}}||
+||49||<:>'''TChipChimStauSnu'''<<Anchor(TChipChimStauSnu)>>||`[[[ta-],[nu]],[[nu],[ta+]]]+`<<BR>>`[[[ta+],[nu]],[[nu],[ta-]]]+`<<BR>>`[[[ta+],[nu]],[[ta-],[nu]]]+`<<BR>>`[[[nu],[ta+]],[[nu],[ta-]]]`||{{http://smodels.hephy.at/feyn/TChipChimStauSnu_feyn.png||width="150"}}||
+||50||<:>'''TGQ'''<<Anchor(TGQ)>>||`[[[jet]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/TGQ_feyn.png||width="150"}}||
+||51||<:>'''TGQbbq'''<<Anchor(TGQbbq)>>||`[[[b,b]],[[jet]]]`||{{http://smodels.hephy.at/feyn/TGQbbq_feyn.png||width="150"}}||
+||52||<:>'''TGQbtq'''<<Anchor(TGQbtq)>>||`[[[b,t]],[[jet]]]`||{{http://smodels.hephy.at/feyn/TGQbtq_feyn.png||width="150"}}||
+||53||<:>'''TGQqtt'''<<Anchor(TGQqtt)>>||`[[[jet]],[[t+,t-]]]`||{{http://smodels.hephy.at/feyn/TGQqtt_feyn.png||width="150"}}||
+||54||<:>'''TScharm'''<<Anchor(TScharm)>>||`[[[c]],[[c]]]`||{{http://smodels.hephy.at/feyn/TScharm_feyn.png||width="150"}}||
+||55||<:>'''TSlepSlep'''<<Anchor(TSlepSlep)>>||`[[[e+]],[[e-]]]+`<<BR>>`[[[mu+]],[[mu-]]]`||{{http://smodels.hephy.at/feyn/TSlepSlep_feyn.png||width="150"}}||
 
 
 N.B.: Each "()" group corresponds to a branch
