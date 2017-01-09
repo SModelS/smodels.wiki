@@ -65,10 +65,10 @@
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|ATLAS-SUSY-2013-09]] ||  || 8 || 20.3 ||  T1tttt||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|ATLAS-SUSY-2013-11]] || 2 leptons (e,mu) + Etmiss || 8 || 20.3 ||  TSlepSlep||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|ATLAS-SUSY-2013-15]] || 1 lepton + 4(1 b-)jets + Etmiss || 8 || 20.3 ||  T2tt||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-16/|ATLAS-SUSY-2013-16]] ||  || 20.1 || 8 ||  T2tt||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-18/|ATLAS-SUSY-2013-18]] ||  || 20.1 || 8 ||  T1tttt||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-21/|ATLAS-SUSY-2013-21]] ||  || 20.3 || 8 ||  T2bb, T2bbWW, T2bbWWoff||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2014-03/|ATLAS-SUSY-2014-03]] ||  || 20.3 || 8 ||  TScharm||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-16/|ATLAS-SUSY-2013-16]] ||  || 8 || 20.1 ||  T2tt||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-18/|ATLAS-SUSY-2013-18]] ||  || 8 || 20.1 ||  T1tttt||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-21/|ATLAS-SUSY-2013-21]] ||  || 8 || 20.3 ||  T2bb, T2bbWW, T2bbWWoff||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2014-03/|ATLAS-SUSY-2014-03]] ||  || 8 || 20.3 ||  TScharm||
 
 === CMS ===
 ||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''sqrts''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
