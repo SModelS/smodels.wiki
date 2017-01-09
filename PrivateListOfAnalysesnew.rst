@@ -72,3 +72,11 @@
 
 === CMS ===
 ||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024| CMS-SUS-12-024]] ||  || 19.4 ||  T1bbbb, T1tttt, T1ttttoff||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007| CMS-SUS-13-007]] ||  || 19.3 ||  T1tttt, T1ttttoff||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011| CMS-SUS-13-011]] ||  || 19.5 ||  T2tt, T2ttoff||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012| CMS-SUS-13-012]] ||  || 19.5 ||  T1, T1tttt, T1ttttoff, T2, T5WW, T5WWoff, T5ZZ, T5ZZoff||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013| CMS-SUS-13-013]] ||  || 19.5 ||  T1tttt, T1ttttoff||
+||  ||  ||  ||  ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13015| CMS-PAS-SUS-13-015]] ||  || 19.4 ||  T2tt, T2ttoff||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13016| CMS-PAS-SUS-13-016]] ||  || 19.7 ||  T1tttt, T1ttttoff||
