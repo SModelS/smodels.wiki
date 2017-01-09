@@ -7,11 +7,15 @@
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|ATLAS-SUSY-2013-02]] || 0 leptons + 2-6 jets + Etmiss || 20.3 ||  T1, T2||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/| ATLAS-SUSY-2013-04]] || 0 leptons + >= 7-10 jets + Etmiss || 20.3 || T1tttt  ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|ATLAS-SUSY-2013-05]] || 0 leptons + 2 b-jets + Etmiss || 20.1 || T2bb ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-08/|ATLAS-SUSY-2013-08]] ||  || 20.3 || T6ZZtt ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-09/|ATLAS-SUSY-2013-09]] ||  || 20.3 || T1tttt ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|ATLAS-SUSY-2013-11]] || 2 leptons (e,mu) + Etmiss || 20.3 ||  TChiWZ, TSlepSlep||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|ATLAS-SUSY-2013-12]] || 3 leptons (e,mu,tau) + Etmiss || 20.3 || TChiWH, TChiWZ(off)||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-14/|ATLAS-SUSY-2013-14]] || 2 taus + Etmiss || 20.3 ||  TStauStau||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-15/|ATLAS-SUSY-2013-15]] || 1 lepton + 4(1 b-)jets + Etmiss || 20.3 ||  T2tt, T2bbWW||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-16/|ATLAS-SUSY-2013-16]] ||  || 20.1 ||  T2tt||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-18/|ATLAS-SUSY-2013-18]] ||  || 20.1 ||  T1bbbb, T1tttt||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|ATLAS-SUSY-2013-19]] || 2 leptons + (b)jets + Etmiss || 20.3 ||  T2tt, T2bbWW, T6bbWW||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-23/|ATLAS-SUSY-2013-23]] ||  || 20.3 ||  TChiWH||
 || || || || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/| ATLAS-CONF-2012-105]] || 2 SS leptons + >= 4 jets + Etmiss || 5.7 || T1tttt ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/| ATLAS-CONF-2013-007]] || 2 SS leptons + 0-3 b-jets + Etmiss || 20.7 || T1tttt||
@@ -25,6 +29,12 @@
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/| ATLAS-CONF-2013-037]] ||  || 20.7 ||  T2tt||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/| ATLAS-CONF-2013-047]] ||  || 20.7 ||  T1, T5tctc, T5WW, T5WWoff||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/| ATLAS-CONF-2013-048]] ||  || 20.3 ||  T2bbWW, T6bbWW, T6bbWWoff||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/| ATLAS-CONF-2013-049]] ||  || 20.3 ||  TSlepSlep||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/| ATLAS-CONF-2013-053]] ||  || 20.1 ||  T2bb||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/| ATLAS-CONF-2013-061]] ||  || 20.1 ||  T1bbbb, T1btbt, T1tttt||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-065/| ATLAS-CONF-2013-065]] ||  || 20.3 ||  T2tt, T6bbWW||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-089/| ATLAS-CONF-2013-089]] ||  || 20.3 ||  T6WW||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/| ATLAS-CONF-2013-093]] ||  || 20.3 ||  TChiWH||
 
 == CMS ==
 ||<#EEEEEE:> '''ID''' ||<#EEEEEE:> '''short description''' ||<#EEEEEE:> '''L''' ||<#EEEEEE:> '''Tx names''' ||
