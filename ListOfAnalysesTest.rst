@@ -5,7 +5,7 @@ List of analyses and topologies in the SMS results database of v1.1.
 The list has been created from the database version `1.1.0 (Silvester 2016)`.
 There is also an SmsDictionary.
 
-Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMaps|CMS efficiency maps]], [[#ATLASupperLimit|ATLAS upper limits]], [[#ATLASefficiencyMaps|ATLAS efficiency Maps]]
+Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS efficiency maps]], [[#ATLASupperLimit|ATLAS upper limits]], [[#ATLASefficiencyMap|ATLAS efficiency Maps]]
 
 
 == CMS, upper limits ==
