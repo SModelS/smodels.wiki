@@ -8,7 +8,7 @@ There is also an SmsDictionary.
 Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS efficiency maps]], [[#ATLASupperLimit|ATLAS upper limits]], [[#ATLASefficiencyMap|ATLAS efficiency Maps]]
 
 
-== CMS, upper limits ==
+== CMS, upper limits (19 results) ==
 <<Anchor(CMSupperLimit)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''&radic;s'''||<#EEEEEE:> '''Tx names'''||<#EEEEEE:> '''superseded by'''||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12022|CMS-PAS-SUS-12-022]]<<Anchor(CMS-PAS-SUS-12-022)>>||  || 9.2 || 8 || [[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiChipmSlepStau|TChiChipmSlepStau]], [[SmsDictionary#TChiChipmStauStau|TChiChipmStauStau]], [[SmsDictionary#TChiWZ|TChiWZ]], [[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]], [[SmsDictionary#TSlepSlep|TSlepSlep]] ||[[#CMS-SUS-13-006|CMS-SUS-13-006 (more data)]] ||
@@ -32,7 +32,7 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14010|CMS-SUS-14-010]]<<Anchor(CMS-SUS-14-010)>>||  || 19.5 || 8 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14021|CMS-SUS-14-021]]<<Anchor(CMS-SUS-14-021)>>||  || 19.7 || 8 || [[SmsDictionary#T2bbWW|T2bbWW]], [[SmsDictionary#T2bbWWoff|T2bbWWoff]] || ||
 
-== CMS, efficiency maps ==
+== CMS, efficiency maps (7 results) ==
 <<Anchor(CMSefficiencyMap)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''&radic;s'''||<#EEEEEE:> '''Tx names'''||<#EEEEEE:> '''superseded by'''||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13015|CMS-PAS-SUS-13-015]]<<Anchor(CMS-PAS-SUS-13-015)>>||  || 19.4 || 8 || [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T2ttoff|T2ttoff]] || ||
@@ -44,7 +44,7 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|CMS-SUS-13-012]]<<Anchor(CMS-SUS-13-012)>>|| jet multiplicity + HTmiss || 19.5 || 8 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T5WWoff|T5WWoff]], [[SmsDictionary#T5ZZ|T5ZZ]], [[SmsDictionary#T5ZZoff|T5ZZoff]] || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|CMS-SUS-13-013]]<<Anchor(CMS-SUS-13-013)>>|| 2 SS leptons + (b-)jets + Etmiss || 19.5 || 8 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] || ||
 
-== ATLAS, upper limits ==
+== ATLAS, upper limits (29 results) ==
 <<Anchor(ATLASupperLimit)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''&radic;s'''||<#EEEEEE:> '''Tx names'''||<#EEEEEE:> '''superseded by'''||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/|ATLAS-CONF-2012-105]]<<Anchor(ATLAS-CONF-2012-105)>>|| 2 SS leptons + >= 4 jets + Etmiss || 5.8 || 8 || [[SmsDictionary#T1tttt|T1tttt]] ||[[#ATLAS-SUSY-2013-09|ATLAS-SUSY-2013-09]] ||
@@ -78,7 +78,7 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-23/|ATLAS-SUSY-2013-23]]<<Anchor(ATLAS-SUSY-2013-23)>>||  || 20.3 || 8 || [[SmsDictionary#TChiWH|TChiWH]] || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-09/|ATLAS-SUSY-2015-09]]<<Anchor(ATLAS-SUSY-2015-09)>>||  || 3.2 || 13 || [[SmsDictionary#T1tttt|T1tttt]] || ||
 
-== ATLAS, efficiency maps ==
+== ATLAS, efficiency maps (21 results) ==
 <<Anchor(ATLASefficiencyMap)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''&radic;s'''||<#EEEEEE:> '''Tx names'''||<#EEEEEE:> '''superseded by'''||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/|ATLAS-CONF-2013-024]]<<Anchor(ATLAS-CONF-2013-024)>>|| 0 lepton + 6 (2 b-)jets + Etmiss || 20.5 || 8 || (from fastlim) || ||
