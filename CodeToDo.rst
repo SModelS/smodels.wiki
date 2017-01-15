@@ -7,9 +7,7 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
   * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
-      * send tarball (WW)
-      * remove unvalidated results automatically (WW)
-      * SL6 (JS)
+       * SL6 (JS)
       * Mac (FA)
       * Mac/Anaconda (AL)
       * SL7 (SK)
@@ -47,6 +45,8 @@ Other todo lists: DatabaseToDo, DocsToDo
 == Done ==
   * Check Installation and deployment instructions:
       * Ubuntu (AL)
+  * send tarball (WW)
+  * remove unvalidated results automatically (WW)
   * move browserGUI (WW)
   * Revalidate the database (SuKu, Dec 19)
   * Ask fastlim authors for usage of their efficiency maps (SK)
