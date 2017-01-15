@@ -4,10 +4,10 @@ Other todo lists: CodeToDo, DatabaseToDo
 
 == TODO for v1.1 ==
   * Wiki for validation (SuKu)
-  * Update txnames dictionary wiki
   * Docstrings checking  (SK)
 
 == Done ==
+  * Update txnames dictionary wiki (WW)
   * Make a simple physics example case to demonstrate chisq code (AL)
   * (Unclear) should chisq have it's own unit tests
   * Documentation (manual) (AL, UL, SK)
