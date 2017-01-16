@@ -3,7 +3,8 @@
 Other todo lists: CodeToDo, DatabaseToDo
 
 == TODO for v1.1 ==
-  * Wiki for validation (SuKu)
+  * Public wiki for validation (SuKu, AL)
+  * Public wiki for ListOfAnalyses  (with and without superseded) (SuKu, WW)
   * Docstrings checking  (SK)
 
 == Done ==
