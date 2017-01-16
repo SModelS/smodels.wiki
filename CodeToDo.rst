@@ -1,6 +1,6 @@
 = Code ToDo List =
 
-Other todo lists: DatabaseToDo, DocsToDo
+Other todo lists: DatabaseToDo, DocsToDo, WikiToDo
 
 == TODO ==
   * Check xsection computer in parallel mode (WW)
