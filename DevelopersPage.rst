@@ -2,6 +2,7 @@
 <<LockedPage()>>
 
 = SModelS v1.1 Release =
+ * [[WikiToDo|Wiki ToDo List]]
  * [[CodeToDo|Code ToDo List]]
  * [[DatabaseToDo|Database ToDo List]]
  * [[DocsToDo|Documentation ToDo List]]
