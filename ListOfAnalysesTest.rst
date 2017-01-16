@@ -90,7 +90,7 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS-CONF-2013-053]]<<Anchor(ATLAS-CONF-2013-053)>>|| 0 leptons + 2 b-jets + Etmiss || 20.1 || 8 || (from fastlim) || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-054/|ATLAS-CONF-2013-054]]<<Anchor(ATLAS-CONF-2013-054)>>|| 0 leptons + >= 7-10 jets + Etmiss || 20.3 || 8 || (from fastlim) || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS-CONF-2013-061]]<<Anchor(ATLAS-CONF-2013-061)>>|| 0-1 leptons + >= 3 b-jets + Etmiss || 20.1 || 8 || (from fastlim) || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS-CONF-2013-062]]<<Anchor(ATLAS-CONF-2013-062)>>||  || 20.3 || 8 || (from fastlim) || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS-CONF-2013-062]]<<Anchor(ATLAS-CONF-2013-062)>>|| 1 lepton + jets + ETmiss || 20.3 || 8 || (from fastlim) || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/|ATLAS-CONF-2013-093]]<<Anchor(ATLAS-CONF-2013-093)>>|| 1 lepton + 2 b-jets + Etmiss (mbb = mH) || 20.3 || 8 || (from fastlim) || ||
 || || || || || || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|ATLAS-SUSY-2013-02]]<<Anchor(ATLAS-SUSY-2013-02)>>|| 0 leptons + 2-6 jets + Etmiss || 20.3 || 8 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]] || ||
