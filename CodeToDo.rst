@@ -14,6 +14,7 @@ Other todo lists: DatabaseToDo, DocsToDo
 
  
 == TODO for 1.2 ==
+  * checkout NNLLfast
   * try dill and pickle-gzip
   * Dont read T*txt files twice in txnameObj
   * Add warning about single mass plane results
