@@ -75,7 +75,7 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-16/|ATLAS-SUSY-2013-16]]<<Anchor(ATLAS-SUSY-2013-16)>>|| 0 lepton + 6 (2 b-)jets + Etmiss || 20.1 || 8 || [[SmsDictionary#T2tt|T2tt]] || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-18/|ATLAS-SUSY-2013-18]]<<Anchor(ATLAS-SUSY-2013-18)>>|| 0-1 leptons + >= 3 b-jets + Etmiss || 20.1 || 8 || [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1tttt|T1tttt]] || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|ATLAS-SUSY-2013-19]]<<Anchor(ATLAS-SUSY-2013-19)>>|| 2 OS leptons + (b)jets + Etmiss || 20.3 || 8 || [[SmsDictionary#T2bbWW|T2bbWW]], [[SmsDictionary#T2tt|T2tt]] || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-23/|ATLAS-SUSY-2013-23]]<<Anchor(ATLAS-SUSY-2013-23)>>|| 1 lepton + 2 b-jets + Etmiss (mbb = mH) || 20.3 || 8 || [[SmsDictionary#TChiWH|TChiWH]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-23/|ATLAS-SUSY-2013-23]]<<Anchor(ATLAS-SUSY-2013-23)>>|| 1 lepton + 2 b-jets (or 2photons) + Etmiss (mbb = mH) || 20.3 || 8 || [[SmsDictionary#TChiWH|TChiWH]] || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-09/|ATLAS-SUSY-2015-09]]<<Anchor(ATLAS-SUSY-2015-09)>>||  || 3.2 || 13 || [[SmsDictionary#T1tttt|T1tttt]] || ||
 
 == ATLAS, efficiency maps (21 results) ==
