@@ -7,7 +7,7 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Check comment field when overwriting xsections (SuKu)
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
-  * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
+  * Check Installation and deployment instructions, worry about bibtex files
        * SL6 (JS)
       * Mac (FA)
       * SL7 (SK)
