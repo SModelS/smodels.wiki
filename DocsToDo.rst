@@ -5,6 +5,8 @@ Other todo lists: CodeToDo, DatabaseToDo
 == TODO for v1.1 ==
   * Public wiki for validation (SuKu, AL)
   * Public wiki for ListOfAnalyses  (with and without superseded) (SuKu, WW)
+  * Update main wiki page (WW)
+  * Add wiki references to the manual (WW, SK)
   * Docstrings checking  (SK)
 
 == Done ==
