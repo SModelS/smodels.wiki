@@ -9,7 +9,6 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
        * SL6 (JS)
       * Mac (FA)
-      * Mac/Anaconda (AL)
       * SL7 (SK)
 
  
@@ -47,6 +46,7 @@ Other todo lists: DatabaseToDo, DocsToDo
 == Done ==
   * Check Installation and deployment instructions:
       * Ubuntu (AL)
+      * Mac/Anaconda (AL)
   * send tarball (WW)
   * remove unvalidated results automatically (WW)
   * move browserGUI (WW)
