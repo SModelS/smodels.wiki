@@ -5,7 +5,6 @@ Other todo lists: DatabaseToDo, DocsToDo
 == TODO ==
   * Check xsection computer in parallel mode (WW)
   * Check comment field when overwriting xsections (SuKu)
-  * Clean repo for release (WW,AL)
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
   * Check Installation and deployment instructions, clean up tarball, create extra tarball for fastlim efficiency maps, worry about bibtex files
@@ -46,6 +45,7 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Add browserGUI
 
 == Done ==
+  * Clean repo for release (WW,AL)
   * Check Installation and deployment instructions:
       * Ubuntu (AL)
       * Mac/Anaconda (AL)
