@@ -4,6 +4,7 @@ Other todo lists: DatabaseToDo, DocsToDo
 
 == TODO ==
   * Check xsection computer in parallel mode (WW)
+  * Check comment field when overwriting xsections (SuKu)
   * Clean repo for release (WW,AL)
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
