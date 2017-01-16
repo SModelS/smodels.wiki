@@ -8,7 +8,7 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
   * Check Installation and deployment instructions, worry about bibtex files
-       * SL6 (JS)
+      * SL6 (JS)
       * Mac (FA)
       * SL7 (SK)
 
