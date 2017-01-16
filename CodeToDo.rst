@@ -11,6 +11,7 @@ Other todo lists: DatabaseToDo, DocsToDo
       * SL6 (JS)
       * Mac (FA)
       * SL7 (SK)
+  * Check docstrings and delete commented out code (low priority, not sure if we will really manage to do this)
 
  
 == TODO for 1.2 ==
