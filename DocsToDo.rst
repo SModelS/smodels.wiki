@@ -1,6 +1,6 @@
 = Documentation ToDo List =
 
-Other todo lists: CodeToDo, DatabaseToDo
+Other todo lists: CodeToDo, DatabaseToDo, WikiToDo
 
 == TODO for v1.1 ==
   * Wiki for validation (SuKu)
