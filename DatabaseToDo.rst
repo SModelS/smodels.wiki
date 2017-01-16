@@ -1,6 +1,6 @@
 = Database ToDo List =
 
-Other todo lists: CodeToDo, DocsToDo
+Other todo lists: CodeToDo, DocsToDo, WikiToDo
 
 == TODO for v1.1 ==
 
