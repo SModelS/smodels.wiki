@@ -35,7 +35,7 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 == CMS, efficiency maps (7 results) ==
 <<Anchor(CMSefficiencyMap)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''&radic;s'''||<#EEEEEE:> '''Tx names'''||<#EEEEEE:> '''superseded by'''||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13015|CMS-PAS-SUS-13-015]]<<Anchor(CMS-PAS-SUS-13-015)>>|| >= 1 b-jet + Etmiss  || 19.4 || 8 || [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T2ttoff|T2ttoff]] || ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13015|CMS-PAS-SUS-13-015]]<<Anchor(CMS-PAS-SUS-13-015)>>|| >= 5(1b-)jets + Etmiss  || 19.4 || 8 || [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T2ttoff|T2ttoff]] || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13016|CMS-PAS-SUS-13-016]]<<Anchor(CMS-PAS-SUS-13-016)>>|| 2 OS leptons + >= 4(2b-)jets + Etmiss || 19.7 || 8 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] || ||
 || || || || || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|CMS-SUS-12-024]]<<Anchor(CMS-SUS-12-024)>>|| 0 leptons + >= 3(1 b-)jets + Etmiss || 19.4 || 8 || [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] || ||
