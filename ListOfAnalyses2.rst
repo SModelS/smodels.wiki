@@ -4,7 +4,14 @@
 List of analyses and topologies in the SMS results database of v1.1.
 The list has been created from the database version `1.1.0 (Silvester 2016)`.
 There is also an SmsDictionary.
+Link to list of results [[ListOfAnalysesWithSuperseded|including superseded results]]
+
+---- /!\ '''Edit conflict - other version:''' ----
 For a list of results including superseded results: [[ListOfAnalysesWithSuperseded]]
+
+---- /!\ '''Edit conflict - your version:''' ----
+
+---- /!\ '''End of edit conflict''' ----
 
 Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS efficiency maps]], [[#ATLASupperLimit|ATLAS upper limits]], [[#ATLASefficiencyMap|ATLAS efficiency maps]]
 
@@ -48,7 +55,14 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 <<Anchor(ATLASupperLimit)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''&radic;s'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 ||  '''Conf Notes''' || || || || ||
+
+---- /!\ '''Edit conflict - other version:''' ----
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]]<<Anchor(ATLAS-CONF-2013-007)>>|| 2 SS leptons + 0-3 b-jets + Etmiss || 8 || 20.7 || [[SmsDictionary#T1btbt|T1btbt]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T6ttWWoff|T6ttWWoff]] ||
+
+---- /!\ '''Edit conflict - your version:''' ----
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]]<<Anchor(ATLAS-CONF-2013-007)>>|| 2 SS leptons + 0-3 b-jets + Etmiss || 8 || 20.7 || [[SmsDictionary#T1btbt|T1btbt]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T6ttWWoff|T6ttWWoff]] ||
+
+---- /!\ '''End of edit conflict''' ----
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/|ATLAS-CONF-2013-024]]<<Anchor(ATLAS-CONF-2013-024)>>|| 0 lepton + 6 (2 b-)jets + Etmiss || 8 || 20.5 || [[SmsDictionary#T2tt|T2tt]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS-CONF-2013-061]]<<Anchor(ATLAS-CONF-2013-061)>>|| 0 or &ge;1 leptons + jets + &ge; 3 b-jets + Etmiss || 8 || 20.1 || [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1btbt|T1btbt]], [[SmsDictionary#T1tttt|T1tttt]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-089/|ATLAS-CONF-2013-089]]<<Anchor(ATLAS-CONF-2013-089)>>|| 2 leptons (e,mu) + Etmiss || 8 || 20.3 || [[SmsDictionary#T6WW|T6WW]] ||
