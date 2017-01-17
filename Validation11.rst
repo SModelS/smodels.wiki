@@ -24,24 +24,31 @@ This page should list all available and validated analysis implemented in SModel
 
 ||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-024'''||
 ||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+|| T2tt ||
 
 ||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-025'''||
 ||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+|| T6ZZtt ||
 
 ||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-028'''||
 ||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+|| TChiChipmStauL |||| TChipChimStauSnu ||
 
 ||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-035'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+|| TChiChipmSlepL |||| TChiWZ |||| TChiWZoff ||
 
 ||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-036'''||
 ||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+||TChiChiSlepSlep||
 
 ||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-037'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+|| T2tt |||| T6bbWW |||| T6bbWW |||| T6bbWWoff |||| T6bbWWoff ||
 
 ||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-047'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+|| T1 |||| T2 |||| T5tctc |||| T5WW |||| T5WW |||| T5WWoff |||| T5WWoff |||| T6WW |||| T6WW |||| T6WWoff |||| T6WWoff |||| TGQ ||
 
 ||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-048'''||
 ||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
