@@ -3,7 +3,6 @@
 Other todo lists: DatabaseToDo, DocsToDo
 
 == TODO ==
-  * clean up globalInfo.txt
   * Check xsection computer in parallel mode (WW)
   * Check comment field when overwriting xsections (SuKu)
   * Modify the bibtex reference file to include references to new analysis  
@@ -16,6 +15,7 @@ Other todo lists: DatabaseToDo, DocsToDo
 
  
 == TODO for 1.2 ==
+  * clean up globalInfo.txt (WW)
   * create option lists.rst for tools from running them
   * make possible to disable fastlim results, just like superseded
   * checkout NNLLfast
