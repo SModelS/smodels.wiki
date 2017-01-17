@@ -4,5 +4,98 @@
 
 This page should list all available and validated analysis implemented in SModelS.
 
-||||||<tablestyle="width: 100%">'''ATLAS_CONF_2012_105'''||
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2012-105'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2012-166'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-001'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-007'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-024'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-025'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-028'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-035'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-036'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-037'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-047'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-048'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-049'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-053'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-061'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-062'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-065'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-089'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-093'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-02'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-04'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-05'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-08'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-09'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-11'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-12'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-14'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-15'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-16'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-18'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-19'''||
+||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+
+||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-23'''||
 ||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
