@@ -7,6 +7,7 @@ Other todo lists: CodeToDo, DocsToDo
   * Freeze database (SuKu, WW)
 
 == Long term ==
+  * Harmonize how comments are treated
   * Discuss possibility of giving our validations to CheckMATE people to publish on their website/ to link our page 
 
 
