@@ -15,6 +15,7 @@ Other todo lists: DatabaseToDo, DocsToDo
 
  
 == TODO for 1.2 ==
+  * create option lists.rst for tools from running them
   * make possible to disable fastlim results, just like superseded
   * checkout NNLLfast
   * try dill and pickle-gzip
