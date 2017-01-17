@@ -3,6 +3,7 @@
 Other todo lists: DatabaseToDo, DocsToDo
 
 == TODO ==
+  * clean up globalInfo.txt
   * Check xsection computer in parallel mode (WW)
   * Check comment field when overwriting xsections (SuKu)
   * Modify the bibtex reference file to include references to new analysis  
