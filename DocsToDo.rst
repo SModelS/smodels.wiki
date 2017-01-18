@@ -3,7 +3,6 @@
 Other todo lists: CodeToDo, DatabaseToDo
 
 == TODO for v1.1 ==
-  * rewrite the xsec example (AL)
   * Public wiki for validation (SuKu, AL)
   * Public wiki for ListOfAnalyses  (with and without superseded) (SuKu, WW)
   * Update main wiki page (WW)
@@ -13,6 +12,7 @@ Other todo lists: CodeToDo, DatabaseToDo
   * Docstrings checking  (SK)
 
 == Done ==
+  * rewrite the xsec example (AL)
   * Update txnames dictionary wiki (WW)
   * Make a simple physics example case to demonstrate chisq code (AL)
   * (Unclear) should chisq have it's own unit tests
