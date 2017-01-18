@@ -27,13 +27,8 @@
  * [[http://smodels.hephy.at/documentation/|Documentation Page]]
  * List of various checks being performed is [[InternalCodDoc|here]],
  * [[TalkMaterial|Talk material]]
- * http://smodels.hephy.at/gallery/photos/
  * [[Database Implementation improvements]]
  * [[Validation11|Validation-v11]]
- * [[New Validation]]
- * [[Validation]]
- * ValidationRefactoring
- * ValidationRefactoringPrettyPlots
  * [[likelihoods|Likelihoods]]
  * [[smodelsv1.0|Smodelsv10]]
 
