@@ -11,10 +11,10 @@ Other todo lists: DatabaseToDo, DocsToDo
       * Ubuntu 16.04 (AL)
       * Mac Yosemite (?)
       * SL7 (SK)
-  * Check docstrings and delete commented out code (low priority, not sure if we will really manage to do this)
 
 == TODO for 1.1.1 ==
   * offer an option to select only results for which expected values are defined (WW)
+  * Check docstrings and delete commented out code (low priority, not sure if we will really manage to do this)
  
 == TODO for 1.2 ==
   * create *.rst for tools from running them with '-h'
