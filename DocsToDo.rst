@@ -8,6 +8,8 @@ Other todo lists: CodeToDo, DatabaseToDo
   * Public wiki for ListOfAnalyses  (with and without superseded) (SuKu, WW)
   * Update main wiki page (WW)
   * Add wiki references to the manual (WW, SK)
+
+== TODO for v1.1.1 ==
   * Docstrings checking  (SK)
 
 == Done ==
