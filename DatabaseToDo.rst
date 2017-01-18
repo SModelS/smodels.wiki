@@ -4,6 +4,9 @@ Other todo lists: CodeToDo, DocsToDo
 == TODO for v1.1 ==
   * Freeze database (WW, waiting for bibtex)
 
+== TODO for v1.1.1 ==
+  * add CMS-PAS-13-008 (FA)
+
 == Long term ==
   * Harmonize how comments are treated
   * Discuss possibility of giving our validations to CheckMATE people to publish on their website/ to link our page 
