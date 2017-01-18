@@ -3,7 +3,6 @@
 Other todo lists: DatabaseToDo, DocsToDo
 
 == TODO ==
-  * Check comment field when overwriting xsections (SuKu)
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
   * Check Installation and deployment instructions:
@@ -50,6 +49,7 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Add browserGUI
 
 == Done ==
+  * Check comment field when overwriting xsections (SuKu)
   * Check xsection computer in parallel mode (WW)
   * clean up globalInfo.txt (WW)
   * Clean repo for release (WW,AL)
