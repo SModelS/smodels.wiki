@@ -29,7 +29,7 @@
  * [[TalkMaterial|Talk material]]
  * [[Database Implementation improvements]]
  * [[Validation11|Validation-v11]]
- * [[List of analyses|analyses-v11]]
+ * [[analyses-v11|List of analyses]]
  * [[likelihoods|Likelihoods]]
  * [[smodelsv1.0|Smodelsv10]]
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
