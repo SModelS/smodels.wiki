@@ -17,8 +17,7 @@ Other todo lists: DatabaseToDo, DocsToDo
   * offer an option to select only results for which expected values are defined (WW)
  
 == TODO for 1.2 ==
-  * clean up globalInfo.txt (WW)
-  * create option lists.rst for tools from running them
+  * create *.rst for tools from running them with '-h'
   * make possible to disable fastlim results, just like superseded
   * checkout NNLLfast
   * try dill and pickle-gzip
@@ -51,6 +50,7 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Add browserGUI
 
 == Done ==
+  * clean up globalInfo.txt (WW)
   * Clean repo for release (WW,AL)
   * Check Installation and deployment instructions:
       * Ubuntu (AL)
