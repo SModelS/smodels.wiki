@@ -5,7 +5,7 @@
 This page should list all available and validated analysis implemented in SModelS.
 
 ||||||<tablestyle="width: 100%">'''ATLAS-CONF-2012-105'''||
-||{{http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-105/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}||
+||{{http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-105/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|[[http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-105/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png]]||
 ||T1tttt||
 
 
