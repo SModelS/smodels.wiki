@@ -9,7 +9,6 @@ Other todo lists: DatabaseToDo, DocsToDo
       * Ubuntu 16.04 (AL)
       * Mac Yosemite (?)
       * SL7 (SK)
-  * change log level in modelTester.py:240 (WW)
 
 == TODO for 1.1.1 ==
   * offer an option to select only results for which expected values are defined (WW)
@@ -49,6 +48,7 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Add browserGUI
 
 == Done ==
+  * change log level in modelTester.py:240 (WW)
   * Check comment field when overwriting xsections (SuKu)
   * Check xsection computer in parallel mode (WW)
   * clean up globalInfo.txt (WW)
