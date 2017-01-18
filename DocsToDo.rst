@@ -3,7 +3,7 @@
 Other todo lists: CodeToDo, DatabaseToDo
 
 == TODO for v1.1 ==
-  * rewrite the xsec example (AL?)
+  * rewrite the xsec example (AL)
   * Public wiki for validation (SuKu, AL)
   * Public wiki for ListOfAnalyses  (with and without superseded) (SuKu, WW)
   * Update main wiki page (WW)
