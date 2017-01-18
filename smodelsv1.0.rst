@@ -8,6 +8,3 @@ Following are the links concerning validation and refactoring of SModelS-v1.0
  * ValidationRefactoring
  * ValidationRefactoringPrettyPlots
  * http://smodels.hephy.at/gallery/photos/
- * DatabaseMaintenance
- * DatabaseMaintenancetest
- * ListOfAnalyses
