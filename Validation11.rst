@@ -4,128 +4,46 @@
 
 This page should list all available and validated analysis implemented in SModelS.
 
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2012-105'''||
-||[[http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-105/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-105/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
-||T1tttt||
+||||ATLAS-CONF-2012-105||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-105/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-105/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=200}}|target="_blank"]]||
+||[[SmsDictionary#T1tttt|T1tttt]]||
 
-||||||||||||||||<tablestyle="width: 100%">'''ATLAS-CONF-2012-166'''||
-||[[http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T6bbWW_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T6bbWW_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T6bbWW_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T6bbWW_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T6bbWWoff_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T6bbWWoff_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T6bbWWoff_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T6bbWWoff_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
-|| T2tt |||| T6bbWW |||| T6bbWW |||| T6bbWWoff |||| T6bbWWoff||
+||||||||||||||||||||ATLAS-CONF-2012-166||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-166/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-166/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-166/validation/T6bbWW_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-166/validation/T6bbWW_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-166/validation/T6bbWW_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-166/validation/T6bbWW_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-166/validation/T6bbWWoff_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-166/validation/T6bbWWoff_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-166/validation/T6bbWWoff_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-166/validation/T6bbWWoff_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T2tt|T2tt]]||||[[SmsDictionary#T6bbWW|T6bbWW]]||||[[SmsDictionary#T6bbWW|T6bbWW]]||||[[SmsDictionary#T6bbWWoff|T6bbWWoff]]||||[[SmsDictionary#T6bbWWoff|T6bbWWoff]]||
 
-||||||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-001'''||
-||[[http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2013-001/validation/T6bbWWoff_2Eqmotherx_Eqinter0y+20.0_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T6bbWWoff_2Eqmotherx_Eqinter0y+20.0_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV/ATLAS/ATLAS-CONF-2012-166/validation/T6bbWWoff_2Eqmotherx_Eqinter0y+20.0_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV/ATLAS-CONF-2013-001/validation/T6bbWWoff_2Eqmotherx_Eqinter0y+20.0_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
-|| T6bbWWoff |||| T6bbWWoff||
+||||||||ATLAS-CONF-2013-001||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-001/validation/T6bbWWoff_2Eqmotherx_Eqinter0y+20.0_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-001/validation/T6bbWWoff_2Eqmotherx_Eqinter0y+20.0_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-001/validation/T6bbWWoff_2Eqmotherx_Eqinter0y+5.0_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-001/validation/T6bbWWoff_2Eqmotherx_Eqinter0y+5.0_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T6bbWWoff|T6bbWWoff]]||||[[SmsDictionary#T6bbWWoff|T6bbWWoff]]||
 
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-007'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T1btbt |||| T1tttt |||| T5tttt |||| T6ttWW |||| T6ttWW||||T6ttWWoff||
+||||||||||||||||||||||||ATLAS-CONF-2013-007||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T1btbt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T1btbt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T5tttt_2Eqmotherx_Eqinter0y_Eqlsp60.0_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T5tttt_2Eqmotherx_Eqinter0y_Eqlsp60.0_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T6ttWW_2Eqmotherx_Eqinter0y_Eqlsp0.5y_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T6ttWW_2Eqmotherx_Eqinter0y_Eqlsp0.5y_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T6ttWW_2Eqmotherx_Eqinter0y_Eqlsp60.0_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T6ttWW_2Eqmotherx_Eqinter0y_Eqlsp60.0_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T6ttWWoff_2Eqmotherx_Eqinter0y_Eqlsp0.5y_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-007/validation/T6ttWWoff_2Eqmotherx_Eqinter0y_Eqlsp0.5y_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T1btbt|T1btbt]]||||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T5tttt|T5tttt]]||||[[SmsDictionary#T6ttWW|T6ttWW]]||||[[SmsDictionary#T6ttWW|T6ttWW]]||||[[SmsDictionary#T6ttWWoff|T6ttWWoff]]||
 
+||||ATLAS-CONF-2013-024||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-024/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-024/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T2tt|T2tt]]||
 
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-024'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T2tt ||
+||||ATLAS-CONF-2013-024-eff||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-024-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-024-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T2tt|T2tt]]||
 
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-025'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T6ZZtt ||
+||||ATLAS-CONF-2013-025||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-025/validation/T6ZZtt_2Eqmotherx_Eqinter0y+1.8e+2_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-025/validation/T6ZZtt_2Eqmotherx_Eqinter0y+1.8e+2_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T6ZZtt|T6ZZtt]]||
 
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-028'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| TChiChipmStauL |||| TChipChimStauSnu ||
+||||||||ATLAS-CONF-2013-028||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-028/validation/TChiChipmStauL_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-028/validation/TChiChipmStauL_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-028/validation/TChipChimStauSnu_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-028/validation/TChipChimStauSnu_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#TChiChipmStauL|TChiChipmStauL]]||||[[SmsDictionary#TChipChimStauSnu|TChipChimStauSnu]]||
 
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-035'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| TChiChipmSlepL |||| TChiWZ |||| TChiWZoff ||
+||||||||||||ATLAS-CONF-2013-035||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiChipmSlepL_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiChipmSlepL_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiWZ_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiWZ_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiWZoff_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiWZoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]]||||[[SmsDictionary#TChiWZ|TChiWZ]]||||[[SmsDictionary#TChiWZoff|TChiWZoff]]||
 
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-036'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-||TChiChiSlepSlep||
+||||ATLAS-CONF-2013-036||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-036/validation/TChiChiSlepSlep_2Eqmotherx+y_Eqinter01.0x+0.5y_Eqlspx_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-036/validation/TChiChiSlepSlep_2Eqmotherx+y_Eqinter01.0x+0.5y_Eqlspx_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#TChiChiSlepSlep|TChiChiSlepSlep]]||
 
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-037'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T2tt |||| T6bbWW |||| T6bbWW |||| T6bbWWoff |||| T6bbWWoff ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-047'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T1 |||| T2 |||| T5tctc |||| T5WW |||| T5WW |||| T5WWoff |||| T5WWoff |||| T6WW |||| T6WW |||| T6WWoff |||| T6WWoff |||| TGQ ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-048'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T2bbWW |||| T6bbWW |||| T6bbWW |||| T6bbWW |||| T6bbWW |||| T6bbWW |||| T6bbWWoff |||| T6bbWWoff |||| T6bbWWoff ||
-
-
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-049'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| TSlepSlep ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-053'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T2bb ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-061'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T1bbbb |||| T1btbt |||| T1tttt ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-062'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T5WW |||| T5WWoff ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-065'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T2tt |||| T6bbWW |||| T6bbWWoff ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-089'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T5WW |||| T5WW |||| T5WWoff |||| T5WWoff |||| T6WW |||| T6WW |||| T6WWoff |||| T6WWoff ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-CONF-2013-093'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| TChiWH ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-02'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T1 |||| T2 |||| T5tctc |||| T5WW |||| T5WW |||| T5WWoff |||| T5WWoff |||| T6WW |||| T6WW |||| T6WWoff |||| T6WWoff |||| TGQ ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-04'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T1tttt ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-05'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T2bb |||| T6bbWW |||| T6bbWWoff |||| T6bbWWoff |||| T6bbWWoff ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-08'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T6ZZtt ||
-
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-09'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| T1tttt ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-11'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| TChipChimSlepSnu |||| TChiWW |||| TChiWZ |||| TSlepSlep ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-12'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| TChiChipmSlepL |||| TChiChipmStauL |||| TChiWH |||| TChiWZ |||| TChiWZoff ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-14'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-|| TChiChipmStauL |||| TChipChimStauSnu ||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-15'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-16'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-18'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-19'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
-
-||||||<tablestyle="width: 100%">'''ATLAS-SUSY-2013-23'''||
-||[[attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png|{{attachment:T1tttt-ATLAS_CONF_2012_105-10000-NLL.png||width=100}}]]||
+||||||||||||||||||||ATLAS-CONF-2013-037||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037/validation/T6bbWW_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037/validation/T6bbWW_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037/validation/T6bbWW_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037/validation/T6bbWW_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037/validation/T6bbWWoff_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037/validation/T6bbWWoff_2Eqmotherx_Eqinter01.5e+2_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037/validation/T6bbWWoff_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037/validation/T6bbWWoff_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T2tt|T2tt]]||||[[SmsDictionary#T6bbWW|T6bbWW]]||||[[SmsDictionary#T6bbWW|T6bbWW]]||||[[SmsDictionary#T6bbWWoff|T6bbWWoff]]||||[[SmsDictionary#T6bbWWoff|T6bbWWoff]]||
