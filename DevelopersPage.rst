@@ -32,7 +32,6 @@
  * [[likelihoods|Likelihoods]]
  * [[smodelsv1.0|Smodelsv10]]
  * [[MeetingAgendas|Agendas]] for skype meeting to keep a track of what we want to discuss
- * ListOfAnalyses
  * [[TenSins|Ten Sins in SmodelS]]
 
 == Software development ==
