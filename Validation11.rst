@@ -34,24 +34,9 @@ This page should list all available and validated analysis implemented in SModel
 ||[[SmsDictionary#T6ZZtt|T6ZZtt]]||
 
 
-ATLAS-CONF-2013-028||
-
-
-
-
 ||||||||||||ATLAS-CONF-2013-035||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiChipmSlepL_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiChipmSlepL_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiWZ_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiWZ_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiWZoff_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-035/validation/TChiWZoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]]||||[[SmsDictionary#TChiWZ|TChiWZ]]||||[[SmsDictionary#TChiWZoff|TChiWZoff]]||
-
-
-ATLAS-CONF-2013-035_test||
-
-
-
-
-ATLAS-CONF-2013-036||
-
-
 
 
 ||||ATLAS-CONF-2013-037||
@@ -82,11 +67,6 @@ ATLAS-CONF-2013-036||
 ||||||||||||ATLAS-CONF-2013-061||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061/validation/T1btbt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061/validation/T1btbt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T1bbbb|T1bbbb]]||||[[SmsDictionary#T1btbt|T1btbt]]||||[[SmsDictionary#T1tttt|T1tttt]]||
-
-
-ATLAS-CONF-2013-062||
-
-
 
 
 ||||||||ATLAS-CONF-2013-065||
@@ -139,11 +119,6 @@ ATLAS-CONF-2013-062||
 ||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]]||||[[SmsDictionary#TChiChipmStauL|TChiChipmStauL]]||||[[SmsDictionary#TChiWH|TChiWH]]||||[[SmsDictionary#TChiWZ|TChiWZ]]||||[[SmsDictionary#TChiWZoff|TChiWZoff]]||
 
 
-ATLAS-SUSY-2013-14||
-
-
-
-
 ||||ATLAS-SUSY-2013-15||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-15/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-15/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2tt|T2tt]]||
@@ -177,11 +152,6 @@ ATLAS-SUSY-2013-14||
 ||||CMS-PAS-SUS-12-026||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-026/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-026/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T1tttt|T1tttt]]||
-
-
-CMS-PAS-SUS-13-015||
-
-
 
 
 ||||||||CMS-PAS-SUS-13-016||
