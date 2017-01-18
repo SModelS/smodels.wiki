@@ -2,7 +2,7 @@
 
 Other todo lists: CodeToDo, DocsToDo
 == TODO for v1.1 ==
-  * Freeze database (WW)
+  * Freeze database (WW, waiting for bibtex)
 
 == Long term ==
   * Harmonize how comments are treated
