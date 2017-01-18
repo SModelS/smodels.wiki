@@ -244,6 +244,8 @@ This page should list all available and validated analysis implemented in SModel
 ||[[SmsDictionary#T2bbWW|T2bbWW]]||||[[SmsDictionary#T2bbWWoff|T2bbWWoff]]||
 
 
+== CMS efficiency maps ==
+
 ||||||||CMS-SUS-14-021-eff||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021-eff/validation/T2bbWW_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021-eff/validation/T2bbWW_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021-eff/validation/T2bbWWoff_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021-eff/validation/T2bbWWoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2bbWW|T2bbWW]]||||[[SmsDictionary#T2bbWWoff|T2bbWWoff]]||
@@ -280,6 +282,8 @@ This page should list all available and validated analysis implemented in SModel
 ||||CMS-SUS-13-006-eff||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-006-eff/validation/TChiWH_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-006-eff/validation/TChiWH_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#TChiWH|TChiWH]]||
+
+== ATLAS efficiency maps ==
 
 ||||ATLAS-CONF-2013-037-eff||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
