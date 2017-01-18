@@ -2,9 +2,7 @@
 
 Other todo lists: CodeToDo, DocsToDo
 == TODO for v1.1 ==
-
-  * Check superseded flags (Federico)
-  * Freeze database (SuKu, WW)
+  * Freeze database (WW)
 
 == Long term ==
   * Harmonize how comments are treated
@@ -12,6 +10,7 @@ Other todo lists: CodeToDo, DocsToDo
 
 
 == Done ==
+  * Check superseded flags (Federico)
   * Talk with WA about the observed->expected UL maps (WW)
   * Clean up tarball (WW)
   * Check validation plots (both EM and UL) (AL, SuK)
