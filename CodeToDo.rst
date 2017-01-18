@@ -7,9 +7,9 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Check comment field when overwriting xsections (SuKu)
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
-  * Check Installation and deployment instructions, worry about bibtex files
-      * SL6 (JS)
-      * Mac (FA)
+  * Check Installation and deployment instructions:
+      * Ubuntu 16.04 (AL)
+      * Mac Yosemite (?)
       * SL7 (SK)
   * Check docstrings and delete commented out code (low priority, not sure if we will really manage to do this)
 
