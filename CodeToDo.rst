@@ -3,8 +3,6 @@
 Other todo lists: DatabaseToDo, DocsToDo
 
 == TODO ==
-  * Modify the bibtex reference file to include references to new analysis  
-      * one Fastlim bibtex, one SModelS bibtex (SuKu)
   * Check Installation and deployment instructions:
       * Ubuntu 16.04 (AL)
       * Mac Yosemite (?)
@@ -48,6 +46,8 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Add browserGUI
 
 == Done ==
+  * Modify the bibtex reference file to include references to new analysis  
+      * one Fastlim bibtex, one SModelS bibtex (SuKu)
   * change log level in modelTester.py:240 (WW)
   * Check comment field when overwriting xsections (SuKu)
   * Check xsection computer in parallel mode (WW)
