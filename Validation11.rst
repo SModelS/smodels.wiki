@@ -232,94 +232,93 @@ This page should list all available and validated analysis implemented in SModel
 ||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021/validation/T2bbWW_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021/validation/T2bbWW_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021/validation/T2bbWWoff_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021/validation/T2bbWWoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2bbWW|T2bbWW]]||||[[SmsDictionary#T2bbWWoff|T2bbWWoff]]||
 
-
-== CMS efficiency maps ==
-
-||||||||<style="font-weight: bold;"> CMS-PAS-SUS-13-015-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2ttoff_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2ttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
-||[[SmsDictionary#T2tt|T2tt]]||||[[SmsDictionary#T2ttoff|T2ttoff]]||
-
-||||||||<style="font-weight: bold;"> CMS-PAS-SUS-13-016-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-016-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-016-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-016-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-016-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
-||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T1ttttoff|T1ttttoff]]||
-
-||||||||||||<style="font-weight: bold;"> CMS-SUS-12-024-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
-||[[SmsDictionary#T1bbbb|T1bbbb]]||||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T1ttttoff|T1ttttoff]]||
-
-||||||||<style="font-weight: bold;"> CMS-SUS-13-007-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-007-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-007-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-007-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-007-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
-||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T1ttttoff|T1ttttoff]]||
-
-||||||||<style="font-weight: bold;"> CMS-SUS-13-011-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-011-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-011-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-011-eff/validation/T2ttoff_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-011-eff/validation/T2ttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
-||[[SmsDictionary#T2tt|T2tt]]||||[[SmsDictionary#T2ttoff|T2ttoff]]||
-
-||||||||<style="font-weight: bold;"> CMS-SUS-13-013-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
-||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T1ttttoff|T1ttttoff]]||
-
 == ATLAS efficiency maps ==
 
-||||<style="font-weight: bold;"> ATLAS-CONF-2013-024-eff||
+||||<style="font-weight: bold;"> ATLAS-CONF-2013-024||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-024-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-024-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2tt|T2tt]]||
 
-||||<style="font-weight: bold;"> ATLAS-CONF-2013-037-eff||
+||||<style="font-weight: bold;"> ATLAS-CONF-2013-037||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-037-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2tt|T2tt]]||
 
 
-||||||||<style="font-weight: bold;"> ATLAS-CONF-2013-047-eff||
+||||||||<style="font-weight: bold;"> ATLAS-CONF-2013-047||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-047-eff/validation/T1_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-047-eff/validation/T1_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-047-eff/validation/T2_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-047-eff/validation/T2_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T1|T1]]||||[[SmsDictionary#T2|T2]]||
 
-||||<style="font-weight: bold;"> ATLAS-CONF-2013-048-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-048-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-048-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||<style="font-weight: bold;"> ATLAS-CONF-2013-048||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-048-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-048-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2tt|T2tt]]||
 
-||||<style="font-weight: bold;"> ATLAS-CONF-2013-053-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-053-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-053-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||<style="font-weight: bold;"> ATLAS-CONF-2013-053||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-053-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-053-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2bb|T2bb]]||
 
 
-||||||||<style="font-weight: bold;"> ATLAS-CONF-2013-061-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||||||<style="font-weight: bold;"> ATLAS-CONF-2013-061||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-061-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T1bbbb|T1bbbb]]||||[[SmsDictionary#T1tttt|T1tttt]]||
 
-||||||||<style="font-weight: bold;"> ATLAS-SUSY-2013-02-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T1_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T1_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T2_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T2_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||||||<style="font-weight: bold;"> ATLAS-SUSY-2013-02||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T1_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T1_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T2_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T2_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T1|T1]]||||[[SmsDictionary#T2|T2]]||
 
-||||<style="font-weight: bold;"> ATLAS-SUSY-2013-05-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-05-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-05-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||<style="font-weight: bold;"> ATLAS-SUSY-2013-05||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-05-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-05-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2bb|T2bb]]||
 
-||||<style="font-weight: bold;"> ATLAS-SUSY-2013-09-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-09-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-09-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||<style="font-weight: bold;"> ATLAS-SUSY-2013-09||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-09-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-09-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T1tttt|T1tttt]]||
 
-||||<style="font-weight: bold;"> ATLAS-SUSY-2013-11-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-11-eff/validation/TSlepSlep_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-11-eff/validation/TSlepSlep_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||<style="font-weight: bold;"> ATLAS-SUSY-2013-11||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-11-eff/validation/TSlepSlep_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-11-eff/validation/TSlepSlep_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#TSlepSlep|TSlepSlep]]||
 
 
-||||<style="font-weight: bold;"> ATLAS-SUSY-2013-15-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-15-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-15-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||<style="font-weight: bold;"> ATLAS-SUSY-2013-15||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-15-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-15-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2tt|T2tt]]||
 
-||||||||||||<style="font-weight: bold;"> ATLAS-SUSY-2013-16-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-16-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-16-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||||||||||<style="font-weight: bold;"> ATLAS-SUSY-2013-16||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-16-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-16-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2tt|T2tt]]||
 
-||||||||<style="font-weight: bold;"> ATLAS-SUSY-2013-18-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-18-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-18-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||||||<style="font-weight: bold;"> ATLAS-SUSY-2013-18||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-18-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-18-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T1bbbb|T1bbbb]]||
 
-||||||||||||||||<style="font-weight: bold;"> ATLAS-SUSY-2013-21-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bbWW_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bbWW_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bbWWoff_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bbWWoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2cc_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2cc_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||||||||||||||<style="font-weight: bold;"> ATLAS-SUSY-2013-21||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bbWW_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bbWW_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bbWWoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2bbWWoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2cc_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-21-eff/validation/T2cc_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2bb|T2bb]]||||[[SmsDictionary#T2bbWW|T2bbWW]]||||[[SmsDictionary#T2bbWWoff|T2bbWWoff]]||||[[SmsDictionary#T2cc|T2cc]]||
 
-||||<style="font-weight: bold;"> ATLAS-SUSY-2014-03-eff||
-||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||||<style="font-weight: bold;"> ATLAS-SUSY-2014-03||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#TScharm|TScharm]]||
+
+== CMS efficiency maps ==
+
+||||||||<style="font-weight: bold;"> CMS-PAS-SUS-13-015||
+||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2ttoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2ttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T2tt|T2tt]]||||[[SmsDictionary#T2ttoff|T2ttoff]]||
+
+||||||||<style="font-weight: bold;"> CMS-PAS-SUS-13-016||
+||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-016-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-016-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-016-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-016-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T1ttttoff|T1ttttoff]]||
+
+||||||||||||<style="font-weight: bold;"> CMS-SUS-12-024||
+||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-12-024-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T1bbbb|T1bbbb]]||||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T1ttttoff|T1ttttoff]]||
+
+||||||||<style="font-weight: bold;"> CMS-SUS-13-007||
+||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-007-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-007-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-007-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-007-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T1ttttoff|T1ttttoff]]||
+
+||||||||<style="font-weight: bold;"> CMS-SUS-13-011||
+||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-011-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-011-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-011-eff/validation/T2ttoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-011-eff/validation/T2ttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T2tt|T2tt]]||||[[SmsDictionary#T2ttoff|T2ttoff]]||
+
+||||||||<style="font-weight: bold;"> CMS-SUS-13-013||
+||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T1ttttoff|T1ttttoff]]||
