@@ -50,7 +50,7 @@ See the release notes [[http://smodels.hephy.at/downloads/ReleaseNotes|here]].
 See the [[SmodelsTalks|publications and talks]] page
 
 === SMS wishlist ===
-A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, check [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
+A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
 
 === For developers (internal) ===
 Developers please visit the DevelopersPage.
