@@ -1,3 +1,7 @@
+## page was renamed from ListOfAnalyses
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
+
 = List Of Analyses =
 List of analyses and topologies in the SMS results database of v1.1,not including superseded results.
 List of analyses including superseded results can be found at ListOfAnalysesWithSuperseded.
