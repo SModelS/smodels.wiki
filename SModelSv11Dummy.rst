@@ -5,66 +5,60 @@
 ||<style="&quot;border:none; &quot;"> ||<100%  style="&quot;text-align:center;border:none; &quot; "> {{http://smodels.hephy.at/images/banner.png}} ||
 
 
-= A tool for interpreting simplified-model results from the LHC =
-Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger
+== SModelS: A tool for interpreting simplified-model results from the LHC ==
+Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger
 
 ------
-||||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">Mon Jan 23 2017: SModelS v1.1.0 /* is now available */ will be available at 2:30 AM (CET) for download:||
-||<style="&quot;font-weight:bold;border:none; &quot;">[[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.1.0.tgz]]||<style="&quot;border:none; &quot;">(includes the v1.1.0 Silvester 2016 database)||
+||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">Mon Jan 23 2017: SModelS v1.1.0 is now available for download: ||<style="&quot;border:none; &quot;">[[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.1.0.tgz]] ||
 
-||<style="&quot;color:#FF3333;border:none; &quot;"> ''Additional tarball containing the converted fastlim database:'' <<BR>> [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1-fastlim-1.0|smodels-v1.1-fastlim-1.0.tgz]]||
+ * Release notes are available [[http://smodels.hephy.at/downloads/ReleaseNotes|here]].
+ * A more detailed documentation is available in the  [[http://smodels.hephy.at/docs/v1.1.0/manual/build/html/|online Manual v1.1.0]]
+ * known problems are listed [[#knownissues|here]]
+ * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
+ * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
+ * Webpage for SModelS-v1.0 (previous version) is available [[http://smodels.hephy.at/smodelsv10|here]]
 
-
- * A detailed documentation is available in the [[http://smodels.hephy.at/docs/v1.1.0/manual/build/html/|online Manual v1.1.0]]
- . [[http://smodels.hephy.at/downloads/ReleaseNotes11|Release notes]]
- . [[http://smodels.hephy.at/downloads/KnownIssuesv11|Known Issues]]
- * For questions and comments, send an e-mail to: <<BR>> smodels-users@lists.oeaw.ac.at
- * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' <<BR>> smodels-users@lists.oeaw.ac.at
-
- * '''If you use SModelS-v1.1.0, please cite''' the SModelS v1.1 user manual ([[http://arxiv.org/abs/arXiv:1701.YYYY|arXiv:1701.YYYY]]), the original SModelS paper ([[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA. <<BR>>
- * If you use the Fastlim database, please cite Fastlim 1.0:  [[http://arxiv.org/abs/arXiv:1402.40492|arXiv:1402.40492]] , EPJC74 (2014) 11.
-
-
-For convenience a .bib file is provided with the code containing all relevant references. <<BR>>
-Likewise, a .bib file is provided in the database folder with references to all the ATLAS and CMS analyses used.
+'''If you use SModelS-v1.1.0, please cite''' the SModelS v1.1 user manual (arXiv:1701.YYYY), the quick guide (arXiv:1412.1745), the original SModelS paper (arXiv:1312.4175) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA. For convenience a .bib file is provided with the code containing all relevant references. Likewise, a .bib file is provided in the database folder with references to all the ATLAS and CMS analyses used.
 
 ------
-== Introduction ==
+=== Introduction ===
 SModelS is based on a general procedure to decompose Beyond the Standard Model (BSM) collider signatures presenting a Z,,2,, symmetry into Simplified Model Spectrum (SMS) topologies. Our method provides a way to cast BSM predictions for the LHC in a model independent framework,  which can be directly confronted with the relevant experimental constraints.  Our concrete implementation currently focusses on supersymmetry searches with missing energy, for which a large variety of SMS results from ATLAS and CMS are available. The main ingredients are
 
  * the decomposition of the BSM spectrum into SMS topologies
  * a database of experimental SMS results
- * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{http://smodels.hephy.at/smodelsweb/scheme.png|SModelS working scheme|width="680"}}
+ * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{attachment:scheme.png|SModelS working scheme|width="680"}}
 
-== SModelS-v1.1.0 reference ==
- * '''SModelS v1.1 user manual''' <<BR>> Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger <<BR>>[[http://arxiv.org/abs/arXiv:1701.YYYY|arXiv:1701.YYYY]]
+=== Original SModelS paper ===
+ * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' <<BR>> Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa,  Wolfgang Magerl, Doris Proschofsky, Wolfgang Waltenberger,[[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]][[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
 
-== Original SModelS paper ==
- * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' <<BR>> Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa,  Wolfgang Magerl, Doris Proschofsky, Wolfgang Waltenberger <<BR>> [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]][[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
+=== SMS dictionary ===
+An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wiki/SmsDictionary|here]]
 
-== SMS dictionary ==
-An SMS dictionary explaining the Tx names used by SModelS can be found at [[http://smodels.hephy.at/wiki/SmsDictionary|SMS Dictionary]]
-
-== List Of Analyses ==
-  * A list of analyses contained in SModelS-v1.1.0 database can be found at [[http://smodels.hephy.at/wiki/ListOfAnalysesv11|List of Analyses]]
-  * A list of analyses including superseded results can be found at [[http://smodels.hephy.at/wiki/ListOfAnalysesWithSuperseded|List of Analyses with Superseded]]
-  * The validation results for all analyses can be fount at [[http://smodels.hephy.at/wiki/Validationv11|Validation]]
+=== List Of Analyses ===
+  * A list of analyses contained in SModelS-v1.1.0 database is [[http://smodels.hephy.at/wiki/ListOfAnalysesv11|here]]
+  * A list of analyses including superseded and fastlim results is [[http://smodels.hephy.at/wiki/ListOfAnalysesWithSuperseded|here]]
+  * The validation results for all analyses are available [[http://smodels.hephy.at/wiki/Validation11|here]]
 
 ------
-== Code releases ==
-For previous code releases, see [[PreviousCodeReleases|Download]].
+=== Known issues ===
+<<Anchor(knownissues)>>
 
-== Database updates ==
+
+=== Code releases ===
+For previous code releases, see PreviousCodeReleases.
+
+=== Database updates ===
 None right now, current release ({{{v1.1.0}}}) is included in the latest version.
-See the release notes [[http://smodels.hephy.at/downloads/ReleaseNotes11|here]].
+See the release notes [[http://smodels.hephy.at/downloads/ReleaseNotes|here]].
 
-== Publications and Talks ==
+=== Publications and Talks ===
 See the [[SmodelsTalks|publications and talks]] page
 
-== SMS wishlist ==
+=== SMS wishlist ===
 A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
 
-== For developers (internal) ==
+=== For developers (internal) ===
 Developers please visit the DevelopersPage.
-
-||<style="border:none;">{{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="180pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/smodelsweb/logo_en.png||width="300pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/images/CCNH-logo.jpg||width="250pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/smodelsweb/unihh_logo.png||width="250pt",align="top"}}||
+||<20%  style="&quot; &amp; quot;  &amp; amp;  quot;   &amp; amp;  amp;   quot;    &amp; amp;  amp;   amp;    quot;     &amp; amp;  amp;   amp;    amp;     quot;      &amp; amp;  amp;   amp;    amp;     amp;      quot;       &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;        &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;          &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          quot;border:none;                                    ;text-align:center&amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          quot;           &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;          &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;        &amp; amp;  amp;   amp;    amp;     amp;      quot;       &amp; amp;  amp;   amp;    amp;     quot;      &amp; amp;  amp;   amp;    quot;     &amp; amp;  amp;   quot;    &amp; amp;  quot;   &amp; quot;  &quot; "> {{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="180pt"}} ||
+||<10%  style="&quot; &amp; quot;  &amp; amp;  quot;   &amp; amp;  amp;   quot;    &amp; amp;  amp;   amp;    quot;     &amp; amp;  amp;   amp;    amp;     quot;      &amp; amp;  amp;   amp;    amp;     amp;      quot;       &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;        &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;          &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          quot;border:none;                                    ;text-align:center&amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          quot;           &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;          &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;        &amp; amp;  amp;   amp;    amp;     amp;      quot;       &amp; amp;  amp;   amp;    amp;     quot;      &amp; amp;  amp;   amp;    quot;     &amp; amp;  amp;   quot;    &amp; amp;  quot;   &amp; quot;  &quot; "> {{http://www.hephy.at/fileadmin/img/logo_hephy.png||width="300pt"}} ||
+||<60%  style="&quot; &amp; quot;  &amp; amp;  quot;   &amp; amp;  amp;   quot;    &amp; amp;  amp;   amp;    quot;     &amp; amp;  amp;   amp;    amp;     quot;      &amp; amp;  amp;   amp;    amp;     amp;      quot;       &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;        &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;          &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          quot;border:none;                                    ;text-align:center&amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         amp;          quot;           &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        amp;         quot;          &amp; amp;  amp;   amp;    amp;     amp;      amp;       amp;        quot;         &amp; amp;  amp;   amp;    amp;     amp;      amp;       quot;        &amp; amp;  amp;   amp;    amp;     amp;      quot;       &amp; amp;  amp;   amp;    amp;     quot;      &amp; amp;  amp;   amp;    quot;     &amp; amp;  amp;   quot;    &amp; amp;  quot;   &amp; quot;  &quot; "> {{http://smodels.hephy.at/images/CCNH-logo.jpg||width="250pt"}} ||
