@@ -1,7 +1,7 @@
 #acl +DeveloperGroup:read,write,revert -All:write +All:read Default 
 
-= List Of Analyses  (with superseded results) =
-List of analyses and topologies in the SMS results database of v1.1,including superseded results.
+= List Of Analyses  (with superseded and FastLim results) =
+List of analyses and topologies in the SMS results database of v1.1, including superseded and FastLim results.
 The list has been created from the database version `1.1.0 (Silvester 2016)`.
 There is also an SmsDictionary.
 Link to list of results without superseded ones [[ListOfAnalysesv11|here]].
