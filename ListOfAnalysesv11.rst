@@ -1,5 +1,7 @@
 = List Of Analyses =
-List of analyses and topologies in the SMS results database of v1.1,including superseded results.
+List of analyses and topologies in the SMS results database of v1.1,not including superseded results.
+List of analyses including superseded results can be found at ListOfAnalysesWithSuperseded.
+
 The list has been created from the database version `1.1.0 (Silvester 2016)`.
 There is also an SmsDictionary.
 
