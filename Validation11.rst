@@ -322,3 +322,15 @@ This page should list all available and validated analysis implemented in SModel
 ||||||||<style="font-weight: bold;"> CMS-SUS-13-013||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T1ttttoff|T1ttttoff]]||
+
+== ATLAS upper limit 13 TeV ==
+
+||||ATLAS-SUSY-2015-09||
+||[[http://smodels.hephy.at/validation_v11/13TeV//ATLAS/ATLAS-SUSY-2015-09/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/13TeV//ATLAS/ATLAS-SUSY-2015-09/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T1tttt|T1tttt]]||
+
+== CMS upper limit 13 TeV ==
+
+||||||||||||||||CMS-PAS-SUS-15-002||
+||[[http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T1|T1]]||||[[SmsDictionary#T1bbbb|T1bbbb]]||||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T1ttttoff|T1ttttoff]]||
