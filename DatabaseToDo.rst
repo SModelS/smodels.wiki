@@ -2,7 +2,7 @@
 
 Other todo lists: CodeToDo, DocsToDo
 == TODO for v1.1 ==
-  * Freeze database (WW, waiting for bibtex)
+  * Freeze database (WW, waiting for bibtex, SuKu bibtex is done)
 
 == TODO for v1.1.1 ==
   * add CMS-PAS-13-008 (FA)
