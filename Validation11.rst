@@ -264,6 +264,13 @@ This page should list all available and validated analysis implemented in SModel
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T1_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T1_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T2_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-02-eff/validation/T2_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T1|T1]]||||[[SmsDictionary#T2|T2]]||
 
+
+
+||||||||<style="font-weight: bold;"> ATLAS-SUSY-2013-04||
+||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-04-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-04-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-04-eff/validation/T5WW_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-04-eff/T5WW_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T5WW|T5WW]]||
+
+
 ||||<style="font-weight: bold;"> ATLAS-SUSY-2013-05||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-05-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-05-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2bb|T2bb]]||
