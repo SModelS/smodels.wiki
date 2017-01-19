@@ -16,7 +16,7 @@ Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veron
  * known problems are listed [[#knownissues|here]]
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
- * Webpage for SModelS-v1.0 (previous version) is available [[http://smodels.hephy.at/SModelSv10|here]]
+ * Webpage for SModelS-v1.0 (previous version) is available [[http://smodels.hephy.at/wiki/SModelSv10|here]]
 
 '''If you use SModelS-v1.1.0, please cite''' the SModelS v1.1 user manual (arXiv:1701.YYYY), the quick guide (arXiv:1412.1745), the original SModelS paper (arXiv:1312.4175) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA. For convenience a .bib file is provided with the code containing all relevant references. Likewise, a .bib file is provided in the database folder with references to all the ATLAS and CMS analyses used.
 
