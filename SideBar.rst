@@ -1,4 +1,4 @@
-==== Menu ====
+== Menu ==
  * [[SModelS|Home]]
 
  * [[SmsDictionary|SMS Dictionary]]
