@@ -1,7 +1,7 @@
-Menu
+=== Menu ===
 
-* SMS Dictionary
+* [[SMS Dictionary]]
 
-* List of Analyses
+* [[List of Analyses]]
 
-* Validation
+* [[Validation]]
