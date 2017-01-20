@@ -45,9 +45,14 @@ An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wik
 ------
 <<Anchor(knownissues)>>
 === Known issues ===
- * Memory consumption can be quite high, especially in multi-core mode. (There is no memory sharing between the processes). We intend to improve this in v1.2.
+ * v1.1:
+   * Memory consumption can be quite high, especially in multi-core mode. (There is no memory sharing between the processes). We intend to improve this in v1.2.
 
- * If the database is rebuilt (e.g. because the content of the text database has been changed), the interpolations of the upper limits can vary by tiny amounts depending on a machine's specific CPU. As a consequence, the final results may differ slightly. We intend to make the code fully machine-independent in v1.2.
+   * If the database is rebuilt (e.g. because the content of the text database has been changed), the interpolations of the upper limits can vary by tiny amounts depending on a machine's specific CPU. As a consequence, the final results may differ slightly. We intend to make the code fully machine-independent in v1.2.
+
+ * Previous versions
+   * The [[http://smodels.hephy.at/downloads/database.bib | database.bib ]]  file is missing in v1.0.2 and v1.0.3.
+   * In version <= v1.0.3: Temporary directories created while using the cross section computer (via script runTools.py) are not removed from the memory. They are empty as the contents are automatically deleted. Manually cleaning temporary directories is advised especially when running on a large number of points.
 
 
 === Code releases ===
