@@ -1,4 +1,6 @@
-#acl +DeveloperGroup:read,write,revert -All:write +All:read Default 
+## page was renamed from ListOfAnalyses
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
 
 = List Of Analyses  (with superseded and Fastlim results) =
 List of analyses and topologies in the SMS results database of v1.1, including superseded and Fastlim results.
