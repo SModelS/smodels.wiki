@@ -8,7 +8,7 @@ The list has been created from the database version `1.1.0 (Silvester 2016)` and
 
 Feynmann diagrams of topologies is available at SmsDictionary.
 
-List of analyses used by default in SModelS-v1.1 is available at ListOfAnalysesv11.
+List of analyses used by default in SModelS-v1.1 is available at [[ListOfAnalysesv11|List of Analyses]].
 
 Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS efficiency maps]], [[#ATLASupperLimit|ATLAS upper limits]], [[#ATLASefficiencyMap|ATLAS efficiency maps]], [[#FastlimefficiencyMap|Fastlim efficiency maps]]
 
