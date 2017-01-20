@@ -2,8 +2,8 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
 <<LockedPage()>>
 
-= List Of Analyses  (with superseded and Fastlim results) =
-List of analyses and topologies in the SMS results database of v1.1, including superseded and Fastlim results.
+= List Of Analyses  (with superseded) =
+List of analyses and topologies in the SMS results database of v1.1, including superseded results.
 The list has been created from the database version `1.1.0 (Silvester 2016)` and Fastlim tarball shipped separately.
 
 Feynmann diagrams of topologies is available at SmsDictionary.
