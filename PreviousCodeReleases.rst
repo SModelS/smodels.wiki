@@ -1,6 +1,6 @@
 = Code releases =
 
- * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.0.4.tgz]] (Available soon)
+ * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.1.0.tgz]] (Available soon)
  * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.0.4|smodels-v1.0.4.tgz]] (16 Mar 2016)
  * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.0.3|smodels-v1.0.3.tgz]] (18 Mar 2015)
  * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.0.2|smodels-v1.0.2.tgz]] (25 Feb 2015)
