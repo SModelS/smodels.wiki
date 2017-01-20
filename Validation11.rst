@@ -2,11 +2,19 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
 <<LockedPage()>>
 
-This page should list all available and validated analysis implemented in SModelS.
+= Validation plots for all analyses used by SModelS-v1.1 =
 
-= All results =
+This page lists validation plots for all analyses and topologies available in the SMS results database of v1.1, including superseded and Fastlim results.
+The list has been created from the database version `1.1.0 (Silvester 2016)` and Fastlim tarball shipped separately.
+
+The validation procedure for upper limit maps used here is explained in [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]][[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]], section 4. For validating efficiency maps, a very similar procedure is followed. For every input point, the best signal region is chosen. Experimental upper limit and theoretical prediction is compared for that signal region in order to draw conclusion.
+
+Individual tables: [[#ATLASupperLimit|ATLAS upper limits validation]], [[#ATLASefficiencyMap|ATLAS efficiency maps validation]], [[#CMSupperLimit|CMS upper limits validation]], [[#CMSefficiencyMap|CMS efficiency maps]]
+
+
 
 == ATLAS upper limits 8 TeV ==
+<<Anchor(ATLASupperLimit)>>
 
 ||||<style="font-weight: bold;"> ATLAS-CONF-2012-105||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-105/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2012-105/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
@@ -138,6 +146,7 @@ This page should list all available and validated analysis implemented in SModel
 ||[[SmsDictionary#TChiWH|TChiWH]]||
 
 == CMS upper limit 8 TeV ==
+<<Anchor(CMSupperLimit)>>
 
 ||||||||||||||||||||||||||||||||||||||||<style="font-weight: bold;"> CMS-PAS-SUS-12-022||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-022/validation/TChiChipmSlepL_2Eqmotherx_Eqinter00.05x+0.95y_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-022/validation/TChiChipmSlepL_2Eqmotherx_Eqinter00.05x+0.95y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-022/validation/TChiChipmSlepL_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-022/validation/TChiChipmSlepL_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-022/validation/TChiChipmSlepL_2Eqmotherx_Eqinter00.95x+0.05y_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-022/validation/TChiChipmSlepL_2Eqmotherx_Eqinter00.95x+0.05y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-022/validation/TChiChipmSlepStau_2Eqmotherx_Eqinter00.05x+0.95y_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-022/validation/TChiChipmSlepStau_2Eqmotherx_Eqinter00.05x+0.95y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-022/validation/TChiChipmSlepStau_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-12-022/validation/TChiChipmSlepStau_2Eqmotherx_Eqinter00.5x+0.5y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
@@ -234,6 +243,8 @@ This page should list all available and validated analysis implemented in SModel
 
 == ATLAS efficiency maps 8 TeV ==
 
+<<Anchor(ATLASefficiencyMap)>>
+
 ||||<style="font-weight: bold;"> ATLAS-CONF-2013-024||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-024-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-024-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2tt|T2tt]]||
@@ -305,6 +316,8 @@ This page should list all available and validated analysis implemented in SModel
 ||[[SmsDictionary#TScharm|TScharm]]||
 
 == CMS efficiency maps 8 TeV ==
+
+<<Anchor(CMSefficiencyMap)>>
 
 ||||||||<style="font-weight: bold;"> CMS-PAS-SUS-13-015||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2ttoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-PAS-SUS-13-015-eff/validation/T2ttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
