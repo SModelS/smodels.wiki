@@ -1,6 +1,6 @@
 === Menu ===
 
- * [[SMS Dictionary]]
+ * [[SmsDictionary|SMS Dictionary]]
 
  * [[List of Analyses]]
 
