@@ -2,6 +2,6 @@
 
  * [[SmsDictionary|SMS Dictionary]]
 
- * [[List of Analyses]]
+ * [[ListOfAnalysesv11|List of Analyses]]
 
- * [[Validation]]
+ * [[Validationv11|Validation]]
