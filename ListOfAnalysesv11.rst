@@ -5,7 +5,9 @@
 = List Of Analyses  (without superseded results) =
 List of analyses and topologies in the SMS results database of v1.1,including superseded results.
 The list has been created from the database version `1.1.0 (Silvester 2016)`.
+
 There is also an SmsDictionary.
+
 List of results with superseded analyses in available at ListOfAnalysesWithSuperseded.
 
 Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS efficiency maps]], [[#ATLASupperLimit|ATLAS upper limits]], [[#ATLASefficiencyMap|ATLAS efficiency maps]]
