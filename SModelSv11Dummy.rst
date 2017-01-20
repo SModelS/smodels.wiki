@@ -39,7 +39,7 @@ An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wik
 
 === List Of Analyses ===
   * A list of analyses contained in SModelS-v1.1.0 database is [[http://smodels.hephy.at/wiki/ListOfAnalysesv11|here]]
-  * A list of analyses including superseded and fastlim results is [[http://smodels.hephy.at/wiki/ListOfAnalysesWithSuperseded|here]]
+  * A list of analyses including superseded is [[http://smodels.hephy.at/wiki/ListOfAnalysesWithSuperseded|here]]
   * The validation results for all analyses are available [[http://smodels.hephy.at/wiki/Validationv11|here]]
 
 ------
