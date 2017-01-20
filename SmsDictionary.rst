@@ -2,7 +2,7 @@
 
 = SMS dictionary =
 This page intends to collect information about how we map the SModelS description of 
-events onto the Tx nomenclature. 
+simplified models onto the Txname nomenclature. 
 The list has been created from the database version 1.1.0 (Silvester 2016).
 
 There is also a ListOfAnalyses.
