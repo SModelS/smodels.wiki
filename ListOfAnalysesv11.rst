@@ -6,7 +6,7 @@
 List of analyses and topologies in the SMS results database of v1.1,including superseded results.
 The list has been created from the database version `1.1.0 (Silvester 2016)`.
 There is also an SmsDictionary.
-Link to list of results with superseded ones [[ListOfAnalysesWithSuperseded|here]].
+List of results with superseded analyses in available at ListOfAnalysesWithSuperseded.
 
 Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS efficiency maps]], [[#ATLASupperLimit|ATLAS upper limits]], [[#ATLASefficiencyMap|ATLAS efficiency maps]]
 
@@ -41,7 +41,7 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13016|CMS-PAS-SUS-13-016]]<<Anchor(CMS-PAS-SUS-13-016)>>|| 2 OS leptons + &ge; 4 (2b-)jets + Etmiss || 8 || 19.7 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
 ||  '''Publications''' || || || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS12024|CMS-SUS-12-024]]<<Anchor(CMS-SUS-12-024)>>|| 0 leptons + &ge; 3 (1b-)jets + Etmiss || 8 || 19.4 || [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
-|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|CMS-SUS-13-007]]<<Anchor(CMS-SUS-13-007)>>|| 1 lepton + &ge; 2 b-jets + Etmiss || 8 || 19.3 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] || ||
+|| [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|CMS-SUS-13-007]]<<Anchor(CMS-SUS-13-007)>>|| 1 lepton + &ge; 2 b-jets + Etmiss || 8 || 19.3 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13011|CMS-SUS-13-011]]<<Anchor(CMS-SUS-13-011)>>|| 1 lepton + &ge; 4 (1b-)jets + Etmiss || 8 || 19.5 || [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T2ttoff|T2ttoff]] ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|CMS-SUS-13-012]]<<Anchor(CMS-SUS-13-012)>>|| jet multiplicity + HTmiss || 8 || 19.5 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T5WWoff|T5WWoff]], [[SmsDictionary#T5ZZ|T5ZZ]], [[SmsDictionary#T5ZZoff|T5ZZoff]] ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|CMS-SUS-13-013]]<<Anchor(CMS-SUS-13-013)>>|| 2 SS leptons + (b-)jets + Etmiss || 8 || 19.5 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
