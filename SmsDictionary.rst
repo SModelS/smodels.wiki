@@ -7,7 +7,7 @@ The list has been created from the database version 1.1.0 (Silvester 2016).
 
 There is also a ListOfAnalyses.
 
-||<#EEEEEE:> '''#''' ||<#EEEEEE:> '''Tx''' ||<#EEEEEE:> '''Bracket Notation''' ||<#EEEEEE:> '''Graph''' ||
+||<#EEEEEE:> '''#''' ||<#EEEEEE:> '''Txname''' ||<#EEEEEE:> '''Bracket Notation''' ||<#EEEEEE:> '''Graph''' ||
 ||1||<:>'''T1'''<<Anchor(T1)>>||`[[[jet,jet]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/T1_feyn.png||width="150"}}||
 ||2||<:>'''T1bbbb'''<<Anchor(T1bbbb)>>||`[[[b,b]],[[b,b]]]`||{{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||width="150"}}||
 ||3||<:>'''T1bbbt'''<<Anchor(T1bbbt)>>||`[[[b,b]],[[b,t]]]`||{{http://smodels.hephy.at/feyn/T1bbbt_feyn.png||width="150"}}||
