@@ -59,7 +59,7 @@ For previous code releases, see PreviousCodeReleases.
 
 === Database updates ===
 None right now, current release ({{{v1.1.0}}}) is included in the latest version.
-See the release notes [[http://smodels.hephy.at/downloads/ReleaseNotes|here]].
+See the release notes [[http://smodels.hephy.at/downloads/ReleaseNotes11|here]].
 
 === Publications and Talks ===
 See the [[SmodelsTalks|publications and talks]] page
