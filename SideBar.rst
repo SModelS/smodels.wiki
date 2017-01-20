@@ -1,5 +1,5 @@
 === Menu ===
- * [[SModelSv11Dummy|Home]]
+ * [[SModelSv11|Home]]
 
  * [[SmsDictionary|SMS Dictionary]]
 
