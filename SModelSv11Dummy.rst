@@ -71,9 +71,4 @@ A wishlist regarding the presentation of SMS results was worked out at the 2013 
 == For developers (internal) ==
 Developers please visit the DevelopersPage.
 
-
-{{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="180pt",align="middle"}} 
-{{http://smodels.hephy.at/smodelsweb/logo_en.png||width="300pt",align="middle"}}
-
-
-{{http://smodels.hephy.at/images/CCNH-logo.jpg||width="250pt",align="middle"}}{{http://smodels.hephy.at/smodelsweb/unihh_logo.png||width="250pt"}} 
+||<style="border:none;">{{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="180pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/smodelsweb/logo_en.png||width="300pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/images/CCNH-logo.jpg||width="250pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/smodelsweb/unihh_logo.png||width="250pt",align="top"}}||
