@@ -109,7 +109,7 @@ Please note, efficiency maps created by Fastlim by reimplementing ATLAS analyses
 
 Please note, no superseded by flag is assigned to these analyses.
 
-All Fastlim maps contain following topologies:
+All Fastlim maps contain the following topologies:
 
 [[SmsDictionary#T1|T1]], [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1bbbt|T1bbbt]], [[SmsDictionary#T1bbqq|T1bbqq]], [[SmsDictionary#T1bbtt|T1bbtt]], [[SmsDictionary#T1btbt|T1btbt]], [[SmsDictionary#T1btqq|T1btqq]], [[SmsDictionary#T1bttt|T1bttt]], [[SmsDictionary#T1qqtt|T1qqtt]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2bt|T2bt]], [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T5bbbb|T5bbbb]], [[SmsDictionary#T5bbbt|T5bbbt]], [[SmsDictionary#T5btbt|T5btbt]], [[SmsDictionary#T5tbtb|T5tbtb]], [[SmsDictionary#T5tbtt|T5tbtt]], [[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#TGQ|TGQ]], [[SmsDictionary#TGQbbq|TGQbbq]], [[SmsDictionary#TGQbtq|TGQbtq]], [[SmsDictionary#TGQqtt|TGQqtt]]
  
