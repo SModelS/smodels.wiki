@@ -14,7 +14,7 @@ Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veron
  * Additional tarball containing fastlim results smodels-v1.1-fastlim-1.0.tgz
  * Release notes are available [[http://smodels.hephy.at/downloads/ReleaseNotes11|here]].
  * A more detailed documentation is available in the  [[http://smodels.hephy.at/docs/v1.1.0/manual/build/html/|online Manual v1.1.0]]
- * known problems are listed [[#knownissues|here]]
+ * Known problems are listed [[#knownissues|here]]
  * For questions and comments, send an e-mail to smodels-users@lists.oeaw.ac.at
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
 
