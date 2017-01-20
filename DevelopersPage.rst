@@ -28,7 +28,7 @@
  * List of various checks being performed is [[InternalCodDoc|here]],
  * [[TalkMaterial|Talk material]]
  * [[Database Implementation improvements]]
- * [[Validation11|Validation-v11]]
+ * [[Validationv11|Validation-v11]]
  * [[ListOfAnalysesv11|List of analyses]]
  * [[SModelSv11Dummy|SModelS v1.1 new page]]
  * [[likelihoods|Likelihoods]]
