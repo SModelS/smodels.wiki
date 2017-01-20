@@ -9,11 +9,11 @@ The list has been created from the database version `1.1.0 (Silvester 2016)` and
 
 The validation procedure for upper limit maps used here is explained in [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]][[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]], section 4. For validating efficiency maps, a very similar procedure is followed. For every input point, the best signal region is chosen. Experimental upper limit and theoretical prediction is compared for that signal region in order to draw conclusion.
 
-Individual tables: [[#ATLASupperLimit|ATLAS upper limits validation]], [[#ATLASefficiencyMap|ATLAS efficiency maps validation]], [[#CMSupperLimit|CMS upper limits validation]], [[#CMSefficiencyMap|CMS efficiency maps]]
+Individual tables: [[#ATLASupperLimit|ATLAS upper limits validation]], [[#ATLASefficiencyMap|ATLAS efficiency maps validation]], [[#CMSupperLimit|CMS upper limits validation]], [[#CMSefficiencyMap|CMS efficiency maps validation]].
 
+== ATLAS upper limits ==
 
-
-== ATLAS upper limits 8 TeV ==
+== 8 TeV ==
 <<Anchor(ATLASupperLimit)>>
 
 ||||<style="font-weight: bold;"> ATLAS-CONF-2012-105||
@@ -60,7 +60,6 @@ Individual tables: [[#ATLASupperLimit|ATLAS upper limits validation]], [[#ATLASe
 ||[[SmsDictionary#T2bbWW|T2bbWW]]||||[[SmsDictionary#T6bbWW|T6bbWW]]||||[[SmsDictionary#T6bbWW|T6bbWW]]||||[[SmsDictionary#T6bbWW|T6bbWW]]||||[[SmsDictionary#T6bbWW|T6bbWW]]||||[[SmsDictionary#T6bbWW|T6bbWW]]||||[[SmsDictionary#T6bbWWoff|T6bbWWoff]]||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-048/validation/T6bbWWoff_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-048/validation/T6bbWWoff_2Eqmotherx_Eqinter02.0y_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-048/validation/T6bbWWoff_2Eqmotherx_Eqinter0x-10.0_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-CONF-2013-048/validation/T6bbWWoff_2Eqmotherx_Eqinter0x-10.0_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T6bbWWoff|T6bbWWoff]]||||[[SmsDictionary#T6bbWWoff|T6bbWWoff]]||
-
 
 
 ||||<style="font-weight: bold;"> ATLAS-CONF-2013-049||
@@ -145,7 +144,13 @@ Individual tables: [[#ATLASupperLimit|ATLAS upper limits validation]], [[#ATLASe
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-23/validation/TChiWH_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2013-23/validation/TChiWH_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#TChiWH|TChiWH]]||
 
-== CMS upper limit 8 TeV ==
+== 13 TeV ==
+||||<style="font-weight: bold;">  ATLAS-SUSY-2015-09||
+||[[http://smodels.hephy.at/validation_v11/13TeV//ATLAS/ATLAS-SUSY-2015-09/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/13TeV//ATLAS/ATLAS-SUSY-2015-09/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T1tttt|T1tttt]]||
+
+== CMS upper limit ==
+== 8 TeV ==
 <<Anchor(CMSupperLimit)>>
 
 ||||||||||||||||||||||||||||||||||||||||<style="font-weight: bold;"> CMS-PAS-SUS-12-022||
@@ -241,7 +246,14 @@ Individual tables: [[#ATLASupperLimit|ATLAS upper limits validation]], [[#ATLASe
 ||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021/validation/T2bbWW_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021/validation/T2bbWW_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021/validation/T2bbWWoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-14-021/validation/T2bbWWoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T2bbWW|T2bbWW]]||||[[SmsDictionary#T2bbWWoff|T2bbWWoff]]||
 
-== ATLAS efficiency maps 8 TeV ==
+== 13 TeV ==
+
+||||||||||||||||<style="font-weight: bold;">  CMS-PAS-SUS-15-002||
+||[[http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
+||[[SmsDictionary#T1|T1]]||||[[SmsDictionary#T1bbbb|T1bbbb]]||
+
+== ATLAS efficiency maps ==
+== 8 TeV ==
 
 <<Anchor(ATLASefficiencyMap)>>
 
@@ -315,7 +327,8 @@ Individual tables: [[#ATLASupperLimit|ATLAS upper limits validation]], [[#ATLASe
 ||[[http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#TScharm|TScharm]]||
 
-== CMS efficiency maps 8 TeV ==
+== CMS efficiency maps ==
+== 8 TeV ==
 
 <<Anchor(CMSefficiencyMap)>>
 
@@ -342,15 +355,3 @@ Individual tables: [[#ATLASupperLimit|ATLAS upper limits validation]], [[#ATLASe
 ||||||||<style="font-weight: bold;"> CMS-SUS-13-013||
 ||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/8TeV//CMS/CMS-SUS-13-013-eff/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
 ||[[SmsDictionary#T1tttt|T1tttt]]||||[[SmsDictionary#T1ttttoff|T1ttttoff]]||
-
-== ATLAS upper limit 13 TeV ==
-
-||||<style="font-weight: bold;">  ATLAS-SUSY-2015-09||
-||[[http://smodels.hephy.at/validation_v11/13TeV//ATLAS/ATLAS-SUSY-2015-09/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/13TeV//ATLAS/ATLAS-SUSY-2015-09/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
-||[[SmsDictionary#T1tttt|T1tttt]]||
-
-== CMS upper limit 13 TeV ==
-
-||||||||||||||||<style="font-weight: bold;">  CMS-PAS-SUS-15-002||
-||[[http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||||[[http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.pdf|{{http://smodels.hephy.at/validation_v11/13TeV//CMS/CMS-PAS-SUS-15-002/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png||width=100}}|target="_blank"]]||
-||[[SmsDictionary#T1|T1]]||||[[SmsDictionary#T1bbbb|T1bbbb]]||
