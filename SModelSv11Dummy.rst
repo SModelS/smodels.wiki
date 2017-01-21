@@ -16,7 +16,7 @@ Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veron
 
  * [[http://smodels.hephy.at/downloads/ReleaseNotes11|Release notes]]
  * A detailed documentation is available in the  [[http://smodels.hephy.at/docs/v1.1.0/manual/build/html/|online Manual v1.1.0]]
- * Known problems are listed [[#knownissues|here]]
+ * [[http://smodels.hephy.at/downloads/KnownIssues11|Known Issues]]
  * For questions and comments, send an e-mail to: <<BR>> smodels-users@lists.oeaw.ac.at
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
 
