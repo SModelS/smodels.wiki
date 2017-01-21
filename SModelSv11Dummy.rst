@@ -21,6 +21,7 @@ Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veron
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' smodels-users@lists.oeaw.ac.at
 
 '''If you use SModelS-v1.1.0, please cite''' the SModelS v1.1 user manual ([[http://arxiv.org/abs/arXiv:1701.YYYY|arXiv:1701.YYYY]]), the original SModelS paper ([[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA. <<BR>>
+If you use the Fastlim database, please cite Faslim:[[http://arxiv.org/abs/arXiv:1402.40492|arXiv:1402.40492]], EPJC74 (2014) 11. <<BR>>
 For convenience a .bib file is provided with the code containing all relevant references. <<BR>>
 Likewise, a .bib file is provided in the database folder with references to all the ATLAS and CMS analyses used.
 
