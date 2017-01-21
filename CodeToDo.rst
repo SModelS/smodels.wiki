@@ -4,8 +4,6 @@ Other todo lists: DatabaseToDo, DocsToDo
 
 == TODO ==
   * Check Installation and deployment instructions:
-      * Ubuntu 16.04 (AL)
-      * Mac Yosemite (?)
       * SL7 (SK)
 
 == TODO for 1.1.1 ==
@@ -46,6 +44,8 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Add browserGUI
 
 == Done ==
+  * Mac Sierra (AL)
+  * Ubuntu 16.04 (AL)
   * Modify the bibtex reference file to include references to new analysis  
       * one Fastlim bibtex, one SModelS bibtex (SuKu)
   * change log level in modelTester.py:240 (WW)
