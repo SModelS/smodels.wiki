@@ -4,6 +4,8 @@ Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
 
 == TODO for v1.1.0 release ==
 
+ 0. Change wiki theme (all agree?)
+
  1. Submit the paper (double check the wiki links, are they final?)
 
  1. Add arxiv number to references.bib
