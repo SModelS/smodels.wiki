@@ -6,7 +6,7 @@ Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
 
  1. Change wiki theme (all agree?)
 
- 1. Submit the paper (double check the wiki links, are they final?)
+ 1. Submit the paper
 
  1. Add arxiv number to references.bib
 
