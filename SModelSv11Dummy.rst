@@ -6,7 +6,7 @@
 
 
 = A tool for interpreting simplified-model results from the LHC =
-Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger
+Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger
 
 ------
 ||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">Mon Jan 23 2017: SModelS v1.1.0 is now available for download: <<BR>> [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.1.0.tgz]] ||
