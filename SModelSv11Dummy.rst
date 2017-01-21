@@ -5,7 +5,7 @@
 ||<style="&quot;border:none; &quot;"> ||<100%  style="&quot;text-align:center;border:none; &quot; "> {{http://smodels.hephy.at/images/banner.png}} ||
 
 
-= SModelS: A tool for interpreting simplified-model results from the LHC =
+= A tool for interpreting simplified-model results from the LHC =
 Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger
 
 ------
