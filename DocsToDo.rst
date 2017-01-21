@@ -5,6 +5,7 @@ Other todo lists: CodeToDo, DatabaseToDo
 == TODO for v1.1 ==
   * Update main wiki page (WW)
   * Update the online manual in /var/www with the final version
+  * Update the references.bib with the arxiv number (for v1)
 
 == TODO for v1.1.1 ==
   * Docstrings checking  (SK)
