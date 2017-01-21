@@ -30,7 +30,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
  * a database of experimental SMS results
  * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{http://smodels.hephy.at/smodelsweb/scheme.png|SModelS working scheme|width="680"}}
 
-== SModelS-v1.1.1 reference ==
+== SModelS-v1.1.0 reference ==
  * '''SModelS v1.1 user manual''' <<BR>> Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger <<BR>>[[http://arxiv.org/abs/arXiv:1701.YYYY|arXiv:1701.YYYY]]
 
 == Original SModelS paper ==
