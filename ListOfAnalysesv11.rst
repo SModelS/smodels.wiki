@@ -71,7 +71,7 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-23/|ATLAS-SUSY-2013-23]]<<Anchor(ATLAS-SUSY-2013-23)>>|| 1 lepton + 2 b-jets (or 2photons) + Etmiss (mbb = mH) || 8 || 20.3 || [[SmsDictionary#TChiWH|TChiWH]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-09/|ATLAS-SUSY-2015-09]]<<Anchor(ATLAS-SUSY-2015-09)>>|| jets + 2 SS or &ge;3 leptons || 13 || 3.2 || [[SmsDictionary#T1tttt|T1tttt]] ||
 
-== ATLAS, efficiency maps (10 analyses) ==
+== ATLAS, efficiency maps (9 analyses) ==
 Note, several Fastlim efficiency maps for conference note results are available and can be downloaded in a separate tarball. They are not listed here.
 <<Anchor(ATLASefficiencyMap)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''&radic;s'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
