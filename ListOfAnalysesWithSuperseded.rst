@@ -104,7 +104,7 @@ Please note, efficiency maps created by Fastlim by reimplementing ATLAS analyses
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2014-03/|ATLAS-SUSY-2014-03]]<<Anchor(ATLAS-SUSY-2014-03)>>|| &ge; 2(c-)jets + Etmiss || 8 || 20.3 || [[SmsDictionary#TScharm|TScharm]] || ||
 
 
-== ATLAS, efficiency maps from Fastlim (21 analyses) ==
+== ATLAS, efficiency maps from Fastlim (11 analyses) ==
 
 Please note, no superseded by flag is assigned to these analyses.
 
