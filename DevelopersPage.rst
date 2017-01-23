@@ -20,7 +20,7 @@
 
 
 [[testMainPage]] <<BR>>
-[[testMainPageOld]] <<BR>> [[testMainPage|test]]
+[[testMainPageOld]] <<BR>> [[testMainPageOld|test]]
 
 = Developers' area =
  * The [[SModelS]] group introduces itself
