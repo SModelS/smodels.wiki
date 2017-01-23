@@ -20,6 +20,7 @@
 
 
 [[testMainPage]]
+[[testMainPageOld]]
 
 = Developers' area =
  * The [[SModelS]] group introduces itself
