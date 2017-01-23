@@ -18,6 +18,9 @@
  * ListOfDevelopers
  * ListOfSubscribers -- list of ppl who want to be informed about updates, etc.
 
+
+[[testMainPage]]
+
 = Developers' area =
  * The [[SModelS]] group introduces itself
  * a SmsDictionary for a mapping between the Tx(CMS) names and the SModelS language
