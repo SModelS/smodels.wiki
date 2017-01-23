@@ -19,8 +19,8 @@
  * ListOfSubscribers -- list of ppl who want to be informed about updates, etc.
 
 
-[[testMainPage]]
-[[testMainPageOld]]
+[[testMainPage]] <<BR>>
+[[testMainPageOld]] <<BR>> [[testMainPage|test]]
 
 = Developers' area =
  * The [[SModelS]] group introduces itself
