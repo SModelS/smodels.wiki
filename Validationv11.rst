@@ -1,6 +1,4 @@
-## page was renamed from ListOfAnalyses
-#acl +DeveloperGroup:read,write,revert -All:write,read Default
-<<LockedPage()>>
+#acl +DeveloperGroup:read,write,revert -All:write +All:read Default 
 
 = Validation plots for all analyses used by SModelS-v1.1 =
 
