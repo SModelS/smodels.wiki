@@ -7,6 +7,7 @@ Other todo lists: DatabaseToDo, DocsToDo
       * SL7 (SK)
 
 == TODO for 1.1.1 ==
+  * add toolBox.py to end of setup.py (to show installation summary and confirmation)
   * add pions to particles.py (to be confirmed, maybe even in 1.1.0 )
   * offer an option to select only results for which expected values are defined (WW)
   * Check docstrings and delete commented out code (low priority, not sure if we will really manage to do this)
