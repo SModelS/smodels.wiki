@@ -15,9 +15,9 @@ Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veron
 ||<style="&quot;color:#FF3333;border:none; &quot;"> ''Additional tarball containing the converted fastlim database:'' <<BR>> [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0-fastlim-1.0|smodels-v1.1.0-fastlim-1.0.tgz]]||
 
 
- * A detailed documentation is available in the  [[http://smodels.hephy.at/docs/v1.1.0/manual/build/html/|online Manual v1.1.0]]
-[[http://smodels.hephy.at/downloads/ReleaseNotes11|Release notes]]
-[[http://smodels.hephy.at/downloads/KnownIssuesv11|Known Issues]]
+ * A detailed documentation is available in the [[http://smodels.hephy.at/docs/v1.1.0/manual/build/html/|online Manual v1.1.0]]
+ . [[http://smodels.hephy.at/downloads/ReleaseNotes11|Release notes]]
+ . [[http://smodels.hephy.at/downloads/KnownIssuesv11|Known Issues]]
  * For questions and comments, send an e-mail to: <<BR>> smodels-users@lists.oeaw.ac.at
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' <<BR>> smodels-users@lists.oeaw.ac.at
 
