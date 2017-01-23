@@ -12,6 +12,8 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Check docstrings and delete commented out code (low priority, not sure if we will really manage to do this)
  
 == TODO for 1.2 ==
+  * Maybe instead of a time limit, we can do sth smarter, and start with simple decays, and after the
+    alarm clock rings, we continue with the simpler elements?
   * create *.rst for tools from running them with '-h'
   * make possible to disable fastlim results, just like superseded
   * checkout NNLLfast
