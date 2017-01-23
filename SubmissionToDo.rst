@@ -21,6 +21,7 @@ Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
 
  1. Add tarballs to the wiki, make sure download links work
     * Replace message "code will be available" -> code is now available
+    * replace arxiv:YYYY reference in the wiki
 
  1. Lock main page
 
