@@ -44,9 +44,9 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 An SMS dictionary explaining the Tx names is given [[http://smodels.hephy.at/wiki/SmsDictionary|here]]
 
 == List Of Analyses ==
-  * A list of analyses contained in SModelS-v1.1.0 database is [[http://smodels.hephy.at/wiki/ListOfAnalysesv11|here]]
-  * A list of analyses including superseded results is [[http://smodels.hephy.at/wiki/ListOfAnalysesWithSuperseded|here]]
-  * The validation results for all analyses are available [[http://smodels.hephy.at/wiki/Validationv11|here]]
+  * A list of analyses contained in SModelS-v1.1.0 database can be found at [[http://smodels.hephy.at/wiki/ListOfAnalysesv11|List of Analyses]]
+  * A list of analyses including superseded results can be foudn at [[http://smodels.hephy.at/wiki/ListOfAnalysesWithSuperseded|List of Analyses with Superseded]]
+  * The validation results for all analyses can be fount at [[http://smodels.hephy.at/wiki/Validationv11|Validation]]
 
 ------
 == Code releases ==
