@@ -2,10 +2,11 @@
 
 Other todo lists: CodeToDo, DatabaseToDo
 
-== TODO for v1.1 ==
-  * Update main wiki page (WW)
+== TODO for v1.1.0 ==
+  * Move wiki pages, tarballs to be downloaded etc
   * Update the online manual in /var/www with the final version
   * Update the references.bib with the arxiv number (for v1)
+  * Make it known, e.g. in researchgate, www.hephy.at, ...
 
 == TODO for v1.1.1 ==
   * Docstrings checking  (SK)
