@@ -4,13 +4,13 @@ Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
 
 == TODO for v1.1.0 release ==
 
- 1. Submit the paper
+ 1. Submit the paper to arxiv
+
+ 1. Update the online manual in /var/www/
 
  1. Add arxiv number to references.bib
 
  1. Re-create tarball
-
- 1. Update the online manual in /var/www/
 
  1. Change wiki theme (all agree?)
 
