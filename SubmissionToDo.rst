@@ -14,6 +14,7 @@ Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
     * Change wiki theme
     * Rename main pages
     * Info message: code will be available at 2:30 CET
+    * Check page permissions
 
  1. Add arxiv number to references.bib (Tue 02:00 CET)
 
