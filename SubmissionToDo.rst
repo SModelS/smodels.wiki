@@ -18,7 +18,7 @@ Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
 
  1. Add arxiv number to references.bib (Tue 02:00 CET)
 
- 1. Re-create tarball
+ 1. Update tarball
 
  1. Add tarballs to the wiki, make sure download links work
     * Replace message "code will be available" -> code is now available
