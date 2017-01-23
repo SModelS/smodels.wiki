@@ -9,7 +9,7 @@
 Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger
 
 ------
-||||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">Mon Jan 23 2017: SModelS v1.1.0 is now available for download:||
+||||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">Mon Jan 23 2017: SModelS v1.1.0 /*is now available*/ will be availabe at 2:30 AM (CET) for download:||
 ||<style="&quot;font-weight:bold;border:none; &quot;">[[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.1.0.tgz]]||<style="&quot;border:none; &quot;">(includes the v1.1.0 Silvester 2016 database)||
 
 ||<style="&quot;color:#FF3333;border:none; &quot;"> ''Additional tarball containing the converted fastlim database:'' <<BR>> [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0-fastlim-1.0|smodels-v1.1.0-fastlim-1.0.tgz]]||
