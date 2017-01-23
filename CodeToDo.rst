@@ -10,7 +10,9 @@ Other todo lists: DatabaseToDo, DocsToDo
   * add pions to particles.py (to be confirmed, maybe even in 1.1.0 )
   * offer an option to select only results for which expected values are defined (WW)
   * Check docstrings and delete commented out code (low priority, not sure if we will really manage to do this)
- 
+  * Can we add the cpp interface?
+  * python3 ? 
+
 == TODO for 1.2 ==
   * Maybe instead of a time limit, we can do sth smarter, and start with simple decays, and after the
     alarm clock rings, we continue with the simpler elements?
