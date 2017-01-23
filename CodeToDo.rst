@@ -2,11 +2,12 @@
 
 Other todo lists: DatabaseToDo, DocsToDo
 
-== TODO ==
+== TODO for 1.1.0 ==
   * Check Installation and deployment instructions:
       * SL7 (SK)
 
 == TODO for 1.1.1 ==
+  * add pions to particles.py (to be confirmed, maybe even in 1.1.0 )
   * offer an option to select only results for which expected values are defined (WW)
   * Check docstrings and delete commented out code (low priority, not sure if we will really manage to do this)
  
