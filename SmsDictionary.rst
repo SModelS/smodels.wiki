@@ -5,7 +5,7 @@ This page intends to collect information about how we map the SModelS descriptio
 simplified models onto the Txname nomenclature. 
 The list has been created from the database version 1.1.0 (Silvester 2016).
 
-There is also a ListOfAnalyses.
+There is also a [[ListOfAnalysesv11|List of Analyses]] with all results included in the database.
 
 ||<#EEEEEE:> '''#''' ||<#EEEEEE:> '''Txname''' ||<#EEEEEE:> '''Bracket Notation''' ||<#EEEEEE:> '''Graph''' ||
 ||1||<:>'''T1'''<<Anchor(T1)>>||`[[[jet,jet]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/T1_feyn.png||width="150"}}||
