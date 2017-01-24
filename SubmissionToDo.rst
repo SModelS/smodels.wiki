@@ -26,7 +26,7 @@ Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
 
  1. Update the online manual in /var/www/
 
-1. Update the wiki (Tue 01:00 CET)
+ 1. Update the wiki (Tue 01:00 CET)
     * KEEP v11 tags except for the main page
     * Update SMSdictionary link to list of analyses
     * Change wiki theme
