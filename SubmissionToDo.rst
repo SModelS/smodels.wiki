@@ -1,4 +1,4 @@
-<<Locker>>
+<<LockedPage()>>
 
 = Submission ToDo List =
 
