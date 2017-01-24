@@ -4,9 +4,6 @@ Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
 
 == TODO for v1.1.0 release ==
 
- 1. Submit the paper to arxiv (Mon 20:01 CET)
-
- 1. Update the online manual in /var/www/
 
  1. Update the wiki (Tue 01:00 CET)
     * KEEP v11 tags except for the main page
@@ -29,3 +26,10 @@ Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
  1. Download tarball from main page and test it
 
  1. Unlock the main page
+
+
+== Done ==
+
+ 1. Submit the paper to arxiv (Mon 20:01 CET)
+
+ 1. Update the online manual in /var/www/
