@@ -1,3 +1,5 @@
+<<LockedPage()>>
+
 = Documentation ToDo List =
 
 Other todo lists: CodeToDo, DatabaseToDo
