@@ -1,4 +1,6 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
+
 == People: ==
  * SuK - Suchita (theory)
  * AL - Andre (theory)
