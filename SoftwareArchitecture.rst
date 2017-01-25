@@ -1,4 +1,8 @@
-= Software architecture =
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
+
+
+#= Software architecture =
 
 ||<#000000>||
 ||<#00FF00> ''Some parts need further discussion. They are marked with a box like this one.''||
