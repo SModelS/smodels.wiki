@@ -7,20 +7,6 @@ Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
 == TODO for v1.1.0 release ==
 
 
- 1. Add arxiv number to references.bib (Tue 02:00 CET)
-
- 1. Update tarball
-
- 1. Add tarballs to the wiki, make sure download links work
-    * Replace message "code will be available" -> code is now available
-    * replace arxiv:YYYY reference in the wiki
-
- 1. Lock main page
-
- 1. Download tarball from main page and test it
-
- 1. Unlock the main page
-
 
 == Done ==
 
@@ -35,3 +21,17 @@ Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
     * Rename main pages
     * Info message: code will be available at 2:30 CET
     * Check page permissions
+
+ 1. Add arxiv number to references.bib (Tue 02:00 CET)
+
+ 1. Update tarball
+
+ 1. Add tarballs to the wiki, make sure download links work
+    * Replace message "code will be available" -> code is now available
+    * replace arxiv:YYYY reference in the wiki
+
+ 1. Lock main page
+
+ 1. Download tarball from main page and test it
+
+ 1. Unlock the main page
