@@ -1,5 +1,5 @@
-## page was renamed from SModelsFestIII
-# acl +DeveloperGroup:read,write,revert -All:write Default
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
 
 = SModelS Fest IV =
 '''May 9 - 13, 2016, Vienna'''
