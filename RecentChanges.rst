@@ -1,9 +1,12 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
 ## Please edit system and help pages ONLY in the master wiki!
 ## For more information, please see MoinMoin:MoinDev/Translation.
 ##master-page:Unknown-Page
 ##master-date:Unknown-Date
-#acl -All:write Default
+#bcl -All:write Default
 #format wiki
+
 #language en
 
 ||<tablestyle="width: 99%; background: #E6EAF0; font-size: 0.85em;"> <<RandomQuote(WikiTipOfTheDay)>>||
