@@ -18,8 +18,7 @@ Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veron
  . [[http://smodels.hephy.at/downloads/ReleaseNotes11|Release notes]]
  . [[http://smodels.hephy.at/downloads/KnownIssuesv11|Known Issues]]
  * For questions and comments, send an e-mail to: <<BR>> smodels-users@lists.oeaw.ac.at
- * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' <<BR>> smodels-users@lists.oeaw.ac.at
-
+ * To receive updates announcements and updates, subscribe to [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|smodels-info]]
  * '''If you use SModelS-v1.1.0, please cite''' the SModelS v1.1 user manual ([[http://arxiv.org/abs/arXiv:1701.06586|arXiv:1701.06586]]), the original SModelS paper ([[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA. <<BR>>
  * If you use the Fastlim database, please cite Fastlim 1.0:  [[http://arxiv.org/abs/arXiv:1402.40492|arXiv:1402.40492]] , EPJC74 (2014) 11.
 
