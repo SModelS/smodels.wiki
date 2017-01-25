@@ -1,3 +1,5 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
 See also [[jory|ToDoList]] for likelihoods effort.
 
 For likelihoods from efficiencies, see [[llhdeff]].
