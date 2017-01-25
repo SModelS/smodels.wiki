@@ -1,3 +1,7 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
+
+
 = Software testing =
 
 ||<#000000>||
