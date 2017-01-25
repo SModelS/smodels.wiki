@@ -2,7 +2,7 @@
 
 == Current version ==
 
- * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.1.0.tgz]] (Available soon)
+ * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.1.0.tgz]]
    * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1-fastlim-1.0|smodels-v1.1-fastlim-1.0.tgz]] (Fastlim converted database)
 
 == Previous releases ==
