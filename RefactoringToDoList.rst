@@ -1,3 +1,7 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
+
+
 == Refactoring To Do List ==
 
   * Rewrite all LHEDecomposer related methods according to the new format
