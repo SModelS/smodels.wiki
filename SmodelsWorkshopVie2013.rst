@@ -1,4 +1,6 @@
-#acl +DeveloperGroup:read,write,revert -All:write Default
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
+
 = SModelS Fest II =
 '''Venue''':
 
