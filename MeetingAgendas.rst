@@ -1,3 +1,6 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
+
 ''' Agenda for Sao Paulo Meeting: 5-15 May, 2015'''
 
 
