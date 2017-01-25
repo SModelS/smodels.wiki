@@ -20,7 +20,7 @@ Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veron
  * For questions and comments, send an e-mail to: <<BR>> smodels-users@lists.oeaw.ac.at
  * ''To subscribe for announcements and updates, send an e-mail with the topic SUBSCRIBE to'' <<BR>> smodels-users@lists.oeaw.ac.at
 
- * '''If you use SModelS-v1.1.0, please cite''' the SModelS v1.1 user manual ([[http://arxiv.org/abs/arXiv:1701.YYYY|arXiv:1701.YYYY]]), the original SModelS paper ([[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA. <<BR>>
+ * '''If you use SModelS-v1.1.0, please cite''' the SModelS v1.1 user manual ([[http://arxiv.org/abs/arXiv:1701.06586|arXiv:1701.06586]]), the original SModelS paper ([[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA. <<BR>>
  * If you use the Fastlim database, please cite Fastlim 1.0:  [[http://arxiv.org/abs/arXiv:1402.40492|arXiv:1402.40492]] , EPJC74 (2014) 11.
 
 
@@ -36,7 +36,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
  * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{http://smodels.hephy.at/smodelsweb/scheme.png|SModelS working scheme|width="680"}}
 
 == SModelS-v1.1.0 reference ==
- * '''SModelS v1.1 user manual''' <<BR>> Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger <<BR>>[[http://arxiv.org/abs/arXiv:1701.YYYY|arXiv:1701.YYYY]]
+ * '''SModelS v1.1 user manual''' <<BR>> Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger <<BR>>[[http://arxiv.org/abs/arXiv:1701.06586|arXiv:1701.06586]]
 
 == Original SModelS paper ==
  * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' <<BR>> Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa,  Wolfgang Magerl, Doris Proschofsky, Wolfgang Waltenberger <<BR>> [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]][[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
