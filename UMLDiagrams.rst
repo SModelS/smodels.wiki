@@ -1,3 +1,6 @@
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
+
 = UML diagrams =
 
 This page contains UML diagrams for different parts of the project.
