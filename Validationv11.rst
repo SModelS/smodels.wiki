@@ -1,4 +1,5 @@
-#acl +DeveloperGroup:read,write,revert -All:write +All:read Default 
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>
 
 = Validation plots for all analyses used by SModelS-v1.1 =
 
