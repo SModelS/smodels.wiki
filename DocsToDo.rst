@@ -3,7 +3,7 @@
 
 = Documentation ToDo List =
 
-Other todo lists: CodeToDo, DatabaseToDo
+Other todo lists: CodeToDo, DatabaseToDo, PhysicsToDo
 
 == TODO for v1.1.0 ==
   * Move wiki pages, tarballs to be downloaded etc
