@@ -5,35 +5,36 @@
 
 Other todo lists: DatabaseToDo, DocsToDo
 
-== TODO for 1.1.0 ==
-  * Check Installation and deployment instructions:
-      * SL7 (SK)
-
-== TODO for 1.1.1 ==
-  * add toolBox.py to end of setup.py (to show installation summary and confirmation)
-  * add pions to particles.py (to be confirmed, maybe even in 1.1.0 )
+== Proposal for 1.1.1 ==
+  * Fast pickling (WW)
+  * python3 (WW)
+  * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
+  * add pions to particles.py (any)
   * offer an option to select only results for which expected values are defined (WW)
-  * Check docstrings and delete commented out code (low priority, not sure if we will really manage to do this)
-  * Can we add the cpp interface?
-  * python3 ? 
+  * Dont read T*txt files twice in txnameObj (WW)
+  * ANSI colors for printer (WW)
+  * Add automated SLHA/LHE file detection (WW)
+  * create *.rst for tools from running them with '-h' (WW)
+  * Increase tol in txnameObj.find_simplex (WW)
+  * Add toolbox to smodelsTools (WW)
+
+== Done for 1.1.1 ==
+  * cpp interface (WW)
+
+
+== TODO for 1.1.2 ==
+  * Check docstrings and delete commented out code
 
 == TODO for 1.2 ==
   * Maybe instead of a time limit, we can do sth smarter, and start with simple decays, and after the
     alarm clock rings, we continue with the simpler elements?
-  * create *.rst for tools from running them with '-h'
   * make possible to disable fastlim results, just like superseded
   * checkout NNLLfast
-  * try dill and pickle-gzip
-  * Dont read T*txt files twice in txnameObj
   * Add warning about single mass plane results
   * Allow for asymmetric errors in bg estimate
   * Understand the negative efficiencies in the interpolation 
   * Deal with "di-offshell" topologies in data preparation, see ATLAS-CONF-2012-166/T6bbWWoff and Andre's email, dating to dec 26.
-  * Increase tol in txnameObj.find_simplex
   * auto-compile tools
-  * Add toolbox to smodelsTools
-  * ANSI colors for printer
-  * Can we use C containers for database objects?
   * Modify and polish the output interface 
   * Polish and recheck the python, xml and summary.txt printers, they go public
   * build database in parallelized fashion
@@ -47,7 +48,6 @@ Other todo lists: DatabaseToDo, DocsToDo
   * Can we make the memory footprint of the database smaller by removing the parts of the data that cannot be used because they dont fulfill the kinematical constraints of the simplified model?
   * Do not interpolate between zeroes, be smarter when building up the simplices
   * Add expResultObj.getEfficiencyMapFor convenience function
-  * Add automated SLHA/LHE file detection
   * Maybe construct a matrix that shows which signal regions can be combined trivially?
   * Printing configuration of topologies (-> simplified models)
   * Add browserGUI
