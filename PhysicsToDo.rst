@@ -28,6 +28,8 @@ Open questions:
    * sbottom1 below 700 GeV
  The best would be a bar plot like the [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CombinedSummaryPlots/SUSY/ATLAS_SUSY_PMSSM/ATLAS_SUSY_PMSSM.png|ATLAS pMSSM summary plot]], but that will be a lot of work. 
 
+ 1. We would very much need TGQ results for different gluino and squark masses, e.g. for ATLAS-SUSY-2013-02 (2-6 jets + MET) or CMS-SUS-13-012 (jet multiplicity + HTmiss). 
+
 ----------
 
 === pMSSM scan ===
