@@ -8,6 +8,7 @@ Other todo lists: CodeToDo, DocsToDo, PhysicsToDo
 
 == TODO for v1.1.1 ==
   * add CMS-PAS-13-008 (FA)
+  * home-grown TGQ maps for different gluino and squark masses would be extremely useful, see also PhysicsToDo
 
 == Long term ==
   * Harmonize how comments are treated
