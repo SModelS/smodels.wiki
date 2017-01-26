@@ -9,7 +9,7 @@ Open questions:
 
  1. LO cross section calculation in Pythia for split squark spectra. Per default, Pythia6 takes the supR  mass as the reference for initialising the phase space. As a result, the cross section may be wrong for spectra with highly split squarks, when suR is too heavy. Would need to check to what extent this is an issue for the ATLAS pMSSM points, but the best fix would be to move to Pythia8 '''[WW will do a first  Pythia8 interface]'''  
 
- 1. Gluino and squark cross sections: it is delicate to use LO results when outside the NLLfast validity. We should really compute with Prospino2 in this case. '''Q: How many not excluded points are concerned?'''
+ 1. Still gluino and squark cross sections: do we have any points for which no K factors are computed because they fall outside the NLLfast validity? If so, they should be re-computed Prospino2. '''Q: How many not excluded points are concerned?'''
 
  1. Results to use: we will be comparing with ATLAS 8 TeV results, so in our primary results/plots we should only use 8 TeV data; constraints from available 13 TeV data should be discussed separately.
 
