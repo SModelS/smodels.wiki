@@ -3,7 +3,7 @@
 
 = Database ToDo List =
 
-Other todo lists: CodeToDo, DocsToDo
+Other todo lists: CodeToDo, DocsToDo, PhysicsToDo
 == TODO for v1.1 ==
 
 == TODO for v1.1.1 ==
