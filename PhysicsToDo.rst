@@ -3,6 +3,24 @@
 
 == Physics ToDo list ==
 
+=== pMSSM scan, update January 2017 ===
+
+Open questions:
+
+ 1. LO cross section calculation in Pythia for split squark spectra. Per default, Pythia6 takes an up-squark mass as the reference. How is the cross section for the other squarks computed? Has this been fixed?  
+
+ 1. Results to use: we will be comparing with ATLAS 8 TeV results, so in our primary results/plots we should only use 8 TeV data; constraints from available 13 TeV data should be discussed separately.
+
+ 1. Need detailed statistics (numbers) of what fraction of ATLAS-excluded points is excluded by SModelSv1.1 using 
+   * 8 TeV UL
+   * 8 TeV EM
+   * 8 TeV UL+EM+fastlim
+   * all 8 TeV ATLAS results
+   * all 8 TeV ATLAS+CMS results
+   * all 8+13 TeV ATLAS+CMS results
+
+----------
+
 === pMSSM scan ===
 
 Database issues:
