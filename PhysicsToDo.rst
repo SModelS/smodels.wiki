@@ -21,6 +21,13 @@ Open questions:
    * all 8 TeV ATLAS+CMS results
    * all 8+13 TeV ATLAS+CMS results
 
+ 1. detailed statistics (numbers) of what fraction of ATLAS-excluded points is excluded by SModelSv1.1 8 TeV results for the following subsets
+   * gluino below 1.3 TeV
+   * any 1st/2nd gen squark below 700 GeV
+   * stop1 below 700 GeV
+   * sbottom1 below 700 GeV
+ The best would be a bar plot like the [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CombinedSummaryPlots/SUSY/ATLAS_SUSY_PMSSM/ATLAS_SUSY_PMSSM.png|ATLAS pMSSM summary plot]], but that will be a lot of work. 
+
 ----------
 
 === pMSSM scan ===
