@@ -3,7 +3,7 @@
 
 = Code ToDo List =
 
-Other todo lists: DatabaseToDo, DocsToDo
+Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
 
 == Proposal for 1.1.1 ==
   * Fast pickling (WW)
