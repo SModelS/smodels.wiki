@@ -15,8 +15,7 @@ Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veron
 
 
  * A detailed documentation is available in the [[http://smodels.hephy.at/docs/v1.1.0/manual/build/html/|online Manual v1.1.0]]
- . [[http://smodels.hephy.at/downloads/ReleaseNotes11|Release notes]]
- . [[http://smodels.hephy.at/downloads/KnownIssuesv11|Known Issues]]
+ * You may also want to check the [[http://smodels.hephy.at/downloads/ReleaseNotes11|Release notes]] and [[http://smodels.hephy.at/downloads/KnownIssuesv11|Known Issues]]
  * For questions and comments, send an e-mail to: <<BR>> smodels-users@lists.oeaw.ac.at
  * To receive updates and announcements, subscribe to [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|smodels-info]].
  * '''If you use SModelS-v1.1.0, please cite''' the SModelS v1.1 user manual ([[http://arxiv.org/abs/arXiv:1701.06586|arXiv:1701.06586]]), the original SModelS paper ([[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA. <<BR>>
