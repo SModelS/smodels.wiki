@@ -52,6 +52,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * Printing configuration of topologies (-> simplified models)
   * Add browserGUI
   * Maybe add an option to compute 'highest available order' cross section (e.g. NLL but if not available, like for a lot of EW, NLO or else LO)
+  * Check number of events=10000 for NLL: there are no events used here to compute a cross section?
 
 == Done ==
   * Mac Sierra (AL)
