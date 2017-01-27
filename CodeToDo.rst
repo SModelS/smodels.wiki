@@ -51,6 +51,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * Maybe construct a matrix that shows which signal regions can be combined trivially?
   * Printing configuration of topologies (-> simplified models)
   * Add browserGUI
+  * Maybe add an option to compute 'highest available order' cross section (e.g. NLL but if not available, like for a lot of EW, NLO or else LO)
 
 == Done ==
   * Mac Sierra (AL)
