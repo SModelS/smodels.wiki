@@ -1,1 +1,67 @@
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024-eff/data-cut/|ATLAS-CONF-2013-024-eff/data-cut]]<<BR>>ss_by: ||[[smsDictionary#T1|T1]]<<BR>>[[smsDictionary#T1bbbb|T1bbbb]]<<BR>>[[smsDictionary#T1bbbt|T1bbbt]]<<BR>>[[smsDictionary#T1bbqq|T1bbqq]]<<BR>>[[smsDictionary#T1bbtt|T1bbtt]]<<BR>>[[smsDictionary#T1btbt|T1btbt]]<<BR>>[[smsDictionary#T1btqq|T1btqq]]<<BR>>[[smsDictionary#T1bttt|T1bttt]]<<BR>>[[smsDictionary#T1qqtt|T1qqtt]]<<BR>>[[smsDictionary#T1tttt|T1tttt]]<<BR>>[[smsDictionary#T2|T2]]<<BR>>[[smsDictionary#T2bb|T2bb]]<<BR>>[[smsDictionary#T2bt|T2bt]]<<BR>>[[smsDictionary#T2tt|T2tt]]<<BR>>[[smsDictionary#T5bbbb|T5bbbb]]<<BR>>[[smsDictionary#T5bbbt|T5bbbt]]<<BR>>[[smsDictionary#T5btbt|T5btbt]]<<BR>>[[smsDictionary#T5tbtb|T5tbtb]]<<BR>>[[smsDictionary#T5tbtt|T5tbtt]]<<BR>>[[smsDictionary#T5tttt|T5tttt]]<<BR>>[[smsDictionary#TGQ|TGQ]]<<BR>>[[smsDictionary#TGQbbq|TGQbbq]]<<BR>>[[smsDictionary#TGQbtq|TGQbtq]]<<BR>>[[smsDictionary#TGQqtt|TGQqtt]]||2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(inter0,y)_Eq(lsp,z)<<BR>>2*Eq(mother,x)_Eq(inter0,y)_Eq(lsp,z)<<BR>>2*Eq(mother,x)_Eq(inter0,y)_Eq(lsp,z)<<BR>>2*Eq(mother,x)_Eq(inter0,y)_Eq(lsp,z)<<BR>>2*Eq(mother,x)_Eq(inter0,y)_Eq(lsp,z)<<BR>>2*Eq(mother,x)_Eq(inter0,y)_Eq(lsp,z)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)<<BR>>2*Eq(mother,x)_Eq(lsp,y)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/fig_07a.pdf|fig_07a.pdf]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]<<BR>>[[None|None]]||None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None||None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None||None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None||
+#acl Known:read,write,revert All:read
+
+
+||<style="&quot;border:none; &quot;"> ||<100%  style="&quot;text-align:center;border:none; &quot; "> {{http://smodels.hephy.at/images/banner.png}} ||
+
+
+= A tool for interpreting simplified-model results from the LHC =
+Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger
+
+------
+||||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">Tue Jan 24 2017: SModelS v1.1.0 is now available for download:||
+||<style="&quot;font-weight:bold;border:none; &quot;">[[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.1.0.tgz]]||<style="&quot;border:none; &quot;">(includes the v1.1.0 Silvester 2016 database)||
+
+||<style="&quot;color:#FF3333;border:none; &quot;"> ''Additional tarball containing the converted fastlim database:'' <<BR>> [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1-fastlim-1.0|smodels-v1.1-fastlim-1.0.tgz]]||
+
+
+ * A detailed documentation is available in the [[http://smodels.hephy.at/docs/v1.1.0/manual/build/html/|online Manual v1.1.0]]
+ * You may also want to check the [[http://smodels.hephy.at/downloads/ReleaseNotes11|Release notes]] and [[http://smodels.hephy.at/downloads/KnownIssuesv11|Known Issues]]
+ * For questions and comments, send an e-mail to: <<BR>> smodels-users@lists.oeaw.ac.at
+ * To receive updates and announcements, subscribe to [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|smodels-info]].
+ * '''If you use SModelS-v1.1.0, please cite''' the SModelS v1.1 user manual ([[http://arxiv.org/abs/arXiv:1701.06586|arXiv:1701.06586]]), the original SModelS paper ([[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA. <<BR>>
+ * If you use the Fastlim database, please cite Fastlim 1.0:  [[http://arxiv.org/abs/arXiv:1402.40492|arXiv:1402.40492]] , EPJC74 (2014) 11.
+
+
+For convenience a .bib file is provided with the code containing all relevant references. <<BR>>
+Likewise, a .bib file is provided in the database folder with references to all the ATLAS and CMS analyses used.
+
+------
+== Introduction ==
+SModelS is based on a general procedure to decompose Beyond the Standard Model (BSM) collider signatures presenting a Z,,2,, symmetry into Simplified Model Spectrum (SMS) topologies. Our method provides a way to cast BSM predictions for the LHC in a model independent framework,  which can be directly confronted with the relevant experimental constraints.  Our concrete implementation currently focusses on supersymmetry searches with missing energy, for which a large variety of SMS results from ATLAS and CMS are available. The main ingredients are
+
+ * the decomposition of the BSM spectrum into SMS topologies
+ * a database of experimental SMS results
+ * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{http://smodels.hephy.at/smodelsweb/scheme.png|SModelS working scheme|width="680"}}
+
+== SModelS-v1.1.0 reference ==
+ * '''SModelS v1.1 user manual''' <<BR>> Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger <<BR>>[[http://arxiv.org/abs/arXiv:1701.06586|arXiv:1701.06586]]
+
+== Original SModelS paper ==
+ * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' <<BR>> Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa,  Wolfgang Magerl, Doris Proschofsky, Wolfgang Waltenberger <<BR>> [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]][[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
+
+== SMS dictionary ==
+An SMS dictionary explaining the Tx names used by SModelS can be found at [[http://smodels.hephy.at/wiki/SmsDictionary|SMS Dictionary]]
+
+== List Of Analyses ==
+  * A list of analyses contained in SModelS-v1.1.0 database can be found at [[http://smodels.hephy.at/wiki/ListOfAnalysesv11|List of Analyses]]
+  * A list of analyses including superseded results can be found at [[http://smodels.hephy.at/wiki/ListOfAnalysesWithSuperseded|List of Analyses with Superseded]]
+  * The validation results for all analyses can be found at [[http://smodels.hephy.at/wiki/Validationv11|Validation]]
+
+------
+== Code releases ==
+For previous code releases, see [[PreviousCodeReleases|Download]].
+
+== Database updates ==
+None right now, current release ({{{v1.1.0}}}) is included in the latest version.
+See the  [[http://smodels.hephy.at/downloads/ReleaseNotes11|release notes]].
+
+== Publications and Talks ==
+See the [[SmodelsTalks|publications and talks]] page
+
+== SMS wishlist ==
+A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
+
+== For developers (internal) ==
+Developers please visit the DevelopersPage.
+
+||<style="border:none;">{{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="180pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/smodelsweb/logo_en.png||width="300pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/images/CCNH-logo.jpg||width="250pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/smodelsweb/unihh_logo.png||width="250pt",align="top"}}||
