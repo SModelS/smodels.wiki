@@ -14,7 +14,6 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * add pions to particles.py (any)
   * offer an option to select only results for which expected values are defined (WW)
   * Dont read T*txt files twice in txnameObj (WW)
-  * ANSI colors for printer (WW)
   * Add automated SLHA/LHE file detection (WW)
   * Increase tol in txnameObj.find_simplex (WW)
   * Add toolbox to smodelsTools (WW)
@@ -23,6 +22,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * cpp interface (WW)
   * pythia8 interface (WW)
   * create *.rst for tools from running them with '-h' (WW)
+  * ANSI colors for printer (WW)
 
 == TODO for 1.1.2 ==
   * Check docstrings and delete commented out code
