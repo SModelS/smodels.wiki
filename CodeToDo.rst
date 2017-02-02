@@ -6,6 +6,8 @@
 Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
 
 == Proposal for 1.1.1 ==
+  * use latest nllfast grids (WW)
+  * refactor nllfast code (WW)
   * Fast pickling (WW)
   * python3 (WW)
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
@@ -14,13 +16,13 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * Dont read T*txt files twice in txnameObj (WW)
   * ANSI colors for printer (WW)
   * Add automated SLHA/LHE file detection (WW)
-  * create *.rst for tools from running them with '-h' (WW)
   * Increase tol in txnameObj.find_simplex (WW)
   * Add toolbox to smodelsTools (WW)
 
 == Done for 1.1.1 ==
   * cpp interface (WW)
-
+  * pythia8 interface (WW)
+  * create *.rst for tools from running them with '-h' (WW)
 
 == TODO for 1.1.2 ==
   * Check docstrings and delete commented out code
