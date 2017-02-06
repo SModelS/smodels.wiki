@@ -13,9 +13,10 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * add pions to particles.py (any)
   * offer an option to select only results for which expected values are defined (WW)
   * Increase tol in txnameObj.find_simplex (WW)
-  * Add toolbox to smodelsTools (WW)
+  * document toolbox in Tools.rst? (WW)
 
 == Done for 1.1.1 ==
+  * Add toolbox to smodelsTools (WW) [master]
   * Fast pickling (WW) [fastPickle]
   * Add automated SLHA/LHE file detection (WW) [master]
   * Dont read T*txt files twice in txnameObj (WW) [fastPickle]
