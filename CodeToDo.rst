@@ -13,12 +13,12 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
   * add pions to particles.py (any)
   * offer an option to select only results for which expected values are defined (WW)
-  * Dont read T*txt files twice in txnameObj (WW)
   * Increase tol in txnameObj.find_simplex (WW)
   * Add toolbox to smodelsTools (WW)
 
 == Done for 1.1.1 ==
   * Add automated SLHA/LHE file detection (WW)
+  * Dont read T*txt files twice in txnameObj (WW)
   * cpp interface (WW)
   * pythia8 interface (WW)
   * create *.rst for tools from running them with '-h' (WW)
