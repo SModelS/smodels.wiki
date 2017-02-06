@@ -6,7 +6,7 @@
 Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
 
 == Proposal for 1.1.1 ==
-  * refactor nllfast code (WW)
+  * refactorize nllfast code (WW)
   * python3 (WW)
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
   * add pions to particles.py (any)
