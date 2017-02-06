@@ -17,12 +17,12 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * Add toolbox to smodelsTools (WW)
 
 == Done for 1.1.1 ==
-  * Add automated SLHA/LHE file detection (WW)
-  * Dont read T*txt files twice in txnameObj (WW)
-  * cpp interface (WW)
-  * pythia8 interface (WW)
-  * create *.rst for tools from running them with '-h' (WW)
-  * ANSI colors for printer (WW)
+  * Add automated SLHA/LHE file detection (WW) [master]
+  * Dont read T*txt files twice in txnameObj (WW) [fastPickle]
+  * cpp interface (WW) [cpp]
+  * pythia8 interface (WW) [pythia8]
+  * create *.rst for tools from running them with '-h' (WW) [pythia8]
+  * ANSI colors for printer (WW) [master]
 
 == TODO for 1.1.2 ==
   * Check docstrings and delete commented out code
