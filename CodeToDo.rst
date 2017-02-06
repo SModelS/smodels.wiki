@@ -8,7 +8,6 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
 == Proposal for 1.1.1 ==
   * use latest nllfast grids (WW)
   * refactor nllfast code (WW)
-  * Fast pickling (WW)
   * python3 (WW)
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
   * add pions to particles.py (any)
@@ -17,6 +16,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * Add toolbox to smodelsTools (WW)
 
 == Done for 1.1.1 ==
+  * Fast pickling (WW)
   * Add automated SLHA/LHE file detection (WW) [master]
   * Dont read T*txt files twice in txnameObj (WW) [fastPickle]
   * cpp interface (WW) [cpp]
