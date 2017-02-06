@@ -16,7 +16,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * Add toolbox to smodelsTools (WW)
 
 == Done for 1.1.1 ==
-  * Fast pickling (WW)
+  * Fast pickling (WW) [fastPickle]
   * Add automated SLHA/LHE file detection (WW) [master]
   * Dont read T*txt files twice in txnameObj (WW) [fastPickle]
   * cpp interface (WW) [cpp]
