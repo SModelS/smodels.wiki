@@ -12,7 +12,6 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * add pions to particles.py (any)
   * offer an option to select only results for which expected values are defined (WW)
   * Increase tol in txnameObj.find_simplex (WW)
-  * document toolbox in Tools.rst? (WW)
 
 == Done for 1.1.1 ==
   * use latest nllfast grids (WW) [nllfast_updates]
