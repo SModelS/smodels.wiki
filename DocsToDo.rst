@@ -5,14 +5,12 @@
 
 Other todo lists: CodeToDo, DatabaseToDo, PhysicsToDo
 
-== TODO for v1.1.0 ==
-  * Move wiki pages, tarballs to be downloaded etc
-  * Update the online manual in /var/www with the final version
-  * Update the references.bib with the arxiv number (for v1)
-  * Make it known, e.g. in researchgate, www.hephy.at, inspire, ...
-
 == TODO for v1.1.1 ==
   * Docstrings checking  (SK)
+  * document toolbox (WW)
+  * document C++ interface (WW)
+
+== Done for v1.1.1 ==
 
 == Done ==
   * Add wiki references to the manual (WW, SK)
