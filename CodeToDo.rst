@@ -11,9 +11,9 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
   * add pions to particles.py (any)
   * offer an option to select only results for which expected values are defined (WW)
-  * Increase tol in txnameObj.find_simplex (WW)
 
 == Done for 1.1.1 ==
+  * Increase tol in txnameObj.find_simplex (WW) [master] (not done, because it is a non-trivial change, as points would then fall into several simplices)
   * use latest nllfast grids (WW) [nllfast_updates]
   * Add toolbox to smodelsTools (WW) [master]
   * Fast pickling (WW) [fastPickle]
