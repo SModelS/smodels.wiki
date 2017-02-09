@@ -7,6 +7,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
 
 == Proposal for 1.1.1 ==
   * refactorize nllfast code (WW)
+  * rounding in interpolation code, so we have machine-independent results (WW)
   * python3 (WW)
   * Fix bug in UncoveredClassifier (UL, AL, WW)
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
