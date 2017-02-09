@@ -8,6 +8,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
 == Proposal for 1.1.1 ==
   * refactorize nllfast code (WW)
   * python3 (WW)
+  * Fix bug in UncoveredClassifier (UL, AL, WW)
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
   * offer an option to select only results for which expected values are defined (WW)
   * add slha format printout (UL)
