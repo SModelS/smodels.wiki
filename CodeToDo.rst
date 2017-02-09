@@ -23,7 +23,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * pythia8 interface (WW) [pythia8]
   * create *.rst for tools from running them with '-h' (WW) [pythia8]
   * ANSI colors for printer (WW) [master]
-  * add pions to particles.py (UL)
+  * add pions to particles.py (UL) [master]
 
 == TODO for 1.1.2 ==
   * Check docstrings and delete commented out code
