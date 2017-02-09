@@ -9,8 +9,8 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * refactorize nllfast code (WW)
   * python3 (WW)
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
-  * add pions to particles.py (any)
   * offer an option to select only results for which expected values are defined (WW)
+  * add slha format printout (UL)
 
 == Done for 1.1.1 ==
   * Increase tol in txnameObj.find_simplex (WW) [master] (not done, because it is a non-trivial change, as points would then fall into several simplices)
@@ -23,6 +23,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * pythia8 interface (WW) [pythia8]
   * create *.rst for tools from running them with '-h' (WW) [pythia8]
   * ANSI colors for printer (WW) [master]
+  * add pions to particles.py (UL)
 
 == TODO for 1.1.2 ==
   * Check docstrings and delete commented out code
