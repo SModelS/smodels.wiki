@@ -11,10 +11,10 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * python3 (WW)
   * Fix bug in UncoveredClassifier (UL, AL, WW)
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
-  * offer an option to select only results for which expected values are defined (WW)
   * add slha format printout (UL)
 
 == Done for 1.1.1 ==
+  * offer an option to select only results for which expected values are defined (WW)
   * Increase tol in txnameObj.find_simplex (WW) [master] (not done, because it is a non-trivial change, as points would then fall into several simplices)
   * use latest nllfast grids (WW) [nllfast_updates]
   * Add toolbox to smodelsTools (WW) [master]
