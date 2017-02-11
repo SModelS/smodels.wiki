@@ -12,6 +12,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * Fix bug in UncoveredClassifier (UL, AL, WW)
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
   * add slha format printout (UL)
+  * build system for pythia8 (everybody)
 
 == Done for 1.1.1 ==
   * offer an option to select only results for which expected values are defined (WW)
