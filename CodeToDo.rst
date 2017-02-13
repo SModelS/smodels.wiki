@@ -8,7 +8,6 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
 == Proposal for 1.1.1 ==
   * test new nllfast grids (UL?)
   * test pythia8 (SuK)
-  * refactorize nllfast code (WW)
   * rounding in interpolation code, so we have machine-independent results (WW)
   * python3 (WW)
   * Fix bug in UncoveredClassifier (UL, AL, WW)
@@ -17,6 +16,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * build system for pythia8 (everybody)
 
 == Done for 1.1.1 ==
+  * refactorize nllfast code (WW)
   * offer an option to select only results for which expected values are defined (WW)
   * Increase tol in txnameObj.find_simplex (WW) [master] (not done, because it is a non-trivial change, as points would then fall into several simplices)
   * use latest nllfast grids (WW) [nllfast_updates]
