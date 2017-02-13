@@ -6,7 +6,8 @@
 Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
 
 == Proposal for 1.1.1 ==
-  * test new nllfast grids (WW)
+  * test new nllfast grids (UL?)
+  * test pythia8 (SuK)
   * refactorize nllfast code (WW)
   * rounding in interpolation code, so we have machine-independent results (WW)
   * python3 (WW)
