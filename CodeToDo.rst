@@ -12,6 +12,9 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
   * add slha format printout (UL)
 
+== For 1.1.2 ==
+  * update nllfast and nnllfast
+
 == Done for 1.1.1 ==
   * Fix bug in UncoveredClassifier (UL, AL, WW)
   * python3 (WW)
