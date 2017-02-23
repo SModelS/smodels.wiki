@@ -3,7 +3,7 @@
 
  * [[PreviousCodeReleases|Download]]
 
- * [[http://smodels.hephy.at/docs/v1.1.0/manual/build/html/|Documentation]]
+ * [[http://smodels.hephy.at/docs/v1.1.0patch1/manual/build/html/|Documentation]]
 
  * [[SmsDictionary|SMS Dictionary]]
 
