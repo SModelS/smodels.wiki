@@ -3,7 +3,7 @@
 = SMS dictionary =
 This page intends to collect information about how we map the SModelS description of 
 simplified models onto the Txname nomenclature. 
-The list has been created from the database version 1.1.0 (Silvester 2016).
+The list has been created from the database version 1.1.0.
 
 There is also a [[ListOfAnalysesv11|List of Analyses]] with all results included in the database.
 
