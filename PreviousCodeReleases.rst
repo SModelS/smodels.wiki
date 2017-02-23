@@ -2,7 +2,7 @@
 
 == Current version ==
 
- * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.1.0patch1.tgz]]
+ * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0patch1|smodels-v1.1.0patch1.tgz]]
 
 == Previous releases ==
 
