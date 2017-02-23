@@ -47,12 +47,10 @@ An SMS dictionary explaining the Tx names used by SModelS can be found at [[http
   * The validation results for all analyses can be found at [[http://smodels.hephy.at/wiki/Validationv11|Validation]]
 
 ------
-== Code releases ==
-For previous code releases, see [[PreviousCodeReleases|Download]].
-
-== Database updates ==
-None right now, current release ({{{v1.1.0}}}) is included in the latest version.
-See the  [[http://smodels.hephy.at/downloads/ReleaseNotes11|release notes]].
+== Code and Database updates ==
+* For previous code releases, see [[PreviousCodeReleases|Download]].
+* The current release ({{{v1.1.0patch1}}}) is included in the latest version.
+See the  [[http://smodels.hephy.at/downloads/ReleaseNotes11patch1|release notes]].
 
 == Publications and Talks ==
 See the [[SmodelsTalks|publications and talks]] page
