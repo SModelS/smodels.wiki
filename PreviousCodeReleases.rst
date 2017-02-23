@@ -15,6 +15,7 @@
 
 = Database releases =
 
+/* * The latest database release ({{{v1.1.0patch1}}}) is included in the current code release. */
  * The database releases are included in the code releases
  * Converted Fastlim v1.0 database: 
    [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1-fastlim-1.0|smodels-v1.1-fastlim-1.0.tgz]]
