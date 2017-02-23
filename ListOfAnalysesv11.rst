@@ -2,7 +2,7 @@
 
 = List Of Analyses  (without superseded results) =
 List of analyses and topologies in the SMS results database of v1.1 without superseded results.
-The list has been created from the database version `1.1.0 (Silvester 2016)` and Fastlim tarball shipped separately.
+The list has been created from the database version `1.1.0` and Fastlim tarball shipped separately.
 
 There is also an SmsDictionary.
 
