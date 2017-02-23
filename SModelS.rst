@@ -40,8 +40,7 @@ SModelS is based on a general procedure to decompose Beyond the Standard Model (
 
 ------
 == Code and Database updates ==
- * For previous code releases, see [[PreviousCodeReleases|Download]].
- * The current database release ({{{v1.1.0patch1}}}) is included in the latest version. See the  [[http://smodels.hephy.at/downloads/ReleaseNotes11patch1|release notes]].
+ * For code and database releases, see [[PreviousCodeReleases|Download]].
 
 
 == SMS dictionary ==
