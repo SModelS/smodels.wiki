@@ -14,5 +14,6 @@
 
 = Database releases =
 
- * The current database releases are included in the code releases
- * Converted Fastlim v1.0 database: [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1-fastlim-1.0|smodels-v1.1-fastlim-1.0.tgz]]
+ * The database releases are included in the code releases
+ * Converted Fastlim v1.0 database: 
+   [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1-fastlim-1.0|smodels-v1.1-fastlim-1.0.tgz]]
