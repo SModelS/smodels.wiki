@@ -4,6 +4,7 @@
 The developer group
  * [[ walten ]]
  * SuchitaKulkarni
+ * LukasLechner
  * UrsulaLaa
  * [[ Andre Lessa ]]
  * DorisProschofsky
