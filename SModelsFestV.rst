@@ -1,6 +1,6 @@
-=== SModelS Fest V: May 2017 in Grenoble ===
+== SModelS Fest V: May 2017 in Grenoble ==
 
-==== Participants and time of stay ====
+=== Participants and time of stay ===
 
  || Santo Andre || Andre || April 28 to May 19 ||
  || Vienna || Wolfgang || May 1-15 ||
@@ -12,7 +12,7 @@
  ||   || Uschi || all except 4-5 ||
 
 
-==== Topics ====
+=== Topics ===
 
   * pMSSM coverage paper
   * Efficiency maps for TGQ topology
