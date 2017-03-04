@@ -2,6 +2,7 @@
 
 === Participants and time of stay ===
 
+ || '''group''' || '''person''' || '''dates''' ||
  || Santo Andre || Andre || April 28 to May 19 ||
  || Vienna || Wolfgang || May 1-15 ||
  ||  || Federico || ? ||
