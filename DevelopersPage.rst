@@ -10,6 +10,7 @@
  * [[PreliminaryResults|Preliminary Results for pMSSM scan ]]
  * [[PrivateListOfAnalysesnew|Private List of Analyses]]
 = Current =
+ * '''NEW''' [[ SModelsFestV ]] in May 2017 in Grenoble
  * We will have a [[ SModelsFestIV ]] in may 2016 in Vienna
  * http://smodels.hephy.at/online/recipes.py a developing list of python recipes on how to use SModelS.
  * KnownIssuesWithExternalTools issues in the tools we use that we know about (and that affect smodels)
