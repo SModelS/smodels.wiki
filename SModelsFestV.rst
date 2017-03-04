@@ -11,6 +11,7 @@
  || Grenoble || Sabine || all of May ||
  ||   || Uschi || all except 4-5 ||
 
+ '''Important:''' please fill the LPSC visitor forms and send to Sabine!
 
 === Topics ===
 
@@ -19,6 +20,7 @@
   * Update of database to Moriond 2017 results
   * Long-lived particles, R-hadrons
   * Validity of SMS assumptions
+  * ...
 
 === Social events ===
 
