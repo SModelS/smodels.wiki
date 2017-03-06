@@ -4,7 +4,7 @@
 
  || '''group''' || '''person''' || '''dates''' ||
  || Santo Andre || Andre || April 28 to May 19 ||
- || Vienna || Wolfgang || May 1-11 ||
+ || Vienna || Wolfgang || May 3-11 ||
  ||  || Federico || May 2 - 12 ||
  ||              || Suchita || week of May 8? ||
  || Aachen, DESY || Jan || week of May 8? ||
