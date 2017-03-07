@@ -8,7 +8,7 @@
  ||  || Federico || May 2 - 12 ||
  ||              || Suchita || week of May 8? ||
  || Aachen, DESY || Jan || week of May 8? ||
- ||              || Jory || first two weeks? ||
+ ||              || Jory || May 2- 12 ||
  || Grenoble || Sabine || all of May ||
  ||   || Uschi || all except 4-5 ||
 
