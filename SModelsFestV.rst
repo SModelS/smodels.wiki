@@ -4,15 +4,15 @@
 
  || '''group''' || '''person''' || '''dates''' ||
  || Santo Andre || Andre || April 28 to May 19 ||
- || Vienna || Wolfgang || May 3-11 ||
+ || Vienna || Wolfgang || May 3 - 11 ||
  ||  || Federico || May 2 - 12 ||
  ||              || Suchita || week of May 8? ||
  || Aachen, DESY || Jan || week of May 8? ||
- ||              || Jory || May 2- 12 ||
+ ||              || Jory || May 2 - 12 ||
  || Grenoble || Sabine || all of May ||
- ||   || Uschi || all except 4-5 ||
+ ||   || Uschi || all except May 4+5 ||
 
- '''Important:''' please fill the LPSC visitor forms and send to Sabine!
+'''Important:''' please fill the LPSC visitor forms and send to Sabine!
 
 === Topics ===
 
