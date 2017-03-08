@@ -11,6 +11,7 @@
  ||              || Jory || May 2 - 12 ||
  || Grenoble || Sabine || all of May ||
  ||   || Uschi || all except May 4+5 ||
+ ||   || Juhi (intern) || all of May ||
 
 '''Important:''' please fill the LPSC visitor forms and send to Sabine!
 
