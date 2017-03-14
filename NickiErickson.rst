@@ -8,7 +8,12 @@
  * Validate offshell constraints for 16-014
  * Compile convert.py for 16-019 and 16-016.
 == Issues ==
- * 
+ * Trouble compiling 16-019 convert.py. Getting the following error message after first 'extended efficiencyMap3D' 'Traceback (most recent call last):
+  File "convert.py", line 132, in <module>
+    databaseCreator.create()
+  File "/home/nickson/git/smodels-utils/smodels_utils/dataPreparation/databaseCreation.py", line 265, in create
+    exclusions[getattr(region, self.txNameField)]\
+AttributeError: 'KinematicRegion' object has no attribute 'txName'' 
 
 == Done ==
  * Analyses completely validated. Analyses with offshell and onshell constraints: 16-015, 15-002, 16-024. Analyses with only onshell constraints: 16-022.
