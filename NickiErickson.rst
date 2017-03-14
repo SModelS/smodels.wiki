@@ -3,7 +3,7 @@
 = Nicki's todo list =
 
 == TODO ==
- * present CMS paper to Suchita
+ * present CMS paper to Suchita: https://arxiv.org/pdf/1301.2175.pdf
  * Add 13 TeV results
  * Compile convert.py for 16-019 and 16-016.
 == Issues ==
