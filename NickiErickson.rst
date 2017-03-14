@@ -14,7 +14,7 @@
   File "/home/nickson/git/smodels-utils/smodels_utils/dataPreparation/databaseCreation.py", line 265, in create
     exclusions[getattr(region, self.txNameField)]\
 AttributeError: 'KinematicRegion' object has no attribute 'txName'' 
-
+ * 16-016 will not compile, does not continue after first 'extended efficiencyMap3D' but gives no error message and doesn't stop. 
 == Done ==
  * Analyses completely validated. Analyses with offshell and onshell constraints: 16-015, 15-002, 16-024. Analyses with only onshell constraints: 16-022.
  * Negative mass data for CMS-PAS-SUS-16-015
