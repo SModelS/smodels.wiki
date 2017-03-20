@@ -36,3 +36,10 @@ Other todo lists: CodeToDo, DocsToDo, PhysicsToDo
   * CMS-SUS-13-015 is a PAS and not a pub analysis -> to be fixed DONE [FA]
   * move other "superseded by" cases to comment field [FA]
   * Fix CMS-SUS-13-021 EM buggy in EM names' [FA] ??? I guess it was 14021 since 13021 is not in the database
+
+
+== List of EM produced by Federico ==
+  * ATLAS-SUSY-2013-11 : TSlepSlep, TChiWW, TChiWWoff
+  * ATLAS-SUSY-2013-05 : T2bb
+  * ATLAS-SUSY-2013-04 : T5WW, T5WWoff, T5ZZ, T5ZZoff
+  * CMS-SUS-13-012     : T5WW, T5WWoff, T5ZZ, T5ZZoff
