@@ -42,4 +42,4 @@ Other todo lists: CodeToDo, DocsToDo, PhysicsToDo
   * ATLAS-SUSY-2013-11 : TSlepSlep, TChiWW, TChiWWoff
   * ATLAS-SUSY-2013-05 : T2bb
   * ATLAS-SUSY-2013-04 : T5WW, T5WWoff, T5ZZ, T5ZZoff
-  * CMS-SUS-13-012     : T5WW, T5WWoff, T5ZZ, T5ZZoff
+  * CMS-SUS-13-012     : T5WW, T5WWoff, T5ZZ, T5ZZoff, TChiWZ, TChiWZoff, TChiWW, TChiWWoff, TChiZZ, TChiZZoff, T2bb, T2bb, T1bbbb, T1btbt 
