@@ -38,7 +38,7 @@ Other todo lists: CodeToDo, DocsToDo, PhysicsToDo
   * Fix CMS-SUS-13-021 EM buggy in EM names' [FA] ??? I guess it was 14021 since 13021 is not in the database
 
 
-== List of EM produced by Federico ==
+== List of EM (produced by FA) ==
   * ATLAS-SUSY-2013-11 : TSlepSlep, TChiWW, TChiWWoff [MA5]
   * ATLAS-SUSY-2013-05 : T2bb [CM]
   * ATLAS-SUSY-2013-04 : T5WW, T5WWoff, T5ZZ, T5ZZoff, T2tt, T2ttoff, T1bbbb, T1btbt [MA5]
