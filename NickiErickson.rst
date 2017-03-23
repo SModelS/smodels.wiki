@@ -4,8 +4,9 @@
 
 == TODO ==
  * Discuss CMS paper to Wolfgang: https://arxiv.org/pdf/1301.2175.pdf
- * Add 13 TeV results
+ * Add Moriond results
  * Compile convert.py for 16-019 and 16-016.
+
 == Issues ==
  * 16-016 will not compile, does not continue after first 'extended efficiencyMap3D' but gives no error message and doesn't terminate. 
  * Trouble compiling 16-019 convert.py. Getting the following error message after first 'extended efficiencyMap3D' 'Traceback (most recent call last):
