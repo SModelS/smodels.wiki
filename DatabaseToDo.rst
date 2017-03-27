@@ -39,7 +39,7 @@ Other todo lists: CodeToDo, DocsToDo, PhysicsToDo
 
 
 == List of EM (produced by FA) ==
-  * ATLAS-SUSY-2013-11 : TSlepSlep, TChiWW, TChiWWoff [MA5]
+  * ATLAS-SUSY-2013-11 : TSlepSlep, TChiWW, TChipChimSlepSnu [MA5]
   * ATLAS-SUSY-2013-05 : T2bb [CM]
-  * ATLAS-SUSY-2013-04 : T5WW, T5WWoff, T5ZZ, T5ZZoff, T2tt, T2ttoff, T1bbbb, T1btbt [MA5]
-  * CMS-SUS-13-012     : T5WW, T5WWoff, T5ZZ, T5ZZoff, TChiWZ, TChiWZoff, TChiWW, TChiWWoff, TChiZZ, TChiZZoff, T2bb, T2tt, T2ttoff, T1bbbb, T1btbt [MA5]
+  * ATLAS-SUSY-2013-04 : T5WW, T5WWoff, T5ZZ, T2tt, T2ttoff, T1bbbb, T1btbt, T5, T6bbWW [MA5]
+  * CMS-SUS-13-012     : T5WW, T5WWoff, T5ZZ, TChiWZ, TChiWW, TChiZZ, T2bb, T2tt, T2tt, T1bbbb, T1btbt, T5, T6bbWW [MA5]
