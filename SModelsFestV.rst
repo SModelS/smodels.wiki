@@ -3,11 +3,11 @@
 === Participants and time of stay ===
 
  || '''group''' || '''person''' || '''dates''' ||
- || Santo Andre || Andre || April 28 to May 19 ||
+ || Sao Paulo || Andre || April 27 to May 19 ||
  || Vienna || Wolfgang || May 3 - 11 ||
  ||  || Federico || May 5 - 12 ||
  ||              || Suchita || May 9 - 11 ||
- || Aachen, DESY || Jan || week of May 8? ||
+ || Aachen, DESY || Jan || May 2 - 6 ||
  ||              || Jory || May 2 - 12 ||
  || Grenoble || Sabine || all of May ||
  ||   || Uschi || all except May 4+5 ||
@@ -22,11 +22,9 @@
   * Update of database to Moriond 2017 results
   * Long-lived particles, R-hadrons
   * Validity of SMS assumptions
-  * ...
+  * Check of mass compression
+  * ....
 
 === Social events ===
 
-  * dinners
-  * Chartreuse 
-  * weekend in the Ardeche? (for those who stay longer)
- 
+  * tba
