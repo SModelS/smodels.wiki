@@ -9,9 +9,13 @@
 
  1. What is the origin of the ((),())((jet),(jet)) signature? Could it be gluino-neutralino associated production? ''(nb: replaced square by normal brackets to avoid hyperlink in wiki syntax)''
 
+   * There was a small issue in tracing the missing topologies; should be fixed now. Need to re-run these points to take a closer look.
+
  1. Why is the fraction of excluded points (as compared to ATLAS) so much worse for gluino masses of 1-1.5 TeV than for lighter ones? Check r to see how close to exclusion we are.
 
  1. Why do light charge leptons of order 200 GeV escape exclusion. Could it be a cross section effect (Would 20% EW corrections change anything?) Again, check r values, but also what are the slepton decays for not excluded points.  
+
+   * These are RH sleptons. Their cross section is simply way below the excluded one. 
 
  1. Similar for light charginos -- there are plenty of light chargino points which should be excluded by naive considerations. Why are they not?
 
