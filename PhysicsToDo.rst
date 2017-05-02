@@ -15,7 +15,8 @@
 
  1. Why do light charge leptons of order 200 GeV escape exclusion. Could it be a cross section effect (Would 20% EW corrections change anything?) Again, check r values, but also what are the slepton decays for not excluded points.  
 
-   * These are RH sleptons. Their cross section is simply way below the excluded one. 
+   * These are RH sleptons. Their cross section is less than half of that for LH sleptons and simply way below the excluded one. 
+   * For example, at m(sl)=150 GeV, the dilepton+MET cross section excluded by CMS-SUS-13-006 is ~23 fb for a massless LSP. The pair-production cross section for LH sleptons is ~27 fb, but that for RH ones only 12 fb, see https://twiki.cern.ch/twiki/bin/view/CMSPublic/Sleptons. So the LH case is excluded, the RH one not.  
 
  1. Similar for light charginos -- there are plenty of light chargino points which should be excluded by naive considerations. Why are they not?
 
