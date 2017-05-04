@@ -4,7 +4,7 @@
 
  || '''group''' || '''person''' || '''dates''' ||
  || Sao Paulo || Andre || April 27 to May 19 ||
- || Vienna || Wolfgang || May 3 - 11 ||
+ || Vienna || Wolfgang || May 4 - 11 ||
  ||  || Federico || May 5 - 12 ||
  ||              || Suchita || May 9 - 11 ||
  || Aachen, DESY || Jan || May 2 - 6 ||
@@ -18,13 +18,21 @@
 === Topics ===
 
   * pMSSM coverage paper
+    * Need to split results in 'official', fastlim and home-made EM to show relative impact of each (in a few mass histograms).
+    * There's a bug in the cross section of slepton pair production; contacted Mishits for a fix. Unfortunately this means to re-run yet again.
+
   * Efficiency maps for TGQ topology
-  * Update of database to Moriond 2017 results
+  * Update of database to Moriond 2017 results (CMS)
+    * Juhi started to review available UL and EM from CMS.
   * Long-lived particles, R-hadrons
-  * Validity of SMS assumptions
+    * Decision to include lifetime (width) information for odd particles, e.g. in the from of mass+i*width or in the form of a width vector, analogous to the mass vector. Andre and Wolfgang prefer the former, although the latter might be easier backwards compatible.
+    * Jan to produce HSCP and R-hadron efficiency maps with lifetime as additional dimension.
+  * Validity of SMS assumptions 
   * Check of mass compression
   * ....
 
 === Social events ===
 
-  * tba
+  * Uschi's birthday on Tue May 2
+  * Informal group dinner on Wed May 3 in [[http://restolecedre.free.fr|Le Cedre]]
+  * '''Collaboration dinner''' on Wed May 10 in [[http://www.restaurant-lexception.com|L'Exception]], 4 Cours Jean Jaurès ([[https://www.google.fr/maps/place/Restaurant+L'Exception/@45.1916134,5.7199388,15z/data=!4m5!3m4!1s0x0:0xf04e2262d8c4bf53!8m2!3d45.1916134!4d5.7199388|map]]).
