@@ -38,4 +38,4 @@
 
   * '''Collaboration dinner''' on Wed May 10 in [[http://www.restaurant-lexception.com|L'Exception]], 4 Cours Jean Jaurès ([[https://www.google.fr/maps/place/Restaurant+L'Exception/@45.1916134,5.7199388,15z/data=!4m5!3m4!1s0x0:0xf04e2262d8c4bf53!8m2!3d45.1916134!4d5.7199388|map]]).
   * Informal group dinner on Wed May 3 in [[http://restolecedre.free.fr|Le Cedre]]
-  * Uschi's birthday on Tue May 2, group dinner in Le Bambou Vert
+  * Uschi's birthday on Tue May 2, dinner in [[http://www.le-bambou-vert.fr/media/3918|Le Bambou Vert]]
