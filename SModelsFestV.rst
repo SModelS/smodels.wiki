@@ -1,6 +1,6 @@
 == SModelS Fest V: May 2017 in Grenoble ==
 
-=== Participants and time of stay ===
+=== Participants and dates of stay ===
 
  || '''group''' || '''person''' || '''dates''' ||
  || Sao Paulo || Andre || April 27 to May 19 ||
