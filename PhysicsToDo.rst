@@ -19,7 +19,7 @@
  
    * For example, at m(sl)=150 GeV, the dilepton+MET cross section excluded by CMS-SUS-13-006 is ~23 fb for a massless LSP. The pair-production cross section for LH sleptons is ~27 fb, but that for RH ones only 12 fb, see https://twiki.cern.ch/twiki/bin/view/CMSPublic/Sleptons. So the LH case is excluded by the CMS analysis, the RH one not.  
 
-   * However, we do have a problem here. It appears that the (RH?) slepton pair-production cross section is not computed correctly in the current pMSSM scan. For the dubious points with light RH sleptons, their cross section is a factor 3-4 too low. Andre is checking....  
+   * However, we do have a problem here. It appears that the (RH?) slepton pair-production cross section is not computed correctly in the current pMSSM scan. For the dubious points with light RH sleptons, their cross section is a factor 3-4 too low. Andre figured that there is a bug in the "fixed" Pythia8 version and contacted Nishita. 
 
  1. Similar for light charginos -- there are plenty of light chargino points which should be excluded by naive considerations. Why are they not?
 
