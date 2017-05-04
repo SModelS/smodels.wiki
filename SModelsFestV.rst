@@ -22,11 +22,14 @@
     * There's a bug in the cross section of slepton pair production; contacted Mishits for a fix. Unfortunately this means to re-run yet again.
 
   * Efficiency maps for TGQ topology
+
   * Update of database to Moriond 2017 results (CMS)
     * Juhi started to review available UL and EM from CMS.
+
   * Long-lived particles, R-hadrons
     * Decision to include lifetime (width) information for odd particles, e.g. in the from of mass+i*width or in the form of a width vector, analogous to the mass vector. Andre and Wolfgang prefer the former, although the latter might be easier backwards compatible.
     * Jan to produce HSCP and R-hadron efficiency maps with lifetime as additional dimension.
+
   * Validity of SMS assumptions 
   * Check of mass compression
   * ....
