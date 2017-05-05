@@ -20,6 +20,7 @@
   * pMSSM coverage paper
     * Need to split results in 'official', fastlim and home-made EM to show relative impact of each (in a few mass histograms).
     * There's a bug in the Pythia8 cross section of slepton pair production; contacted Nishita for a fix. Unfortunately this means to re-run yet again.
+    * Add whatever additional eff.maps Federico can supply by the time the Sections are recomputed.  
     * Release v1.1.1 together with the preprint.
 
   * Efficiency maps for TGQ topology
