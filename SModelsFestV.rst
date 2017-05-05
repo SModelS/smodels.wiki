@@ -27,6 +27,7 @@
 
   * Update of database to Moriond 2017 results (CMS)
     * Juhi started to review available UL and EM from CMS.
+    * Start implementing and validating 16-033 and 16-039 results.
 
   * Long-lived particles, R-hadrons
     * Decision to include lifetime (width) information for odd particles, e.g. in the from of mass+i*width or in the form of a width vector, analogous to the mass vector. Andre and Wolfgang prefer the former, although the latter might be easier backwards compatible.
