@@ -22,6 +22,7 @@
     * There's a bug in the Pythia8 cross section of slepton pair production; contacted Nishita for a fix. Unfortunately this means to re-run yet again.
 
   * Efficiency maps for TGQ topology
+    * Need to discuss matching parameters (Qcut and XQcut)
 
   * Update of database to Moriond 2017 results (CMS)
     * Juhi started to review available UL and EM from CMS.
