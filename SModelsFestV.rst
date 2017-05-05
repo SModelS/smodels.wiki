@@ -22,7 +22,8 @@
     * There's a bug in the Pythia8 cross section of slepton pair production; contacted Nishita for a fix. Unfortunately this means to re-run yet again.
 
   * Efficiency maps for TGQ topology
-    * Need to discuss matching parameters (Qcut and XQcut)
+    * Question: matching parameters (Qcut and XQcut)
+    * Probably it is sufficient to simulate parton level w/o extra jet + showering in Pythia; validate upon standard TGQ official result.
 
   * Update of database to Moriond 2017 results (CMS)
     * Juhi started to review available UL and EM from CMS.
