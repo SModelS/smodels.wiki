@@ -32,6 +32,8 @@
   * Long-lived particles, R-hadrons
     * Decision to include lifetime (width) information for odd particles, e.g. in the from of mass+i*width or in the form of a width vector, analogous to the mass vector. Andre and Wolfgang prefer the former, although the latter might be easier backwards compatible.
     * Jan to produce HSCP and R-hadron efficiency maps with lifetime as additional dimension.
+    * Envisaged timescale is next LLP workshop (week of 16 Oct 2017, Trieste)
+    * In the meantime, publish HSCP 'patch' with 13 TeV results added (until LH WS).
 
   * Validity of SMS assumptions 
   * Check of mass compression
