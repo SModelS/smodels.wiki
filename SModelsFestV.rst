@@ -17,6 +17,9 @@
 
 === Topics ===
 
+  * SModelS manual publication
+    * Sabine revising manuscript with CPC in mind, see dropbox. 
+
   * pMSSM coverage paper
     * Need to split results in 'official', fastlim and home-made EM to show relative impact of each (in a few mass histograms).
     * There's a bug in the Pythia8 cross section of slepton pair production; contacted Nishita for a fix. Unfortunately this means to re-run yet again.
@@ -35,7 +38,7 @@
     * Decision to include lifetime (width) information for odd particles, e.g. in the from of mass+i*width or in the form of a width vector, analogous to the mass vector. Andre and Wolfgang prefer the former, although the latter might be easier backwards compatible.
     * Jan to produce HSCP and R-hadron efficiency maps with lifetime as additional dimension.
     * Envisaged timescale is next LLP workshop 18-20 Oct 2017 in Trieste (and BSM Reinterpretation Forum meeting at Fermilab 16-18 Oct).
-    * In the meantime, publish HSCP 'patch' with 13 TeV results added (timescale Les Houches WS).
+    * In the meantime, publish HSCP 'patch' with 13 TeV results added (timescale Les Houches WS). This will likely be v1.2.
 
   * Validity of SMS assumptions 
   * Check of mass compression
