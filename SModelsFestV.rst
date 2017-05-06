@@ -31,7 +31,7 @@
     * It might be sufficient to simulate parton level w/o extra jet + showering in Pythia; validate upon standard TGQ official result.
 
   * Update of database to Moriond 2017 results from CMS (no usable ATLAS results available)
-    * Juhi reviewing available UL and EM from CMS.
+    * Juhi reviewing available UL and EM from CMS: [[attachment:MoriondSummary.pdf]]
     * Start implementing and validating 16-033 and 16-039 results.
 
   * Long-lived particles, R-hadrons
