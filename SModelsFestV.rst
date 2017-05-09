@@ -23,14 +23,15 @@
 
   * pMSSM coverage paper
     * Need to split results in 'official', fastlim and home-made EM to show relative impact of each (in a few mass histograms).
-    * There's a bug in the Pythia8 cross section of slepton pair production; contacted Nishita for a fix. Unfortunately this means to re-run yet again.
+    * There's a bug in the Pythia8 cross section of slepton pair production; contacted Nishita for a fix. In the meanwhile Andre is re-computing the slepton cross sections with Pytha6. Unfortunately this means to re-run yet again.
+    * Fix in topology coverage t be discussed. 
     * Add whatever additional eff.maps Federico can supply by the time the Xsections are recomputed.  
     * Release v1.1.1 together with the preprint.
 
-  * Efficiency maps for TGQ topology
-    * Question: matching parameters (Qcut and XQcut)
+  * Efficiency maps for asymmetric branches, in particular TGQ topology but also T1ttbb etc.
+    * Question: matching parameters (Qcut and XQcut) for TGQ
     * It might be sufficient to simulate parton level w/o extra jet + showering in Pythia; validate upon standard TGQ official result.
-
+  
   * Update of database to Moriond 2017 results from CMS (no usable ATLAS results available)
     * Juhi reviewing available UL and EM from CMS: [[attachment:MoriondSummary.pdf]]
     * Start implementing and validating 16-033 and 16-039 results.
