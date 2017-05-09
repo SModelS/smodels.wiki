@@ -19,6 +19,7 @@
 
   * SModelS manual publication
     * Sabine revising manuscript with CPC in mind, see dropbox. 
+    * Wolfgang to add a paragraph on simplex construction and interpolation
 
   * pMSSM coverage paper
     * Need to split results in 'official', fastlim and home-made EM to show relative impact of each (in a few mass histograms).
@@ -33,12 +34,15 @@
   * Update of database to Moriond 2017 results from CMS (no usable ATLAS results available)
     * Juhi reviewing available UL and EM from CMS: [[attachment:MoriondSummary.pdf]]
     * Start implementing and validating 16-033 and 16-039 results.
+    * Status?
 
   * Long-lived particles, R-hadrons
     * Decision to include lifetime (width) information for odd particles, e.g. in the from of mass+i*width or in the form of a width vector, analogous to the mass vector. Andre and Wolfgang prefer the former, although the latter might be easier backwards compatible.
     * Jan to produce HSCP and R-hadron efficiency maps with lifetime as additional dimension.
     * Envisaged timescale is next LLP workshop 18-20 Oct 2017 in Trieste (and BSM Reinterpretation Forum meeting at Fermilab 16-18 Oct).
     * In the meantime, publish HSCP 'patch' with 13 TeV results added (timescale Les Houches WS). This will likely be v1.2.
+
+  * Recasting of CMS 16-033: Very interesting to get EM for all the T1, T2, T5 topologies. Federico has implemented the analysis and validated most of it, but faces a weird problem with T1tttt 
 
   * Validity of SMS assumptions 
   * Check of mass compression
