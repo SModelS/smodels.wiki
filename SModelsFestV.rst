@@ -49,7 +49,9 @@
 
   * Validity of SMS assumptions 
   * Check of mass compression
-  * ....
+  * github, mirroring? [[https://github.com/RalfJung/git-mirror]]
+  * covariance matrices
+  * positive results
 
 === Social events ===
 
