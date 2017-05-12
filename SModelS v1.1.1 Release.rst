@@ -2,6 +2,7 @@
 
 == ToDo List ==
 
+  * Remove validated and discard zeroes warnings (WW)
   * Include Pythia 6/8 installation option in the make files (WW)
   * Double check changes from v1.1.0 to v1.1.1 (AL)
   * Update the tarball creator, if needed (WW)
