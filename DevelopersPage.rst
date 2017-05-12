@@ -2,7 +2,7 @@
 <<LockedPage()>>
 
 
-[[ SModelS v1.1.0 Release ]]
+
 = SModelS v1.1 Release =
  * [[SubmissionToDo| Submission ToDo List]]
  * [[CodeToDo|Code ToDo List]]
@@ -21,6 +21,7 @@
  * ListOfDevelopers
  * ListOfSubscribers -- list of ppl who want to be informed about updates, etc.
 
+[[ SModelS v1.1.0 Release ]]
 
 = Developers' area =
  * The [[SModelS]] group introduces itself
