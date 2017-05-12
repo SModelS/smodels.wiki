@@ -3,14 +3,12 @@
 
 
 
-= SModelS v1.1 Release =
- * [[SubmissionToDo| Submission ToDo List]]
- * [[CodeToDo|Code ToDo List]]
- * [[DatabaseToDo|Database ToDo List]]
- * [[DocsToDo|Documentation ToDo List]]
- * [[PhysicsToDo|Physics ToDo List]]
- * [[PreliminaryResults|Preliminary Results for pMSSM scan ]]
- * [[PrivateListOfAnalysesnew|Private List of Analyses]]
+= SModelS Releases =
+ * [[ SModelS v1.1.1 Release ]]
+ * [[ SModelS v1.1.0 Release ]] (Done)
+
+
+
 = Current =
  * '''NEW''' [[ SModelsFestV ]] in May 2017 in Grenoble
  * We will have a [[ SModelsFestIV ]] in may 2016 in Vienna
@@ -21,7 +19,7 @@
  * ListOfDevelopers
  * ListOfSubscribers -- list of ppl who want to be informed about updates, etc.
 
-[[ SModelS v1.1.0 Release ]]
+
 
 = Developers' area =
  * The [[SModelS]] group introduces itself
