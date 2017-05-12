@@ -1,11 +1,5 @@
 = SModelS v1.1.0 Release =
 
-#acl +DeveloperGroup:read,write,revert -All:write,read Default
-<<LockedPage()>>
-
-= Submission ToDo List =
-
-Other todo lists: DatabaseToDo, DocsToDo, CodeToDo
 
 == TODO for v1.1.0 release ==
 
