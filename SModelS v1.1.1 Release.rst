@@ -9,6 +9,8 @@
   * Update the Wiki manual and download links (AL)
   * Fix setup.py (WW)
   * Start thinking about pip? (WW)
+  * Check database status (AL,FA,SaK)
+  * Update the validation and listofanalyses page
 
 == Done ==
   * Remove validated and discard zeroes warnings (WW)
