@@ -7,6 +7,8 @@
   * Include default output in the tarball and use it to check the installation (?) (WW)
   * Create the tarball (WW)
   * Update the Wiki manual and download links (AL)
+  * Fix setup.py (WW)
+  * Start thinking about pip? (WW)
 
 == Done ==
   * Remove validated and discard zeroes warnings (WW)
