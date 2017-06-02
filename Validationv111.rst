@@ -1,4 +1,5 @@
-= Validation plots for all analyses used by SModelS-v1.1.1 =
+#acl +DeveloperGroup:read,write,revert -All:write,read Default
+<<LockedPage()>>= Validation plots for all analyses used by SModelS-v1.1.1 =
 
 This page lists validation plots for all analyses and topologies available in the SMS results database of v1.1, including superseded and Fastlim results. The list has been created from the database version 1.1.1 and Fastlim tarball shipped separately.
 
@@ -37,7 +38,7 @@ Individual tables: ATLAS upper limits validation, ATLAS efficiency maps validati
 ||[[SmsDictionary#T1ttttoff|T1ttttoff]]||<style="color: ;"> tbd ||{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/CMS/CMS-PAS-SUS-16-019/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=300}}  ||  ||
 ||<|2> [[http://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/SUS-16-022/|CMS-PAS-SUS-16-022]]||[[SmsDictionary#T1tttt|T1tttt]]||<style="color: ;"> tbd ||{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/CMS/CMS-PAS-SUS-16-022/validation/T1tttt_2Eqmotherx_Eqlspy_pretty.png||width=300}}  ||  ||
 ||[[SmsDictionary#T1ttttoff|T1ttttoff]]||<style="color: ;"> tbd ||{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/CMS/CMS-PAS-SUS-16-022/validation/T1ttttoff_2Eqmotherx_Eqlspy_pretty.png||width=300}}  ||  ||
-||<|4> [[http://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/SUS-16-024/|CMS-PAS-SUS-16-024]]||[[SmsDictionary#TChiChipmStauL|TChi-<<BR>>ChipmStauL]]||<style="color: ;"> tbd ||  ||  ||
+||<|4> [[http://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/SUS-16-024/|CMS-PAS-SUS-16-024]]||[[SmsDictionary#TChiChipmStauL|TChi-ChipmStauL]]||<style="color: ;"> tbd ||  ||  ||
 ||[[SmsDictionary#TChiWH|TChiWH]]||<style="color: ;"> tbd ||  ||  ||
 ||[[SmsDictionary#TChiWZ|TChiWZ]]||<style="color: ;"> tbd ||  ||  ||
 ||[[SmsDictionary#TChiWZoff|TChiWZoff]]||<style="color: ;"> tbd ||  ||  ||
@@ -85,7 +86,7 @@ Individual tables: ATLAS upper limits validation, ATLAS efficiency maps validati
 ||[[SmsDictionary#TChipChimSlepSnu|TChipChimSlepSnu]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-11/validation/TChipChimSlepSnu_2EqMassAx_EqMassB0.5x+0.5y_EqMassCy_pretty.png||width=300}}  ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-11/validation/TChipChimSlepSnu.comment|comment]] ||
 ||[[SmsDictionary#TSlepSlep|TSlepSlep]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-11/validation/TSlepSlep_2EqMassAx_EqMassBy_pretty.png||width=300}}  ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-11/validation/TSlepSlep.comment|comment]] ||
 ||<|5> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-12/|ATLAS-SUSY-2013-12]]||[[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-12/validation/TChiChipmSlepL_2EqMassAx_EqMassB0.5x+0.5y_EqMassCy_pretty.png||width=300}}  ||  ||
-||[[SmsDictionary#TChiChipmStauL|TChi-<<BR>>ChipmStauL]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-12/validation/TChiChipmStauL_2EqMassAx_EqMassB0.5x+0.5y_EqMassCy_pretty.png||width=300}}  ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-12/validation/TChiChipmStauL.comment|comment]] ||
+||[[SmsDictionary#TChiChipmStauL|TChi-ChipmStauL]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-12/validation/TChiChipmStauL_2EqMassAx_EqMassB0.5x+0.5y_EqMassCy_pretty.png||width=300}}  ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-12/validation/TChiChipmStauL.comment|comment]] ||
 ||[[SmsDictionary#TChiWH|TChiWH]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-12/validation/TChiWH_2EqMassAx_EqMassBy_pretty.png||width=300}}  ||  ||
 ||[[SmsDictionary#TChiWZ|TChiWZ]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-12/validation/TChiWZ_2EqMassAx_EqMassBy_pretty.png||width=300}}  ||  ||
 ||[[SmsDictionary#TChiWZoff|TChiWZoff]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-12/validation/TChiWZoff_2EqMassAx_EqMassBy_pretty.png||width=300}}  ||  ||
@@ -130,4 +131,4 @@ Individual tables: ATLAS upper limits validation, ATLAS efficiency maps validati
 ||<|4> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|CMS-SUS-13-012]]||[[SmsDictionary#T1|T1]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-012/validation/T1_2EqMassAx_EqMassBy_pretty.png||width=300}}  ||  ||
 ||[[SmsDictionary#T1tttt|T1tttt]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-012/validation/T1tttt_2EqMassAx_EqMassBy_pretty.png||width=300}}  ||  ||
 ||[[SmsDictionary#T1ttttoff|T1ttttoff]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-012/validation/T1ttttoff_2EqMassAx_EqMassBy_pretty.png||width=300}}  ||  ||
-||[[SmsDictionary#T2|T2]]||<style="color: #32CD32;"> True ||{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13
+||[[SmsDictionary#T2|T2]]||<style="color: #32CD32;"> True ||{{http
