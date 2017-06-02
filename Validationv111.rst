@@ -1,5 +1,6 @@
 #acl +DeveloperGroup:read,write,revert -All:write,read Default
-<<LockedPage()>>= Validation plots for all analyses used by SModelS-v1.1.1 =
+<<LockedPage()>>
+= Validation plots for all analyses used by SModelS-v1.1.1 =
 
 This page lists validation plots for all analyses and topologies available in the SMS results database of v1.1, including superseded and Fastlim results. The list has been created from the database version 1.1.1 and Fastlim tarball shipped separately.
 
