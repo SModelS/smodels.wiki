@@ -7,12 +7,12 @@ This page lists validation plots for all analyses and topologies available in th
 The validation procedure for upper limit maps used here is explained in [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]][[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]], section 4. For validating efficiency maps, a very similar procedure is followed. For every input point, the best signal region is chosen. Experimental upper limit and theoretical prediction is compared for that signal region in order to draw conclusion.
 == Individual tables ==
  * [[#ATLASupperlimits13|ATLAS upper limits, 13 TeV]]: 3 analyses, 3 results
- * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]: 6 analyses, 21 results
+ * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]: 3 analyses, 21 results
  * [[#CMSupperlimits13|CMS upper limits, 13 TeV]]: 10 analyses, 46 results
  * [[#ATLASupperlimits8|ATLAS upper limits, 8 TeV]]: 15 analyses, 37 results
- * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]: 35 analyses, 317 results
+ * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]: 15 analyses, 317 results
  * [[#CMSupperlimits8|CMS upper limits, 8 TeV]]: 15 analyses, 53 results
- * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]: 22 analyses, 828 results
+ * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]: 7 analyses, 828 results
 == ATLAS upper limits, 13 TeV: 3 analyses, 3 results total ==
 <<Anchor(ATLASupperlimits13)>>
 
