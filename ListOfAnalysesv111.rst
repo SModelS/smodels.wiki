@@ -4,7 +4,8 @@
 List of analyses and topologies in the SMS results database of v1.1.
 The list has been created from the database version `1.1.1`.
 There is also an SmsDictionary.
-Link to list of results [[ListOfAnalysesWithSuperseded|including superseded results]] == Individual tables ==
+Link to list of results [[ListOfAnalysesWithSuperseded|including superseded results]]
+== Individual tables ==
  * [[#ATLASupperlimits|ATLAS upper limits]]
  * [[#ATLASefficiencymaps|ATLAS efficiency maps]]
  * [[#CMSupperlimits|CMS upper limits]]
