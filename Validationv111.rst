@@ -14,16 +14,16 @@ The validation procedure for upper limit maps used here is explained in [[http:/
  * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]: 35 analyses
  * [[#CMSupperlimits8|CMS upper limits, 8 TeV]]: 15 analyses
  * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]: 22 analyses
+== ATLAS upper limits, 13 TeV: 3 analyses, 3 results total ==
 
 <<Anchor(ATLASupperlimits13)>>
-== ATLAS upper limits, 13 TeV: 3 analyses, 3 results total ==
 ||<#EEEEEE:> '''Result''' ||<#EEEEEE:> '''Txname''' ||<#EEEEEE:> '''Validated?''' ||<#EEEEEE:> '''Validation plots''' ||<#EEEEEE:> '''comment''' ||
 ||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-09/|ATLAS-SUSY-2015-09]]||[[SmsDictionary#T1tttt|T1tttt]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-09/validation/T1tttt_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-09/validation/T1tttt_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
 ||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-02/|ATLAS-SUSY-2015-02]]||[[SmsDictionary#T2tt|T2tt]]||<style="color: #FF1100;"> tbd ||[[http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-02/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-02/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=200}}]]  || ||
 ||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-01/|ATLAS-SUSY-2015-01]]||[[SmsDictionary#T2bb|T2bb]]||<style="color: #FF1100;"> tbd ||  || ||
+== ATLAS efficiency maps, 13 TeV: 6 analyses, 21 results total ==
 
 <<Anchor(ATLASefficiencymaps13)>>
-== ATLAS efficiency maps, 13 TeV: 6 analyses, 21 results total ==
 ||<#EEEEEE:> '''Result''' ||<#EEEEEE:> '''Dataset''' ||<#EEEEEE:> '''Txname''' ||<#EEEEEE:> '''Validated?''' ||<#EEEEEE:> '''Validation plots''' ||<#EEEEEE:> '''comment''' ||
 ||<|3> [[http://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-02/|ATLAS-SUSY-2015-02]]|| SR1 ||[[SmsDictionary#T2tt|T2tt]]||<style="color: #FF1100;"> tbd ||[[http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-02-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-02-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=200}}]]  || ||
 || SR2 ||[[SmsDictionary#T2tt|T2tt]]||<style="color: #FF1100;"> tbd ||[[http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-02-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-02-eff/validation/T2tt_2Eqmotherx_Eqlspy_pretty.png||width=200}}]]  || ||
@@ -46,9 +46,9 @@ The validation procedure for upper limit maps used here is explained in [[http:/
 || SRA350 ||[[SmsDictionary#T2bb|T2bb]]||<style="color: #FF1100;"> tbd ||[[http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-01-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-01-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png||width=200}}]]  || ||
 || SRA450 ||[[SmsDictionary#T2bb|T2bb]]||<style="color: #FF1100;"> tbd ||[[http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-01-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-01-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png||width=200}}]]  || ||
 || SRB ||[[SmsDictionary#T2bb|T2bb]]||<style="color: #FF1100;"> tbd ||[[http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-01-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/ATLAS/ATLAS-SUSY-2015-01-eff/validation/T2bb_2Eqmotherx_Eqlspy_pretty.png||width=200}}]]  || ||
+== CMS upper limits, 13 TeV: 10 analyses, 46 results total ==
 
 <<Anchor(CMSupperlimits13)>>
-== CMS upper limits, 13 TeV: 10 analyses, 46 results total ==
 ||<#EEEEEE:> '''Result''' ||<#EEEEEE:> '''Txname''' ||<#EEEEEE:> '''Validated?''' ||<#EEEEEE:> '''Validation plots''' ||<#EEEEEE:> '''comment''' ||
 ||<|4> [[http://cms-results.web.cern.ch/cms-results/public-results/superseded/SUS-15-002/index.html|CMS-SUS-15-002]]||[[SmsDictionary#T1|T1]]||<style="color: #FF1100;"> tbd ||[[http://smodels.hephy.at/walten/validation/newFormat/13TeV/CMS/CMS-SUS-15-002/validation/T1_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/CMS/CMS-SUS-15-002/validation/T1_2Eqmotherx_Eqlspy_pretty.png||width=200}}]]  || ||
 ||[[SmsDictionary#T1bbbb|T1bbbb]]||<style="color: #FF1100;"> tbd ||[[http://smodels.hephy.at/walten/validation/newFormat/13TeV/CMS/CMS-SUS-15-002/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/13TeV/CMS/CMS-SUS-15-002/validation/T1bbbb_2Eqmotherx_Eqlspy_pretty.png||width=200}}]]  || ||
@@ -96,11 +96,9 @@ The validation procedure for upper limit maps used here is explained in [[http:/
 ||[[SmsDictionary#TChiWH|TChiWH]]||<style="color: #FF1100;"> tbd ||  || ||
 ||[[SmsDictionary#TChiWZ|TChiWZ]]||<style="color: #FF1100;"> tbd ||  || ||
 ||[[SmsDictionary#TChiWZoff|TChiWZoff]]||<style="color: #FF1100;"> tbd ||  || ||
-
-<<Anchor(CMSefficiencymaps13)>>
+== ATLAS upper limits, 8 TeV: 15 analyses, 37 results total ==
 
 <<Anchor(ATLASupperlimits8)>>
-== ATLAS upper limits, 8 TeV: 15 analyses, 37 results total ==
 ||<#EEEEEE:> '''Result''' ||<#EEEEEE:> '''Txname''' ||<#EEEEEE:> '''Validated?''' ||<#EEEEEE:> '''Validation plots''' ||<#EEEEEE:> '''comment''' ||
 ||<|4> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-11/|ATLAS-SUSY-2013-11]]||[[SmsDictionary#TChiWW|TChiWW]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-11/validation/TChiWW_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-11/validation/TChiWW_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
 ||[[SmsDictionary#TChiWZ|TChiWZ]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-11/validation/TChiWZ_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-11/validation/TChiWZ_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
@@ -139,9 +137,9 @@ The validation procedure for upper limit maps used here is explained in [[http:/
 ||[[SmsDictionary#T6bbWW|T6bbWW]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-05/validation/T6bbWW_2EqMassA300.0_EqMassBx_EqMassCy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-05/validation/T6bbWW_2EqMassA300.0_EqMassBx_EqMassCy_pretty.png||width=200}}]]  || ||
 ||[[SmsDictionary#T6bbWWoff|T6bbWWoff]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-05/validation/T6bbWWoff_2EqMassA300.0_EqMassBx_EqMassCy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-05/validation/T6bbWWoff_2EqMassA300.0_EqMassBx_EqMassCy_pretty.png||width=200}}]]<<BR>>[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-05/validation/T6bbWWoff_2EqMassAx_EqMassBy+5.0_EqMassCy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-05/validation/T6bbWWoff_2EqMassAx_EqMassBy+5.0_EqMassCy_pretty.png||width=200}}]]<<BR>>[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-05/validation/T6bbWWoff_2EqMassAx_EqMassBy+20.0_EqMassCy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-05/validation/T6bbWWoff_2EqMassAx_EqMassBy+20.0_EqMassCy_pretty.png||width=200}}]]  || ||
 ||<|1> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-08/|ATLAS-SUSY-2013-08]]||[[SmsDictionary#T6ZZtt|T6ZZtt]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-08/validation/T6ZZtt_2EqMassAx_EqMassBy+180.0_EqMassCy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2013-08/validation/T6ZZtt_2EqMassAx_EqMassBy+180.0_EqMassCy_pretty.png||width=200}}]]  || ||
+== ATLAS efficiency maps, 8 TeV: 35 analyses, 317 results total ==
 
 <<Anchor(ATLASefficiencymaps8)>>
-== ATLAS efficiency maps, 8 TeV: 35 analyses, 317 results total ==
 ||<#EEEEEE:> '''Result''' ||<#EEEEEE:> '''Dataset''' ||<#EEEEEE:> '''Txname''' ||<#EEEEEE:> '''Validated?''' ||<#EEEEEE:> '''Validation plots''' ||<#EEEEEE:> '''comment''' ||
 ||<|4> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS-CONF-2013-048]]|| data-cut0 ||[[SmsDictionary#T2tt|T2tt]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-CONF-2013-048-eff/validation/T2tt_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-CONF-2013-048-eff/validation/T2tt_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
 || data-cut1 ||[[SmsDictionary#T2tt|T2tt]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-CONF-2013-048-eff/validation/T2tt_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-CONF-2013-048-eff/validation/T2tt_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
@@ -460,9 +458,9 @@ The validation procedure for upper limit maps used here is explained in [[http:/
 ||<|3> [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2014-03/|ATLAS-SUSY-2014-03]]|| mCT150 ||[[SmsDictionary#TScharm|TScharm]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
 || mCT200 ||[[SmsDictionary#TScharm|TScharm]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
 || mCT250 ||[[SmsDictionary#TScharm|TScharm]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/ATLAS/ATLAS-SUSY-2014-03-eff/validation/TScharm_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
+== CMS upper limits, 8 TeV: 15 analyses, 53 results total ==
 
 <<Anchor(CMSupperlimits8)>>
-== CMS upper limits, 8 TeV: 15 analyses, 53 results total ==
 ||<#EEEEEE:> '''Result''' ||<#EEEEEE:> '''Txname''' ||<#EEEEEE:> '''Validated?''' ||<#EEEEEE:> '''Validation plots''' ||<#EEEEEE:> '''comment''' ||
 ||<|4> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|CMS-SUS-13-012]]||[[SmsDictionary#T1|T1]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-012/validation/T1_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-012/validation/T1_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
 ||[[SmsDictionary#T1tttt|T1tttt]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-012/validation/T1tttt_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-012/validation/T1tttt_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
@@ -517,9 +515,9 @@ The validation procedure for upper limit maps used here is explained in [[http:/
 ||[[SmsDictionary#T2ttoff|T2ttoff]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-019/validation/T2ttoff_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-019/validation/T2ttoff_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
 ||<|2> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14021|CMS-SUS-14-021]]||[[SmsDictionary#T2bbWW|T2bbWW]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-14-021/validation/T2bbWW_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-14-021/validation/T2bbWW_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
 ||[[SmsDictionary#T2bbWWoff|T2bbWWoff]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-14-021/validation/T2bbWWoff_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-14-021/validation/T2bbWWoff_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
+== CMS efficiency maps, 8 TeV: 22 analyses, 828 results total ==
 
 <<Anchor(CMSefficiencymaps8)>>
-== CMS efficiency maps, 8 TeV: 22 analyses, 828 results total ==
 ||<#EEEEEE:> '''Result''' ||<#EEEEEE:> '''Dataset''' ||<#EEEEEE:> '''Txname''' ||<#EEEEEE:> '''Validated?''' ||<#EEEEEE:> '''Validation plots''' ||<#EEEEEE:> '''comment''' ||
 ||<|16> [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|CMS-SUS-13-013]]|| SR21_!HighPt ||[[SmsDictionary#T1tttt|T1tttt]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-013-eff/validation/T1tttt_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-013-eff/validation/T1tttt_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
 || SR21_!HighPt ||[[SmsDictionary#T1ttttoff|T1ttttoff]]||<style="color: #32CD32;"> True ||[[http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-013-eff/validation/T1ttttoff_2EqMassAx_EqMassBy_pretty.png|{{http://smodels.hephy.at/walten/validation/newFormat/8TeV/CMS/CMS-SUS-13-013-eff/validation/T1ttttoff_2EqMassAx_EqMassBy_pretty.png||width=200}}]]  || ||
