@@ -4,13 +4,14 @@
 List of analyses and topologies in the SMS results database of v1.1.
 The list has been created from the database version `1.1.1`.
 There is also an SmsDictionary.
-Link to list of results [[ListOfAnalysesWithSuperseded|including superseded results]]
-
-Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS efficiency maps]], [[#ATLASupperLimit|ATLAS upper limits]], [[#ATLASefficiencyMap|ATLAS efficiency maps]]
-
+Link to list of results [[ListOfAnalysesWithSuperseded|including superseded results]] == Individual tables ==
+ * [[#ATLASupperlimits|ATLAS upper limits]]
+ * [[#ATLASefficiencymaps|ATLAS efficiency maps]]
+ * [[#CMSupperlimits|CMS upper limits]]
+ * [[#CMSefficiencymaps|CMS efficiency maps]]
 
 == CMS, upper limits (25 analyses) ==
-<<Anchor(CMSupperLimit)>>
+<<Anchor(CMSupperlimits)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''&radic;s'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 ||  '''PAS''' || || || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13016|CMS-PAS-SUS-13-016]]<<Anchor(CMS-PAS-SUS-13-016)>>|| 2 OS leptons + &ge; 4 (2b-)jets + Etmiss || 8 || 19.7 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
@@ -41,7 +42,7 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 || [[http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-15-008/index.html|CMS-SUS-15-008]]<<Anchor(CMS-SUS-15-008)>>||  || 13 || 2.3 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
 
 == CMS, efficiency maps (7 analyses) ==
-<<Anchor(CMSefficiencyMap)>>
+<<Anchor(CMSefficiencymaps)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''&radic;s'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 ||  '''PAS''' || || || || ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13015|CMS-PAS-SUS-13-015]]<<Anchor(CMS-PAS-SUS-13-015)>>|| &ge; 5(1b-)jets + Etmiss || 8 || 19.4 || [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T2ttoff|T2ttoff]] ||
@@ -54,7 +55,7 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|CMS-SUS-13-013]]<<Anchor(CMS-SUS-13-013)>>|| 2 SS leptons + (b-)jets + Etmiss || 8 || 19.5 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
 
 == ATLAS, upper limits (18 analyses) ==
-<<Anchor(ATLASupperLimit)>>
+<<Anchor(ATLASupperlimits)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''&radic;s'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 ||  '''Conf Notes''' || || || || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]]<<Anchor(ATLAS-CONF-2013-007)>>|| 2 SS leptons + 0-3 b-jets + Etmiss || 8 || 20.7 || [[SmsDictionary#T1btbt|T1btbt]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6ttWW|T6ttWW]], [[SmsDictionary#T6ttWWoff|T6ttWWoff]] ||
@@ -78,7 +79,7 @@ Individual tables: [[#CMSupperLimit|CMS upper limits]], [[#CMSefficiencyMap|CMS 
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-09/|ATLAS-SUSY-2015-09]]<<Anchor(ATLAS-SUSY-2015-09)>>|| jets + 2 SS or &ge;3 leptons || 13 || 3.2 || [[SmsDictionary#T1tttt|T1tttt]] ||
 
 == ATLAS, efficiency maps (23 analyses) ==
-<<Anchor(ATLASefficiencyMap)>>
+<<Anchor(ATLASefficiencymaps)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''&radic;s'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 ||  '''Conf Notes''' || || || || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/|ATLAS-CONF-2013-024]]<<Anchor(ATLAS-CONF-2013-024)>>|| 0 lepton + 6 (2 b-)jets + Etmiss || 8 || 20.5 || (from fastlim) ||
