@@ -8,13 +8,13 @@ There is also an SmsDictionary.
 Link to list of results [[ListOfAnalysesWithSuperseded|including superseded results]]
 == Individual tables ==
  * [[#ATLASupperlimits13|ATLAS upper limits, 13 TeV]]: 0 analyses
- * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]: 0 analyses
+ * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]: 3 analyses
  * [[#CMSupperlimits13|CMS upper limits, 13 TeV]]: 0 analyses
  * [[#CMSefficiencymaps13|CMS efficiency maps, 13 TeV]]: 0 analyses
  * [[#ATLASupperlimits8|ATLAS upper limits, 8 TeV]]: 0 analyses
- * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]: 0 analyses
+ * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]: 20 analyses
  * [[#CMSupperlimits8|CMS upper limits, 8 TeV]]: 0 analyses
- * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]: 0 analyses
+ * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]: 7 analyses
 
 == CMS, upper limits, 13 TeV (10 analyses) ==
 <<Anchor(CMSupperlimits13)>>
