@@ -9,12 +9,12 @@ The validation procedure for upper limit maps used here is explained in [[http:/
 (Results with validated='n/a' have been ignored.)
 
  * [[#ATLASupperlimits13|ATLAS upper limits, 13 TeV]]: 3 analyses, 3 results
- * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]: 2 analyses, 17 results
+ * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]: 2 analyses, 3 results
  * [[#CMSupperlimits13|CMS upper limits, 13 TeV]]: 9 analyses, 42 results
  * [[#ATLASupperlimits8|ATLAS upper limits, 8 TeV]]: 15 analyses, 37 results
- * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]: 15 analyses, 213 results
+ * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]: 15 analyses, 27 results
  * [[#CMSupperlimits8|CMS upper limits, 8 TeV]]: 15 analyses, 53 results
- * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]: 7 analyses, 324 results
+ * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]: 7 analyses, 19 results
 == ATLAS upper limits, 13 TeV: 3 analyses, 3 results total ==
 <<Anchor(ATLASupperlimits13)>>
 
