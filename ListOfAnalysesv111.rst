@@ -7,14 +7,13 @@ The list has been created from the database version `1.1.1`.
 There is also an SmsDictionary.
 Link to list of results [[ListOfAnalysesWithSuperseded|including superseded results]]
 == Individual tables ==
- * [[#ATLASupperlimits13|ATLAS upper limits, 13 TeV]]: 3 analyses
- * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]: 3 analyses
- * [[#CMSupperlimits13|CMS upper limits, 13 TeV]]: 10 analyses
- * [[#CMSefficiencymaps13|CMS efficiency maps, 13 TeV]]: 0 analyses
- * [[#ATLASupperlimits8|ATLAS upper limits, 8 TeV]]: 15 analyses
- * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]: 20 analyses
- * [[#CMSupperlimits8|CMS upper limits, 8 TeV]]: 15 analyses
- * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]: 7 analyses
+ * [[#ATLASupperlimits13|ATLAS upper limits, 13 TeV]]: 3 analyses, 3 results
+ * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]: 3 analyses, 21 results
+ * [[#CMSupperlimits13|CMS upper limits, 13 TeV]]: 10 analyses, 46 results
+ * [[#ATLASupperlimits8|ATLAS upper limits, 8 TeV]]: 15 analyses, 37 results
+ * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]: 20 analyses, 2306 results
+ * [[#CMSupperlimits8|CMS upper limits, 8 TeV]]: 15 analyses, 53 results
+ * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]: 7 analyses, 828 results
 
 == CMS, upper limits, 13 TeV (10 analyses) ==
 <<Anchor(CMSupperlimits13)>>
@@ -31,10 +30,6 @@ Link to list of results [[ListOfAnalysesWithSuperseded|including superseded resu
 ||  '''Publications''' || || || ||
 || [[http://cms-results.web.cern.ch/cms-results/public-results/superseded/SUS-15-002/index.html|CMS-SUS-15-002]]<<Anchor(CMS-SUS-15-002)>>||  || 2.2 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
 || [[http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-15-008/index.html|CMS-SUS-15-008]]<<Anchor(CMS-SUS-15-008)>>||  || 2.3 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
-
-== CMS, efficiency maps, 13 TeV (0 analyses) ==
-<<Anchor(CMSefficiencymaps13)>>
-||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 
 == ATLAS, upper limits, 13 TeV (3 analyses) ==
 <<Anchor(ATLASupperlimits13)>>
