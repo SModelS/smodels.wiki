@@ -8,14 +8,14 @@ There is also an SmsDictionary.
 Link to list of results [[ListOfAnalyses|without superseded results]]
 == Individual tables ==
  * [[#ATLASupperlimits13|ATLAS upper limits, 13 TeV]]: 3 analyses, 3 results
- * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]: 3 analyses, 21 results
- * [[#CMSupperlimits13|CMS upper limits, 13 TeV]]: 10 analyses, 46 results
+ * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]: 2 analyses, 17 results
+ * [[#CMSupperlimits13|CMS upper limits, 13 TeV]]: 9 analyses, 42 results
  * [[#ATLASupperlimits8|ATLAS upper limits, 8 TeV]]: 28 analyses, 58 results
  * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]: 20 analyses, 2306 results
  * [[#CMSupperlimits8|CMS upper limits, 8 TeV]]: 18 analyses, 65 results
  * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]: 7 analyses, 828 results
 
-== CMS, upper limits, 13 TeV (10 analyses) ==
+== CMS, upper limits, 13 TeV (9 analyses) ==
 <<Anchor(CMSupperlimits13)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||<#EEEEEE:> '''superseded by'''||
 ||  '''PAS''' || || || || ||
@@ -25,7 +25,6 @@ Link to list of results [[ListOfAnalyses|without superseded results]]
 || [[http://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/SUS-16-016/index.html|CMS-PAS-SUS-16-016]]<<Anchor(CMS-PAS-SUS-16-016)>>||  || 12.9 || [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]], [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T2ttoff|T2ttoff]] || ||
 || [[http://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/SUS-16-019/index.html|CMS-PAS-SUS-16-019]]<<Anchor(CMS-PAS-SUS-16-019)>>||  || 12.9 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] || ||
 || [[http://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/SUS-16-022/|CMS-PAS-SUS-16-022]]<<Anchor(CMS-PAS-SUS-16-022)>>||  || 12.9 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] || ||
-|| [[http://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/SUS-16-024/|CMS-PAS-SUS-16-024]]<<Anchor(CMS-PAS-SUS-16-024)>>||  || 12.9 || [[SmsDictionary#TChiChipmStauL|TChiChipmStauL]], [[SmsDictionary#TChiWH|TChiWH]], [[SmsDictionary#TChiWZ|TChiWZ]], [[SmsDictionary#TChiWZoff|TChiWZoff]] || ||
 || [[http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-16-033/index.html|CMS-PAS-SUS-16-033]]<<Anchor(CMS-PAS-SUS-16-033)>>||  || 35.9 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T2ttoff|T2ttoff]] || ||
 ||  '''Publications''' || || || || ||
 || [[http://cms-results.web.cern.ch/cms-results/public-results/superseded/SUS-15-002/index.html|CMS-SUS-15-002]]<<Anchor(CMS-SUS-15-002)>>||  || 2.2 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] || ||
@@ -39,11 +38,10 @@ Link to list of results [[ListOfAnalyses|without superseded results]]
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-02/|ATLAS-SUSY-2015-02]]<<Anchor(ATLAS-SUSY-2015-02)>>||  || 3.2 || [[SmsDictionary#T2tt|T2tt]] || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-09/|ATLAS-SUSY-2015-09]]<<Anchor(ATLAS-SUSY-2015-09)>>|| jets + 2 SS or &ge;3 leptons || 3.2 || [[SmsDictionary#T1tttt|T1tttt]] || ||
 
-== ATLAS, efficiency maps, 13 TeV (3 analyses) ==
+== ATLAS, efficiency maps, 13 TeV (2 analyses) ==
 <<Anchor(ATLASefficiencymaps13)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||<#EEEEEE:> '''superseded by'''||
 ||  '''Publications''' || || || || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-01/|ATLAS-SUSY-2015-01]]<<Anchor(ATLAS-SUSY-2015-01)>>||  || 3.2 || [[SmsDictionary#T2bb|T2bb]] || ||
 || [[http://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-02/|ATLAS-SUSY-2015-02]]<<Anchor(ATLAS-SUSY-2015-02)>>||  || 3.2 || [[SmsDictionary#T2tt|T2tt]] || ||
 || [[http://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-06/|ATLAS-SUSY-2015-06]]<<Anchor(ATLAS-SUSY-2015-06)>>||  || 3.2 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]] || ||
 
