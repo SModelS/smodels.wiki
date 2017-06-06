@@ -7,16 +7,16 @@ The list has been created from the database version `1.1.1`.
 There is also an SmsDictionary.
 Link to list of results [[ListOfAnalysesWithSuperseded|including superseded results]]
 == Individual tables ==
- * [[#ATLASupperlimits13|ATLAS upper limits, 13 TeV]]
- * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]
- * [[#CMSupperlimits13|CMS upper limits, 13 TeV]]
- * [[#CMSefficiencymaps13|CMS efficiency maps, 13 TeV]]
- * [[#ATLASupperlimits8|ATLAS upper limits, 8 TeV]]
- * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]
- * [[#CMSupperlimits8|CMS upper limits, 8 TeV]]
- * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]
+ * [[#ATLASupperlimits13|ATLAS upper limits, 13 TeV]]: 0 analyses
+ * [[#ATLASefficiencymaps13|ATLAS efficiency maps, 13 TeV]]: 0 analyses
+ * [[#CMSupperlimits13|CMS upper limits, 13 TeV]]: 0 analyses
+ * [[#CMSefficiencymaps13|CMS efficiency maps, 13 TeV]]: 0 analyses
+ * [[#ATLASupperlimits8|ATLAS upper limits, 8 TeV]]: 0 analyses
+ * [[#ATLASefficiencymaps8|ATLAS efficiency maps, 8 TeV]]: 0 analyses
+ * [[#CMSupperlimits8|CMS upper limits, 8 TeV]]: 0 analyses
+ * [[#CMSefficiencymaps8|CMS efficiency maps, 8 TeV]]: 0 analyses
 
-== CMS, upper limits, 13 TeV (25 analyses) ==
+== CMS, upper limits, 13 TeV (10 analyses) ==
 <<Anchor(CMSupperlimits13)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 ||  '''PAS''' || || || ||
@@ -32,11 +32,11 @@ Link to list of results [[ListOfAnalysesWithSuperseded|including superseded resu
 || [[http://cms-results.web.cern.ch/cms-results/public-results/superseded/SUS-15-002/index.html|CMS-SUS-15-002]]<<Anchor(CMS-SUS-15-002)>>||  || 2.2 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
 || [[http://cms-results.web.cern.ch/cms-results/public-results/publications/SUS-15-008/index.html|CMS-SUS-15-008]]<<Anchor(CMS-SUS-15-008)>>||  || 2.3 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
 
-== CMS, efficiency maps, 13 TeV (7 analyses) ==
+== CMS, efficiency maps, 13 TeV (0 analyses) ==
 <<Anchor(CMSefficiencymaps13)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 
-== ATLAS, upper limits, 13 TeV (18 analyses) ==
+== ATLAS, upper limits, 13 TeV (3 analyses) ==
 <<Anchor(ATLASupperlimits13)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 ||  '''Publications''' || || || ||
@@ -44,7 +44,7 @@ Link to list of results [[ListOfAnalysesWithSuperseded|including superseded resu
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-02/|ATLAS-SUSY-2015-02]]<<Anchor(ATLAS-SUSY-2015-02)>>||  || 3.2 || [[SmsDictionary#T2tt|T2tt]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-09/|ATLAS-SUSY-2015-09]]<<Anchor(ATLAS-SUSY-2015-09)>>|| jets + 2 SS or &ge;3 leptons || 3.2 || [[SmsDictionary#T1tttt|T1tttt]] ||
 
-== ATLAS, efficiency maps, 13 TeV (23 analyses) ==
+== ATLAS, efficiency maps, 13 TeV (3 analyses) ==
 <<Anchor(ATLASefficiencymaps13)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 ||  '''Publications''' || || || ||
@@ -52,7 +52,7 @@ Link to list of results [[ListOfAnalysesWithSuperseded|including superseded resu
 || [[http://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-02/|ATLAS-SUSY-2015-02]]<<Anchor(ATLAS-SUSY-2015-02)>>||  || 3.2 || [[SmsDictionary#T2tt|T2tt]] ||
 || [[http://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2015-06/|ATLAS-SUSY-2015-06]]<<Anchor(ATLAS-SUSY-2015-06)>>||  || 3.2 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]] ||
 
-== CMS, upper limits, 8 TeV (25 analyses) ==
+== CMS, upper limits, 8 TeV (15 analyses) ==
 <<Anchor(CMSupperlimits8)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 ||  '''PAS''' || || || ||
@@ -86,7 +86,7 @@ Link to list of results [[ListOfAnalysesWithSuperseded|including superseded resu
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13012|CMS-SUS-13-012]]<<Anchor(CMS-SUS-13-012)>>|| jet multiplicity + HTmiss || 19.5 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1btbt|T1btbt]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T2ttoff|T2ttoff]], [[SmsDictionary#T5|T5]], [[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T5WWoff|T5WWoff]], [[SmsDictionary#T5ZZ|T5ZZ]], [[SmsDictionary#T5bbbb|T5bbbb]], [[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T6bbWW|T6bbWW]], [[SmsDictionary#T6bbWWoff|T6bbWWoff]], [[SmsDictionary#TChiWW|TChiWW]], [[SmsDictionary#TChiWZ|TChiWZ]], [[SmsDictionary#TChiZZ|TChiZZ]] ||
 || [[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13013|CMS-SUS-13-013]]<<Anchor(CMS-SUS-13-013)>>|| 2 SS leptons + (b-)jets + Etmiss || 19.5 || [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T1ttttoff|T1ttttoff]] ||
 
-== ATLAS, upper limits, 8 TeV (18 analyses) ==
+== ATLAS, upper limits, 8 TeV (15 analyses) ==
 <<Anchor(ATLASupperlimits8)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 ||  '''Conf Notes''' || || || ||
@@ -107,7 +107,7 @@ Link to list of results [[ListOfAnalysesWithSuperseded|including superseded resu
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-19/|ATLAS-SUSY-2013-19]]<<Anchor(ATLAS-SUSY-2013-19)>>|| 2 OS leptons + (b)jets + Etmiss (leptonic/hadronic m,,T2,,) || 20.3 || [[SmsDictionary#T2bbWW|T2bbWW]], [[SmsDictionary#T2tt|T2tt]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-23/|ATLAS-SUSY-2013-23]]<<Anchor(ATLAS-SUSY-2013-23)>>|| 1 lepton + 2 b-jets (or 2photons) + Etmiss (mbb = mH) || 20.3 || [[SmsDictionary#TChiWH|TChiWH]] ||
 
-== ATLAS, efficiency maps, 8 TeV (23 analyses) ==
+== ATLAS, efficiency maps, 8 TeV (20 analyses) ==
 <<Anchor(ATLASefficiencymaps8)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L'''||<#EEEEEE:> '''Tx names'''||
 ||  '''Conf Notes''' || || || ||
