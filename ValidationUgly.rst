@@ -6,8 +6,6 @@ This page lists validation plots for all analyses and topologies available in th
 
 The validation procedure for upper limit maps used here is explained in [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]][[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]], section 4. For validating efficiency maps, a very similar procedure is followed. For every input point, the best signal region is chosen. The experimental upper limits are compared with the theoretical predictions for that signal region.
 == Individual tables ==
-(Results with validated='n/a' are ignored. For efficiency maps, we count the best data set only.)
-
 
 === Run 2 - 13 TeV ===
  * [[#ATLASupperlimits13|ATLAS upper limits]]: 3 analyses, 3 results
