@@ -4,20 +4,20 @@
 = List Of Analyses 1.1.1 (including superseded results) =
 List of analyses and topologies in the SMS results database.
 The list has been created from the database version `1.1.1`.
-There is also an SmsDictionary.
+Results from FastLim are included. There is also an SmsDictionary.
 Link to list of results [[ListOfAnalysesv111|without superseded results]]
 == Individual tables ==
 
 === Run 2 - 13 TeV ===
  * [[#ATLASupperlimits13|ATLAS upper limits]]: 3 analyses, 3 results
- * [[#ATLASefficiencymaps13|ATLAS efficiency maps]]: 2 analyses, 17 results
+ * [[#ATLASefficiencymaps13|ATLAS efficiency maps]]: 2 analyses, 3 results
  * [[#CMSupperlimits13|CMS upper limits]]: 9 analyses, 42 results
 
 === Run 1 - 8 TeV ===
  * [[#ATLASupperlimits8|ATLAS upper limits]]: 28 analyses, 58 results
- * [[#ATLASefficiencymaps8|ATLAS efficiency maps]]: 20 analyses, 2315 results
+ * [[#ATLASefficiencymaps8|ATLAS efficiency maps]]: 20 analyses, 290 results
  * [[#CMSupperlimits8|CMS upper limits]]: 18 analyses, 65 results
- * [[#CMSefficiencymaps8|CMS efficiency maps]]: 7 analyses, 828 results
+ * [[#CMSefficiencymaps8|CMS efficiency maps]]: 7 analyses, 33 results
 
 == CMS, upper limits, 13 TeV (9 analyses) ==
 <<Anchor(CMSupperlimits13)>>
@@ -98,13 +98,13 @@ Link to list of results [[ListOfAnalysesv111|without superseded results]]
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025/|ATLAS-CONF-2013-025]]<<Anchor(ATLAS-CONF-2013-025)>>|| &ge; 5 (&ge;1 b-)  jets + 2,3 SF OS leptons + Etmiss || 20.7 || [[SmsDictionary#T6ZZtt|T6ZZtt]] ||[[#ATLAS-SUSY-2013-08|ATLAS-SUSY-2013-08]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS-CONF-2013-035]]<<Anchor(ATLAS-CONF-2013-035)>>|| 3 leptons (e,mu) + Etmiss || 20.7 || [[SmsDictionary#TChiChipmSlepL|TChiChipmSlepL]], [[SmsDictionary#TChiWZ|TChiWZ]], [[SmsDictionary#TChiWZoff|TChiWZoff]] ||[[#ATLAS-SUSY-2013-12|ATLAS-SUSY-2013-12]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS-CONF-2013-037]]<<Anchor(ATLAS-CONF-2013-037)>>|| 1 lepton + &ge; 4(1 b-)jets + Etmiss || 20.7 || [[SmsDictionary#T2tt|T2tt]] ||[[#ATLAS-SUSY-2013-15|ATLAS-SUSY-2013-15]] ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS-CONF-2013-047]]<<Anchor(ATLAS-CONF-2013-047)>>|| 0 leptons + 2-6 jets + Etmiss || 20.3 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T5WWoff|T5WWoff]], [[SmsDictionary#T5tctc|T5tctc]] ||[[#ATLAS-SUSY-2013-02|ATLAS-SUSY-2013-02]] ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/;|ATLAS-CONF-2013-047]]<<Anchor(ATLAS-CONF-2013-047)>>|| 0 leptons + 2-6 jets + Etmiss || 20.3 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T5WWoff|T5WWoff]], [[SmsDictionary#T5tctc|T5tctc]] ||[[#ATLAS-SUSY-2013-02|ATLAS-SUSY-2013-02]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS-CONF-2013-048]]<<Anchor(ATLAS-CONF-2013-048)>>|| 2 leptons + (b)jets + Etmiss || 20.3 || [[SmsDictionary#T2bbWW|T2bbWW]], [[SmsDictionary#T6bbWW|T6bbWW]], [[SmsDictionary#T6bbWWoff|T6bbWWoff]] ||[[#ATLAS-SUSY-2013-19|ATLAS-SUSY-2013-19]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS-CONF-2013-049]]<<Anchor(ATLAS-CONF-2013-049)>>|| 2 leptons (e,mu) + Etmiss || 20.3 || [[SmsDictionary#TSlepSlep|TSlepSlep]] ||[[#ATLAS-SUSY-2013-11|ATLAS-SUSY-2013-11]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS-CONF-2013-053]]<<Anchor(ATLAS-CONF-2013-053)>>|| 0 leptons + 2 b-jets + Etmiss || 20.1 || [[SmsDictionary#T2bb|T2bb]] ||[[#ATLAS-SUSY-2013-05|ATLAS-SUSY-2013-05]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS-CONF-2013-061]]<<Anchor(ATLAS-CONF-2013-061)>>|| 0 or &ge;1 leptons + jets + &ge; 3 b-jets + Etmiss || 20.1 || [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1btbt|T1btbt]], [[SmsDictionary#T1tttt|T1tttt]] || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-065/|ATLAS-CONF-2013-065]]<<Anchor(ATLAS-CONF-2013-065)>>|| 2 leptons + (b)jets + Etmiss || 20.3 || [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T6bbWW|T6bbWW]] ||[[#ATLAS-SUSY-2013-19|ATLAS-SUSY-2013-19]] ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-089/|ATLAS-CONF-2013-089]]<<Anchor(ATLAS-CONF-2013-089)>>|| 2 leptons (e,mu) + Etmiss || 20.3 || [[SmsDictionary#T6WW|T6WW]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-089/;|ATLAS-CONF-2013-089]]<<Anchor(ATLAS-CONF-2013-089)>>|| 2 leptons (e,mu) + Etmiss || 20.3 || [[SmsDictionary#T6WW|T6WW]] || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/|ATLAS-CONF-2013-093]]<<Anchor(ATLAS-CONF-2013-093)>>|| 1 lepton + 2 b-jets + Etmiss (mbb = mH) || 20.3 || [[SmsDictionary#TChiWH|TChiWH]] ||[[#ATLAS-SUSY-2013-23|ATLAS-SUSY-2013-23]] ||
 ||  '''Publications''' || || || || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|ATLAS-SUSY-2013-02]]<<Anchor(ATLAS-SUSY-2013-02)>>|| 0 leptons + 2-6 jets + Etmiss || 20.3 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T5WWoff|T5WWoff]], [[SmsDictionary#T5tctc|T5tctc]], [[SmsDictionary#T6WW|T6WW]] || ||
@@ -124,17 +124,17 @@ Link to list of results [[ListOfAnalysesv111|without superseded results]]
 <<Anchor(ATLASefficiencymaps8)>>
 ||<#EEEEEE:> '''ID'''||<#EEEEEE:> '''short description'''||<#EEEEEE:> '''L [1/fb]'''||<#EEEEEE:> '''Tx names'''||<#EEEEEE:> '''superseded by'''||
 ||  '''Conf Notes''' || || || || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/|ATLAS-CONF-2013-024]]<<Anchor(ATLAS-CONF-2013-024)>>|| 0 lepton + 6 (2 b-)jets + Etmiss || 20.5 || (from fastlim) || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS-CONF-2013-035]]<<Anchor(ATLAS-CONF-2013-035)>>|| 3 leptons (e,mu) + Etmiss || 20.7 || (from fastlim) || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS-CONF-2013-037]]<<Anchor(ATLAS-CONF-2013-037)>>|| 1 lepton + &ge; 4(1 b-)jets + Etmiss || 20.7 || (from fastlim) || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS-CONF-2013-047]]<<Anchor(ATLAS-CONF-2013-047)>>|| 0 leptons + 2-6 jets + Etmiss || 20.3 || (from fastlim) || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS-CONF-2013-048]]<<Anchor(ATLAS-CONF-2013-048)>>|| 2 leptons + (b)jets + Etmiss || 20.3 || (from fastlim) || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS-CONF-2013-049]]<<Anchor(ATLAS-CONF-2013-049)>>|| 2 leptons (e,mu) + Etmiss || 20.3 || (from fastlim) || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS-CONF-2013-053]]<<Anchor(ATLAS-CONF-2013-053)>>|| 0 leptons + 2 b-jets + Etmiss || 20.1 || (from fastlim) || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-054/|ATLAS-CONF-2013-054]]<<Anchor(ATLAS-CONF-2013-054)>>|| 0 leptons + &ge; 7-10 jets + Etmiss || 20.3 || (from fastlim) || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS-CONF-2013-061]]<<Anchor(ATLAS-CONF-2013-061)>>|| 0 or &ge;1 leptons + jets + &ge; 3 b-jets + Etmiss || 20.1 || (from fastlim) || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS-CONF-2013-062]]<<Anchor(ATLAS-CONF-2013-062)>>|| 1 lepton + jets + ETmiss || 20.3 || (from fastlim) || ||
-|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/|ATLAS-CONF-2013-093]]<<Anchor(ATLAS-CONF-2013-093)>>|| 1 lepton + 2 b-jets + Etmiss (mbb = mH) || 20.3 || (from fastlim) || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/|ATLAS-CONF-2013-024]]<<Anchor(ATLAS-CONF-2013-024)>>|| 0 lepton + 6 (2 b-)jets + Etmiss || 20.5 || [[#FastLim|(from fastlim)]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS-CONF-2013-035]]<<Anchor(ATLAS-CONF-2013-035)>>|| 3 leptons (e,mu) + Etmiss || 20.7 || [[#FastLim|(from fastlim)]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-037/|ATLAS-CONF-2013-037]]<<Anchor(ATLAS-CONF-2013-037)>>|| 1 lepton + &ge; 4(1 b-)jets + Etmiss || 20.7 || [[#FastLim|(from fastlim)]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-047/|ATLAS-CONF-2013-047]]<<Anchor(ATLAS-CONF-2013-047)>>|| 0 leptons + 2-6 jets + Etmiss || 20.3 || [[#FastLim|(from fastlim)]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-048/|ATLAS-CONF-2013-048]]<<Anchor(ATLAS-CONF-2013-048)>>|| 2 leptons + (b)jets + Etmiss || 20.3 || [[#FastLim|(from fastlim)]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-049/|ATLAS-CONF-2013-049]]<<Anchor(ATLAS-CONF-2013-049)>>|| 2 leptons (e,mu) + Etmiss || 20.3 || [[#FastLim|(from fastlim)]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-053/|ATLAS-CONF-2013-053]]<<Anchor(ATLAS-CONF-2013-053)>>|| 0 leptons + 2 b-jets + Etmiss || 20.1 || [[#FastLim|(from fastlim)]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-054/|ATLAS-CONF-2013-054]]<<Anchor(ATLAS-CONF-2013-054)>>|| 0 leptons + &ge; 7-10 jets + Etmiss || 20.3 || [[#FastLim|(from fastlim)]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-061/|ATLAS-CONF-2013-061]]<<Anchor(ATLAS-CONF-2013-061)>>|| 0 or &ge;1 leptons + jets + &ge; 3 b-jets + Etmiss || 20.1 || [[#FastLim|(from fastlim)]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-062/|ATLAS-CONF-2013-062]]<<Anchor(ATLAS-CONF-2013-062)>>|| 1 lepton + jets + ETmiss || 20.3 || [[#FastLim|(from fastlim)]] || ||
+|| [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-093/|ATLAS-CONF-2013-093]]<<Anchor(ATLAS-CONF-2013-093)>>|| 1 lepton + 2 b-jets + Etmiss (mbb = mH) || 20.3 || [[#FastLim|(from fastlim)]] || ||
 ||  '''Publications''' || || || || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-02/|ATLAS-SUSY-2013-02]]<<Anchor(ATLAS-SUSY-2013-02)>>|| 0 leptons + 2-6 jets + Etmiss || 20.3 || [[SmsDictionary#T1|T1]], [[SmsDictionary#T2|T2]] || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-04/|ATLAS-SUSY-2013-04]]<<Anchor(ATLAS-SUSY-2013-04)>>|| 0 leptons + &ge; 7-10 jets + Etmiss || 20.3 || [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1btbt|T1btbt]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T2ttoff|T2ttoff]], [[SmsDictionary#T5|T5]], [[SmsDictionary#T5WW|T5WW]], [[SmsDictionary#T5WWoff|T5WWoff]], [[SmsDictionary#T5ZZ|T5ZZ]], [[SmsDictionary#T6bbWW|T6bbWW]] || ||
@@ -145,3 +145,7 @@ Link to list of results [[ListOfAnalysesv111|without superseded results]]
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-18/|ATLAS-SUSY-2013-18]]<<Anchor(ATLAS-SUSY-2013-18)>>|| 0-1 leptons + &ge; 3 b-jets + Etmiss || 20.1 || [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1tttt|T1tttt]] || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-21/|ATLAS-SUSY-2013-21]]<<Anchor(ATLAS-SUSY-2013-21)>>|| monojet or c-jet + Etmiss || 20.3 || [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2bbWW|T2bbWW]], [[SmsDictionary#T2bbWWoff|T2bbWWoff]], [[SmsDictionary#T2cc|T2cc]] || ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2014-03/|ATLAS-SUSY-2014-03]]<<Anchor(ATLAS-SUSY-2014-03)>>|| &ge; 2(c-)jets + Etmiss || 20.3 || [[SmsDictionary#TScharm|TScharm]] || ||
+
+The !FastLim tarball consists of the following Tx names:
+<<Anchor(FastLim)>>
+[[SmsDictionary#T1|T1]], [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T5btbt|T5btbt]], [[SmsDictionary#T1bbqq|T1bbqq]], [[SmsDictionary#T5bbbt|T5bbbt]], [[SmsDictionary#T1bbbt|T1bbbt]], [[SmsDictionary#TGQbtq|TGQbtq]], [[SmsDictionary#TGQ|TGQ]], [[SmsDictionary#T5tbtb|T5tbtb]], [[SmsDictionary#TGQqtt|TGQqtt]], [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T1btqq|T1btqq]], [[SmsDictionary#T1btbt|T1btbt]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T5bbbb|T5bbbb]], [[SmsDictionary#T5tbtt|T5tbtt]], [[SmsDictionary#TGQbbq|TGQbbq]], [[SmsDictionary#T2bt|T2bt]], [[SmsDictionary#T1bbtt|T1bbtt]], [[SmsDictionary#T1qqtt|T1qqtt]], [[SmsDictionary#T1bttt|T1bttt]], [[SmsDictionary#T2bb|T2bb]]
