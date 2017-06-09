@@ -4,7 +4,7 @@
 = List Of Analyses 1.1.1  =
 List of analyses and topologies in the SMS results database.
 The list has been created from the database version `1.1.1`.
-Results from FastLim are included. There is also an SmsDictionary.
+Results from !FastLim are included. There is also an SmsDictionary.
 Link to list of results [[ListOfAnalysesv111WithSuperseded|including superseded results]]
 == Individual tables ==
 
