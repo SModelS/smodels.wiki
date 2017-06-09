@@ -9,15 +9,15 @@ Link to list of results [[ListOfAnalysesv111WithSuperseded|including superseded 
 == Individual tables ==
 
 === Run 2 - 13 TeV ===
- * [[#ATLASupperlimits13|ATLAS upper limits]]: 3 analyses, 3 results
- * [[#ATLASefficiencymaps13|ATLAS efficiency maps]]: 2 analyses, 3 results
- * [[#CMSupperlimits13|CMS upper limits]]: 8 analyses, 40 results
+ * [[#ATLASupperlimits13|ATLAS upper limits]]: 3 analyses,  3 results
+ * [[#ATLASefficiencymaps13|ATLAS efficiency maps]]: 2 analyses,  3 results
+ * [[#CMSupperlimits13|CMS upper limits]]: 8 analyses,  40 results
 
 === Run 1 - 8 TeV ===
- * [[#ATLASupperlimits8|ATLAS upper limits]]: 15 analyses, 37 results
- * [[#ATLASefficiencymaps8|ATLAS efficiency maps]]: 20 analyses, 290 results
- * [[#CMSupperlimits8|CMS upper limits]]: 15 analyses, 53 results
- * [[#CMSefficiencymaps8|CMS efficiency maps]]: 7 analyses, 33 results
+ * [[#ATLASupperlimits8|ATLAS upper limits]]: 15 analyses,  37 results
+ * [[#ATLASefficiencymaps8|ATLAS efficiency maps]]: 20 analyses, (of which 264 FastLim) 290 results
+ * [[#CMSupperlimits8|CMS upper limits]]: 15 analyses,  53 results
+ * [[#CMSefficiencymaps8|CMS efficiency maps]]: 7 analyses,  33 results
 
 == CMS, upper limits, 13 TeV (8 analyses) ==
 <<Anchor(CMSupperlimits13)>>
@@ -129,6 +129,6 @@ Link to list of results [[ListOfAnalysesv111WithSuperseded|including superseded 
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-21/|ATLAS-SUSY-2013-21]]<<Anchor(ATLAS-SUSY-2013-21)>>|| monojet or c-jet + Etmiss || 20.3 || [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2bbWW|T2bbWW]], [[SmsDictionary#T2bbWWoff|T2bbWWoff]], [[SmsDictionary#T2cc|T2cc]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2014-03/|ATLAS-SUSY-2014-03]]<<Anchor(ATLAS-SUSY-2014-03)>>|| &ge; 2(c-)jets + Etmiss || 20.3 || [[SmsDictionary#TScharm|TScharm]] ||
 
-The !FastLim tarball consists of the following Tx names:
+The !FastLim tarball consists of the following 24 Tx names:
 <<Anchor(FastLim)>>
 [[SmsDictionary#T1|T1]], [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T5btbt|T5btbt]], [[SmsDictionary#T1bbqq|T1bbqq]], [[SmsDictionary#T5bbbt|T5bbbt]], [[SmsDictionary#T1bbbt|T1bbbt]], [[SmsDictionary#TGQbtq|TGQbtq]], [[SmsDictionary#TGQ|TGQ]], [[SmsDictionary#T5tbtb|T5tbtb]], [[SmsDictionary#TGQqtt|TGQqtt]], [[SmsDictionary#T2tt|T2tt]], [[SmsDictionary#T5tttt|T5tttt]], [[SmsDictionary#T1btqq|T1btqq]], [[SmsDictionary#T1btbt|T1btbt]], [[SmsDictionary#T1tttt|T1tttt]], [[SmsDictionary#T2|T2]], [[SmsDictionary#T5bbbb|T5bbbb]], [[SmsDictionary#T5tbtt|T5tbtt]], [[SmsDictionary#TGQbbq|TGQbbq]], [[SmsDictionary#T2bt|T2bt]], [[SmsDictionary#T1bbtt|T1bbtt]], [[SmsDictionary#T1qqtt|T1qqtt]], [[SmsDictionary#T1bttt|T1bttt]], [[SmsDictionary#T2bb|T2bb]]
