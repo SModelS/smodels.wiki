@@ -9,15 +9,15 @@ Link to list of results [[ListOfAnalysesv111WithSuperseded|including superseded 
 == Individual tables ==
 
 === Run 2 - 13 TeV ===
- * [[#ATLASupperlimits13|ATLAS upper limits]]: 3 analyses, 3  results
- * [[#ATLASefficiencymaps13|ATLAS efficiency maps]]: 2 analyses, 3  results
- * [[#CMSupperlimits13|CMS upper limits]]: 8 analyses, 40  results
+ * [[#ATLASupperlimits13|ATLAS upper limits]]: 3  analyses, 3  results
+ * [[#ATLASefficiencymaps13|ATLAS efficiency maps]]: 2  analyses, 3  results
+ * [[#CMSupperlimits13|CMS upper limits]]: 8  analyses, 40  results
 
 === Run 1 - 8 TeV ===
- * [[#ATLASupperlimits8|ATLAS upper limits]]: 15 analyses, 37  results
- * [[#ATLASefficiencymaps8|ATLAS efficiency maps]]: 20 analyses, 290 (of which 264 !FastLim) results
- * [[#CMSupperlimits8|CMS upper limits]]: 15 analyses, 53  results
- * [[#CMSefficiencymaps8|CMS efficiency maps]]: 7 analyses, 33  results
+ * [[#ATLASupperlimits8|ATLAS upper limits]]: 15  analyses, 37  results
+ * [[#ATLASefficiencymaps8|ATLAS efficiency maps]]: 20 (of which 11 !FastLim) analyses, 290 (of which 264 !FastLim) results
+ * [[#CMSupperlimits8|CMS upper limits]]: 15  analyses, 53  results
+ * [[#CMSefficiencymaps8|CMS efficiency maps]]: 7  analyses, 33  results
 
 == CMS, upper limits, 13 TeV (8 analyses) ==
 <<Anchor(CMSupperlimits13)>>
