@@ -7,6 +7,8 @@ This page will keep track of bugs found in the code while testing. The bug found
 
 '''Bug:''' theory prediction (clustering) crashes <<BR>>
 '''Crash report:''' [[attachment:smodels-20160511104614235733.crash]]
+'''FIXED'''
+
 {{{
 Now testing /data2/theo/uschi/atlas_pmssm/Bino_forSModelS_corrected/157341191.slha
 Traceback (most recent call last):
