@@ -5,9 +5,9 @@
   * Update the Manual: include Pythia 8, update the outputs, other updates  (AL, WW)
   * Update the Wiki manual and download links (AL)
   * Check database status (AL,FA,SaK)
-  * Update the validation and listofanalyses page
 
 == Done ==
+  * Update the validation and listofanalyses page
   * Include default output in the tarball and use it to check the installation (?) (WW)
   * Start thinking about pip? (WW)
   * Create the tarball (WW)
