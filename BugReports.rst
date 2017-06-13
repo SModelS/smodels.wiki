@@ -6,7 +6,7 @@ This page will keep track of bugs found in the code while testing. The bug found
 = New Reports v1.1 =
 
 '''Bug:''' theory prediction (clustering) crashes <<BR>>
-'''Crash report:''' [[attachment:smodels-20160511104614235733.crash]]
+'''Crash report:''' [[attachment:smodels-20160511104614235733.crash]]<<BR>>
 '''FIXED'''
 
 {{{
