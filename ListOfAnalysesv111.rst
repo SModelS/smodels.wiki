@@ -125,6 +125,6 @@ Link to list of results [[ListOfAnalysesv111WithSuperseded|including superseded 
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-18/|ATLAS-SUSY-2013-18]]<<Anchor(ATLAS-SUSY-2013-18)>>|| 0-1 leptons + &ge; 3 b-jets + Etmiss || 20.1 || [[SmsDictionary#T1bbbb|T1bbbb]], [[SmsDictionary#T1tttt|T1tttt]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-21/|ATLAS-SUSY-2013-21]]<<Anchor(ATLAS-SUSY-2013-21)>>|| monojet or c-jet + Etmiss || 20.3 || [[SmsDictionary#T2bb|T2bb]], [[SmsDictionary#T2bbWW|T2bbWW]], [[SmsDictionary#T2bbWWoff|T2bbWWoff]], [[SmsDictionary#T2cc|T2cc]] ||
 || [[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2014-03/|ATLAS-SUSY-2014-03]]<<Anchor(ATLAS-SUSY-2014-03)>>|| &ge; 2(c-)jets + Etmiss || 20.3 || [[SmsDictionary#TScharm|TScharm]] ||
-<<Anchor(1)>>(1) ''Home-grown'' result, i.e. produced by SModelS collaboration, using recasting tools like !MadAnalysis5 or Checkmate.
+<<Anchor(1)>>(1) ''Home-grown'' result, i.e. produced by SModelS collaboration, using recasting tools like !MadAnalysis5 or CheckMATE.
 
 <<Anchor(2)>>(2) Please note that by default we discard zeroes-only results from !FastLim. To remain firmly conservative, we consider efficiencies with relative statistical uncertainties > 25% to be zero.
