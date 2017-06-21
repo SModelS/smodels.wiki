@@ -6,8 +6,8 @@ events onto the Tx nomenclature. The list has been created from the database ver
 
 There is also a ListOfAnalyses.
 ||<#EEEEEE:> '''#''' ||<#EEEEEE:> '''Tx''' ||<#EEEEEE:> '''Topology''' ||<#EEEEEE:> '''Graph''' ||
-||1||<:>'''T1'''<<Anchor(T1)>><<Anchor(T1bbbb)>>||`[[[jet,jet]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/T1.png||width="150"}}||
-||2||<:>'''T1bbbb'''||`[[[b,b]],[[b,b]]]`||{{http://smodels.hephy.at/feyn/straight/T1bbbb.png||width="150"}}||
+||1||<:>'''T1'''<<Anchor(T1)>>||`[[[jet,jet]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/T1.png||width="150"}}||
+||<<Anchor(T1bbbb)>>2||<:>'''T1bbbb'''||`[[[b,b]],[[b,b]]]`||{{http://smodels.hephy.at/feyn/straight/T1bbbb.png||width="150"}}||
 ||3||<:>'''T1bbbt'''<<Anchor(T1bbbt)>>||`[[[b,b]],[[b,t]]]`||{{http://smodels.hephy.at/feyn/straight/T1bbbt.png||width="150"}}||
 ||4||<:>'''T1bbqq'''<<Anchor(T1bbqq)>>||`[[[b,b]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/T1bbqq.png||width="150"}}||
 ||5||<:>'''T1bbtt'''<<Anchor(T1bbtt)>>||`[[[b,b]],[[t+,t-]]]`||{{http://smodels.hephy.at/feyn/straight/T1bbtt.png||width="150"}}||
