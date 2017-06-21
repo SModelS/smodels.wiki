@@ -14,6 +14,7 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
 
 == For 1.1.2 ==
   * update nllfast and nnllfast
+  * update/rename slha files in inputFiles/slha (any)
 
 == Done for 1.1.1 ==
   * Fix bug in UncoveredClassifier (UL, AL, WW)
