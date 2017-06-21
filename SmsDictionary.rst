@@ -4,7 +4,7 @@
 This page intends to collect information about how we map the SModelS description of
 events onto the Tx nomenclature. The list has been created from the database version 1.1.1, considering also superseded results.
 
-There is also a ListOfAnalysesv111.
+There is also a ListOfAnalysesv111, and a ListOfAnalysesvv111WithSuperseded.
 ||<#EEEEEE:> '''#''' ||<#EEEEEE:> '''Tx''' ||<#EEEEEE:> '''Topology''' ||<#EEEEEE:> '''Graph''' ||<#EEEEEE:> '''Appears in''' ||
 ||1||<:>'''T1'''<<Anchor(T1)>>||`[[[jet,jet]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/straight/T1.png||width="150"}}||[[ListOfAnalysesv111|many (23)]]||
 ||2||<:>'''T1bbbb'''<<Anchor(T1bbbb)>>||`[[[b,b]],[[b,b]]]`||{{http://smodels.hephy.at/feyn/straight/T1bbbb.png||width="150"}}||[[ListOfAnalysesv111|many (26)]]||
