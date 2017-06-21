@@ -5,18 +5,18 @@
 
 Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
 
+== For 1.1.2 ==
+  * update nllfast and nnllfast
+  * update/rename slha files in inputFiles/slha (any)
+  * move tarball creator to smodels-utils (WW)
+  * pip, github (WW)
+
 == Proposal for 1.1.1 ==
   * test new nllfast grids (UL?)
   * test pythia8 (SuK)
   * are numerical uncertainties in the interpolation still an issue? (WW)
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
   * add slha format printout (UL)
-
-== For 1.1.2 ==
-  * update nllfast and nnllfast
-  * update/rename slha files in inputFiles/slha (any)
-  * move tarball creator to smodels-utils (WW)
-  * pip, github (WW)
 
 == Done for 1.1.1 ==
   * Fix bug in UncoveredClassifier (UL, AL, WW)
