@@ -2,7 +2,7 @@
 
 = SMS dictionary =
 This page intends to collect information about how we map the SModelS description of
-events onto the Tx nomenclature. The list has been created from the database version 1.1.1.
+events onto the Tx nomenclature. The list has been created from the database version 1.1.1, considering also superseded results.
 
 There is also a ListOfAnalysesv111.
 ||<#EEEEEE:> '''#''' ||<#EEEEEE:> '''Tx''' ||<#EEEEEE:> '''Topology''' ||<#EEEEEE:> '''Graph''' ||<#EEEEEE:> '''Appears in''' ||
