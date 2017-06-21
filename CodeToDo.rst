@@ -10,11 +10,11 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * update/rename slha files in inputFiles/slha (any)
   * move tarball creator to smodels-utils (WW)
   * pip, github (WW)
+  * are numerical uncertainties in the interpolation still an issue? (WW)
 
 == Proposal for 1.1.1 ==
   * test new nllfast grids (UL?)
   * test pythia8 (SuK)
-  * are numerical uncertainties in the interpolation still an issue? (WW)
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
   * add slha format printout (UL)
 
