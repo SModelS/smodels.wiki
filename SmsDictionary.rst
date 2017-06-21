@@ -1,11 +1,10 @@
-#acl +DeveloperGroup:read,write,revert -All:write +All:read Default 
+#acl +DeveloperGroup:read,write,revert -All:write +All:read Default
 
 = SMS dictionary =
-This page intends to collect information about how we map the SModelS description of 
+This page intends to collect information about how we map the SModelS description of
 events onto the Tx nomenclature. The list has been created from the database version 1.1.1.
 
 There is also a ListOfAnalyses.
-
 ||<#EEEEEE:> '''#''' ||<#EEEEEE:> '''Tx''' ||<#EEEEEE:> '''Topology''' ||<#EEEEEE:> '''Graph''' ||
 ||1||<:>'''T1'''<<Anchor(T1)>>||`[[[jet,jet]],[[jet,jet]]]`||{{http://smodels.hephy.at/feyn/T1_feyn.png||width="150"}}||
 ||2||<:>'''T1bbbb'''<<Anchor(T1bbbb)>>||`[[[b,b]],[[b,b]]]`||{{http://smodels.hephy.at/feyn/T1bbbb_feyn.png||width="150"}}||
@@ -20,10 +19,10 @@ There is also a ListOfAnalyses.
 ||11||<:>'''T1ttttoff'''<<Anchor(T1ttttoff)>>||`[[[b,W,b,W]],[[b,W,b,W]]]`||{{http://smodels.hephy.at/feyn/T1ttttoff_feyn.png||width="150"}}||
 ||12||<:>'''T2'''<<Anchor(T2)>>||`[[[jet]],[[jet]]]`||{{http://smodels.hephy.at/feyn/T2_feyn.png||width="150"}}||
 ||13||<:>'''T2bb'''<<Anchor(T2bb)>>||`[[[b]],[[b]]]`||{{http://smodels.hephy.at/feyn/T2bb_feyn.png||width="150"}}||
-||14||<:>'''T2bbWW'''<<Anchor(T2bbWW)>><<BR>>'''T2ttoff'''<<Anchor(T2ttoff)>>||`[[[b,W]],[[b,W]]]`||{{http://smodels.hephy.at/feyn/T2bbWW_feyn.png||width="150"}}||
+||14||<:>'''T2bbWW'''<<Anchor(T2bbWW)>><<BR>>'''T2ttoff'''<<Anchor(T2ttoff)>>||`[[[b,W]],[[b,W]]]`||{{http://smodels.hephy.at/feyn/T2ttoff_feyn.png||width="150"}}||
 ||15||<:>'''T2bbWWoff'''<<Anchor(T2bbWWoff)>>||`[[[b,mu,nu]],[[b,jet,jet]]]`||{{http://smodels.hephy.at/feyn/T2bbWWoff_feyn.png||width="150"}}||
 ||16||<:>'''T2bt'''<<Anchor(T2bt)>>||`[[[b]],[[t]]]`||{{http://smodels.hephy.at/feyn/T2bt_feyn.png||width="150"}}||
-||17||<:>'''T2cc'''<<Anchor(T2cc)>>||`[[[c]],[[c]]]`||{{http://smodels.hephy.at/feyn/T2cc_feyn.png||width="150"}}||
+||17||<:>'''T2cc'''<<Anchor(T2cc)>><<BR>>'''TScharm'''<<Anchor(TScharm)>>||`[[[c]],[[c]]]`||{{http://smodels.hephy.at/feyn/TScharm_feyn.png||width="150"}}||
 ||18||<:>'''T2tt'''<<Anchor(T2tt)>>||`[[[t]],[[t]]]`||{{http://smodels.hephy.at/feyn/T2tt_feyn.png||width="150"}}||
 ||20||<:>'''T5'''<<Anchor(T5)>>||`[[[jet],[jet]],[[jet],[jet]]]`||{{http://smodels.hephy.at/feyn/T5_feyn.png||width="150"}}||
 ||21||<:>'''T5WW'''<<Anchor(T5WW)>>||`[[[jet,jet],[W]],[[jet,jet],[W]]]`||{{http://smodels.hephy.at/feyn/T5WW_feyn.png||width="150"}}||
@@ -60,5 +59,4 @@ There is also a ListOfAnalyses.
 ||52||<:>'''TGQbbq'''<<Anchor(TGQbbq)>>||`[[[b,b]],[[jet]]]`||{{http://smodels.hephy.at/feyn/TGQbbq_feyn.png||width="150"}}||
 ||53||<:>'''TGQbtq'''<<Anchor(TGQbtq)>>||`[[[b,t]],[[jet]]]`||{{http://smodels.hephy.at/feyn/TGQbtq_feyn.png||width="150"}}||
 ||54||<:>'''TGQqtt'''<<Anchor(TGQqtt)>>||`[[[jet]],[[t+,t-]]]`||{{http://smodels.hephy.at/feyn/TGQqtt_feyn.png||width="150"}}||
-||55||<:>'''TScharm'''<<Anchor(TScharm)>>||`[[[c]],[[c]]]`||{{http://smodels.hephy.at/feyn/TScharm_feyn.png||width="150"}}||
 ||56||<:>'''TSlepSlep'''<<Anchor(TSlepSlep)>>||`[[[e+]],[[e-]]]+`<<BR>>`[[[mu+]],[[mu-]]]`||{{http://smodels.hephy.at/feyn/TSlepSlep_feyn.png||width="150"}}||
