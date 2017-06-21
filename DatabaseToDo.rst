@@ -4,7 +4,8 @@
 = Database ToDo List =
 
 Other todo lists: CodeToDo, DocsToDo, PhysicsToDo
-== TODO for v1.1 ==
+== TODO for v1.1.2 ==
+  * Apply T2ttoff patch (WW, AL)
 
 == TODO for v1.1.1 ==
   * add CMS-PAS-13-008 (FA)
