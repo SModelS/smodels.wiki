@@ -3,10 +3,10 @@
 
  * [[PreviousCodeReleases|Download]]
 
- * [[http://smodels.hephy.at/docs/v1.1.0patch1/manual/build/html/|Documentation]]
+ * [[http://smodels.hephy.at/docs/v1.1.1/manual/build/html/|Documentation]]
 
  * [[SmsDictionary|SMS Dictionary]]
 
- * [[ListOfAnalysesv11|List of Analyses]]
+ * [[ListOfAnalysesv111|List of Analyses]]
 
- * [[Validationv11|Validation]]
+ * [[Validationv111|Validation]]
