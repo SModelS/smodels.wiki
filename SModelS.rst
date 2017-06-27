@@ -49,7 +49,7 @@ An SMS dictionary explaining the Tx names used by SModelS can be found at [[http
 == List Of Analyses ==
   * A list of analyses contained in SModelS-v1.1.0 database can be found at [[http://smodels.hephy.at/wiki/ListOfAnalysesv11|List of Analyses]]
   * A list of analyses including superseded results can be found at [[http://smodels.hephy.at/wiki/ListOfAnalysesWithSuperseded|List of Analyses with Superseded]]
-  * The validation results for all analyses can be found at [[http://smodels.hephy.at/wiki/Validationv11|Validation]]
+  * The validation results for all analyses can be found at [[http://smodels.hephy.at/wiki/Validationv111|Validation]]
 
 
 == Publications and Talks ==
