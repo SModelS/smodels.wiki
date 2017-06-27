@@ -7,6 +7,6 @@
 
  * [[SmsDictionary|SMS Dictionary]]
 
- * [[ListOfAnalysesv111|List of Analyses]]
+ * [[ListOfAnalysesv11|List of Analyses]]
 
  * [[Validationv111|Validation]]
