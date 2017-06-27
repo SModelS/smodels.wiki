@@ -18,9 +18,9 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * test new nllfast grids (UL?)
   * test pythia8 (SuK)
   * add toolBox.py to end of setup.py (to show installation summary and confirmation) (AL)
-  * add slha format printout (UL)
 
 == Done for 1.1.1 ==
+  * add slha format printout (UL)
   * Fix bug in UncoveredClassifier (UL, AL, WW)
   * python3 (WW)
   * build system for pythia8 (WW)
