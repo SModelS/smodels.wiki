@@ -9,7 +9,7 @@ Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veron
 
 ------
 ||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">SModelS v1.1.1 is now available for download:||
-||<style="border:none; &quot;">'''[[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.1|smodels-v1.1.1.tgz]]''' (includes the v1.1.1 database)||
+||<style="border:none; &quot;">'''[[http://smodels.hephy.at/cgi-bin/download.py?version=1.1|smodels-v1.1.1.tgz]]''' (includes the v1.1.1 database)||
 ||<style="&quot;color:#FF3333;border:none; &quot;">''Additional tarball containing the converted fastlim database:''||
 ||<style="border:none; &quot;">'''[[http://smodels.hephy.at/cgi-bin/download.py?version=1.1-fastlim-1.0|smodels-v1.1-fastlim-1.0.tgz]]''' (untar it in the smodels-database directory)||
 
