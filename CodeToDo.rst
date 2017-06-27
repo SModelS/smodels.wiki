@@ -9,6 +9,8 @@ Other todo lists: DatabaseToDo, DocsToDo, PhysicsToDo
   * update nllfast and nnllfast
   * update/rename slha files in inputFiles/slha (any)
   * move tarball creator to smodels-utils (WW)
+  * compilation-on-demand (WW)
+  * add progress-bar, small pickle files, maybe zero-remover (WW)
   * pip, github (WW)
   * are numerical uncertainties in the interpolation still an issue? (WW)
 
