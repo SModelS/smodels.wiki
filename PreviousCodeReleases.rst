@@ -2,11 +2,12 @@
 
 == Current version ==
 
- * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0patch1|smodels-v1.1.0patch1.tgz]] 
-   * [[http://smodels.hephy.at/downloads/ReleaseNotes11patch1|Release notes]] 
+ * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.1|smodels-v1.1.1.tgz]] 
+   * [[http://smodels.hephy.at/downloads/ReleaseNotes111|Release notes]] 
 
 == Previous releases ==
 
+ * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0patch1|smodels-v1.1.0patch1.tgz]] (21 Feb 2017)
  * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.1.0.tgz]] (24 Jan 2017)
  * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.0.4|smodels-v1.0.4.tgz]] (16 Mar 2016)
  * [[http://smodels.hephy.at/cgi-bin/download.py?version=1.0.3|smodels-v1.0.3.tgz]] (18 Mar 2015)
