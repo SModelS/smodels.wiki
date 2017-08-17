@@ -1,7 +1,3 @@
-## page was renamed from ListOfAnalyses
-#acl +DeveloperGroup:read,write,revert -All:write,read Default
-<<LockedPage()>>
-
 ||<style="&quot;border:none; &quot;"> ||<100%  style="&quot;text-align:center;border:none; &quot; "> {{http://smodels.hephy.at/images/banner.png}} ||
 
 
