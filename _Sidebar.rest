@@ -19,7 +19,7 @@ Menu
 
 .. _Download: ./PreviousCodeReleases
 
-.. _Documentation: http://smodels.hephy.at/docs/v1.1.1/manual/build/html/
+.. _Documentation: http://smodels.readthedocs.io
 
 .. _SMS Dictionary: ./SmsDictionary
 
