@@ -1,6 +1,4 @@
-#format rst
-
-.. image:: attachments/SModelS/banner.png
+.. image:: attachments_dir/SModelS/banner.png
 
 A tool for interpreting simplified-model results from the LHC
 =============================================================
