@@ -1,3 +1,4 @@
-#acl +DeveloperGroup:read,write,revert -All:write Default 
+#format rst
 
 Michael Kraemer cannot be described with words.
+
