@@ -1,4 +1,2 @@
-#acl +DeveloperGroup:read,write,revert -All:write,read Default
-<<LockedPage()>>
+#format rst
 
-Here's your personal wiki page, Federico!

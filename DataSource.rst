@@ -1,24 +1,150 @@
+#format rst
+
 under construction !!!
 
-=== ATLAS: ===
+ATLAS:
+~~~~~~
 
-||'''publication/conf.-note'''||'''txname'''||'''axes (plot information)'''||'''Figure'''||'''upper limits'''<<BR>>'''on production'''<<BR>>'''cross sections'''||'''efficiency<<BR>>maps'''||'''exclusion lines'''||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/|ATLAS-CONF-2012-105]]||[[smsDictionary#T1tttt|T1tttt]]||Eq(mother,x)_Eq(lsp,y)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/fig_03.png|Fig. 3]]||None||None||None||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166/|ATLAS-CONF-2012-166]]<<BR>>ss_by: ATLAS-CONF-2013-037||[[smsDictionary#T2tt|T2tt]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]||Eq(mother,x)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(lsp,y)_Eq(inter,150.0)<<BR>>Eq(mother,x)_Eq(lsp,y)_Eq(inter,2.0*y)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//figaux_03.png|Fig.(aux) 3]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//figaux_04.png|Fig.(aux) 4]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//figaux_05.png|Fig.(aux) 5]]||None<<BR>>None<<BR>>None||None<<BR>>None<<BR>>None||None<<BR>>None<<BR>>None||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/|ATLAS-CONF-2013-001]]<<BR>>ss_by: ATLAS-SUSY-2013-05||[[smsDictionary#T6bbWW|T6bbWW]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]||Eq(mother,x)_Eq(lsp,y)_Eq(inter,y+20.0)<<BR>>Eq(mother,x)_Eq(lsp,y)_Eq(inter,y+5.0)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/figaux_07.png|Fig.(aux) 7]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/figaux_06.png|Fig.(aux) 6]]||None<<BR>>None||None<<BR>>None||None<<BR>>None||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/|ATLAS-CONF-2013-024]]||[[smsDictionary#T2tt|T2tt]]||Eq(mother,x)_Eq(lsp,y)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/figaux_03.png|Fig.(aux) 3]]||None||None||None||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/|ATLAS-CONF-2013-007]]<<BR>>ss_by: ATLAS-SUSY-2013-09||[[smsDictionary#T6ttWW|T6ttWW]]<<BR>>[[smsDictionary#T6ttWW|T6ttWW]]<<BR>>[[smsDictionary#T1tttt|T1tttt]]<<BR>>[[smsDictionary#T5tttt|T5tttt]]<<BR>>[[smsDictionary#T1tbtb|T1tbtb]]<<BR>>[[smsDictionary#T5WW|T5WW]]<<BR>>[[smsDictionary#T8ChiSlep|T8ChiSlep]]<<BR>>[[smsDictionary#T7ChiSlep|T7ChiSlep]]<<BR>>[[smsDictionary#T7btbtWW|T7btbtWW]]||Eq(mother,x)_Eq(inter0,y)_Eq(lsp,60.0)<<BR>>Eq(mother,x)_Eq(inter0,2.0*y)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(inter0,y)_Eq(lsp,60.0)<<BR>>Eq(mother,x)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(inter0,2.0*y)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(inter0,0.6*x+0.3*y)_Eq(inter1,0.3*x+0.6*y)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(inter0,0.6*x+0.3*y)_Eq(inter1,0.3*x+0.6*y)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(inter0,y)_Eq(inter1,118.0)_Eq(lsp,60.0)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_15a.png|Fig. 15a]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_15b.png|Fig. 15b]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_08a.png|Fig. 8a]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_09.png|Fig. 9]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_11.png|Fig. 11]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_13.png|Fig. 13]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_16.png|Fig. 16]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_14.png|Fig. 14]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_10.png|Fig. 10]]||None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None||None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None||None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None<<BR>>None||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025/|ATLAS-CONF-2013-025]]<<BR>>ss_by: ATLAS-SUSY-2013-08||[[smsDictionary#T6ZZtt|T6ZZtt]]||Eq(mother,x)_Eq(lsp,y)_Eq(inter,y+180.0)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025/figaux_10.png|Figure 10]]||None||None||None||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/|ATLAS-CONF-2013-028]]<<BR>>ss_by: ATLAS-SUSY-2013-14||[[smsDictionary#TChiChipmStauL|TChiChipmStauL]]<<BR>>[[smsDictionary#TChipChimStauSnu|TChipChimStauSnu]]||Eq(mother,x)_Eq(inter0,0.5*x+0.5*y)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(inter0,0.5*x+0.5*y)_Eq(lsp,y)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/figaux_08a.png|Fig.(aux) 8a]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/figaux_09a.png|Fig.(aux) 9a]]||None<<BR>>None||None<<BR>>None||None<<BR>>None||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/|ATLAS-CONF-2013-035]]<<BR>>ss_by: ATLAS-SUSY-2013-12||[[smsDictionary#TChiWZ|TChiWZ]]<<BR>>[[smsDictionary#TChiChipmSlepL|TChiChipmSlepL]]||Eq(mother,x)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(inter0,0.5*x+0.5*y)_Eq(lsp,y)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/figaux_01b.png|Fig.(aux) 1b]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/figaux_01a.png|Fig.(aux) 1a]]||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/figaux_01b_PRELIMINARY.data|OBS]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/figaux_01a_PRELIMINARY.data|OBS]]||None<<BR>>None||None<<BR>>None||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036/|ATLAS-CONF-2013-036]]||[[smsDictionary#TChiChiSlepSlep|TChiChiSlepSlep]]<<BR>>[[smsDictionary#TChiChiSlepSlep|TChiChiSlepSlep]]||2*Eq(mother,x)_Eq(inter0,y)_Eq(lsp,x-80.0)<<BR>>2*Eq(mother,x)_Eq(inter0,0.5*x+0.5*y)_Eq(lsp,y)||[[None|None]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036/fig_07b.png|Fig.(aux) 1b]]||None<<BR>>None||None<<BR>>None||None<<BR>>None||
-||  ||  ||  ||  ||  ||  ||
-||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/|ATLAS-SUSY-2013-05]]||[[smsDictionary#T2bb|T2bb]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]<<BR>>[[smsDictionary#T6bbWW|T6bbWW]]||Eq(mother,x)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(lsp,y)_Eq(inter,y+5.0)<<BR>>Eq(mother,x)_Eq(lsp,y)_Eq(inter,y+20.0)<<BR>>Eq(mother,300.0)_Eq(lsp,y)_Eq(inter,x)<<BR>>Eq(mother,x)_Eq(lsp,y)_Eq(inter,150.0)||[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/figaux_04.png|Fig.(aux) 4]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/figaux_08a.png|Fig.(aux) 8a]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/figaux_08b.png|Fig.(aux) 8b]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/figaux_09.png|Fig.(aux) 9]]<<BR>>[[https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/figaux_06b.png|Fig.(aux) 6b]]||[[http://hepdata.cedar.ac.uk/view/ins1247462/d32|OBS]]<<BR>>[[http://hepdata.cedar.ac.uk/view/ins1247462/d37|OBS]]<<BR>>[[http://hepdata.cedar.ac.uk/view/ins1247462/d38|OBS]]<<BR>>[[http://hepdata.cedar.ac.uk/view/ins1247462/d39|OBS]]<<BR>>None||None<<BR>>None<<BR>>None<<BR>>None<<BR>>None||[[http://hepdata.cedar.ac.uk/view/ins1247462/d1|OBS]][[http://hepdata.cedar.ac.uk/view/ins1247462/d3|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d2|-]][[http://hepdata.cedar.ac.uk/view/ins1247462/d4|EXP]][[http://hepdata.cedar.ac.uk/view/ins1247462/d5|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d5|-]]<<BR>>[[http://hepdata.cedar.ac.uk/view/ins1247462/d19|OBS]][[http://hepdata.cedar.ac.uk/view/ins1247462/d21|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d20|-]][[http://hepdata.cedar.ac.uk/view/ins1247462/d22|EXP]][[http://hepdata.cedar.ac.uk/view/ins1247462/d24|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d23|-]]<<BR>>[[http://hepdata.cedar.ac.uk/view/ins1247462/d25|OBS]][[http://hepdata.cedar.ac.uk/view/ins1247462/d27|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d26|-]][[http://hepdata.cedar.ac.uk/view/ins1247462/d28|EXP]][[http://hepdata.cedar.ac.uk/view/ins1247462/d30|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d29|-]]<<BR>>[[http://hepdata.cedar.ac.uk/view/ins1247462/d7|OBS]][[http://hepdata.cedar.ac.uk/view/ins1247462/d9|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d8|-]][[http://hepdata.cedar.ac.uk/view/ins1247462/d10|EXP]][[http://hepdata.cedar.ac.uk/view/ins1247462/d12|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d11|-]]<<BR>>[[http://hepdata.cedar.ac.uk/view/ins1247462/d13|OBS]][[http://hepdata.cedar.ac.uk/view/ins1247462/d15|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d14|-]][[http://hepdata.cedar.ac.uk/view/ins1247462/d16|EXP]][[http://hepdata.cedar.ac.uk/view/ins1247462/d18|+]][[http://hepdata.cedar.ac.uk/view/ins1247462/d17|-]]||
+[Table not converted]
 
+CMS:
+~~~~
 
-=== CMS: ===
+[Table not converted]
 
-||'''publication/pas'''||'''txname'''||'''axes (plot information)'''||'''Figure'''||'''upper limits'''<<BR>>'''on production'''<<BR>>'''cross sections'''||'''efficiency<<BR>>maps'''||'''exclusion lines'''||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004|CMS-SUS-13-004]]||[[smsDictionary#T1bbbb|T1bbbb]]<<BR>>[[smsDictionary#T2tt|T2tt]]<<BR>>[[smsDictionary#T1tttt|T1tttt]]||Eq(mother,x)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(lsp,y)||[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/T1bbbbRazorXSEC.pdf|Figure 12]]<<BR>>[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/T1ttttRazorXSEC.pdf|Figure 13]]<<BR>>[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/T2ttRazorXSEC.pdf|Figure14]]||[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|OBS]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|EXP]]<<BR>>[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|OBS]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|EXP]]<<BR>>[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|OBS]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|EXP]]||None<<BR>>None<<BR>>None||[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|OBS]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|+]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|-]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|EXP]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|+]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|-]]<<BR>>[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|OBS]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|+]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|-]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|EXP]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|+]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|-]]<<BR>>[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|OBS]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|+]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|-]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|EXP]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|+]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/xsecUL_SMS_Razor.root|-]]||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007|CMS-SUS-13-007]]||[[smsDictionary#T1tttt|T1tttt]]<<BR>>[[smsDictionary#T5tttt|T5tttt]]<<BR>>[[smsDictionary#T5tttt|T5tttt]]||Eq(mother,x)_Eq(lsp,y)<<BR>>Eq(mother,1000.0)_Eq(inter0,x)_Eq(lsp,y)<<BR>>Eq(mother,x)_Eq(inter0,y)_Eq(lsp,50.0)||[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13007/combLimit_T1tttt_b.pdf|combLimit_T1tttt_b.pdf]]<<BR>>[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13007/combLimit_T1t1t_b.png|combLimit_T1t1t_b.pdf]]<<BR>>[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13007/combLimit_T5tttt_b.png|combLimit_T5tttt_b.pdf]]||[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13007/limits_model_A.txt|OBS]]<<BR>>[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13007/limits_model_B.txt|OBS]]<<BR>>[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13007/limits_model_C.txt|OBS]]||None<<BR>>None<<BR>>None||None<<BR>>None<<BR>>None||
-||[[https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011|CMS-SUS-14-011]]||[[smsDictionary#T4tbW|T4tbW]]||Eq(mother,x)_Eq(inter0,y-5.0)_Eq(lsp,y)+Eq(mother,x)_Eq(lsp,y)||[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS14011/T2tbHybridNew0Lp1Lp2LXSEC.pdf|Fig. 5]]||[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS14011/StopLimitsRazor2014.root|OBS]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS14011/StopLimitsRazor2014.root|EXP]]||None||[[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS14011/StopLimitsRazor2014.root|OBS]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS14011/StopLimitsRazor2014.root|EXP]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS14011/StopLimitsRazor2014.root|+]][[https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS14011/StopLimitsRazor2014.root|-]]||
+.. ############################################################################
+
+.. _ATLAS-CONF-2012-105: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/
+
+.. _T1tttt: ../smsDictionary#T1tttt
+
+.. _Fig. 3: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-105/fig_03.png
+
+.. _ATLAS-CONF-2012-166: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166/
+
+.. _T2tt: ../smsDictionary#T2tt
+
+.. _T6bbWW: ../smsDictionary#T6bbWW
+
+.. _Fig.(aux) 3: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//figaux_03.png
+
+.. _Fig.(aux) 4: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//figaux_04.png
+
+.. _Fig.(aux) 5: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2012-166//figaux_05.png
+
+.. _ATLAS-CONF-2013-001: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/
+
+.. _Fig.(aux) 7: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/figaux_07.png
+
+.. _Fig.(aux) 6: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-001/figaux_06.png
+
+.. _ATLAS-CONF-2013-024: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-024/
+
+.. _ATLAS-CONF-2013-007: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/
+
+.. _T6ttWW: ../smsDictionary#T6ttWW
+
+.. _T5tttt: ../smsDictionary#T5tttt
+
+.. _T1tbtb: ../smsDictionary#T1tbtb
+
+.. _T5WW: ../smsDictionary#T5WW
+
+.. _T8ChiSlep: ../smsDictionary#T8ChiSlep
+
+.. _T7ChiSlep: ../smsDictionary#T7ChiSlep
+
+.. _T7btbtWW: ../smsDictionary#T7btbtWW
+
+.. _Fig. 15a: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_15a.png
+
+.. _Fig. 15b: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_15b.png
+
+.. _Fig. 8a: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_08a.png
+
+.. _Fig. 9: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_09.png
+
+.. _Fig. 11: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_11.png
+
+.. _Fig. 13: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_13.png
+
+.. _Fig. 16: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_16.png
+
+.. _Fig. 14: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_14.png
+
+.. _Fig. 10: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-007/fig_10.png
+
+.. _ATLAS-CONF-2013-025: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025/
+
+.. _T6ZZtt: ../smsDictionary#T6ZZtt
+
+.. _Figure 10: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-025/figaux_10.png
+
+.. _ATLAS-CONF-2013-028: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/
+
+.. _TChiChipmStauL: ../smsDictionary#TChiChipmStauL
+
+.. _TChipChimStauSnu: ../smsDictionary#TChipChimStauSnu
+
+.. _Fig.(aux) 8a: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/figaux_08a.png
+
+.. _Fig.(aux) 9a: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-028/figaux_09a.png
+
+.. _ATLAS-CONF-2013-035: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/
+
+.. _TChiWZ: ../smsDictionary#TChiWZ
+
+.. _TChiChipmSlepL: ../smsDictionary#TChiChipmSlepL
+
+.. _Fig.(aux) 1b: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/figaux_01b.png
+
+.. _Fig.(aux) 1a: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/figaux_01a.png
+
+.. _OBS: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-035/figaux_01b_PRELIMINARY.data
+
+.. _ATLAS-CONF-2013-036: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/CONFNOTES/ATLAS-CONF-2013-036/
+
+.. _TChiChiSlepSlep: ../smsDictionary#TChiChiSlepSlep
+
+.. _None: ../None
+
+.. _ATLAS-SUSY-2013-05: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/
+
+.. _T2bb: ../smsDictionary#T2bb
+
+.. _Fig.(aux) 8b: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/figaux_08b.png
+
+.. _Fig.(aux) 9: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/figaux_09.png
+
+.. _Fig.(aux) 6b: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2013-05/figaux_06b.png
+
+.. _+: http://hepdata.cedar.ac.uk/view/ins1247462/d3
+
+.. _-: http://hepdata.cedar.ac.uk/view/ins1247462/d2
+
+.. _EXP: http://hepdata.cedar.ac.uk/view/ins1247462/d4
+
+.. _CMS-SUS-13-004: https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13004
+
+.. _T1bbbb: ../smsDictionary#T1bbbb
+
+.. _Figure 12: https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/T1bbbbRazorXSEC.pdf
+
+.. _Figure 13: https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/T1ttttRazorXSEC.pdf
+
+.. _Figure14: https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13004/T2ttRazorXSEC.pdf
+
+.. _CMS-SUS-13-007: https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS13007
+
+.. _combLimit_T1tttt_b.pdf: https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13007/combLimit_T1tttt_b.pdf
+
+.. _combLimit_T1t1t_b.pdf: https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13007/combLimit_T1t1t_b.png
+
+.. _combLimit_T5tttt_b.pdf: https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS13007/combLimit_T5tttt_b.png
+
+.. _CMS-SUS-14-011: https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsSUS14011
+
+.. _T4tbW: ../smsDictionary#T4tbW
+
+.. _Fig. 5: https://twiki.cern.ch/twiki/pub/CMSPublic/PhysicsResultsSUS14011/T2tbHybridNew0Lp1Lp2LXSEC.pdf
+

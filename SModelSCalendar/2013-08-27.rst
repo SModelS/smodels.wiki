@@ -1,3 +1,6 @@
+#format rst
+
 Andre talks in SUSY13 about muon g-2:
 
 http://susy2013.ictp.it/lecturenotes/02_Tuesday/SUSY_Phenomenology/Lessa.pdf
+

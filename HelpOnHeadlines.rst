@@ -1,50 +1,78 @@
+#format rst
 ## Please edit system and help pages ONLY in the master wiki!
 ## For more information, please see MoinMoin:MoinDev/Translation.
-##master-page:Unknown-Page
-##master-date:Unknown-Date
-#format wiki
+## master-page:Unknown-Page
+## master-date:Unknown-Date
 #language en
-#pragma section-numbers off
 
-== Section Headings ==
+Section Headings
+----------------
+
 You can create headings by starting and ending a line with up to five equal signs. The heading text is between those markers, separated by a single space.
 
-Headings can be automatically numbered, you can enable or disable this for each page (see `#pragma section-numbers` on HelpOnProcessingInstructions) and for the whole site (see `show_section_numbers` on HelpOnConfiguration).
+Headings can be automatically numbered, you can enable or disable this for each page (see ``#pragma section-numbers`` on HelpOnProcessingInstructions_) and for the whole site (see ``show_section_numbers`` on HelpOnConfiguration_).
 
-For more information on the possible markup, see HelpOnEditing. 
+For more information on the possible markup, see HelpOnEditing_. 
 
- /!\ Headings may not contain wiki markup.
+  |/!/| Headings may not contain wiki markup.
 
- /!\ You cannot indent headings.
+  |/!/| You cannot indent headings.
 
-=== Example ===
-{{{
-= Heading =
-== Subheading ==
-=== Level 3 ===
-==== Level 4 ====
-===== Level 5 =====
-}}} 
+Example
+~~~~~~~
 
-=== Display ===
-{{{#!wiki green
-= Heading =
-== Subheading ==
-=== Level 3 ===
-==== Level 4 ====
-===== Level 5 =====
-}}}
+::
 
-== section-numbers ==
+   = Heading =
+   == Subheading ==
+   === Level 3 ===
+   ==== Level 4 ====
+   ===== Level 5 =====
+
+
+
+Display
+~~~~~~~
+
+Heading
+=======
+
+Subheading
+----------
+
+Level 3
+~~~~~~~
+
+Level 4
+:::::::
+
+Level 5
+,,,,,,,
+
+section-numbers
+---------------
 
 Switches automatic numbering of section headers.
-{{{
-#pragma section-numbers off
-}}}
+
+::
+
+   #pragma section-numbers off
+
 off or 0 disable numbering, on or 1 enables numbering. The default mode is set by the show_section_numbers config option.
 
 When enabling numbering, its possible to use specific heading level:
-{{{
-#pragma section-numbers 2
-}}}
+
+::
+
+   #pragma section-numbers 2
+
 Only displays section numbers for headings of level 2 and up (similarly for 3 to 6).
+
+.. ############################################################################
+
+.. _HelpOnProcessingInstructions: ../HelpOnProcessingInstructions
+
+.. _HelpOnConfiguration: ../HelpOnConfiguration
+
+.. _HelpOnEditing: ../HelpOnEditing
+

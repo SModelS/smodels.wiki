@@ -1,3 +1,6 @@
+#format rst
+
 Ursula talked at the OePG / SPS annual meeting: 
 
-[[attachment:uschi_oepg2013.pdf]]
+`attachment:uschi_oepg2013.pdf`_uschi_oepg2013.pdf`attachment:None`_
+

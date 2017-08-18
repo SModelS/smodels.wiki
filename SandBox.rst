@@ -1,67 +1,161 @@
-#acl Known:read,write,revert All:read
+#format rst
 
+<strong class="highlight">.. raw:: html
 
-||<style="&quot;border:none; &quot;"> ||<100%  style="&quot;text-align:center;border:none; &quot; "> {{http://smodels.hephy.at/images/banner.png}} ||
+</strong>[Table not converted]
 
+A tool for interpreting simplified-model results from the LHC
+=============================================================
 
-= A tool for interpreting simplified-model results from the LHC =
 Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Wolfgang Magerl, Doris Proschofsky, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger
 
-------
-||||<style="&quot;color:#FF3333;font-weight:bold;border:none; &quot;">Tue Jan 24 2017: SModelS v1.1.0 is now available for download:||
-||<style="&quot;font-weight:bold;border:none; &quot;">[[http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0|smodels-v1.1.0.tgz]]||<style="&quot;border:none; &quot;">(includes the v1.1.0 Silvester 2016 database)||
-
-||<style="&quot;color:#FF3333;border:none; &quot;"> ''Additional tarball containing the converted fastlim database:'' <<BR>> [[http://smodels.hephy.at/cgi-bin/download.py?version=1.1-fastlim-1.0|smodels-v1.1-fastlim-1.0.tgz]]||
+-------------------------
 
 
- * A detailed documentation is available in the [[http://smodels.hephy.at/docs/v1.1.0/manual/build/html/|online Manual v1.1.0]]
- * You may also want to check the [[http://smodels.hephy.at/downloads/ReleaseNotes11|Release notes]] and [[http://smodels.hephy.at/downloads/KnownIssuesv11|Known Issues]]
- * For questions and comments, send an e-mail to: <<BR>> smodels-users@lists.oeaw.ac.at
- * To receive updates and announcements, subscribe to [[https://lists.oeaw.ac.at/mailman/listinfo/smodels-info|smodels-info]].
- * '''If you use SModelS-v1.1.0, please cite''' the SModelS v1.1 user manual ([[http://arxiv.org/abs/arXiv:1701.06586|arXiv:1701.06586]]), the original SModelS paper ([[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]]) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA. <<BR>>
- * If you use the Fastlim database, please cite Fastlim 1.0:  [[http://arxiv.org/abs/arXiv:1402.40492|arXiv:1402.40492]] , EPJC74 (2014) 11.
+
+<strong class="highlight">.. raw:: html
+
+</strong>[Table not converted]
+
+<strong class="highlight">.. raw:: html
+
+</strong>[Table not converted]
+
+* A detailed documentation is available in the `online Manual v1.1.0`_
+
+* You may also want to check the `Release notes`_ and `Known Issues`_
+
+* For questions and comments, send an e-mail to:
+   `smodels-users@lists.oeaw.ac.at`_
+
+* To receive updates and announcements, subscribe to smodels-info_.
+
+* **If you use SModelS-v1.1.0, please cite** the SModelS v1.1 user manual (`arXiv:1701.06586`_), the original SModelS paper (`arXiv:1312.4175`_) as well as the tools used by the code: Pythia6.4, NLL-fast and PySLHA.
 
 
-For convenience a .bib file is provided with the code containing all relevant references. <<BR>>
-Likewise, a .bib file is provided in the database folder with references to all the ATLAS and CMS analyses used.
+* If you use the Fastlim database, please cite Fastlim 1.0:  `arXiv:1402.40492`_ , EPJC74 (2014) 11.
 
-------
-== Introduction ==
-SModelS is based on a general procedure to decompose Beyond the Standard Model (BSM) collider signatures presenting a Z,,2,, symmetry into Simplified Model Spectrum (SMS) topologies. Our method provides a way to cast BSM predictions for the LHC in a model independent framework,  which can be directly confronted with the relevant experimental constraints.  Our concrete implementation currently focusses on supersymmetry searches with missing energy, for which a large variety of SMS results from ATLAS and CMS are available. The main ingredients are
+For convenience a .bib file is provided with the code containing all relevant references.
+ Likewise, a .bib file is provided in the database folder with references to all the ATLAS and CMS analyses used.
 
- * the decomposition of the BSM spectrum into SMS topologies
- * a database of experimental SMS results
- * the interface between decomposition and results database (to check limits)<<BR>><<BR>> {{http://smodels.hephy.at/smodelsweb/scheme.png|SModelS working scheme|width="680"}}
+-------------------------
 
-== SModelS-v1.1.0 reference ==
- * '''SModelS v1.1 user manual''' <<BR>> Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger <<BR>>[[http://arxiv.org/abs/arXiv:1701.06586|arXiv:1701.06586]]
 
-== Original SModelS paper ==
- * '''SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry''' <<BR>> Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa,  Wolfgang Magerl, Doris Proschofsky, Wolfgang Waltenberger <<BR>> [[http://arxiv.org/abs/arXiv:1312.4175|arXiv:1312.4175]][[http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5|EPJC May 2014, 74:2868]]
 
-== SMS dictionary ==
-An SMS dictionary explaining the Tx names used by SModelS can be found at [[http://smodels.hephy.at/wiki/SmsDictionary|SMS Dictionary]]
+Introduction
+------------
 
-== List Of Analyses ==
-  * A list of analyses contained in SModelS-v1.1.0 database can be found at [[http://smodels.hephy.at/wiki/ListOfAnalysesv11|List of Analyses]]
-  * A list of analyses including superseded results can be found at [[http://smodels.hephy.at/wiki/ListOfAnalysesWithSuperseded|List of Analyses with Superseded]]
-  * The validation results for all analyses can be found at [[http://smodels.hephy.at/wiki/Validationv11|Validation]]
+SModelS is based on a general procedure to decompose Beyond the Standard Model (BSM) collider signatures presenting a Z:subscript:`2` symmetry into Simplified Model Spectrum (SMS) topologies. Our method provides a way to cast BSM predictions for the LHC in a model independent framework,  which can be directly confronted with the relevant experimental constraints.  Our concrete implementation currently focusses on supersymmetry searches with missing energy, for which a large variety of SMS results from ATLAS and CMS are available. The main ingredients are
 
-------
-== Code releases ==
-For previous code releases, see [[PreviousCodeReleases|Download]].
+* the decomposition of the BSM spectrum into SMS topologies
 
-== Database updates ==
-None right now, current release ({{{v1.1.0}}}) is included in the latest version.
-See the  [[http://smodels.hephy.at/downloads/ReleaseNotes11|release notes]].
+* a database of experimental SMS results
 
-== Publications and Talks ==
-See the [[SmodelsTalks|publications and talks]] page
+* the interface between decomposition and results database (to check limits)
 
-== SMS wishlist ==
-A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see [[http://phystev.in2p3.fr/wiki/2013:groups:np:susysms|this page]].
+   |SModelS working scheme|
 
-== For developers (internal) ==
-Developers please visit the DevelopersPage.
+SModelS-v1.1.0 reference
+------------------------
 
-||<style="border:none;">{{http://micheldesvignes38.free.fr/ITSarchitep/logos/logoLPSC.jpg||width="180pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/smodelsweb/logo_en.png||width="300pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/images/CCNH-logo.jpg||width="250pt",align="top"}}||||<style="border:none;">{{http://smodels.hephy.at/smodelsweb/unihh_logo.png||width="250pt",align="top"}}||
+* **SModelS v1.1 user manual**
+   Federico Ambrogi, Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa, Veronika Magerl, Jory Sonneveld, Michael Traub, Wolfgang Waltenberger
+  `arXiv:1701.06586`_
+
+Original SModelS paper
+----------------------
+
+* **SModelS: a tool for interpreting simplified-model results from the LHC and its application to supersymmetry**
+   Sabine Kraml, Suchita Kulkarni, Ursula Laa, Andre Lessa,  Wolfgang Magerl, Doris Proschofsky, Wolfgang Waltenberger
+   `arXiv:1312.4175`_`EPJC May 2014, 74:2868`_
+
+SMS dictionary
+--------------
+
+An SMS dictionary explaining the Tx names used by SModelS can be found at `SMS Dictionary`_
+
+List Of Analyses
+----------------
+
+* A list of analyses contained in SModelS-v1.1.0 database can be found at `List of Analyses`_
+
+* A list of analyses including superseded results can be found at `List of Analyses with Superseded`_
+
+* The validation results for all analyses can be found at Validation_
+
+-------------------------
+
+
+
+Code releases
+-------------
+
+For previous code releases, see Download_.
+
+Database updates
+----------------
+
+None right now, current release (``v1.1.0``) is included in the latest version. See the  `release notes`_.
+
+Publications and Talks
+----------------------
+
+See the `publications and talks`_ page
+
+SMS wishlist
+------------
+
+A wishlist regarding the presentation of SMS results was worked out at the 2013 Les Houches workshop, see `this page`_.
+
+For developers (internal)
+-------------------------
+
+Developers please visit the DevelopersPage_.
+
+<strong class="highlight">.. raw:: html
+
+</strong>[Table not converted]
+
+.. ############################################################################
+
+.. _smodels-v1.1.0.tgz: http://smodels.hephy.at/cgi-bin/download.py?version=1.1.0
+
+.. _smodels-v1.1-fastlim-1.0.tgz: http://smodels.hephy.at/cgi-bin/download.py?version=1.1-fastlim-1.0
+
+.. _online Manual v1.1.0: http://smodels.hephy.at/docs/v1.1.0/manual/build/html/
+
+.. _Release notes:
+.. _release notes: http://smodels.hephy.at/downloads/ReleaseNotes11
+
+.. _Known Issues: http://smodels.hephy.at/downloads/KnownIssuesv11
+
+.. _smodels-users@lists.oeaw.ac.at: mailto:smodels-users@lists.oeaw.ac.at
+
+.. _smodels-info: https://lists.oeaw.ac.at/mailman/listinfo/smodels-info
+
+.. _`arXiv:1701.06586`: http://arxiv.org/abs/arXiv:1701.06586
+
+.. _`arXiv:1312.4175`: http://arxiv.org/abs/arXiv:1312.4175
+
+.. _`arXiv:1402.40492`: http://arxiv.org/abs/arXiv:1402.40492
+
+.. _`EPJC May 2014, 74:2868`: http://link.springer.com/article/10.1140/epjc/s10052-014-2868-5
+
+.. _SMS Dictionary: http://smodels.hephy.at/wiki/SmsDictionary
+
+.. _List of Analyses: http://smodels.hephy.at/wiki/ListOfAnalysesv11
+
+.. _List of Analyses with Superseded: http://smodels.hephy.at/wiki/ListOfAnalysesWithSuperseded
+
+.. _Validation: http://smodels.hephy.at/wiki/Validationv11
+
+.. _Download: ../PreviousCodeReleases
+
+.. _publications and talks: ../SmodelsTalks
+
+.. _this page: http://phystev.in2p3.fr/wiki/2013:groups:np:susysms
+
+.. _DevelopersPage: ../DevelopersPage
+
+.. |SModelS working scheme| image:: http://smodels.hephy.at/smodelsweb/scheme.png
+

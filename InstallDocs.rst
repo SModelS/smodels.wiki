@@ -1,32 +1,60 @@
+#format rst
 ## Please edit system and help pages ONLY in the master wiki!
 ## For more information, please see MoinMoin:MoinDev/Translation.
 ## DO NOT TRANSLATE THIS PAGE / SUBPAGES OF THIS PAGE.
-##master-page:Unknown-Page
-##master-date:Unknown-Date
+## master-page:Unknown-Page
+## master-date:Unknown-Date
 #acl -All:write Default
-#format wiki
 #language en
-#pragma section-numbers off
 
-= About MoinMoin =
-!MoinMoin is a full-featured wiki engine.
+About MoinMoin
+==============
 
-For a more detailed description, please see the [[http://moinmo.in/|MoinMoin Homepage]] and the [[http://moinmo.in/HowTo|HowTos]].
+MoinMoin is a full-featured wiki engine.
+
+For a more detailed description, please see the `MoinMoin Homepage`_ and the HowTos_.
 
 Skip to:
- * [[#requirements|Installation Requirements]]
- * [[#quick|Quick Installation (easy, no admin knowledge required)]]
- * [[#server|Server Installation (admin knowledge required)]]
 
-----
+* `Installation Requirements`_
 
-<<Anchor(requirements)>>
-<<Include(/Requirements)>>
-----
+* `Quick Installation (easy, no admin knowledge required)`_
 
-<<Anchor(quick)>>
-<<Include(/QuickInstall)>>
-----
+* `Server Installation (admin knowledge required)`_
 
-<<Anchor(server)>>
-<<Include(/ServerInstall)>>
+-------------------------
+
+
+
+.. _requirements:
+
+ `[[Include(/Requirements)]]`_
+
+-------------------------
+
+
+
+.. _quick:
+
+ `[[Include(/QuickInstall)]]`_
+
+-------------------------
+
+
+
+.. _server:
+
+ `[[Include(/ServerInstall)]]`_
+
+.. ############################################################################
+
+.. _MoinMoin Homepage: http://moinmo.in/
+
+.. _HowTos: http://moinmo.in/HowTo
+
+.. _Installation Requirements: InstallDocs#requirements
+
+.. _Quick Installation (easy, no admin knowledge required): InstallDocs#quick
+
+.. _Server Installation (admin knowledge required): InstallDocs#server
+

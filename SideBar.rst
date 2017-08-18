@@ -1,12 +1,31 @@
-== Menu ==
- * [[SModelS|Home]]
+#format rst
 
- * [[PreviousCodeReleases|Download]]
+Menu
+----
 
- * [[http://smodels.hephy.at/docs/v1.1.1/manual/build/html/|Documentation]]
+* Home_
 
- * [[SmsDictionary|SMS Dictionary]]
+* Download_
 
- * [[ListOfAnalysesv11|List of Analyses]]
+* Documentation_
 
- * [[Validationv111|Validation]]
+* `SMS Dictionary`_
+
+* `List of Analyses`_
+
+* Validation_
+
+.. ############################################################################
+
+.. _Home: ../SModelS
+
+.. _Download: ../PreviousCodeReleases
+
+.. _Documentation: http://smodels.hephy.at/docs/v1.1.1/manual/build/html/
+
+.. _SMS Dictionary: ../SmsDictionary
+
+.. _List of Analyses: ../ListOfAnalysesv11
+
+.. _Validation: ../Validationv111
+

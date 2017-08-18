@@ -1,4 +1,2 @@
-#acl +DeveloperGroup:read,write,revert -All:write,read Default
-<<LockedPage()>>
+#format rst
 
-This is a wrong validation page, validation for smodels V11 is at Validationv11
