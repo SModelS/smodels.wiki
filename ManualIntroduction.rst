@@ -1,3 +1,7 @@
-<<ManualPage()>>
+#format rst
 
-= Introduction to SModelS =
+`[[ManualPage()]]`_
+
+Introduction to SModelS
+=======================
+
