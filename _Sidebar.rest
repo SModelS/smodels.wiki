@@ -15,14 +15,14 @@ Menu
 
 .. ############################################################################
 
-.. _Home: ../SModelS
+.. _Home: ./SModelS
 
-.. _Download: ../PreviousCodeReleases
+.. _Download: ./PreviousCodeReleases
 
 .. _Documentation: http://smodels.hephy.at/docs/v1.1.1/manual/build/html/
 
-.. _SMS Dictionary: ../SmsDictionary
+.. _SMS Dictionary: ./SmsDictionary
 
-.. _List of Analyses: ../ListOfAnalysesv11
+.. _List of Analyses: ./ListOfAnalysesv11
 
-.. _Validation: ../Validationv111
+.. _Validation: ./Validationv111
