@@ -1,153 +1,204 @@
+#format rst
 ## Please edit system and help pages ONLY in the master wiki!
 ## For more information, please see MoinMoin:MoinDev/Translation.
-##master-page:Unknown-Page
-##master-date:Unknown-Date
-#format wiki
-#language en
-== Table Markup ==
-To create a table, you start and end a line using the table marker "{{{||}}}". Between those start and end markers, you can create any number of cells by separating them with "{{{||}}}". To get a centered cell that spans several columns, you start that cell with more than one cell marker. Adjacent lines of the same indent level containing table markup are combined into one table.
+## master-page:Unknown-Page
+## master-date:Unknown-Date
 
-For more information on the possible markup, see HelpOnEditing.
+Table Markup
+------------
 
-=== Table Attributes ===
+To create a table, you start and end a line using the table marker "``||``". Between those start and end markers, you can create any number of cells by separating them with "``||``". To get a centered cell that spans several columns, you start that cell with more than one cell marker. Adjacent lines of the same indent level containing table markup are combined into one table.
 
-Apart from the option to repeat cell markers to get columns spanning several other columns, you can directly set many HTML table attributes. Any attributes have to be placed between angle brackets {{{<...>}}} directly after the cell marker.
+For more information on the possible markup, see HelpOnEditing_.
+
+Table Attributes
+~~~~~~~~~~~~~~~~
+
+Apart from the option to repeat cell markers to get columns spanning several other columns, you can directly set many HTML table attributes. Any attributes have to be placed between angle brackets ``<...>`` directly after the cell marker.
 
 The wiki-like markup has the following options:
- * {{{<-2>}}}: colspan
- * {{{<|2>}}}: rowspan
 
- * {{{<style="...">}}} will put that style info into cell (td) html
- * {{{<rowstyle="...">}}} will put that style info into row (tr) html
- * {{{<tablestyle="...">}}} will put that style info into table (table) html
+* ``<-2>``: colspan
 
- * {{{<class="...">}}} will put that CSS class into cell (td) html
- * {{{<rowclass="...">}}} will put that CSS class into row (tr) html
- * {{{<tableclass="...">}}} will put that class into table (table) html
- * {{{<id="...">}}} will put that CSS id into cell (td) html
+* ``<|2>``: rowspan
 
-The style stuff is ''all you need'' for styling your tables. Just use CSS formatted style there and it will be inlined in the generated HTML tag. Alternatively, the admin and the user (the admin in the theme file, the user via user preferences can extend moin's CSS by his own definitions, so users can refer to them using class or id. You can use several options at the same time by writing them one after the other within the same angle brackets (e.g. {{{<tablestyle="..." rowstyle="...">}}} on the first cell, to set both the table-wide style and the first-row style).
+* ``<style="...">`` will put that style info into cell (td) html
 
-We still support the old table markup, but generate the effect by appending additional values to the `style` parameter:
- * {{{<50%>}}}: cell width (will append `width: 50%;` to style)
- * {{{<width="50%">}}}: does the same
- * {{{<tablewidth="100%">}}}: set table width to 100% (only valid in first table row)
+* ``<rowstyle="...">`` will put that style info into row (tr) html
 
- * {{{<(>}}}: left aligned (will append `text-align: left;` to style)
- * {{{<:>}}}: centered (will append `text-align: center;` to style)
- * {{{<)>}}}: right aligned (will append `text-align: right;` to style)
- * {{{<^>}}}: aligned to top (will append `vertical-align: top;` to style)
- * {{{<v>}}}: aligned to bottom (will append `vertical-align: bottom;` to style)
+* ``<tablestyle="...">`` will put that style info into table (table) html
 
- * {{{<#XXXXXX>}}}: background color (will append `background-color: #XXXXXX;` to style)
- * {{{<bgcolor="#XXXXXX">}}} does the same
- * {{{<rowbgcolor="#XXXXXX">}}} set row background color (only valid in first cell)
- * {{{<tablebgcolor="#XXXXXX">}}} set table background color
+* ``<class="...">`` will put that CSS class into cell (td) html
 
-If you use several conflicting options like {{{<(:)>}}}, the last option wins. There is no explicit option for vertical centering (''middle''), since that is always the default.
+* ``<rowclass="...">`` will put that CSS class into row (tr) html
 
-=== Examples ===
+* ``<tableclass="...">`` will put that class into table (table) html
 
-==== General table layout and HTML like options ====
-{{{
-New Style:
-||||||<tablestyle="width: 80%">'''Heading'''||
-||cell 1||cell2||cell 3||
-||<rowspan=2> spanning rows||||<style="background-color: #E0E0FF;"> spanning 2 columns||
-||<rowstyle="background-color: #FFFFE0;">cell2||cell 3||
+* ``<id="...">`` will put that CSS id into cell (td) html
 
-Old Style:
-||||||<tablewidth="80%">'''Heading'''||
-||cell 1||cell2||cell 3||
-||<rowspan=2> spanning rows||||<bgcolor="#E0E0FF"> spanning 2 columns||
-||<rowbgcolor="#FFFFE0">cell2||cell 3||
-}}}
+The style stuff is *all you need* for styling your tables. Just use CSS formatted style there and it will be inlined in the generated HTML tag. Alternatively, the admin and the user (the admin in the theme file, the user via user preferences can extend moin's CSS by his own definitions, so users can refer to them using class or id. You can use several options at the same time by writing them one after the other within the same angle brackets (e.g. ``<tablestyle="..." rowstyle="...">`` on the first cell, to set both the table-wide style and the first-row style).
 
-||||||<tablestyle="width: 80%">'''Heading'''||
-||cell 1||cell2||cell 3||
-||<rowspan=2> spanning rows||||<style="background-color: #E0E0FF;"> spanning 2 columns||
-||<rowstyle="background-color: #FFFFE0;">cell2||cell 3||
+We still support the old table markup, but generate the effect by appending additional values to the ``style`` parameter:
 
+* ``<50%>``: cell width (will append ``width: 50%;`` to style)
 
+* ``<width="50%">``: does the same
 
-====  Cell width ====
-{{{
-New Style
-|| narrow ||<style="width: 99%; text-align: center;"> wide ||
+* ``<tablewidth="100%">``: set table width to 100% (only valid in first table row)
 
-Old Style
-|| narrow ||<:99%> wide ||
-}}}
+* ``<(>``: left aligned (will append ``text-align: left;`` to style)
 
-|| narrow ||<style="width: 99%; text-align: center;"> wide ||
+* ``<:>``: centered (will append ``text-align: center;`` to style)
 
+* ``<)>``: right aligned (will append ``text-align: right;`` to style)
 
-====  Spanning rows and columns ====
-{{{
-||<|2> 2 rows || row 1 ||
-|| row 2 ||
-||<-2> row 3 over 2 columns ||
-}}}
+* ``<^>``: aligned to top (will append ``vertical-align: top;`` to style)
 
-||<|2> 2 rows || row 1 ||
-|| row 2 ||
-||<-2> row 3 over 2 columns ||
+* ``<v>``: aligned to bottom (will append ``vertical-align: bottom;`` to style)
 
-====  Alignment ====
-{{{
-||<style="text-align: left;">left ||<style="vertical-align: top; text-align: center;"|3> top ||<style="vertical-align: bottom;"|3> bottom ||
-||<style="text-align: center;"> centered ||
-||<style="text-align: right;"> right ||
+* ``<#XXXXXX>``: background color (will append ``background-color: #XXXXXX;`` to style)
 
-old style:
-||<(> left ||<^|3> top ||<v|3> bottom ||
-||<:> centered ||
-||<)> right ||
-}}}
+* ``<bgcolor="#XXXXXX">`` does the same
 
-||<style="text-align: left;">left ||<style="vertical-align: top; text-align: center;"|3> top ||<style="vertical-align: bottom;"|3> bottom ||
-||<style="text-align: center;"> centered ||
-||<style="text-align: right;"> right ||
+* ``<rowbgcolor="#XXXXXX">`` set row background color (only valid in first cell)
 
+* ``<tablebgcolor="#XXXXXX">`` set table background color
 
-====  Fonts ====
-{{{
-|| normal ||<style="font-weight: bold;"> bold ||<style="color: #FF0000;"> red ||<style="color: #FF0000; font-weight: bold;"> boldred ||
-}}}
+If you use several conflicting options like ``<(:)>``, the last option wins. There is no explicit option for vertical centering (*middle*), since that is always the default.
 
-|| normal ||<style="font-weight: bold;"> bold ||<style="color: #FF0000;"> red ||<style="color: #FF0000; font-weight: bold;"> boldred ||
+Examples
+~~~~~~~~
 
+General table layout and HTML like options
+::::::::::::::::::::::::::::::::::::::::::
 
-====  Colors ====
-{{{
-New style
-||<style="background-color: red;"> red ||<style="background-color: green;"> green ||<style="background-color: blue;"> blue ||
-old Style
-||<#FF8080> red ||<#80FF80> green ||<#8080FF> blue ||
-}}}
-||<style="background-color: red;"> red ||<style="background-color: green;"> green ||<style="background-color: blue;"> blue ||
+::
 
+   New Style:
+   ||||||<tablestyle="width: 80%">'''Heading'''||
+   ||cell 1||cell2||cell 3||
+   ||<rowspan=2> spanning rows||||<style="background-color: #E0E0FF;"> spanning 2 columns||
+   ||<rowstyle="background-color: #FFFFE0;">cell2||cell 3||
 
-==== Line breaks within cells ====
-{{{
-|| line 1<<BR>>line 2||
-}}}
-|| line 1<<BR>>line 2||
+   Old Style:
+   ||||||<tablewidth="80%">'''Heading'''||
+   ||cell 1||cell2||cell 3||
+   ||<rowspan=2> spanning rows||||<bgcolor="#E0E0FF"> spanning 2 columns||
+   ||<rowbgcolor="#FFFFE0">cell2||cell 3||
 
+<strong class="highlight">.. raw:: html
 
-==== No border style ====
-{{{
-||<style="border:none;"> line 1||
-||<style="border:none;"> line 2||
-}}}
+</strong>[Table not converted]
 
-||<style="border:none;"> line 1||
-||<style="border:none;"> line 2||
+Cell width
+::::::::::
 
-=== Insert Table Data from other sources ===
- * comma separated values: see [[HelpOnParsers#csvparser]]
- * include wiki pages: see [[HelpOnMacros/Include|Include]]
+::
 
-=== Bulleted lists and other complex content within cells ===
-{{attachment:MiniPage.png}}
- * see [[MoinMoin:MacroMarket/MiniPage|MiniPage macro]]
+   New Style
+   || narrow ||<style="width: 99%; text-align: center;"> wide ||
+
+   Old Style
+   || narrow ||<:99%> wide ||
+
+[Table not converted]
+
+Spanning rows and columns
+:::::::::::::::::::::::::
+
+::
+
+   ||<|2> 2 rows || row 1 ||
+   || row 2 ||
+   ||<-2> row 3 over 2 columns ||
+
+<strong class="highlight">.. raw:: html
+
+</strong>[Table not converted]
+
+Alignment
+:::::::::
+
+::
+
+   ||<style="text-align: left;">left ||<style="vertical-align: top; text-align: center;"|3> top ||<style="vertical-align: bottom;"|3> bottom ||
+   ||<style="text-align: center;"> centered ||
+   ||<style="text-align: right;"> right ||
+
+   old style:
+   ||<(> left ||<^|3> top ||<v|3> bottom ||
+   ||<:> centered ||
+   ||<)> right ||
+
+<strong class="highlight">.. raw:: html
+
+</strong>[Table not converted]
+
+Fonts
+:::::
+
+::
+
+   || normal ||<style="font-weight: bold;"> bold ||<style="color: #FF0000;"> red ||<style="color: #FF0000; font-weight: bold;"> boldred ||
+
+[Table not converted]
+
+Colors
+::::::
+
+::
+
+   New style
+   ||<style="background-color: red;"> red ||<style="background-color: green;"> green ||<style="background-color: blue;"> blue ||
+   old Style
+   ||<#FF8080> red ||<#80FF80> green ||<#8080FF> blue ||
+
+<strong class="highlight">.. raw:: html
+
+</strong>[Table not converted]
+
+Line breaks within cells
+::::::::::::::::::::::::
+
+::
+
+   || line 1<<BR>>line 2||
+
+[Table not converted]
+
+No border style
+:::::::::::::::
+
+::
+
+   ||<style="border:none;"> line 1||
+   ||<style="border:none;"> line 2||
+
+<strong class="highlight">.. raw:: html
+
+</strong>[Table not converted]
+
+Insert Table Data from other sources
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* comma separated values: see `HelpOnParsers#csvparser`_
+
+* include wiki pages: see Include_
+
+Bulleted lists and other complex content within cells
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+`attachment:MiniPage.png`_
+
+* see `MiniPage macro`_
+
+.. ############################################################################
+
+.. _HelpOnEditing: ../HelpOnEditing
+
+.. _HelpOnParsers#csvparser: ../HelpOnParsers#csvparser
+
+.. _Include: ../HelpOnMacros/Include
+
+.. _MiniPage macro: ../wiki:MoinMoin:MacroMarket/MiniPage
+
