@@ -1,11 +1,3 @@
 
-.. image:: attachments_dir/SModelS/banner.png
-
-A tool for interpreting simplified-model results from the LHC
-=============================================================
- 
-**Access the SModelS** `wiki`_
-.. ############################################################################
-
-.. _wiki: http://smodels.hephy.at/
+*The SModelS wiki can be found at* `http://smodels.hephy.at/ <http://smodels.hephy.at/>`_
 
