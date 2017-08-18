@@ -15,7 +15,7 @@ Menu
 
 .. ############################################################################
 
-.. _Home: ./SModelS
+.. _Home: ./Home
 
 .. _Download: ./PreviousCodeReleases
 
