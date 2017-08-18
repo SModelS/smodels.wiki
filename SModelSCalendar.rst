@@ -1,1 +1,4 @@
-<<MonthCalendar(SModelSCalendar)>>
+#format rst
+
+`[[MonthCalendar(SModelSCalendar)]]`_
+
