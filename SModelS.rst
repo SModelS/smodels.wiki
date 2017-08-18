@@ -1,8 +1,6 @@
 #format rst
 
-<strong class="highlight">.. raw:: html
-
-</strong>[Table not converted]
+.. image:: attachments/SModelS/banner.png
 
 A tool for interpreting simplified-model results from the LHC
 =============================================================
