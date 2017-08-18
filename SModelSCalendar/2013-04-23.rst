@@ -1,4 +1,0 @@
-#format rst
-
-Ursula presented our strategy in the Viennese CMS analysis group meeting.  `attachment:pres23_04.pdf`_pres23_04.pdf`attachment:None`_ `attachment:pres23_04.odp`_pres23_04.odp`attachment:None`_
-

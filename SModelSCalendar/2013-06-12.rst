@@ -1,4 +1,0 @@
-#format rst
-
-Les Houches Session II starts: http://phystev.in2p3.fr/Houches2013/
-

@@ -1,4 +1,0 @@
-#format rst
-
-Michael Kraemer kommt vielleicht nach Wien.
-

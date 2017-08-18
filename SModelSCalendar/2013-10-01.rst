@@ -1,4 +1,0 @@
-#format rst
-
-CMS-internal group in the SUSY group: `attachment:susypag.pdf`_susypag.pdf`attachment:None`_
-
