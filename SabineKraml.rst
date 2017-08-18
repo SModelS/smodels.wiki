@@ -1,2 +1,6 @@
- * Name: Sabine Kraml
- * Position: Big boss
+#format rst
+
+* Name: Sabine Kraml
+
+* Position: Big boss
+
