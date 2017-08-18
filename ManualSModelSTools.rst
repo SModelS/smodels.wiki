@@ -1,5 +1,11 @@
-== tools for SModelS ==
+#format rst
 
- * smodels-tools
- * walkding
- * ...
+tools for SModelS
+-----------------
+
+* smodels-tools
+
+* walkding
+
+* ...
+
