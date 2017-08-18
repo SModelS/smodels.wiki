@@ -1,7 +1,6 @@
-#acl +DeveloperGroup:read,write,revert +All:write,read Default
+#format rst
 
 Describe WikiSandBox here.
 
-This page is to try things out
-change this!
-hihi
+This page is to try things out change this! hihi
+
