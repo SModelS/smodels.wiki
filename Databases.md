@@ -1,4 +1,4 @@
-# Public databases =
+# Public databases
 
 This page lists all databases that are accessible via http://smodels.hephy.at/database/XXX, where XXX is the database name:
 
