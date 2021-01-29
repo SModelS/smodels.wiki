@@ -1,3 +1,10 @@
 
 *The SModelS wiki can be found at* `https://smodels.github.io/ <https://smodels.github.io/>`_
 
+Todo for next SModelS version (2.0.1 or 2.1.0):
+
+ * modelTester mode that returns all datasets
+ * validation mode that writes out next-to-best SRs
+ * combination that runs with missing txname files
+
+
