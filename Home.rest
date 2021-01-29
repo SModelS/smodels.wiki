@@ -6,5 +6,6 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
  * modelTester mode that returns all datasets
  * validation mode that writes out next-to-best SRs
  * combination that runs with missing txname files
-
+ * overhaul interactive plotting
+ * add new xsec computers
 
