@@ -8,10 +8,11 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
  * combination that runs with missing txname files
  * add new xsec computers
 
-StudentProjects
+Student Projects
 
  * Numerical maximization of "heterogeneous" joint likelihoods
  * Aggregation algorithms
-  * Set small correlations to zeroes, do we gain in CPU performance?
-  * try different types of distance measures (min, max, mean) between sets of SRs
-  * think about using Fisher information for aggregation
+
+   * Set small correlations to zeroes, do we gain in CPU performance?
+   * try different types of distance measures (min, max, mean) between sets of SRs
+   * think about using Fisher information for aggregation
