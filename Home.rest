@@ -6,6 +6,12 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
  * modelTester mode that returns all datasets
  * validation mode that writes out next-to-best SRs
  * combination that runs with missing txname files
- * overhaul interactive plotting
  * add new xsec computers
 
+StudentProjects
+
+ * Numerical maximization of "heterogeneous" joint likelihoods
+ * Aggregation algorithms
+  * Set small correlations to zeroes, do we gain in CPU performance?
+  * try different types of distance measures (min, max, mean) between sets of SRs
+  * think about using Fisher information for aggregation
