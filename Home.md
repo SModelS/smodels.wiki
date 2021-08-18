@@ -22,7 +22,9 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
  
    * Get likelihoods from individual analyses as function of signal strength
 
-     * How to build a combined likelihood function to be accessed after theory predictions? 
+     * how to build a combined likelihood function to be accessed after theory predictions? 
+
+     * introduce likelihood object
 
    * Numerical maximization of "heterogeneous" joint likelihoods
    
