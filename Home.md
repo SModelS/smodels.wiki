@@ -30,6 +30,8 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
    
    * Copula functions may be used to model correlations between analyses
 
+   * Generalize statistical procedure to deal with multiple signal strengths
+
  * **Aggregation algorithms**
 
    * Set small correlations to zero:
