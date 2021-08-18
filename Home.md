@@ -18,7 +18,9 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
 
  * **IDM scenario** : add EMs for TChiZ topology from EW SUSY (chargino, neutralino, slepton) and Higgs->inv analyses; can we cover the low mass region with prompt decays?
  
- * Numerical maximization of "heterogeneous" **joint likelihoods**
+ * **Implement joint likelihoods** in SModelS (add feature for analyses correlation matrix)
+ 
+   * Numerical maximization of "heterogeneous" joint likelihoods
    
    * Copula functions may be used to model correlations between analyses
 
