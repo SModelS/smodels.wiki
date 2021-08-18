@@ -14,6 +14,8 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
 
    * to what extent can we improve coverage [of mixed scenarios] by combining likelihoods from different analyses?
 
+   * need EMs for all the leading EW searches --> recasting 
+
  * **IDM scenario** : add EMs for TChiZ topology from EW SUSY (chargino, neutralino, slepton) and Higgs->inv analyses; can we cover the low mass region with prompt decays?
  
  * Numerical maximization of "heterogeneous" **joint likelihoods**
