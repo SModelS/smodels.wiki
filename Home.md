@@ -20,8 +20,11 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
  
  * **Implement joint likelihoods** in SModelS (add feature for analyses correlation matrix)
  
-   * Numerical maximization of "heterogeneous" joint likelihoods
+   * Get likelihoods from individual analyses as function of signal strength
+
      * How to build a combined likelihood function to be accessed after theory predictions? 
+
+   * Numerical maximization of "heterogeneous" joint likelihoods
    
    * Copula functions may be used to model correlations between analyses
 
