@@ -16,6 +16,11 @@ Student Projects
 
  * Aggregation algorithms
 
-   * Set small correlations to zeroes, do we gain in CPU performance?
+   * Set small correlations to zero:
+
+     1. do we gain in CPU performance? 
+
+     2. up to what size may one neglect correlations before loosing in precision?
+
    * try different types of distance measures (min, max, mean) between sets of SRs
    * think about using Fisher information for aggregation
