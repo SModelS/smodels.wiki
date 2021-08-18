@@ -8,13 +8,19 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
  * combination that runs with missing txname files
  * add new xsec computers
 
-Student Projects
+### Student Projects
 
- * Numerical maximization of "heterogeneous" joint likelihoods
+ * **MSSM EW-ino scan**
+
+   * to what extent can we improve coverage [of mixed scenarios] by combining likelihoods from different analyses?
+
+ * **IDM scenario** : add EMs for TChiZ topology from EW SUSY (chargino, neutralino, slepton) and Higgs->inv analyses; can we cover the low mass region with prompt decays?
+ 
+ * Numerical maximization of "heterogeneous" **joint likelihoods**
    
    * Copula functions may be used to model correlations between analyses
 
- * Aggregation algorithms
+ * **Aggregation algorithms**
 
    * Set small correlations to zero:
 
@@ -22,5 +28,7 @@ Student Projects
 
      2. up to what size may one neglect correlations before loosing in precision?
 
+     3. try to split off SRs with small correlations from large covariance matrix to get a smaller cov.M times product of approx. uncorrelated likelihoods
+ 
    * try different types of distance measures (min, max, mean) between sets of SRs
    * think about using Fisher information for aggregation
