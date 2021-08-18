@@ -17,6 +17,10 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
    * need EMs for all the leading EW searches --> recasting 
 
  * **IDM scenario** : add EMs for TChiZ topology from EW SUSY (chargino, neutralino, slepton) and Higgs->inv analyses; can we cover the low mass region with prompt decays?
+
+ * **Mono-X** : how to include mono-X searches in SModelS?
+   * Study efficiencies as a function of spin and production mode
+   * Implement conservative case
  
  * **Implement joint likelihoods** in SModelS (add feature for analyses correlation matrix)
  
