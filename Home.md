@@ -38,9 +38,10 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
 
      1. do we gain in CPU performance? 
 
-     2. up to what size may one neglect correlations before loosing in precision?
-
-     3. try to split off SRs with small correlations from large covariance matrix to get a smaller cov.M times product of approx. uncorrelated likelihoods
+     2. try to split off SRs with small correlations from large covariance matrix to get a smaller cov.M times product of approx. uncorrelated likelihoods
  
+     3. up to what size may one neglect correlations before loosing in precision?
+
    * try different types of distance measures (min, max, mean) between sets of SRs
    * think about using Fisher information for aggregation
+   * generalize from symmetric to asymmetric uncertainties (variable Gaussian approach, cf Lilith)
