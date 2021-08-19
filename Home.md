@@ -36,6 +36,8 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
 
    * Generalize statistical procedure to deal with multiple signal strengths
 
+   * Revise combination criteria: sqrts, experiment, constraints + info if hadronic or leptonic for topologies with tops; allow commbination of prompt and long-lived
+
  * **Aggregation algorithms**
 
    * Set small correlations to zero:
@@ -49,3 +51,4 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
    * try different types of distance measures (min, max, mean) between sets of SRs
    * think about using Fisher information for aggregation
    * generalize from symmetric to asymmetric uncertainties (variable Gaussian approach, cf Lilith)
+
