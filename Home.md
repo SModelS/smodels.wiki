@@ -42,6 +42,8 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
 
    Storing and directly using the inverse of the covariance matrix speeds up the code by a factor 10!
  
+   * Document aggregation algrorithm and its usage on the database wiki
+
    * Set small correlations to zero:
 
      1. do we gain in CPU performance? 
