@@ -8,7 +8,7 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
  * combination that runs with missing txname files
  * add new xsec computers
 
-### Student Projects
+### Student Projects/Tasks
 
  * **MSSM EW-ino scan**
 
@@ -21,7 +21,12 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
  * **Mono-X** : how to include mono-X searches in SModelS?
    * Study efficiencies as a function of spin and production mode
    * Implement conservative case
- 
+
+ * **Implement simplified pyhf likelihoods** --> Gael and Timothee
+   * create simplified pyhf JSON files with [simplify](https://pypi.org/project/simplify/) tool, see also [here](https://github.com/SModelS/smodels-database/wiki/PyhfLikelihoods) 
+   * compare them against full ones, see [ATL-PHYS-PUB-2021-038](https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PUBNOTES/ATL-PHYS-PUB-2021-038/)
+   * add switch in SModelS to use either full of simplified JSON likelihoods
+
  * **Implement joint likelihoods** in SModelS (add feature for analyses correlation matrix)
  
    * Get likelihoods from individual analyses as function of signal strength
