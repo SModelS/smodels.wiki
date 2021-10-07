@@ -27,6 +27,10 @@ Todo for next SModelS version (2.0.1 or 2.1.0):
    * compare them against full ones, see [ATL-PHYS-PUB-2021-038](https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PUBNOTES/ATL-PHYS-PUB-2021-038/)
    * add switch in SModelS to use either full of simplified JSON likelihoods
 
+ * **Likelihoods from exp+obs upper limits** --> WW and Timothee
+   * implement feature
+   * use optimized truncation from Leo 
+
  * **Implement joint likelihoods** in SModelS (add feature for analyses correlation matrix)
  
    * Get likelihoods from individual analyses as function of signal strength
