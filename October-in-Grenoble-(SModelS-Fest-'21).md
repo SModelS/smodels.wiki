@@ -4,7 +4,7 @@ Participants: Andre (virtual), Gael, Humberto (Oct 6-13), Jan (Oct 24-26), Sabin
 
 ![](pics/IMG_20211007_161642.jpg)
 
-[MorePics]
+[[more pics from the fest|MorePics]]
 
 Topics targeting v2.2:
 - Full and simplified pyhf likelihoods
