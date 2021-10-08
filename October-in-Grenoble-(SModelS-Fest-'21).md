@@ -2,7 +2,9 @@
 
 Participants: Andre (virtual), Gael, Humberto (Oct 6-13), Jan (Oct 24-26), Sabine, Timothee, Wolfgang
 
-![](pics/IMG_20211007_161018.jpg)
+![](pics/IMG_20211007_161642.jpg)
+
+[MorePics]
 
 Topics targeting v2.2:
 - Full and simplified pyhf likelihoods
