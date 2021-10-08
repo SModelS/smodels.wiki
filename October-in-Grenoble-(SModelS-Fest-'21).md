@@ -7,6 +7,8 @@ Topics targeting v2.2:
 - Likelihoods from obs+exp limits (improved truncated Gaussian)
 - Analysis combination
 - Database extension
+   - new ATLAS and CMS results
+   - new home-grown efficiency maps
 
 Moreover (likely longer timescale): 
 - ML database
