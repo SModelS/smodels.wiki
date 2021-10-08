@@ -2,6 +2,8 @@
 
 Participants: Andre (virtual), Gael, Humberto (Oct 6-13), Jan (Oct 24-26), Sabine, Timothee, Wolfgang
 
+![](pics/IMG_20211007_161018.jpg)
+
 Topics targeting v2.2:
 - Full and simplified pyhf likelihoods
 - Likelihoods from obs+exp limits (improved truncated Gaussian)
