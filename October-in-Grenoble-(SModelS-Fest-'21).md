@@ -1,4 +1,4 @@
-# Documentation of what's going on during WW's visit to Grenoble, Oct 2021
+# What's going on during WW's visit to Grenoble, Oct 2021
 
 Participants: Andre (virtual), Gael, Humberto (Oct 6-13), Jan (Oct 24-26), Sabine, Timothee, Wolfgang
 
