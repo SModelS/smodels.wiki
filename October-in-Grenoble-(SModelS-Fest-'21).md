@@ -3,7 +3,7 @@
 Participants: Andre (virtual), Gael, Humberto (Oct 6-13), Jan (Oct 24-26), Sabine, Timothee, Wolfgang
 
 <img src="pics/office.png" alt="drawing" style="width:200px;"/>
-<img src="pics/participants.png" alt="drawing" style="width:200px;"/>
+<img src="pics/participants.png" alt="faces" style="width:200px;"/>
 
 [[more pics from the fest|MorePics]]
 
