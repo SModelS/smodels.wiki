@@ -19,5 +19,15 @@ Moreover (likely longer timescale):
 - ML cross section computer
 - ... 
 
+SModelS 2.1.1:
+- improved truncated Gaussians in likelihoodsFromLimits (but leave as experimental feature)
+- caching weight matrix in simplified likelihoods
+- print-all-datasets option, needed for agglomeration
+- tiny fix in mybinder link (see https://pypi.org/project/smodels/)
+- small fix in testPrinter, make testSLHAPrinter and testTextPrinter tests fuzzy
+
+Envisaged for SModelS 2.2:
+- expected combined likelihoods
+- possibly some more work on combinations (e.g. make combos between 8 tev and 13 tev possible)
 
 <img src="pics/211012_IMG_6181.png" alt="charmant som" style="width:200px;"/>
