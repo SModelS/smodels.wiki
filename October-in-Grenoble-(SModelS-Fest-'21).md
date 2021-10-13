@@ -28,6 +28,7 @@ SModelS 2.1.1:
 - small change with pyhf expected llhds (posteriori expected -> a priori expected)
 
 Envisaged for SModelS 2.2:
+- make truncated Gaussians a normal feature (requires more documentation)
 - expected combined likelihoods
 - possibly some more work on combinations (e.g. make combos between 8 tev and 13 tev possible)
 
