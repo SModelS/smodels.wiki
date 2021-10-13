@@ -1,6 +1,6 @@
 # What's going on during WW's visit to Grenoble, Oct 2021
 
-Participants: Andre (virtual), Gael, Humberto (Oct 6-13), Jan (Oct 24-26), Sabine, Timothee, Wolfgang
+Participants: Andre (virtual), Gael, Humberto (Oct 6-13), Jan (Oct 24-26), Sabine, Timothee, Wolfgang, Jamie Y. (virtual)
 
 <img src="pics/office.png" alt="drawing" style="width:200px;"/>
 
