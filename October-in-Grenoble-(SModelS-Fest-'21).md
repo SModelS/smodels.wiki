@@ -22,7 +22,7 @@ Moreover (likely longer timescale):
 SModelS 2.1.1:
 - improved truncated Gaussians in likelihoodsFromLimits (but leave as experimental feature)
 - caching weight matrix in simplified likelihoods
-- print-all-datasets option, needed for agglomeration
+- print-all-datasets option, needed for aggregation
 - tiny fix in mybinder link (see https://pypi.org/project/smodels/)
 - small fix in testPrinter, make testSLHAPrinter and testTextPrinter tests fuzzy
 
