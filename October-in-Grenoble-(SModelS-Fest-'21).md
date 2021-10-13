@@ -25,6 +25,7 @@ SModelS 2.1.1:
 - print-all-datasets option, needed for aggregation
 - tiny fix in mybinder link (see https://pypi.org/project/smodels/)
 - small fix in testPrinter, make testSLHAPrinter and testTextPrinter tests fuzzy
+- small change with pyhf expected llhds (posteriori expected -> a priori expected)
 
 Envisaged for SModelS 2.2:
 - expected combined likelihoods
