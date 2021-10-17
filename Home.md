@@ -1,5 +1,5 @@
 
-*The SModelS wiki can be found at* `https://smodels.github.io/ <https://smodels.github.io/>`_
+*The SModelS wiki can be found at* [https://smodels.github.io/](https://smodels.github.io/)
 
 Todo for next SModelS version (2.0.1 or 2.1.0):
 
