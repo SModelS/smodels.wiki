@@ -8,12 +8,11 @@ Todo for next SModelS version (2.2.x, x>0):
    - otherwise, if dataselector = all, EM results should get precedence in the combination (i.e. when both, EMs and exp. ULs, are available for the same analysis)
 
 
-Previous todo's
+From previous todo's (still open)
 
- * modelTester mode that returns all datasets -- done
- * validation mode that writes out next-to-best SRs -- done 
  * combination that runs with missing txname files
- * add new xsec computers -- still open
+ * add new xsec computers 
+
 
 ### Student Projects/Tasks
 
