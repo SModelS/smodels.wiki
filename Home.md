@@ -1,12 +1,19 @@
 
 *The SModelS wiki can be found at* [https://smodels.github.io/](https://smodels.github.io/)
 
-Todo for next SModelS version (2.0.1 or 2.1.0):
+Todo for next SModelS version (2.2.x, x>0):
 
- * modelTester mode that returns all datasets
- * validation mode that writes out next-to-best SRs
+ * analysis combination when `experimentalFeatures = True`:
+   - dataselector = upperLimit / efficiencyMap should choose type of results that enter the combination
+   - otherwise, if dataselector = all, EM results should get precedence in the combination (i.e. when both, EMs and exp. ULs, are available for the same analysis)
+
+
+Previous todo's
+
+ * modelTester mode that returns all datasets -- done
+ * validation mode that writes out next-to-best SRs -- done 
  * combination that runs with missing txname files
- * add new xsec computers
+ * add new xsec computers -- still open
 
 ### Student Projects/Tasks
 
