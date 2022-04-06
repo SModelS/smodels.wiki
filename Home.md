@@ -1,10 +1,10 @@
 
 *The SModelS wiki can be found at* [https://smodels.github.io/](https://smodels.github.io/)
 
-Todo for next SModelS version (2.2.x, x>0):
+### Todo for next SModelS version (2.2.x, x>0):
 
  * analysis combination when `experimentalFeatures = True`:
-   - dataselector = upperLimit / efficiencyMap should choose type of results that enter the combination
+   - dataselector = upperLimit / efficiencyMap should choose type of results that enter the combination -- DONE
    - otherwise, if dataselector = all, EM results should get precedence in the combination (i.e. when both, EMs and exp. ULs, are available for the same analysis)
 
 
