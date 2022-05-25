@@ -15,6 +15,9 @@ Sezen Sekmen,
 Wolfgang Waltenberger,
 Jamie Yellen
 
+<img src="https://user-images.githubusercontent.com/5964046/170297034-08c0cb45-e08c-4e80-ad3a-4123c3ed53c1.jpeg" width="400">
+
+
 ### Summary of activities and ongoing projects :
 
  * SModelS v2.2.x
