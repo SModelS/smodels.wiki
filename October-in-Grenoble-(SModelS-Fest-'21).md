@@ -4,6 +4,7 @@ Participants: Andre (virtual), Gael, Humberto (Oct 6-13), Jan (Oct 24-26), Sabin
 
 <img src="pics/office.png" alt="drawing" style="width:200px;"/>
 
+![](pics/IMG_20211007_161018.jpg)
 [[more pics from the fest|MorePics]]
 
 Topics targeting v2.2:
