@@ -19,6 +19,12 @@ Jamie Yellen
 <img src="https://user-images.githubusercontent.com/28776248/170300514-2fa10aa8-7464-41f5-a30f-bd7998adb5ba.jpg" width="400">
 <img src="https://user-images.githubusercontent.com/28776248/170300653-a7d6a3b3-1085-4377-a643-f6a94026a324.JPG" width="400">
 
+### Seminars
+
+ * <a href=https://lpsc-indico.in2p3.fr/event/2833/>Ten years since the Higgs discovery, what's next at the energy frontier?</a>, May 5 by Jon
+ * <a href=https://lpsc-indico.in2p3.fr/event/2873/>Bridge between Classical & Quantum Machine Learning</a>, May 11 by Jack
+ * <a href=https://lpsc-indico.in2p3.fr/event/2874/>Statistically Learning the Next Standard Model from LHC Data</a>, May 19 by Andre and Wolfgang
+
 ### Summary of activities and ongoing projects :
 
  * SModelS v2.2.x
