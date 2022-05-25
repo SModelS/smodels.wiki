@@ -1,3 +1,19 @@
+### Participants :
+
+Gael Alguero,
+Mohammad Altakach,
+Jack Araz, 
+Andy Buckley, 
+Jon Butterworth, 
+Johnathon Gargalionis,
+Sabine Kraml,
+Andre Lessa,
+Timothee Pascal,
+Humberto Reyes Gonzalez, 
+Sezen Sekmen,
+Wolfgang Waltenberger,
+Jamie Yellen
+
 ### Summary of activities and ongoing projects :
 
  * SModelS v2.2.x
