@@ -16,8 +16,8 @@ Wolfgang Waltenberger,
 Jamie Yellen
 
 <img src="https://user-images.githubusercontent.com/5964046/170297034-08c0cb45-e08c-4e80-ad3a-4123c3ed53c1.jpeg" width="400">
-<img src="https://user-images.githubusercontent.com/5710451/170298322-d4e04f76-c0bd-4e8d-bd10-59bfdb288406.jpg width="400">
-<img src="https://user-images.githubusercontent.com/5710451/170298322-d4e04f76-c0bd-4e8d-bd10-59bfdb288406.jpg width="400">
+<img src="https://user-images.githubusercontent.com/5710451/170298322-d4e04f76-c0bd-4e8d-bd10-59bfdb288406.jpg" width="400">
+<img src="https://user-images.githubusercontent.com/28776248/170298945-7b1196f2-d895-44f2-a628-994bbf1ec383.JPG" width="400">
 
 ### Summary of activities and ongoing projects :
 
