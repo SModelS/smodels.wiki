@@ -17,7 +17,7 @@ Jamie Yellen
 
 <img src="https://user-images.githubusercontent.com/5964046/170297034-08c0cb45-e08c-4e80-ad3a-4123c3ed53c1.jpeg" width="400">
 <img src="https://user-images.githubusercontent.com/28776248/170300514-2fa10aa8-7464-41f5-a30f-bd7998adb5ba.jpg" width="400">
-<img src="https://user-images.githubusercontent.com/28776248/170298945-7b1196f2-d895-44f2-a628-994bbf1ec383.JPG" width="400">
+<img src="https://user-images.githubusercontent.com/28776248/170300653-a7d6a3b3-1085-4377-a643-f6a94026a324.JPG" width="400">
 
 ### Summary of activities and ongoing projects :
 
