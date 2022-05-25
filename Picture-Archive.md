@@ -3,6 +3,8 @@
 # Pictures from the SModelS Fest May 2022
 
 ![IMG-20220525-WA0011](https://user-images.githubusercontent.com/5964046/170297034-08c0cb45-e08c-4e80-ad3a-4123c3ed53c1.jpeg)
+![IMG_20220523_160322](https://user-images.githubusercontent.com/5710451/170298322-d4e04f76-c0bd-4e8d-bd10-59bfdb288406.jpg)
+
 ![PHOTO-2022-05-07-21-26-30](https://user-images.githubusercontent.com/28776248/170294223-c575ae91-3102-4ad3-af32-e979fcb20c53.jpg)
 ![PHOTO-2022-05-07-21-26-29 4](https://user-images.githubusercontent.com/28776248/170294828-abfd2767-169f-4a82-9e04-e877e69f13c0.jpg)
 ![IMG_0148](https://user-images.githubusercontent.com/28776248/170294986-cdd4e965-4027-4cb2-899d-bd7a36a803fb.JPG)
