@@ -1,4 +1,4 @@
-### Participants :
+### Participants 
 
 Gael Alguero,
 Mohammad Altakach,
@@ -19,6 +19,8 @@ Jamie Yellen
 <img src="https://user-images.githubusercontent.com/28776248/170668241-f6fa9d5b-b906-4d9a-b8cb-20212b47f0a9.jpg" width="400">
 <img src="https://user-images.githubusercontent.com/28776248/170300653-a7d6a3b3-1085-4377-a643-f6a94026a324.JPG" width="400">
 <img src="https://user-images.githubusercontent.com/28776248/170300514-2fa10aa8-7464-41f5-a30f-bd7998adb5ba.jpg" width="400">
+
+<p><a href=https://github.com/SModelS/smodels/wiki/Picture-Archive>More pictures</a>
 
 ### Seminars
 
