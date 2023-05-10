@@ -4,8 +4,8 @@
 
 # Database:
 * Fix database
-* Merge database:develop to master
-* Tag smodels-database:master
+* Merge database:develop to main
+* Tag smodels-database:main
 * Produce database tarball (smodels-utils/distribution/createTarballs.py)
 * Update smodels-database-release
 * Publish pickle files with and without fastlim (smodels-utils/bin/publishDatabasePickle.py)
@@ -13,9 +13,9 @@
 # SModelS:
 * Update version file
 * Update release note (release date)
-* Merge smodels develop to master
-* Run tests in master
-* Tag smodels:master
+* Merge smodels develop to main
+* Run tests in main
+* Tag smodels:main
 * Web pages:
 * Create github pre-release for smodels
 * Check smodels pre-release (download tarball from github)
