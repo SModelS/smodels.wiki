@@ -22,6 +22,7 @@
 * Create github pre-release for smodels-database-release
 * Check smodels-database pre-release (download tarball)
 * Promote pre-release -> release (smodels and smodels-database-release)
+* Create database Json file for the new version 
 * Update main wiki page
 * Update Python Index (WW)
 * Clean up URL server (removed beta database releases)
