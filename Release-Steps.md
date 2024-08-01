@@ -1,6 +1,7 @@
 # Tests:
 * Run smodels tests
 * Run binder notebooks
+* Run recipes notebooks
 
 # Database:
 * Fix database
@@ -15,6 +16,7 @@
 * Update release note (release date)
 * Merge smodels develop to main
 * Run tests in main
+* Run notebooks in main
 * Tag smodels:main
 * Web pages:
 * Create github pre-release for smodels
