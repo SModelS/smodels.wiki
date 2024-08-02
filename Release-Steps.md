@@ -17,8 +17,9 @@
 * Merge smodels develop to main
 * Run tests in main
 * Run notebooks in main
-* Tag smodels:main
 * *Remove unittests*
+* Tag smodels:main
+
 * Web pages:
 * Create github pre-release for smodels
 * Check smodels pre-release (download tarball from github)
