@@ -8,7 +8,8 @@
 * Merge database:develop to main
 * Tag smodels-database:main
 * Produce database tarball (smodels-utils/distribution/createTarballs.py)
-* Update smodels-database-release
+* Update smodels-database-release:
+  in git/smodels-database-release do: tar -xzvf database.tgz  --strip-components=1 smodels-database/
 * Publish pickle files with and without fastlim (smodels-utils/bin/publishDatabasePickle.py)
 
 # SModelS:
